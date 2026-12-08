@@ -1,0 +1,15 @@
+rules_version = '2';
+
+// ============================================================
+// EngMaster AI - Cloud Firestore Security Rules
+// Dán nội dung này vào Firebase Console -> Firestore Database -> Rules -> Publish
+// ============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Chỉ cho phép người dùng đã đăng nhập đọc/ghi dữ liệu của chính họ
+    match /users/{userId}/{document=**} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+  }
+}

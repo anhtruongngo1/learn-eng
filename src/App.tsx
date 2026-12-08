@@ -1,0 +1,39 @@
+import React from 'react';
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { AppProvider } from './context/AppContext';
+import { Layout } from './components/Layout';
+import { DashboardPage } from './pages/DashboardPage';
+import { KnowledgePage } from './pages/KnowledgePage';
+import { TenseDetailPage } from './pages/TenseDetailPage';
+import { VocabularyPage } from './pages/VocabularyPage';
+import { GenerateExercisePage } from './pages/GenerateExercisePage';
+import { CreateExercisePage } from './pages/CreateExercisePage';
+import { ExercisesPage } from './pages/ExercisesPage';
+import { PracticePage } from './pages/PracticePage';
+import { SettingsPage } from './pages/SettingsPage';
+
+export function App() {
+  return (
+    <AppProvider>
+      <BrowserRouter>
+        <Routes>
+          <Route element={<Layout />}>
+            <Route path="/" element={<DashboardPage />} />
+            <Route path="/knowledge" element={<KnowledgePage />} />
+            <Route path="/knowledge/tense/:tenseId" element={<TenseDetailPage />} />
+            <Route path="/vocabulary" element={<VocabularyPage />} />
+            <Route path="/vocabulary/:topicId" element={<VocabularyPage />} />
+            <Route path="/generate" element={<GenerateExercisePage />} />
+            <Route path="/create" element={<CreateExercisePage />} />
+            <Route path="/exercises" element={<ExercisesPage />} />
+            <Route path="/practice/:id" element={<PracticePage />} />
+            <Route path="/settings" element={<SettingsPage />} />
+            <Route path="*" element={<Navigate to="/" replace />} />
+          </Route>
+        </Routes>
+      </BrowserRouter>
+    </AppProvider>
+  );
+}
+
+export default App;
