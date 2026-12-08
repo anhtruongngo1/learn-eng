@@ -98,12 +98,84 @@ function parseApiError(status: number, bodyText: string): string {
       return `Model không tồn tại hoặc chưa hỗ trợ trên API Key này (${msg || '404'}). Hãy chọn Gemini 3.5 Flash Lite hoặc bấm "Tải danh sách model khả dụng" trong Cài đặt.`;
     }
     if (status === 429) {
-      return 'Bạn đã vượt quá giới hạn request (Rate Limit / Quota) của Gemini API. Vui lòng đợi 1 phút hoặc chuyển sang model Flash.';
+      return 'Bạn đã vượt quá giới hạn request (Rate Limit / Quota) của Gemini API. Vui lòng đợi 1 phút hoặc chuyển sang model khác trong Cài đặt.';
+    }
+    if (status === 503 || status === 500 || msg?.toLowerCase().includes('high demand')) {
+      return 'Máy chủ Gemini đang quá tải tạm thời (503). Hệ thống đã tự thử lại & chuyển model dự phòng nhưng vẫn bận — bạn hãy đợi vài giây rồi bấm lại nhé!';
     }
     return msg || `Lỗi Gemini API (HTTP ${status})`;
   } catch {
+    if (status === 503) {
+      return 'Máy chủ Gemini đang quá tải tạm thời (503). Bạn hãy đợi vài giây rồi bấm thử lại nhé!';
+    }
     return `Lỗi kết nối Gemini API (HTTP ${status})`;
   }
+}
+
+const FALLBACK_MODELS = ['gemini-3.5-flash-lite', 'gemini-3.5-flash', 'gemini-3.5-pro'];
+
+function sleep(ms: number) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+async function callGeminiGenerate(
+  apiKey: string,
+  preferredModel: string,
+  payload: Record<string, unknown>
+): Promise<unknown> {
+  const primary = preferredModel.trim() || 'gemini-3.5-flash-lite';
+  const candidates = [primary, ...FALLBACK_MODELS.filter((m) => m !== primary)];
+
+  let lastStatus = 500;
+  let lastErrText = '';
+
+  for (let mIdx = 0; mIdx < candidates.length; mIdx++) {
+    const currentModel = candidates[mIdx];
+    const maxAttempts = mIdx === 0 ? 2 : 1; // Thử lại 1 lần cho model chính nếu gặp 503
+
+    for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+      const response = await fetch(getEndpoint(currentModel, apiKey), {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+
+      if (response.ok) {
+        return response.json();
+      }
+
+      const errText = await response.text();
+      lastStatus = response.status;
+      lastErrText = errText;
+
+      const isOverloaded =
+        response.status === 503 ||
+        response.status === 429 ||
+        errText.toLowerCase().includes('high demand') ||
+        errText.toLowerCase().includes('overloaded');
+
+      // Lỗi API key sai / không hợp lệ -> dừng ngay không cần thử model khác
+      if (response.status === 400 || response.status === 401 || response.status === 403) {
+        throw new Error(parseApiError(response.status, errText));
+      }
+
+      // Model chính quá tải -> chờ 1.2s rồi thử lại lần 2 trước khi chuyển model dự phòng
+      if (isOverloaded && attempt < maxAttempts) {
+        await sleep(1200);
+        continue;
+      }
+
+      // Nếu không phải quá tải và đây là model chính (VD: 404 model cũ) -> dừng báo lỗi rõ ràng
+      if (!isOverloaded && mIdx === 0) {
+        throw new Error(parseApiError(response.status, errText));
+      }
+
+      // Nếu đang thử fallback mà gặp 404 hoặc 503 -> chuyển tiếp fallback kế tiếp
+      break;
+    }
+  }
+
+  throw new Error(parseApiError(lastStatus, lastErrText));
 }
 
 function extractJsonObject(raw: string): string {
@@ -168,24 +240,13 @@ QUY TẮC BẮT BUỘC:
   ]
 }`;
 
-  const response = await fetch(getEndpoint(params.model, params.apiKey), {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      contents: [{ role: 'user', parts: [{ text: systemPrompt }] }],
-      generationConfig: {
-        temperature: 0.7,
-        responseMimeType: 'application/json',
-      },
-    }),
-  });
-
-  if (!response.ok) {
-    const errText = await response.text();
-    throw new Error(parseApiError(response.status, errText));
-  }
-
-  const data = await response.json();
+  const data = (await callGeminiGenerate(params.apiKey, params.model, {
+    contents: [{ role: 'user', parts: [{ text: systemPrompt }] }],
+    generationConfig: {
+      temperature: 0.7,
+      responseMimeType: 'application/json',
+    },
+  })) as { candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }> };
   const rawText: string | undefined = data?.candidates?.[0]?.content?.parts?.[0]?.text;
   if (!rawText) {
     throw new Error('Gemini không trả về nội dung. Vui lòng thử lại.');
@@ -325,24 +386,13 @@ TRẢ VỀ DUY NHẤT 1 ĐỐI TƯỢNG JSON HỢP LỆ theo schema:
     throw new Error('Chưa có nội dung file để trích xuất.');
   }
 
-  const response = await fetch(getEndpoint(params.model, params.apiKey), {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      contents: [{ role: 'user', parts }],
-      generationConfig: {
-        temperature: 0.3,
-        responseMimeType: 'application/json',
-      },
-    }),
-  });
-
-  if (!response.ok) {
-    const errText = await response.text();
-    throw new Error(parseApiError(response.status, errText));
-  }
-
-  const data = await response.json();
+  const data = (await callGeminiGenerate(params.apiKey, params.model, {
+    contents: [{ role: 'user', parts }],
+    generationConfig: {
+      temperature: 0.3,
+      responseMimeType: 'application/json',
+    },
+  })) as { candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }> };
   const rawText: string | undefined = data?.candidates?.[0]?.content?.parts?.[0]?.text;
   if (!rawText) {
     throw new Error('Gemini không trả về dữ liệu trích xuất. Vui lòng thử lại.');
@@ -439,23 +489,12 @@ Hãy trình bày theo 4 mục ngắn gọn:
 3. **${params.isCorrect ? 'Mẹo mở rộng để nhớ lâu' : 'Vì sao đáp án của bạn chưa chính xác'}**
 4. **1 ví dụ tương tự** (kèm dịch tiếng Việt)`;
 
-  const response = await fetch(getEndpoint(params.model, params.apiKey), {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      contents: [{ role: 'user', parts: [{ text: prompt }] }],
-      generationConfig: {
-        temperature: 0.4,
-      },
-    }),
-  });
-
-  if (!response.ok) {
-    const errText = await response.text();
-    throw new Error(parseApiError(response.status, errText));
-  }
-
-  const data = await response.json();
+  const data = (await callGeminiGenerate(params.apiKey, params.model, {
+    contents: [{ role: 'user', parts: [{ text: prompt }] }],
+    generationConfig: {
+      temperature: 0.4,
+    },
+  })) as { candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }> };
   const text: string | undefined = data?.candidates?.[0]?.content?.parts?.[0]?.text;
   if (!text) {
     throw new Error('Không nhận được phản hồi giải thích từ Gemini.');
@@ -534,24 +573,13 @@ QUY TẮC BẮT BUỘC:
   ]
 }`;
 
-  const response = await fetch(getEndpoint(params.model, params.apiKey), {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      contents: [{ role: 'user', parts: [{ text: prompt }] }],
-      generationConfig: {
-        temperature: 0.65,
-        responseMimeType: 'application/json',
-      },
-    }),
-  });
-
-  if (!response.ok) {
-    const errText = await response.text();
-    throw new Error(parseApiError(response.status, errText));
-  }
-
-  const data = await response.json();
+  const data = (await callGeminiGenerate(params.apiKey, params.model, {
+    contents: [{ role: 'user', parts: [{ text: prompt }] }],
+    generationConfig: {
+      temperature: 0.65,
+      responseMimeType: 'application/json',
+    },
+  })) as { candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }> };
   const rawText: string | undefined = data?.candidates?.[0]?.content?.parts?.[0]?.text;
   if (!rawText) throw new Error('Gemini không trả về danh sách từ vựng. Vui lòng thử lại.');
 

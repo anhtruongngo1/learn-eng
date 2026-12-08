@@ -66,6 +66,8 @@ export function formatFirebaseError(err: unknown): string {
       return 'Bạn đã đóng cửa sổ đăng nhập Google.';
     case 'auth/operation-not-allowed':
       return 'Phương thức đăng nhập này chưa được bật trong Firebase Console → Authentication → Sign-in method.';
+    case 'auth/unauthorized-domain':
+      return `Tên miền "${window.location.hostname}" chưa được cấp phép. Hãy thêm vào Firebase Console → Authentication → Settings → Authorized domains.`;
     case 'permission-denied':
       return 'Không có quyền ghi Firestore. Hãy dán file firebase/firestore.rules vào Firebase Console → Firestore → Rules.';
     default:
