@@ -311,9 +311,47 @@ export interface ExtractFromDocumentParams {
   extractedText?: string;
   /** Hoặc file nhị phân (.pdf / ảnh) gửi multimodal */
   inlineFile?: { mimeType: string; base64: string };
-  maxQuestions: number; // 0 = lấy tối đa hợp lý (tối đa 30 câu/lượt)
+  /** 0 = không giới hạn, lấy toàn bộ câu hỏi có trong file */
+  maxQuestions: number;
   preferredTitle?: string;
   customInstructions?: string;
+  onProgress?: (info: {
+    chunkIndex: number;
+    totalChunks: number;
+    extractedCount: number;
+  }) => void;
+}
+
+function splitDocumentIntoChunks(text: string, maxChars = 4800): string[] {
+  const normalized = text.replace(/\r\n/g, '\n').trim();
+  if (normalized.length <= maxChars) return [normalized];
+
+  const lines = normalized.split('\n');
+  const chunks: string[] = [];
+  let current = '';
+
+  for (const line of lines) {
+    // Nếu 1 dòng đơn lẻ quá dài
+    if (line.length > maxChars) {
+      if (current.trim()) {
+        chunks.push(current.trim());
+        current = '';
+      }
+      for (let i = 0; i < line.length; i += maxChars) {
+        chunks.push(line.slice(i, i + maxChars));
+      }
+      continue;
+    }
+
+    if (current.length + line.length + 1 > maxChars && current.trim()) {
+      chunks.push(current.trim());
+      current = line;
+    } else {
+      current = current ? `${current}\n${line}` : line;
+    }
+  }
+  if (current.trim()) chunks.push(current.trim());
+  return chunks;
 }
 
 export async function extractExercisesFromDocumentWithGemini(
@@ -323,102 +361,9 @@ export async function extractExercisesFromDocumentWithGemini(
     throw new Error('Chưa nhập Gemini API Key. Vui lòng vào Cài đặt để thêm key.');
   }
 
-  const limitText =
-    params.maxQuestions > 0
-      ? `Trích xuất tối đa ${params.maxQuestions} câu hỏi bài tập tiêu biểu nhất từ tài liệu.`
-      : 'Trích xuất đầy đủ các câu hỏi bài tập có trong tài liệu (tối đa 30 câu cho mỗi bộ để đảm bảo chất lượng JSON ổn định).';
-
   const typeRules = (Object.keys(TYPE_DESCRIPTIONS) as QuestionType[])
     .map((t) => `- ${TYPE_DESCRIPTIONS[t]}`)
     .join('\n');
-
-  const instructionText = `Bạn là giáo viên tiếng Anh chuyên nghiệp người Việt Nam.
-Nhiệm vụ của bạn: Đọc tài liệu bài tập tiếng Anh được cung cấp (tên file: "${params.fileName}") và CHUYỂN ĐỔI các bài tập trong tài liệu thành bộ câu hỏi tương tác chuẩn JSON.
-
-YÊU CẦU QUAN TRỌNG:
-1. Chỉ trích xuất CÁC CÂU HỎI BÀI TẬP thực sự có trong tài liệu (bỏ qua phần lý thuyết/giảng bài thuần túy nếu có). Giữ nguyên nội dung câu hỏi tiếng Anh gốc trong tài liệu càng sát càng tốt.
-2. ${limitText}
-3. Tự động chọn dạng câu hỏi phù hợp nhất cho từng câu trong 4 dạng sau:
-${typeRules}
-4. Nếu tài liệu gốc CHƯA có đáp án hoặc lời giải, BẠN TỰ GIẢI chính xác tuyệt đối và điền đầy đủ "correctAnswer", "acceptableAnswers" (nếu có dạng viết tắt/đầy đủ) và "explanation" giải thích chi tiết bằng tiếng Việt.
-5. Nếu câu trong tài liệu là dạng khoanh tròn 2-4 phương án (VD: "(am / is / are)" hoặc "will / is going to"), hãy chuyển thành dạng "multiple_choice" với "options" chứa các phương án đó.
-6. Nếu câu là dạng chia động từ trong ngoặc (VD: "She (go) _____ to school"), hãy chuyển thành dạng "fill_blank" (chỉ điền phần cần chia vào "correctAnswer", VD: "goes").
-7. Nếu câu là dạng sắp xếp từ hoặc viết lại câu từ từ gợi ý, hãy chọn "sentence_reorder" (nếu cho các từ xáo trộn) hoặc "fill_blank" (nếu viết câu hoàn chỉnh).
-${params.customInstructions?.trim() ? `8. Yêu cầu bổ sung từ người dùng: ${params.customInstructions.trim()}` : ''}
-
-TRẢ VỀ DUY NHẤT 1 ĐỐI TƯỢNG JSON HỢP LỆ theo schema:
-{
-  "title": "Tên bộ bài tập ngắn gọn",
-  "description": "Mô tả ngắn 1-2 câu về nội dung trích xuất từ file",
-  "detectedTopic": "Chủ đề ngữ pháp/từ vựng chính của tài liệu (VD: Thì Quá khứ đơn)",
-  "detectedLevel": "A1 | A2 | B1 | B2 | C1",
-  "questions": [
-    {
-      "type": "multiple_choice | fill_blank | error_correction | sentence_reorder",
-      "prompt": "Nội dung câu hỏi",
-      "options": ["..."],
-      "hint": "Gợi ý ngắn (nếu hữu ích)",
-      "correctAnswer": "Đáp án chuẩn",
-      "acceptableAnswers": ["Biến thể đáp án khác nếu có"],
-      "explanation": "Giải thích chi tiết bằng tiếng Việt"
-    }
-  ]
-}`;
-
-  const parts: Array<
-    { text: string } | { inlineData: { mimeType: string; data: string } }
-  > = [{ text: instructionText }];
-
-  if (params.inlineFile) {
-    parts.push({
-      inlineData: {
-        mimeType: params.inlineFile.mimeType,
-        data: params.inlineFile.base64,
-      },
-    });
-  } else if (params.extractedText) {
-    // Giới hạn an toàn ~45,000 ký tự để tránh quá tải token output/input
-    const trimmedDoc = params.extractedText.slice(0, 45000);
-    parts.push({
-      text: `--- NỘI DUNG TÀI LIỆU (${params.fileName}) ---\n${trimmedDoc}`,
-    });
-  } else {
-    throw new Error('Chưa có nội dung file để trích xuất.');
-  }
-
-  const data = (await callGeminiGenerate(params.apiKey, params.model, {
-    contents: [{ role: 'user', parts }],
-    generationConfig: {
-      temperature: 0.3,
-      responseMimeType: 'application/json',
-    },
-  })) as { candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }> };
-  const rawText: string | undefined = data?.candidates?.[0]?.content?.parts?.[0]?.text;
-  if (!rawText) {
-    throw new Error('Gemini không trả về dữ liệu trích xuất. Vui lòng thử lại.');
-  }
-
-  let parsed: {
-    title?: string;
-    description?: string;
-    detectedTopic?: string;
-    detectedLevel?: CefrLevel;
-    questions?: Array<Partial<Question>>;
-  };
-
-  try {
-    parsed = JSON.parse(extractJsonObject(rawText));
-  } catch {
-    throw new Error(
-      'Không thể đọc JSON từ Gemini (file có thể quá dài). Hãy thử giới hạn số câu (VD: 15 câu) hoặc cắt bớt nội dung văn bản.'
-    );
-  }
-
-  if (!Array.isArray(parsed.questions) || parsed.questions.length === 0) {
-    throw new Error(
-      'AI không tìm thấy câu hỏi bài tập nào trong file này. Hãy kiểm tra lại nội dung file hoặc ghi rõ yêu cầu.'
-    );
-  }
 
   const validTypes: QuestionType[] = [
     'multiple_choice',
@@ -428,38 +373,195 @@ TRẢ VỀ DUY NHẤT 1 ĐỐI TƯỢNG JSON HỢP LỆ theo schema:
   ];
   const validLevels: CefrLevel[] = ['A1', 'A2', 'B1', 'B2', 'C1'];
 
-  const questions: Question[] = parsed.questions.map((q, idx) => {
-    const type: QuestionType = validTypes.includes(q.type as QuestionType)
-      ? (q.type as QuestionType)
-      : 'multiple_choice';
+  const buildPrompt = (remainingLimit: number, chunkNote: string) => {
+    const limitText =
+      remainingLimit > 0
+        ? `Trích xuất tối đa ${remainingLimit} câu hỏi bài tập từ phần tài liệu này.`
+        : 'Trích xuất TẤT CẢ các câu hỏi bài tập có trong phần tài liệu này, KHÔNG bỏ sót câu nào. Nếu phần này chỉ có lý thuyết mà không có câu hỏi bài tập nào thì trả về "questions": [].';
 
-    return {
-      id: crypto.randomUUID ? crypto.randomUUID() : `doc-q-${Date.now()}-${idx}`,
-      type,
-      prompt: String(q.prompt || '').trim(),
-      options: Array.isArray(q.options) ? q.options.map((o) => String(o)) : [],
-      hint: q.hint ? String(q.hint).trim() : undefined,
-      correctAnswer: String(q.correctAnswer || '').trim(),
-      acceptableAnswers: Array.isArray(q.acceptableAnswers)
-        ? q.acceptableAnswers.map((a) => String(a).trim()).filter(Boolean)
-        : [],
-      explanation: String(q.explanation || 'Chưa có giải thích.').trim(),
-    };
-  });
+    return `Bạn là giáo viên tiếng Anh chuyên nghiệp người Việt Nam.
+Nhiệm vụ: Đọc phần tài liệu bài tập tiếng Anh dưới đây (file: "${params.fileName}"${chunkNote}) và CHUYỂN ĐỔI toàn bộ bài tập thành câu hỏi tương tác chuẩn JSON.
+
+YÊU CẦU QUAN TRỌNG:
+1. Chỉ trích xuất CÁC CÂU HỎI BÀI TẬP thực sự có trong tài liệu (bỏ qua phần lý thuyết/giảng bài thuần túy). Giữ sát nội dung câu hỏi tiếng Anh gốc.
+2. ${limitText}
+3. Tự động chọn dạng phù hợp nhất trong 4 dạng:
+${typeRules}
+4. Nếu tài liệu gốc chưa có đáp án/lời giải, TỰ GIẢI chính xác tuyệt đối, điền "correctAnswer", "acceptableAnswers" (nếu có dạng viết tắt/đầy đủ) và "explanation" giải thích ngắn gọn, súc tích (1-2 câu tiếng Việt).
+5. Câu khoanh tròn 2-4 phương án (VD: "(am / is / are)" hoặc "will / is going to") → chuyển thành "multiple_choice".
+6. Câu chia động từ trong ngoặc (VD: "She (go) _____ to school") → chuyển thành "fill_blank" (đáp án là phần chia đúng, VD: "goes").
+7. Câu sắp xếp từ hoặc viết lại câu từ gợi ý → chọn "sentence_reorder" (nếu có từ xáo trộn) hoặc "fill_blank" (nếu viết câu hoàn chỉnh).
+${params.customInstructions?.trim() ? `8. Yêu cầu bổ sung từ người dùng: ${params.customInstructions.trim()}` : ''}
+
+TRẢ VỀ DUY NHẤT 1 ĐỐI TƯỢNG JSON HỢP LỆ theo schema:
+{
+  "title": "Tên bộ bài tập ngắn gọn",
+  "description": "Mô tả ngắn 1 câu về nội dung bài tập",
+  "detectedTopic": "Chủ đề ngữ pháp/từ vựng chính",
+  "detectedLevel": "A1 | A2 | B1 | B2 | C1",
+  "questions": [
+    {
+      "type": "multiple_choice | fill_blank | error_correction | sentence_reorder",
+      "prompt": "Nội dung câu hỏi",
+      "options": ["..."],
+      "hint": "Gợi ý ngắn nếu cần",
+      "correctAnswer": "Đáp án chuẩn",
+      "acceptableAnswers": ["Biến thể khác nếu có"],
+      "explanation": "Giải thích súc tích 1-2 câu bằng tiếng Việt"
+    }
+  ]
+}`;
+  };
+
+  type RawDocResult = {
+    title?: string;
+    description?: string;
+    detectedTopic?: string;
+    detectedLevel?: CefrLevel;
+    questions?: Array<Partial<Question>>;
+  };
+
+  const extractSinglePart = async (
+    parts: Array<{ text: string } | { inlineData: { mimeType: string; data: string } }>
+  ): Promise<RawDocResult> => {
+    const data = (await callGeminiGenerate(params.apiKey, params.model, {
+      contents: [{ role: 'user', parts }],
+      generationConfig: {
+        temperature: 0.25,
+        maxOutputTokens: 8192,
+        responseMimeType: 'application/json',
+      },
+    })) as { candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }> };
+
+    const rawText: string | undefined = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+    if (!rawText) {
+      throw new Error('Gemini không trả về dữ liệu trích xuất. Vui lòng thử lại.');
+    }
+    try {
+      return JSON.parse(extractJsonObject(rawText)) as RawDocResult;
+    } catch {
+      throw new Error(
+        'Phản hồi JSON từ Gemini bị cắt ngang do đoạn quá nhiều câu. Hãy thử bấm lại hoặc giảm nhẹ nội dung.'
+      );
+    }
+  };
+
+  const allQuestions: Question[] = [];
+  const seenPrompts = new Set<string>();
+  let metaTitle = '';
+  let metaDesc = '';
+  let metaTopic = '';
+  let metaLevel: CefrLevel = 'B1';
+
+  const appendParsedQuestions = (parsed: RawDocResult, chunkIdx: number) => {
+    if (!metaTitle && parsed.title?.trim()) metaTitle = parsed.title.trim();
+    if (!metaDesc && parsed.description?.trim()) metaDesc = parsed.description.trim();
+    if (!metaTopic && parsed.detectedTopic?.trim()) metaTopic = parsed.detectedTopic.trim();
+    if (validLevels.includes(parsed.detectedLevel as CefrLevel)) {
+      metaLevel = parsed.detectedLevel as CefrLevel;
+    }
+
+    if (!Array.isArray(parsed.questions)) return;
+    for (let i = 0; i < parsed.questions.length; i++) {
+      const q = parsed.questions[i];
+      const promptText = String(q.prompt || '').trim();
+      const answerText = String(q.correctAnswer || '').trim();
+      if (!promptText || !answerText) continue;
+
+      const dedupKey = promptText.toLowerCase().replace(/\s+/g, ' ');
+      if (seenPrompts.has(dedupKey)) continue;
+      seenPrompts.add(dedupKey);
+
+      const type: QuestionType = validTypes.includes(q.type as QuestionType)
+        ? (q.type as QuestionType)
+        : 'multiple_choice';
+
+      allQuestions.push({
+        id: crypto.randomUUID
+          ? crypto.randomUUID()
+          : `doc-q-${Date.now()}-${chunkIdx}-${i}`,
+        type,
+        prompt: promptText,
+        options: Array.isArray(q.options) ? q.options.map((o) => String(o)) : [],
+        hint: q.hint ? String(q.hint).trim() : undefined,
+        correctAnswer: answerText,
+        acceptableAnswers: Array.isArray(q.acceptableAnswers)
+          ? q.acceptableAnswers.map((a) => String(a).trim()).filter(Boolean)
+          : [],
+        explanation: String(q.explanation || 'Chưa có giải thích.').trim(),
+      });
+    }
+  };
+
+  if (params.inlineFile) {
+    params.onProgress?.({ chunkIndex: 1, totalChunks: 1, extractedCount: 0 });
+    const parsed = await extractSinglePart([
+      { text: buildPrompt(params.maxQuestions, '') },
+      {
+        inlineData: {
+          mimeType: params.inlineFile.mimeType,
+          data: params.inlineFile.base64,
+        },
+      },
+    ]);
+    appendParsedQuestions(parsed, 0);
+    params.onProgress?.({
+      chunkIndex: 1,
+      totalChunks: 1,
+      extractedCount: allQuestions.length,
+    });
+  } else if (params.extractedText) {
+    const chunks = splitDocumentIntoChunks(params.extractedText, 4800);
+    const totalChunks = chunks.length;
+
+    for (let c = 0; c < totalChunks; c++) {
+      if (params.maxQuestions > 0 && allQuestions.length >= params.maxQuestions) {
+        break;
+      }
+      params.onProgress?.({
+        chunkIndex: c + 1,
+        totalChunks,
+        extractedCount: allQuestions.length,
+      });
+
+      const remaining =
+        params.maxQuestions > 0 ? Math.max(1, params.maxQuestions - allQuestions.length) : 0;
+      const chunkNote = totalChunks > 1 ? `, phần ${c + 1}/${totalChunks}` : '';
+      const parsed = await extractSinglePart([
+        { text: buildPrompt(remaining, chunkNote) },
+        { text: `--- NỘI DUNG PHẦN ${c + 1}/${totalChunks} ---\n${chunks[c]}` },
+      ]);
+
+      appendParsedQuestions(parsed, c);
+      params.onProgress?.({
+        chunkIndex: c + 1,
+        totalChunks,
+        extractedCount: allQuestions.length,
+      });
+    }
+  } else {
+    throw new Error('Chưa có nội dung file để trích xuất.');
+  }
+
+  const finalQuestions =
+    params.maxQuestions > 0 ? allQuestions.slice(0, params.maxQuestions) : allQuestions;
+
+  if (finalQuestions.length === 0) {
+    throw new Error(
+      'AI không tìm thấy câu hỏi bài tập nào trong file này. Hãy kiểm tra lại nội dung file hoặc ghi rõ yêu cầu.'
+    );
+  }
 
   const cleanFileTitle = params.fileName.replace(/\.[^.]+$/, '');
-  const detectedLevel: CefrLevel = validLevels.includes(parsed.detectedLevel as CefrLevel)
-    ? (parsed.detectedLevel as CefrLevel)
-    : 'B1';
 
   return {
-    title: params.preferredTitle?.trim() || parsed.title?.trim() || `Bài tập từ ${cleanFileTitle}`,
+    title: params.preferredTitle?.trim() || metaTitle || `Bài tập từ ${cleanFileTitle}`,
     description:
-      parsed.description?.trim() ||
-      `Trích xuất ${questions.length} câu hỏi từ file "${params.fileName}" bằng Gemini AI.`,
-    detectedTopic: parsed.detectedTopic?.trim() || cleanFileTitle,
-    detectedLevel,
-    questions,
+      metaDesc ||
+      `Trích xuất ${finalQuestions.length} câu hỏi từ file "${params.fileName}" bằng Gemini AI.`,
+    detectedTopic: metaTopic || cleanFileTitle,
+    detectedLevel: metaLevel,
+    questions: finalQuestions,
   };
 }
 

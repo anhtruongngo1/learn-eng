@@ -88,8 +88,9 @@ export const GenerateExercisePage: React.FC = () => {
   const [editableDocText, setEditableDocText] = useState('');
   const [showDocPreview, setShowDocPreview] = useState(false);
   const [fileTitle, setFileTitle] = useState('');
-  const [fileMaxQuestions, setFileMaxQuestions] = useState<number>(20);
+  const [fileMaxQuestions, setFileMaxQuestions] = useState<number>(0);
   const [fileInstructions, setFileInstructions] = useState('');
+  const [extractProgress, setExtractProgress] = useState<string>('');
 
   // Shared result state
   const [loading, setLoading] = useState(false);
@@ -196,6 +197,7 @@ export const GenerateExercisePage: React.FC = () => {
     setLoading(true);
     setError('');
     setPreview(null);
+    setExtractProgress('Đang chuẩn bị phân tích file...');
     try {
       const result = await extractExercisesFromDocumentWithGemini({
         apiKey: apiKeyToUse,
@@ -209,6 +211,15 @@ export const GenerateExercisePage: React.FC = () => {
         maxQuestions: fileMaxQuestions,
         preferredTitle: fileTitle.trim(),
         customInstructions: fileInstructions,
+        onProgress: ({ chunkIndex, totalChunks, extractedCount }) => {
+          if (totalChunks > 1) {
+            setExtractProgress(
+              `Đang trích xuất phần ${chunkIndex}/${totalChunks} • Đã lấy ${extractedCount} câu...`
+            );
+          } else {
+            setExtractProgress('Gemini đang đọc toàn bộ file & trích xuất câu hỏi...');
+          }
+        },
       });
 
       setPreview({
@@ -222,6 +233,7 @@ export const GenerateExercisePage: React.FC = () => {
       setError(err instanceof Error ? err.message : 'Không thể trích xuất bài tập từ file.');
     } finally {
       setLoading(false);
+      setExtractProgress('');
     }
   };
 
@@ -682,18 +694,18 @@ export const GenerateExercisePage: React.FC = () => {
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
               <div>
                 <label className="mb-1.5 block text-xs font-bold uppercase tracking-wider text-slate-500">
-                  3. Số lượng câu trích xuất tối đa
+                  3. Số lượng câu trích xuất
                 </label>
                 <select
                   value={fileMaxQuestions}
                   onChange={(e) => setFileMaxQuestions(Number(e.target.value))}
                   className="w-full rounded-xl border border-slate-200 bg-slate-50/50 px-3.5 py-2.5 text-sm font-medium outline-none focus:border-indigo-500 dark:border-slate-700 dark:bg-slate-800"
                 >
-                  <option value={10}>Tối đa 10 câu (nhanh nhất)</option>
-                  <option value={15}>Tối đa 15 câu</option>
-                  <option value={20}>Tối đa 20 câu (khuyên dùng)</option>
-                  <option value={30}>Tối đa 30 câu</option>
-                  <option value={0}>Tự động lấy đầy đủ (tối đa 30 câu/lượt)</option>
+                  <option value={0}>Lấy toàn bộ câu hỏi trong file (Không giới hạn • Tự chia phần)</option>
+                  <option value={15}>Giới hạn tối đa 15 câu</option>
+                  <option value={30}>Giới hạn tối đa 30 câu</option>
+                  <option value={50}>Giới hạn tối đa 50 câu</option>
+                  <option value={100}>Giới hạn tối đa 100 câu</option>
                 </select>
               </div>
 
@@ -750,7 +762,7 @@ export const GenerateExercisePage: React.FC = () => {
               {loading ? (
                 <>
                   <Loader2 className="h-5 w-5 animate-spin" />
-                  Gemini đang đọc file &amp; trích xuất bài tập...
+                  {extractProgress || 'Gemini đang đọc file & trích xuất bài tập...'}
                 </>
               ) : (
                 <>

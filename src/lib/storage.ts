@@ -11,7 +11,7 @@ const KEYS = {
   VOCAB_MASTERED: 'engmaster_vocab_mastered_v1',
   GEMINI: 'engmaster_gemini_settings_v1',
   THEME: 'engmaster_theme_v1',
-  SEED_VERSION: 'engmaster_seed_version_v3',
+  SEED_VERSION: 'engmaster_seed_version_v5',
 };
 
 function safeRead<T>(key: string, fallback: T): T {
@@ -28,12 +28,12 @@ export function loadLocalExerciseSets(): ExerciseSet[] {
   const seedVer = localStorage.getItem(KEYS.SEED_VERSION);
   const existing = safeRead<ExerciseSet[]>(KEYS.EXERCISES, []);
 
-  // Tự động nạp thêm các bộ bài tập mẫu mới nhất mà không xóa bài tập người dùng đã tự tạo
-  if (seedVer !== '3') {
-    const existingIds = new Set(existing.map((s) => s.id));
-    const missingStarters = STARTER_EXERCISE_SETS.filter((s) => !existingIds.has(s.id));
-    const merged = [...missingStarters, ...existing];
-    localStorage.setItem(KEYS.SEED_VERSION, '3');
+  // Tự động cập nhật/nạp các bộ bài tập mẫu mới nhất mà không xóa bài tập người dùng đã tự tạo
+  if (seedVer !== '5') {
+    const starterIds = new Set(STARTER_EXERCISE_SETS.map((s) => s.id));
+    const userCustomSets = existing.filter((s) => !starterIds.has(s.id));
+    const merged = [...STARTER_EXERCISE_SETS, ...userCustomSets];
+    localStorage.setItem(KEYS.SEED_VERSION, '5');
     localStorage.setItem(KEYS.EXERCISES, JSON.stringify(merged));
     return merged;
   }

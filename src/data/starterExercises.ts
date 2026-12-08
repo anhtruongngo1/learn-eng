@@ -1,4 +1,5 @@
 import { ExerciseSet } from '../types';
+import { EXTRA_TENSE_EXERCISE_SETS, EXTRA_TENSE_IDS } from './tensePracticeSets';
 
 export const STARTER_IDS = {
   PRESENT_TOBE: '22222222-2222-4222-8222-222222222201',
@@ -8,12 +9,14 @@ export const STARTER_IDS = {
   FUTURE_COMPARE: '22222222-2222-4222-8222-222222222205',
   PRONUNCIATION_ED: '22222222-2222-4222-8222-222222222206',
   PAST_TASKS: '22222222-2222-4222-8222-222222222207',
+  ...EXTRA_TENSE_IDS,
   PRESENT_MIXED: '11111111-1111-4111-8111-111111111101',
 };
 
 const now = new Date().toISOString();
 
 export const STARTER_EXERCISE_SETS: ExerciseSet[] = [
+  ...EXTRA_TENSE_EXERCISE_SETS,
   // ===================== BỘ 1: HIỆN TẠI ĐƠN - TO BE =====================
   {
     id: STARTER_IDS.PRESENT_TOBE,

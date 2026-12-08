@@ -672,6 +672,10 @@ export const ALL_TENSES: TenseInfo[] = [
       'KHÔNG dùng thì tiếp diễn với các động từ chỉ trạng thái/tri giác (stative verbs): know, understand, want, love, hate, belong, seem, own.',
       'Quy tắc thêm -ing: Tận cùng "e" câm thì bỏ e thêm -ing (make → making); tận cùng "ie" đổi thành "y + ing" (lie → lying); 1 âm tiết tận cùng 1 nguyên âm + 1 phụ âm thì gấp đôi phụ âm cuối (run → running, sit → sitting).',
     ],
+    linkedExerciseIds: [
+      '22222222-2222-4222-8222-222222222210',
+      '22222222-2222-4222-8222-222222222208',
+    ],
   },
 
   // ===================== 6. HIỆN TẠI HOÀN THÀNH (CORE) =====================
@@ -767,6 +771,10 @@ export const ALL_TENSES: TenseInfo[] = [
     tips: [
       'Phân biệt "since" (mốc thời gian: since 2021, since Monday) và "for" (khoảng thời gian: for 3 years, for two hours).',
       'Phân biệt với Quá khứ đơn: Có mốc thời gian quá khứ xác định đã chấm dứt (yesterday, last year, in 2019, ago) → PHẢI dùng Quá khứ đơn, KHÔNG dùng Hiện tại hoàn thành.',
+    ],
+    linkedExerciseIds: [
+      '22222222-2222-4222-8222-222222222210',
+      '22222222-2222-4222-8222-222222222209',
     ],
   },
 
