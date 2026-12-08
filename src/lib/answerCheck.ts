@@ -5,6 +5,9 @@ export function normalizeAnswer(input: string): string {
     .trim()
     .toLowerCase()
     .replace(/[’‘`]/g, "'")
+    .replace(/[–—]/g, '-')
+    .replace(/\s*\/\s*/g, '/')
+    .replace(/\s*-\s*/g, '-')
     .replace(/\s+/g, ' ')
     .replace(/\s+([?.!,;:])/g, '$1')
     .replace(/[.!?]+$/g, '');

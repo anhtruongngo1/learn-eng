@@ -11,6 +11,8 @@ import {
   Loader2,
   Trophy,
   Send,
+  ChevronLeft,
+  ChevronRight,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { isAnswerCorrect, QUESTION_TYPE_LABELS } from '../lib/answerCheck';
@@ -29,6 +31,11 @@ export const PracticePage: React.FC = () => {
   const [reorderIndices, setReorderIndices] = useState<Record<string, number[]>>({});
   const [shownHints, setShownHints] = useState<Record<string, boolean>>({});
   const [submitted, setSubmitted] = useState(false);
+
+  // Pagination for large sets (> 50 questions)
+  const PAGE_SIZE = 25;
+  const [currentPage, setCurrentPage] = useState(1);
+  const [showAll, setShowAll] = useState(false);
 
   // AI deep explanation state per question
   const [aiExplanations, setAiExplanations] = useState<Record<string, string>>({});
@@ -55,6 +62,11 @@ export const PracticePage: React.FC = () => {
 
   const totalQuestions = exerciseSet.questions.length;
   const answeredCount = exerciseSet.questions.filter((q) => (answers[q.id] || '').trim().length > 0).length;
+  const usePagination = totalQuestions > 50 && !showAll;
+  const totalPages = Math.max(1, Math.ceil(totalQuestions / PAGE_SIZE));
+  const safePage = Math.min(currentPage, totalPages);
+  const startIndex = usePagination ? (safePage - 1) * PAGE_SIZE : 0;
+  const endIndex = usePagination ? Math.min(startIndex + PAGE_SIZE, totalQuestions) : totalQuestions;
 
   const setAnswer = (questionId: string, value: string) => {
     if (submitted) return;
@@ -109,6 +121,13 @@ export const PracticePage: React.FC = () => {
     setSubmitted(false);
     setAiExplanations({});
     setAiErrors({});
+    setCurrentPage(1);
+  };
+
+  const goToPage = (page: number) => {
+    const next = Math.max(1, Math.min(totalPages, page));
+    setCurrentPage(next);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const handleAskAiExplain = async (q: Question, userAnswer: string, correct: boolean) => {
@@ -222,9 +241,71 @@ export const PracticePage: React.FC = () => {
         )}
       </div>
 
+      {/* Pagination Bar for large exercise sets */}
+      {totalQuestions > 50 && (
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white px-4 py-3 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <div className="flex items-center gap-2 text-xs font-semibold text-slate-600 dark:text-slate-300">
+            <span>
+              {showAll
+                ? `Đang hiển thị toàn bộ ${totalQuestions} câu`
+                : `Đang xem câu ${startIndex + 1}–${endIndex} / ${totalQuestions} (Trang ${safePage}/${totalPages})`}
+            </span>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2">
+            {!showAll && (
+              <>
+                <button
+                  type="button"
+                  disabled={safePage <= 1}
+                  onClick={() => goToPage(safePage - 1)}
+                  className="inline-flex items-center gap-1 rounded-xl border border-slate-200 px-2.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 disabled:opacity-40 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
+                >
+                  <ChevronLeft className="h-3.5 w-3.5" />
+                  Trước
+                </button>
+                <select
+                  value={safePage}
+                  onChange={(e) => goToPage(Number(e.target.value))}
+                  className="rounded-xl border border-slate-200 bg-slate-50 px-2.5 py-1.5 text-xs font-semibold text-slate-700 outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
+                >
+                  {Array.from({ length: totalPages }, (_, i) => {
+                    const p = i + 1;
+                    const s = i * PAGE_SIZE + 1;
+                    const e = Math.min((i + 1) * PAGE_SIZE, totalQuestions);
+                    return (
+                      <option key={p} value={p}>
+                        Trang {p} (Câu {s}–{e})
+                      </option>
+                    );
+                  })}
+                </select>
+                <button
+                  type="button"
+                  disabled={safePage >= totalPages}
+                  onClick={() => goToPage(safePage + 1)}
+                  className="inline-flex items-center gap-1 rounded-xl border border-slate-200 px-2.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 disabled:opacity-40 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
+                >
+                  Sau
+                  <ChevronRight className="h-3.5 w-3.5" />
+                </button>
+              </>
+            )}
+            <button
+              type="button"
+              onClick={() => setShowAll((prev) => !prev)}
+              className="rounded-xl bg-indigo-50 px-3 py-1.5 text-xs font-semibold text-indigo-700 hover:bg-indigo-100 dark:bg-indigo-500/15 dark:text-indigo-300"
+            >
+              {showAll ? 'Chia trang (25 câu)' : 'Xem tất cả'}
+            </button>
+          </div>
+        </div>
+      )}
+
       {/* Question Cards */}
       <div className="space-y-4">
-        {results.map(({ question: q, userAns, correct }, idx) => {
+        {results.slice(startIndex, endIndex).map(({ question: q, userAns, correct }, sliceIdx) => {
+          const idx = startIndex + sliceIdx;
           const selectedIdx = reorderIndices[q.id] || [];
           return (
             <div
@@ -471,6 +552,33 @@ export const PracticePage: React.FC = () => {
           );
         })}
       </div>
+
+      {/* Bottom Pagination Bar for large sets */}
+      {usePagination && (
+        <div className="flex items-center justify-between rounded-2xl border border-slate-200 bg-white px-4 py-3 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <button
+            type="button"
+            disabled={safePage <= 1}
+            onClick={() => goToPage(safePage - 1)}
+            className="inline-flex items-center gap-1 rounded-xl border border-slate-200 px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 disabled:opacity-40 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
+          >
+            <ChevronLeft className="h-4 w-4" />
+            Trang trước
+          </button>
+          <span className="text-xs font-semibold text-slate-500">
+            Trang {safePage} / {totalPages} (Câu {startIndex + 1}–{endIndex})
+          </span>
+          <button
+            type="button"
+            disabled={safePage >= totalPages}
+            onClick={() => goToPage(safePage + 1)}
+            className="inline-flex items-center gap-1 rounded-xl bg-indigo-600 px-3 py-2 text-xs font-semibold text-white hover:bg-indigo-700 disabled:opacity-40"
+          >
+            Trang sau
+            <ChevronRight className="h-4 w-4" />
+          </button>
+        </div>
+      )}
 
       {/* Submit bar */}
       {!submitted && (
