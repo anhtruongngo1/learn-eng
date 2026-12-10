@@ -1,8 +1,9 @@
 import React, { useMemo, useState } from 'react';
-import { Link, useNavigate, useParams } from 'react-router-dom';
+import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import {
   ArrowLeft,
   BookA,
+  Calendar,
   CheckCircle2,
   Circle,
   ChevronRight,
@@ -20,25 +21,67 @@ import { VOCAB_GOAL_TOTAL, VOCAB_TOPICS, VocabWord } from '../data/vocabulary';
 import { useApp } from '../context/AppContext';
 import { speakEnglish } from '../lib/speech';
 import { generateVocabWithGemini } from '../lib/gemini';
+import { buildDailyVocabLessons, DAILY_VOCAB_SIZE } from '../lib/vocabDaily';
 import { CefrLevel } from '../types';
 import { VocabFlashcards } from '../components/VocabFlashcards';
 import { VocabQuiz } from '../components/VocabQuiz';
+import { VocabDailyStudy } from '../components/VocabDailyStudy';
+import { VocabDailyReview } from '../components/VocabDailyReview';
 
 type StudyTab = 'list' | 'flashcards' | 'quiz';
+type OverviewMode = 'topics' | 'daily' | 'review';
 
 export const VocabularyPage: React.FC = () => {
   const { topicId } = useParams<{ topicId?: string }>();
+  const [searchParams, setSearchParams] = useSearchParams();
   const navigate = useNavigate();
   const {
     allVocabWords,
     masteredVocabIds,
+    completedVocabDays,
     toggleMasteredVocab,
+    markVocabWordsMastered,
+    toggleCompletedVocabDay,
     addVocabWords,
     deleteCustomVocabWord,
     geminiSettings,
     activeGeminiModel,
     isOnline,
   } = useApp();
+
+  const initialMode = searchParams.get('mode');
+  const [overviewMode, setOverviewMode] = useState<OverviewMode>(
+    initialMode === 'daily' || initialMode === 'review' ? initialMode : 'topics'
+  );
+
+  const changeOverviewMode = (next: OverviewMode) => {
+    setOverviewMode(next);
+    if (next === 'topics') {
+      setSearchParams({}, { replace: true });
+    } else {
+      setSearchParams({ mode: next }, { replace: true });
+    }
+  };
+
+  const dailyLessons = useMemo(
+    () => buildDailyVocabLessons(allVocabWords, masteredVocabIds, completedVocabDays, DAILY_VOCAB_SIZE),
+    [allVocabWords, masteredVocabIds, completedVocabDays]
+  );
+
+  const completedDaysCount = useMemo(
+    () => dailyLessons.filter((l) => l.isCompleted).length,
+    [dailyLessons]
+  );
+
+  const learnedDaysCount = useMemo(
+    () => dailyLessons.filter((l) => l.isStarted).length,
+    [dailyLessons]
+  );
+
+  const nextDailyLessonNum = useMemo(() => {
+    const firstIncomplete = dailyLessons.find((l) => !l.isCompleted);
+    return firstIncomplete ? firstIncomplete.day : dailyLessons.length || 1;
+  }, [dailyLessons]);
 
   const [accent, setAccent] = useState<'en-US' | 'en-GB'>('en-US');
   const [globalSearch, setGlobalSearch] = useState('');
@@ -214,10 +257,28 @@ export const VocabularyPage: React.FC = () => {
                 Học Từ Vựng Theo Chủ Đề
               </h1>
               <p className="mt-1 text-sm text-indigo-100">
-                Nạp sẵn {totalLoaded} từ cốt lõi (đầy đủ IPA, ví dụ song ngữ, phát âm US/UK) — mở rộng không giới hạn lên đủ {VOCAB_GOAL_TOTAL.toLocaleString('vi-VN')} từ với Gemini Pro AI.
+                Nạp sẵn {totalLoaded} từ cốt lõi (đầy đủ IPA, ví dụ song ngữ, phát âm US/UK) — học theo từng chủ đề hoặc theo lộ trình {DAILY_VOCAB_SIZE} từ/ngày cho đến khi chinh phục đủ {VOCAB_GOAL_TOTAL.toLocaleString('vi-VN')} từ.
               </p>
+              <div className="mt-3.5 flex flex-wrap gap-2">
+                <button
+                  type="button"
+                  onClick={() => changeOverviewMode('daily')}
+                  className="inline-flex items-center gap-1.5 rounded-xl bg-white px-3.5 py-2 text-xs font-bold text-indigo-700 shadow-sm hover:bg-indigo-50"
+                >
+                  <Calendar className="h-3.5 w-3.5" />
+                  Học Ngày {nextDailyLessonNum} ({DAILY_VOCAB_SIZE} từ)
+                </button>
+                <button
+                  type="button"
+                  onClick={() => changeOverviewMode('review')}
+                  className="inline-flex items-center gap-1.5 rounded-xl bg-white/15 px-3.5 py-2 text-xs font-bold text-white backdrop-blur hover:bg-white/25"
+                >
+                  <BrainCircuit className="h-3.5 w-3.5 text-amber-300" />
+                  Dò lại ngày đã học ({learnedDaysCount})
+                </button>
+              </div>
             </div>
-            <div className="flex shrink-0 flex-col gap-2 rounded-2xl bg-white/15 p-4 text-xs backdrop-blur sm:min-w-[210px]">
+            <div className="flex shrink-0 flex-col gap-2 rounded-2xl bg-white/15 p-4 text-xs backdrop-blur sm:min-w-[220px]">
               <div className="flex justify-between">
                 <span className="text-indigo-100">Đã thuộc:</span>
                 <strong className="text-base text-white">
@@ -232,6 +293,12 @@ export const VocabularyPage: React.FC = () => {
                   }}
                 />
               </div>
+              <div className="flex justify-between text-[11px] text-indigo-100">
+                <span>Lộ trình ngày:</span>
+                <strong>
+                  {completedDaysCount}/{dailyLessons.length} ngày
+                </strong>
+              </div>
               <div className="text-[11px] text-indigo-100">
                 Kho hiện có: <strong>{totalLoaded}</strong> từ (học offline PWA)
               </div>
@@ -239,17 +306,56 @@ export const VocabularyPage: React.FC = () => {
           </div>
         </div>
 
-        {/* Search + Accent Switch */}
+        {/* Mode Switcher Tabs + Accent Switch */}
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-          <div className="relative flex-1 sm:max-w-md">
-            <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
-            <input
-              type="text"
-              value={globalSearch}
-              onChange={(e) => setGlobalSearch(e.target.value)}
-              placeholder="Tra nhanh từ vựng trong tất cả 15 chủ đề..."
-              className="w-full rounded-xl border border-slate-200 bg-white py-2.5 pl-10 pr-4 text-sm outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 dark:border-slate-700 dark:bg-slate-900"
-            />
+          <div className="flex flex-wrap gap-2">
+            <button
+              type="button"
+              onClick={() => changeOverviewMode('topics')}
+              className={`inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition ${
+                overviewMode === 'topics'
+                  ? 'bg-indigo-600 text-white shadow-sm'
+                  : 'border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300'
+              }`}
+            >
+              <BookA className="h-4 w-4" />
+              Theo 15 chủ đề
+            </button>
+            <button
+              type="button"
+              onClick={() => changeOverviewMode('daily')}
+              className={`inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition ${
+                overviewMode === 'daily'
+                  ? 'bg-indigo-600 text-white shadow-sm'
+                  : 'border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300'
+              }`}
+            >
+              <Calendar className="h-4 w-4" />
+              Học mỗi ngày ({DAILY_VOCAB_SIZE} từ)
+            </button>
+            <button
+              type="button"
+              onClick={() => changeOverviewMode('review')}
+              className={`inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition ${
+                overviewMode === 'review'
+                  ? 'bg-indigo-600 text-white shadow-sm'
+                  : 'border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300'
+              }`}
+            >
+              <BrainCircuit className="h-4 w-4" />
+              Dò lại ngày đã học
+              {learnedDaysCount > 0 && (
+                <span
+                  className={`rounded-full px-2 py-0.5 text-[11px] font-bold ${
+                    overviewMode === 'review'
+                      ? 'bg-white/20 text-white'
+                      : 'bg-amber-100 text-amber-700 dark:bg-amber-500/20 dark:text-amber-300'
+                  }`}
+                >
+                  {learnedDaysCount}
+                </span>
+              )}
+            </button>
           </div>
 
           <div className="inline-flex self-start rounded-xl border border-slate-200 bg-white p-1 text-xs font-semibold dark:border-slate-800 dark:bg-slate-900">
@@ -277,6 +383,46 @@ export const VocabularyPage: React.FC = () => {
             </button>
           </div>
         </div>
+
+        {/* MODE 2: DAILY STUDY (30 WORDS/DAY) */}
+        {overviewMode === 'daily' && (
+          <VocabDailyStudy
+            lessons={dailyLessons}
+            allVocabWords={allVocabWords}
+            masteredVocabIds={masteredVocabIds}
+            accent={accent}
+            onToggleMasteredVocab={toggleMasteredVocab}
+            onMarkWordsMastered={markVocabWordsMastered}
+            onToggleCompletedDay={toggleCompletedVocabDay}
+            onOpenReview={() => changeOverviewMode('review')}
+          />
+        )}
+
+        {/* MODE 3: REVIEW LEARNED DAYS */}
+        {overviewMode === 'review' && (
+          <VocabDailyReview
+            lessons={dailyLessons}
+            allVocabWords={allVocabWords}
+            masteredVocabIds={masteredVocabIds}
+            accent={accent}
+            onToggleMasteredVocab={toggleMasteredVocab}
+            onStartDailyStudy={() => changeOverviewMode('daily')}
+          />
+        )}
+
+        {/* MODE 1: EXISTING 15 TOPICS + GLOBAL SEARCH */}
+        {overviewMode === 'topics' && (
+          <>
+            <div className="relative max-w-md">
+              <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
+              <input
+                type="text"
+                value={globalSearch}
+                onChange={(e) => setGlobalSearch(e.target.value)}
+                placeholder="Tra nhanh từ vựng trong tất cả 15 chủ đề..."
+                className="w-full rounded-xl border border-slate-200 bg-white py-2.5 pl-10 pr-4 text-sm outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 dark:border-slate-700 dark:bg-slate-900"
+              />
+            </div>
 
         {/* Global Search Results */}
         {globalSearch.trim() ? (
@@ -398,6 +544,8 @@ export const VocabularyPage: React.FC = () => {
               );
             })}
           </div>
+        )}
+          </>
         )}
       </div>
     );

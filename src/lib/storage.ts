@@ -9,9 +9,10 @@ const KEYS = {
   MASTERED: 'engmaster_mastered_topics_v1',
   VOCAB_CUSTOM: 'engmaster_vocab_custom_v1',
   VOCAB_MASTERED: 'engmaster_vocab_mastered_v1',
+  VOCAB_COMPLETED_DAYS: 'engmaster_vocab_completed_days_v1',
   GEMINI: 'engmaster_gemini_settings_v1',
   THEME: 'engmaster_theme_v1',
-  SEED_VERSION: 'engmaster_seed_version_v6',
+  SEED_VERSION: 'engmaster_seed_version_v7',
 };
 
 function safeRead<T>(key: string, fallback: T): T {
@@ -29,11 +30,11 @@ export function loadLocalExerciseSets(): ExerciseSet[] {
   const existing = safeRead<ExerciseSet[]>(KEYS.EXERCISES, []);
 
   // Tự động cập nhật/nạp các bộ bài tập mẫu mới nhất mà không xóa bài tập người dùng đã tự tạo
-  if (seedVer !== '6') {
+  if (seedVer !== '7') {
     const starterIds = new Set(STARTER_EXERCISE_SETS.map((s) => s.id));
     const userCustomSets = existing.filter((s) => !starterIds.has(s.id));
     const merged = [...STARTER_EXERCISE_SETS, ...userCustomSets];
-    localStorage.setItem(KEYS.SEED_VERSION, '6');
+    localStorage.setItem(KEYS.SEED_VERSION, '7');
     localStorage.setItem(KEYS.EXERCISES, JSON.stringify(merged));
     return merged;
   }
@@ -74,6 +75,20 @@ export function loadMasteredVocabIds(): string[] {
 
 export function saveMasteredVocabIds(ids: string[]) {
   localStorage.setItem(KEYS.VOCAB_MASTERED, JSON.stringify(ids));
+}
+
+export function loadCompletedVocabDays(): number[] {
+  const raw = safeRead<number[]>(KEYS.VOCAB_COMPLETED_DAYS, []);
+  return Array.from(new Set(raw.filter((d) => typeof d === 'number' && d >= 1))).sort(
+    (a, b) => a - b
+  );
+}
+
+export function saveCompletedVocabDays(days: number[]) {
+  const clean = Array.from(new Set(days.filter((d) => typeof d === 'number' && d >= 1))).sort(
+    (a, b) => a - b
+  );
+  localStorage.setItem(KEYS.VOCAB_COMPLETED_DAYS, JSON.stringify(clean));
 }
 
 const rawEnvGeminiKey = (import.meta.env.VITE_GEMINI_API_KEY as string | undefined)?.trim() || '';

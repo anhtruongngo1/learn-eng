@@ -1,9 +1,9 @@
 import { ExerciseSet } from '../types';
 import { EXTRA_TENSE_EXERCISE_SETS, EXTRA_TENSE_IDS } from './tensePracticeSets';
-import { PDF_TENSES_EXERCISE_SET, PDF_TENSES_PACK_ID } from './pdfTensesPack';
+import { PDF_TENSES_EXERCISE_SETS, PDF_TENSES_PACK_IDS } from './pdfTensesPack';
 
 export const STARTER_IDS = {
-  PDF_TENSES_PACK: PDF_TENSES_PACK_ID,
+  ...PDF_TENSES_PACK_IDS,
   PRESENT_TOBE: '22222222-2222-4222-8222-222222222201',
   PRONUNCIATION_SES: '22222222-2222-4222-8222-222222222202',
   PRESENT_VERBS: '22222222-2222-4222-8222-222222222203',
@@ -18,7 +18,7 @@ export const STARTER_IDS = {
 const now = new Date().toISOString();
 
 export const STARTER_EXERCISE_SETS: ExerciseSet[] = [
-  PDF_TENSES_EXERCISE_SET,
+  ...PDF_TENSES_EXERCISE_SETS,
   ...EXTRA_TENSE_EXERCISE_SETS,
   // ===================== BỘ 1: HIỆN TẠI ĐƠN - TO BE =====================
   {

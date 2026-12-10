@@ -25,6 +25,7 @@ import {
   fetchCloudData,
   insertCloudAttempt,
   loadCustomVocabWords,
+  loadCompletedVocabDays,
   loadGeminiSettings,
   loadLocalAttempts,
   loadLocalExerciseSets,
@@ -32,6 +33,7 @@ import {
   loadMasteredVocabIds,
   loadTheme,
   saveCustomVocabWords,
+  saveCompletedVocabDays,
   saveGeminiSettings,
   saveLocalAttempts,
   saveLocalExerciseSets,
@@ -81,12 +83,15 @@ interface AppContextValue {
   masteredTopics: string[];
   allVocabWords: VocabWord[];
   masteredVocabIds: string[];
+  completedVocabDays: number[];
 
   saveExerciseSet: (set: ExerciseSet) => Promise<void>;
   deleteExerciseSet: (id: string) => Promise<void>;
   recordAttempt: (attempt: PracticeAttempt) => Promise<void>;
   toggleMasteredTopic: (topicId: string) => Promise<void>;
   toggleMasteredVocab: (wordId: string) => void;
+  markVocabWordsMastered: (wordIds: string[], mastered?: boolean) => void;
+  toggleCompletedVocabDay: (day: number, completed?: boolean) => void;
   addVocabWords: (words: VocabWord[]) => void;
   deleteCustomVocabWord: (wordId: string) => void;
   syncNow: () => Promise<void>;
@@ -122,6 +127,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const [preloadedVocab, setPreloadedVocab] = useState<VocabWord[]>(BUILTIN_VOCAB_WORDS);
   const [customVocabWords, setCustomVocabWords] = useState<VocabWord[]>(loadCustomVocabWords);
   const [masteredVocabIds, setMasteredVocabIds] = useState<string[]>(loadMasteredVocabIds);
+  const [completedVocabDays, setCompletedVocabDays] = useState<number[]>(loadCompletedVocabDays);
 
   const [syncStatus, setSyncStatus] = useState<AppContextValue['syncStatus']>('idle');
   const [syncMessage, setSyncMessage] = useState<string>('');
@@ -265,25 +271,32 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
           await upsertFirebaseCustomVocab(targetUser.id, vocabToUpload);
         }
 
-        // 4. Merge mastered topics & mastered vocab IDs
+        // 4. Merge mastered topics, mastered vocab IDs & completed daily vocab sessions
         const mergedMasteredTopics = Array.from(
           new Set([...cloud.masteredTopics, ...loadMasteredTopics()])
         );
         const mergedMasteredVocab = Array.from(
           new Set([...cloud.masteredVocabIds, ...loadMasteredVocabIds()])
         );
+        const mergedCompletedDays = Array.from(
+          new Set([...cloud.completedVocabDays, ...loadCompletedVocabDays()])
+        ).sort((a, b) => a - b);
         setMasteredTopics(mergedMasteredTopics);
         saveMasteredTopics(mergedMasteredTopics);
         setMasteredVocabIds(mergedMasteredVocab);
         saveMasteredVocabIds(mergedMasteredVocab);
+        setCompletedVocabDays(mergedCompletedDays);
+        saveCompletedVocabDays(mergedCompletedDays);
 
         if (
           mergedMasteredTopics.length !== cloud.masteredTopics.length ||
-          mergedMasteredVocab.length !== cloud.masteredVocabIds.length
+          mergedMasteredVocab.length !== cloud.masteredVocabIds.length ||
+          mergedCompletedDays.length !== cloud.completedVocabDays.length
         ) {
           await upsertFirebaseProgress(targetUser.id, {
             masteredTopics: mergedMasteredTopics,
             masteredVocabIds: mergedMasteredVocab,
+            completedVocabDays: mergedCompletedDays,
           });
         }
 
@@ -504,6 +517,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
           await upsertFirebaseProgress(user.id, {
             masteredTopics: next,
             masteredVocabIds,
+            completedVocabDays,
           });
         } else if (activeCloudProvider === 'supabase' && supabase) {
           await upsertCloudMastered(user.id, next);
@@ -527,6 +541,45 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         upsertFirebaseProgress(user.id, {
           masteredTopics,
           masteredVocabIds: next,
+          completedVocabDays,
+        }).catch(() => setSyncStatus('error'));
+      }
+      return next;
+    });
+  };
+
+  const markVocabWordsMastered = (wordIds: string[], mastered = true) => {
+    if (!wordIds.length) return;
+    setMasteredVocabIds((prev) => {
+      const targetSet = new Set(wordIds);
+      const next = mastered
+        ? Array.from(new Set([...prev, ...wordIds]))
+        : prev.filter((id) => !targetSet.has(id));
+      saveMasteredVocabIds(next);
+      if (user && navigator.onLine && activeCloudProvider === 'firebase') {
+        upsertFirebaseProgress(user.id, {
+          masteredTopics,
+          masteredVocabIds: next,
+          completedVocabDays,
+        }).catch(() => setSyncStatus('error'));
+      }
+      return next;
+    });
+  };
+
+  const toggleCompletedVocabDay = (day: number, completed?: boolean) => {
+    setCompletedVocabDays((prev) => {
+      const exists = prev.includes(day);
+      const shouldAdd = completed === undefined ? !exists : completed;
+      const next = shouldAdd
+        ? Array.from(new Set([...prev, day])).sort((a, b) => a - b)
+        : prev.filter((d) => d !== day);
+      saveCompletedVocabDays(next);
+      if (user && navigator.onLine && activeCloudProvider === 'firebase') {
+        upsertFirebaseProgress(user.id, {
+          masteredTopics,
+          masteredVocabIds,
+          completedVocabDays: next,
         }).catch(() => setSyncStatus('error'));
       }
       return next;
@@ -631,11 +684,14 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         masteredTopics,
         allVocabWords,
         masteredVocabIds,
+        completedVocabDays,
         saveExerciseSet,
         deleteExerciseSet,
         recordAttempt,
         toggleMasteredTopic,
         toggleMasteredVocab,
+        markVocabWordsMastered,
+        toggleCompletedVocabDay,
         addVocabWords,
         deleteCustomVocabWord,
         syncNow,

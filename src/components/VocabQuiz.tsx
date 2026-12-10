@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { CheckCircle2, RotateCcw, Trophy, Volume2, XCircle } from 'lucide-react';
 import { VocabWord } from '../data/vocabulary';
 import { speakEnglish } from '../lib/speech';
@@ -8,6 +8,10 @@ type QuizMode = 'en_to_vi' | 'vi_to_en' | 'listen_to_en';
 interface VocabQuizProps {
   words: VocabWord[];
   accent: 'en-US' | 'en-GB';
+  /** Kho từ bổ sung để lấy phương án nhiễu khi tập từ dò < 4 từ */
+  distractorPool?: VocabWord[];
+  /** Số câu mặc định (0 = tất cả) */
+  defaultCount?: number;
 }
 
 interface QuizItem {
@@ -15,12 +19,20 @@ interface QuizItem {
   options: VocabWord[];
 }
 
-function buildQuiz(words: VocabWord[], count = 10): QuizItem[] {
-  if (words.length < 4) return [];
+function buildQuiz(
+  words: VocabWord[],
+  distractorPool: VocabWord[],
+  count: number
+): QuizItem[] {
+  const pool = distractorPool.length >= 4 ? distractorPool : words;
+  if (words.length === 0 || pool.length < 4) return [];
+
   const shuffled = [...words].sort(() => Math.random() - 0.5);
-  const picked = shuffled.slice(0, Math.min(count, words.length));
+  const limit = count <= 0 ? shuffled.length : Math.min(count, shuffled.length);
+  const picked = shuffled.slice(0, limit);
+
   return picked.map((target) => {
-    const distractors = words
+    const distractors = pool
       .filter((w) => w.id !== target.id)
       .sort(() => Math.random() - 0.5)
       .slice(0, 3);
@@ -29,70 +41,157 @@ function buildQuiz(words: VocabWord[], count = 10): QuizItem[] {
   });
 }
 
-export const VocabQuiz: React.FC<VocabQuizProps> = ({ words, accent }) => {
+export const VocabQuiz: React.FC<VocabQuizProps> = ({
+  words,
+  accent,
+  distractorPool,
+  defaultCount = 10,
+}) => {
   const [mode, setMode] = useState<QuizMode>('en_to_vi');
+  const [questionCount, setQuestionCount] = useState<number>(defaultCount);
+  const [activeWords, setActiveWords] = useState<VocabWord[]>(words);
   const [seed, setSeed] = useState(0);
   const [currentIdx, setCurrentIdx] = useState(0);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [score, setScore] = useState(0);
+  const [wrongWords, setWrongWords] = useState<VocabWord[]>([]);
   const [finished, setFinished] = useState(false);
 
-  const quizItems = useMemo(() => buildQuiz(words, 10), [words, seed]);
+  const wordsSignature = useMemo(() => words.map((w) => w.id).join(','), [words]);
 
-  const restart = (nextMode?: QuizMode) => {
-    if (nextMode) setMode(nextMode);
+  useEffect(() => {
+    setActiveWords(words);
     setSeed((s) => s + 1);
     setCurrentIdx(0);
     setSelectedId(null);
     setScore(0);
+    setWrongWords([]);
+    setFinished(false);
+  }, [wordsSignature]);
+
+  const effectivePool = distractorPool && distractorPool.length >= 4 ? distractorPool : words;
+
+  const quizItems = useMemo(
+    () => buildQuiz(activeWords, effectivePool, questionCount),
+    [activeWords, effectivePool, questionCount, seed]
+  );
+
+  const restart = (opts?: {
+    nextMode?: QuizMode;
+    nextCount?: number;
+    nextWords?: VocabWord[];
+  }) => {
+    if (opts?.nextMode) setMode(opts.nextMode);
+    if (opts?.nextCount !== undefined) setQuestionCount(opts.nextCount);
+    if (opts?.nextWords) setActiveWords(opts.nextWords);
+    setSeed((s) => s + 1);
+    setCurrentIdx(0);
+    setSelectedId(null);
+    setScore(0);
+    setWrongWords([]);
     setFinished(false);
   };
 
-  if (words.length < 4) {
+  if (words.length === 0 || effectivePool.length < 4) {
     return (
       <div className="rounded-3xl border border-slate-200 bg-white p-8 text-center text-sm text-slate-500 dark:border-slate-800 dark:bg-slate-900">
-        Cần ít nhất 4 từ vựng trong chủ đề này để tạo bài kiểm tra trắc nghiệm.
+        Cần ít nhất 4 từ vựng để tạo bài kiểm tra trắc nghiệm.
       </div>
     );
   }
 
   if (finished) {
-    const pct = Math.round((score / quizItems.length) * 100);
+    const pct = quizItems.length > 0 ? Math.round((score / quizItems.length) * 100) : 0;
     return (
-      <div className="mx-auto max-w-lg rounded-3xl border border-slate-200 bg-white p-8 text-center shadow-sm dark:border-slate-800 dark:bg-slate-900">
-        <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-amber-100 text-amber-600 dark:bg-amber-500/20 dark:text-amber-300">
-          <Trophy className="h-8 w-8" />
+      <div className="mx-auto max-w-xl space-y-4">
+        <div className="rounded-3xl border border-slate-200 bg-white p-8 text-center shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-amber-100 text-amber-600 dark:bg-amber-500/20 dark:text-amber-300">
+            <Trophy className="h-8 w-8" />
+          </div>
+          <h3 className="mt-4 text-xl font-extrabold text-slate-900 dark:text-white">
+            Hoàn thành dò từ vựng!
+          </h3>
+          <div className="mt-2 text-3xl font-extrabold text-indigo-600 dark:text-indigo-400">
+            {score}/{quizItems.length} ({pct}%)
+          </div>
+          <p className="mt-1 text-sm text-slate-500">
+            {pct === 100
+              ? 'Hoàn hảo 100%! Bạn đã thuộc làu toàn bộ nhóm từ này.'
+              : pct >= 80
+                ? 'Xuất sắc! Bạn đã nhớ rất chắc nhóm từ này.'
+                : 'Khá tốt! Hãy dò lại các từ làm sai bên dưới để nhớ lâu hơn nhé.'}
+          </p>
+          <div className="mt-6 flex flex-wrap items-center justify-center gap-2.5">
+            {wrongWords.length > 0 && (
+              <button
+                type="button"
+                onClick={() => restart({ nextWords: wrongWords, nextCount: 0 })}
+                className="inline-flex items-center gap-2 rounded-xl bg-rose-600 px-5 py-2.5 text-sm font-bold text-white hover:bg-rose-700"
+              >
+                <RotateCcw className="h-4 w-4" />
+                Dò lại {wrongWords.length} từ làm sai
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={() => restart({ nextWords: words })}
+              className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-bold text-white hover:bg-indigo-700"
+            >
+              <RotateCcw className="h-4 w-4" />
+              Làm lượt mới ({questionCount <= 0 ? `Tất cả ${words.length}` : Math.min(questionCount, words.length)} câu)
+            </button>
+          </div>
         </div>
-        <h3 className="mt-4 text-xl font-extrabold text-slate-900 dark:text-white">
-          Hoàn thành kiểm tra!
-        </h3>
-        <div className="mt-2 text-3xl font-extrabold text-indigo-600 dark:text-indigo-400">
-          {score}/{quizItems.length} ({pct}%)
-        </div>
-        <p className="mt-1 text-sm text-slate-500">
-          {pct >= 80
-            ? 'Xuất sắc! Bạn đã nhớ rất chắc nhóm từ này.'
-            : 'Khá tốt! Lật lại Flashcard và thử thêm một lượt nhé.'}
-        </p>
-        <button
-          type="button"
-          onClick={() => restart()}
-          className="mt-6 inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-bold text-white hover:bg-indigo-700"
-        >
-          <RotateCcw className="h-4 w-4" />
-          Làm lượt mới (10 câu ngẫu nhiên)
-        </button>
+
+        {/* Review wrong words */}
+        {wrongWords.length > 0 && (
+          <div className="rounded-3xl border border-rose-200 bg-white p-5 shadow-sm dark:border-rose-900/50 dark:bg-slate-900">
+            <h4 className="text-sm font-bold text-rose-700 dark:text-rose-400">
+              Danh sách {wrongWords.length} từ cần ôn lại:
+            </h4>
+            <div className="mt-3 space-y-2">
+              {wrongWords.map((w) => (
+                <div
+                  key={w.id}
+                  className="flex items-center justify-between gap-2 rounded-2xl bg-rose-50/70 px-3.5 py-2.5 text-xs dark:bg-rose-950/30"
+                >
+                  <div>
+                    <span className="text-sm font-bold text-slate-900 dark:text-white">
+                      {w.word}
+                    </span>{' '}
+                    <span className="font-mono text-indigo-600 dark:text-indigo-400">{w.ipa}</span>
+                    <div className="mt-0.5 font-medium text-emerald-700 dark:text-emerald-400">
+                      {w.meaning}
+                    </div>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => speakEnglish(w.word, accent)}
+                    className="rounded-lg p-2 text-indigo-600 hover:bg-white dark:text-indigo-400 dark:hover:bg-slate-800"
+                  >
+                    <Volume2 className="h-4 w-4" />
+                  </button>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
       </div>
     );
   }
 
   const item = quizItems[currentIdx];
+  if (!item) return null;
 
   const handleChoose = (optId: string) => {
     if (selectedId) return;
     setSelectedId(optId);
     if (optId === item.target.id) {
       setScore((s) => s + 1);
+    } else {
+      setWrongWords((prev) =>
+        prev.some((w) => w.id === item.target.id) ? prev : [...prev, item.target]
+      );
     }
   };
 
@@ -105,9 +204,16 @@ export const VocabQuiz: React.FC<VocabQuizProps> = ({ words, accent }) => {
     }
   };
 
+  const countOptions = [
+    { value: 10, label: '10 câu' },
+    { value: 20, label: '20 câu' },
+    { value: 30, label: '30 câu' },
+    { value: 0, label: `Tất cả (${words.length})` },
+  ].filter((opt) => opt.value === 0 || opt.value < words.length);
+
   return (
     <div className="mx-auto max-w-xl space-y-4">
-      {/* Mode selector */}
+      {/* Mode & count selector */}
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div className="flex flex-wrap gap-1.5">
           {(
@@ -120,7 +226,7 @@ export const VocabQuiz: React.FC<VocabQuizProps> = ({ words, accent }) => {
             <button
               key={m.id}
               type="button"
-              onClick={() => restart(m.id)}
+              onClick={() => restart({ nextMode: m.id })}
               className={`rounded-xl px-3 py-1.5 text-xs font-semibold transition ${
                 mode === m.id
                   ? 'bg-indigo-600 text-white'
@@ -131,9 +237,33 @@ export const VocabQuiz: React.FC<VocabQuizProps> = ({ words, accent }) => {
             </button>
           ))}
         </div>
-        <span className="text-xs font-bold text-slate-500">
-          Câu {currentIdx + 1}/{quizItems.length} • Điểm: {score}
-        </span>
+
+        <div className="flex items-center gap-2">
+          {countOptions.length > 1 && (
+            <select
+              value={questionCount}
+              onChange={(e) => restart({ nextCount: Number(e.target.value), nextWords: words })}
+              className="rounded-xl border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-700 outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+            >
+              {countOptions.map((opt) => (
+                <option key={opt.value} value={opt.value}>
+                  {opt.label}
+                </option>
+              ))}
+            </select>
+          )}
+          <span className="text-xs font-bold text-slate-500">
+            Câu {currentIdx + 1}/{quizItems.length} • Điểm: {score}
+          </span>
+        </div>
+      </div>
+
+      {/* Progress bar */}
+      <div className="h-1.5 w-full overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
+        <div
+          className="h-full rounded-full bg-indigo-600 transition-all"
+          style={{ width: `${((currentIdx + (selectedId ? 1 : 0)) / quizItems.length) * 100}%` }}
+        />
       </div>
 
       {/* Question Card */}

@@ -150,6 +150,9 @@ export async function fetchFirebaseCloudData(uid: string) {
   const masteredVocabIds: string[] = Array.isArray(progressData.masteredVocabIds)
     ? progressData.masteredVocabIds
     : [];
+  const completedVocabDays: number[] = Array.isArray(progressData.completedVocabDays)
+    ? progressData.completedVocabDays.filter((d: unknown): d is number => typeof d === 'number')
+    : [];
 
   return {
     sets,
@@ -157,6 +160,7 @@ export async function fetchFirebaseCloudData(uid: string) {
     customVocab,
     masteredTopics,
     masteredVocabIds,
+    completedVocabDays,
   };
 }
 
@@ -179,7 +183,11 @@ export async function upsertFirebaseAttempt(uid: string, attempt: PracticeAttemp
 
 export async function upsertFirebaseProgress(
   uid: string,
-  payload: { masteredTopics: string[]; masteredVocabIds: string[] }
+  payload: {
+    masteredTopics: string[];
+    masteredVocabIds: string[];
+    completedVocabDays?: number[];
+  }
 ) {
   if (!firestoreDb) return;
   const ref = doc(firestoreDb, 'users', uid, 'profile', 'progress');
@@ -188,6 +196,7 @@ export async function upsertFirebaseProgress(
     {
       masteredTopics: payload.masteredTopics,
       masteredVocabIds: payload.masteredVocabIds,
+      ...(payload.completedVocabDays ? { completedVocabDays: payload.completedVocabDays } : {}),
       updatedAt: new Date().toISOString(),
     },
     { merge: true }
