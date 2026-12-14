@@ -725,3 +725,113 @@ QUY TẮC BẮT BUỘC:
   }
   return results;
 }
+
+export interface GeneratedClozeItem {
+  wordId: string;
+  sentenceWithBlank: string;
+  fullSentence: string;
+  vietnameseHint: string;
+  expectedAnswer: string;
+}
+
+export async function generateVocabClozeWithGemini(params: {
+  apiKey: string;
+  model: string;
+  words: VocabWord[];
+  avoidHistoryByWordId: Record<string, string[]>;
+  onProgress?: (completed: number, total: number) => void;
+}): Promise<Record<string, GeneratedClozeItem>> {
+  if (!params.apiKey.trim()) {
+    throw new Error('Chưa cấu hình Gemini API Key.');
+  }
+
+  const results: Record<string, GeneratedClozeItem> = {};
+  const BATCH_SIZE = 20;
+  const total = params.words.length;
+  const sessionSalt = `${Date.now()}-${Math.floor(Math.random() * 10000)}`;
+
+  for (let start = 0; start < total; start += BATCH_SIZE) {
+    const batch = params.words.slice(start, start + BATCH_SIZE);
+    const itemsList = batch
+      .map((w, idx) => {
+        const used = (params.avoidHistoryByWordId[w.id] || []).slice(-4);
+        const avoidNote = used.length
+          ? ` | TRÁNH LẶP LẠI các câu sau: ${used.map((s) => `"${s}"`).join('; ')}`
+          : '';
+        const origEx = w.exampleEn ? ` | Không chép nguyên câu mẫu: "${w.exampleEn}"` : '';
+        return `${idx + 1}. id="${w.id}" | word="${w.word}" (${w.pos}) | meaning="${w.meaning}"${origEx}${avoidNote}`;
+      })
+      .join('\n');
+
+    const prompt = `Bạn là giáo viên tiếng Anh sáng tạo. Mã phiên: ${sessionSalt}.
+Hãy viết cho MỖI từ vựng dưới đây ĐÚNG 1 câu tiếng Anh MỚI HOÀN TOÀN, tự nhiên, giàu ngữ cảnh đời thực (mỗi câu thuộc tình huống đa dạng: công việc, gia đình, du lịch, học tập, công nghệ, sức khỏe...), sao cho người học đọc câu là suy ra được từ cần điền.
+
+DANH SÁCH TỪ (${batch.length} từ):
+${itemsList}
+
+QUY TẮC BẮT BUỘC:
+1. Mỗi câu dùng ĐÚNG 1 chỗ trống "_____" thay cho từ đích.
+2. Ưu tiên đặt câu sao cho từ điền vào ô trống dùng đúng dạng gốc (word) hoặc dạng chia tự nhiên nhất; ghi rõ đáp án chính xác trong "expectedAnswer".
+3. TUYỆT ĐỐI KHÔNG lặp lại câu mẫu gốc hoặc các câu trong danh sách TRÁNH LẶP LẠI.
+4. Viết "vietnameseHint" là bản dịch tiếng Việt tự nhiên của cả câu (giúp người học hiểu nghĩa ngữ cảnh để điền đúng từ).
+5. Trả về DUY NHẤT 1 JSON hợp lệ theo cấu trúc:
+{
+  "items": [
+    {
+      "wordId": "id chính xác của từ",
+      "sentenceWithBlank": "Câu tiếng Anh chứa đúng 1 chỗ trống _____.",
+      "fullSentence": "Câu tiếng Anh đầy đủ đã điền từ.",
+      "vietnameseHint": "Dịch tiếng Việt tự nhiên của cả câu.",
+      "expectedAnswer": "từ tiếng Anh chính xác điền vào ô trống"
+    }
+  ]
+}`;
+
+    const data = (await callGeminiGenerate(params.apiKey, params.model, {
+      contents: [{ role: 'user', parts: [{ text: prompt }] }],
+      generationConfig: {
+        temperature: 0.9,
+        maxOutputTokens: 8192,
+        responseMimeType: 'application/json',
+      },
+    })) as { candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }> };
+
+    const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+    if (rawText) {
+      try {
+        const parsed = JSON.parse(extractJsonObject(rawText)) as {
+          items?: Array<Partial<GeneratedClozeItem>>;
+        };
+        if (Array.isArray(parsed.items)) {
+          for (const item of parsed.items) {
+            const wordId = String(item.wordId || '').trim();
+            const sentenceWithBlank = String(item.sentenceWithBlank || '').trim();
+            const fullSentence = String(item.fullSentence || '').trim();
+            const expectedAnswer = String(item.expectedAnswer || '').trim();
+            const vietnameseHint = String(item.vietnameseHint || '').trim();
+            if (
+              wordId &&
+              sentenceWithBlank.includes('_____') &&
+              fullSentence &&
+              expectedAnswer
+            ) {
+              results[wordId] = {
+                wordId,
+                sentenceWithBlank,
+                fullSentence,
+                vietnameseHint,
+                expectedAnswer,
+              };
+            }
+          }
+        }
+      } catch {
+        // Bỏ qua batch lỗi JSON — caller sẽ tự fallback offline cho các từ còn thiếu
+      }
+    }
+
+    params.onProgress?.(Math.min(start + batch.length, total), total);
+  }
+
+  return results;
+}
