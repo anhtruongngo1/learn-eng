@@ -4,10 +4,14 @@ import {
   ArrowRight,
   CheckCircle2,
   Eye,
+  FileText,
+  Headphones,
   HelpCircle,
+  Keyboard,
   Loader2,
   RefreshCw,
   RotateCcw,
+  Shuffle,
   Sparkles,
   Trophy,
   Volume2,
@@ -25,14 +29,13 @@ import {
   recordClozeHistory,
 } from '../lib/vocabCloze';
 
-export type ReviewTestFormat = 'multiple_choice' | 'type_word' | 'context_cloze';
-type McSubMode = 'en_to_vi' | 'vi_to_en' | 'listen_to_en';
+export type SingleTaskType = 'type_word' | 'context_cloze' | 'listen_type';
+export type ReviewTestFormat = 'mixed_random' | SingleTaskType;
 
 export const REVIEW_CHUNK_SIZE = 50;
 
 interface VocabReviewSessionProps {
   words: VocabWord[];
-  allVocabWords: VocabWord[];
   format: ReviewTestFormat;
   useAiCloze: boolean;
   accent: 'en-US' | 'en-GB';
@@ -55,6 +58,15 @@ function shuffleArray<T>(list: T[]): T[] {
   return copy;
 }
 
+function assignBalancedRandomTypes(count: number): SingleTaskType[] {
+  const base: SingleTaskType[] = ['type_word', 'context_cloze', 'listen_type'];
+  const list: SingleTaskType[] = [];
+  for (let i = 0; i < count; i++) {
+    list.push(base[i % 3]);
+  }
+  return shuffleArray(list);
+}
+
 function buildMaskHint(answer: string): string {
   return answer
     .split(' ')
@@ -67,7 +79,6 @@ function buildMaskHint(answer: string): string {
 
 export const VocabReviewSession: React.FC<VocabReviewSessionProps> = ({
   words,
-  allVocabWords,
   format,
   useAiCloze,
   accent,
@@ -95,14 +106,12 @@ export const VocabReviewSession: React.FC<VocabReviewSessionProps> = ({
   const [retryWrongList, setRetryWrongList] = useState<VocabWord[] | null>(null);
 
   // Trạng thái trong lượt làm bài hiện tại
-  const [mcSubMode, setMcSubMode] = useState<McSubMode>('en_to_vi');
   const [qIdx, setQIdx] = useState(0);
   const [score, setScore] = useState(0);
   const [wrongWords, setWrongWords] = useState<VocabWord[]>([]);
   const [chunkFinished, setChunkFinished] = useState(false);
 
   // Input & feedback cho từng câu
-  const [selectedMcId, setSelectedMcId] = useState<string | null>(null);
   const [typedValue, setTypedValue] = useState('');
   const [checkedState, setCheckedState] = useState<{
     checked: boolean;
@@ -111,8 +120,8 @@ export const VocabReviewSession: React.FC<VocabReviewSessionProps> = ({
   const [showLetterHint, setShowLetterHint] = useState(false);
   const [showMeaningHint, setShowMeaningHint] = useState(false);
 
-  // Trạng thái cho chế độ Nâng cao (điền từ vào câu tiếng Anh)
-  const [clozeItems, setClozeItems] = useState<ClozeQuestionItem[]>([]);
+  // Bộ câu điền vào ô trống cho những câu rơi vào dạng context_cloze
+  const [clozeByWordId, setClozeByWordId] = useState<Record<string, ClozeQuestionItem>>({});
   const [clozeLoading, setClozeLoading] = useState(false);
   const [clozeProgress, setClozeProgress] = useState<{ done: number; total: number }>({
     done: 0,
@@ -128,21 +137,28 @@ export const VocabReviewSession: React.FC<VocabReviewSessionProps> = ({
     [retryWrongList, chunks, chunkIdx]
   );
 
-  // Tạo phương án trắc nghiệm (4 đáp án) ổn định cho từng câu trong phần hiện tại
-  const mcOptionsByWordId = useMemo(() => {
-    if (format !== 'multiple_choice') return new Map<string, VocabWord[]>();
-    const pool = allVocabWords.length >= 4 ? allVocabWords : words;
-    const map = new Map<string, VocabWord[]>();
-    for (const target of activeWords) {
-      const distractors = shuffleArray(pool.filter((w) => w.id !== target.id)).slice(0, 3);
-      map.set(target.id, shuffleArray([target, ...distractors]));
+  // Gán dạng câu hỏi cho từng từ trong phần hiện tại (random đều 3 dạng hoặc 1 dạng cố định)
+  const taskTypes = useMemo<SingleTaskType[]>(() => {
+    if (format === 'mixed_random') {
+      return assignBalancedRandomTypes(activeWords.length);
     }
-    return map;
-  }, [format, activeWords, allVocabWords, words, mcSubMode]);
+    return activeWords.map(() => format);
+  }, [activeWords, format, sessionSeed, clozeRegenSeed]);
 
-  // Nạp bộ câu điền vào ô trống (không trùng lặp) khi ở chế độ Nâng cao
+  // Danh sách các từ cần tạo câu điền vào chỗ trống trong phần hiện tại
+  const clozeTargetWords = useMemo(
+    () => activeWords.filter((_, idx) => taskTypes[idx] === 'context_cloze'),
+    [activeWords, taskTypes]
+  );
+
+  // Nạp bộ câu điền vào ô trống (không trùng lặp) cho các câu thuộc dạng context_cloze
   useEffect(() => {
-    if (format !== 'context_cloze' || activeWords.length === 0) return;
+    if (clozeTargetWords.length === 0) {
+      setClozeByWordId({});
+      setClozeLoading(false);
+      setClozeNotice(null);
+      return;
+    }
 
     const reqId = ++clozeRequestIdRef.current;
     let cancelled = false;
@@ -150,10 +166,10 @@ export const VocabReviewSession: React.FC<VocabReviewSessionProps> = ({
     const run = async () => {
       setClozeLoading(true);
       setClozeNotice(null);
-      setClozeProgress({ done: 0, total: activeWords.length });
+      setClozeProgress({ done: 0, total: clozeTargetWords.length });
 
       const { items, aiCount, aiError } = await generateClozeDeckForChunk({
-        words: activeWords,
+        words: clozeTargetWords,
         useAi: useAiCloze,
         apiKey: geminiSettings.apiKey,
         model: activeGeminiModel,
@@ -167,11 +183,20 @@ export const VocabReviewSession: React.FC<VocabReviewSessionProps> = ({
 
       if (cancelled || reqId !== clozeRequestIdRef.current) return;
 
-      setClozeItems(items);
+      const map: Record<string, ClozeQuestionItem> = {};
+      for (const it of items) {
+        map[it.word.id] = it;
+      }
+      setClozeByWordId(map);
+
       if (aiError) {
-        setClozeNotice(`${aiError} (${items.length} câu ngữ cảnh không trùng lặp đã sẵn sàng)`);
+        setClozeNotice(
+          `${aiError} (Đã tạo ${items.length} câu điền chỗ trống bằng bộ đa mẫu Offline không lặp)`
+        );
       } else if (aiCount > 0) {
-        setClozeNotice(`Gemini AI đã tạo mới ${aiCount}/${items.length} câu ngữ cảnh không trùng lặp.`);
+        setClozeNotice(
+          `Gemini AI đã tạo mới ${aiCount}/${items.length} câu điền chỗ trống không trùng lặp.`
+        );
       } else if (useAiCloze && !geminiSettings.apiKey.trim()) {
         setClozeNotice(
           'Chưa có Gemini API Key nên đang dùng bộ sinh câu đa mẫu Offline (tự xoay vòng tránh trùng).'
@@ -187,8 +212,7 @@ export const VocabReviewSession: React.FC<VocabReviewSessionProps> = ({
       cancelled = true;
     };
   }, [
-    format,
-    activeWords,
+    clozeTargetWords,
     useAiCloze,
     geminiSettings.apiKey,
     activeGeminiModel,
@@ -196,20 +220,37 @@ export const VocabReviewSession: React.FC<VocabReviewSessionProps> = ({
     clozeRegenSeed,
   ]);
 
-  // Tự focus vào ô nhập khi chuyển câu ở chế độ gõ từ / điền câu
+  const currentWord = activeWords[qIdx];
+  const currentTaskType: SingleTaskType = taskTypes[qIdx] || 'type_word';
+  const currentCloze =
+    currentTaskType === 'context_cloze' && currentWord
+      ? clozeByWordId[currentWord.id]
+      : undefined;
+
+  // Tự focus vào ô nhập khi chuyển câu
   useEffect(() => {
-    if (
-      (format === 'type_word' || format === 'context_cloze') &&
-      !chunkFinished &&
-      !clozeLoading &&
-      !checkedState.checked
-    ) {
+    if (!chunkFinished && !clozeLoading && !checkedState.checked) {
       inputRef.current?.focus();
     }
-  }, [format, qIdx, chunkFinished, clozeLoading, checkedState.checked]);
+  }, [qIdx, chunkFinished, clozeLoading, checkedState.checked]);
+
+  // Tự phát âm 1 lần khi sang câu Nghe & điền từ
+  useEffect(() => {
+    if (
+      !chunkFinished &&
+      !clozeLoading &&
+      !checkedState.checked &&
+      currentWord &&
+      currentTaskType === 'listen_type'
+    ) {
+      const timer = window.setTimeout(() => {
+        speakEnglish(currentWord.word, accent, 0.92);
+      }, 180);
+      return () => window.clearTimeout(timer);
+    }
+  }, [qIdx, chunkFinished, clozeLoading, checkedState.checked, currentWord, currentTaskType, accent]);
 
   const resetQuestionInputs = () => {
-    setSelectedMcId(null);
     setTypedValue('');
     setCheckedState({ checked: false, isCorrect: false });
     setShowLetterHint(false);
@@ -243,15 +284,14 @@ export const VocabReviewSession: React.FC<VocabReviewSessionProps> = ({
   const handleSkipAiToOfflineNow = () => {
     clozeRequestIdRef.current++;
     const history = loadClozeHistory();
-    const items = activeWords.map((w) => buildOfflineClozeForWord(w, history));
+    const items = clozeTargetWords.map((w) => buildOfflineClozeForWord(w, history));
     recordClozeHistory(items.map((it) => ({ wordId: it.word.id, sentence: it.sentenceWithBlank })));
-    setClozeItems(items);
+    const map: Record<string, ClozeQuestionItem> = {};
+    for (const it of items) map[it.word.id] = it;
+    setClozeByWordId(map);
     setClozeNotice('Đã chuyển nhanh sang bộ câu ngữ cảnh Offline (tự tránh trùng lặp).');
     setClozeLoading(false);
   };
-
-  const currentWord = activeWords[qIdx];
-  const currentCloze = format === 'context_cloze' ? clozeItems[qIdx] : undefined;
 
   const finishActiveRound = (finalScore: number, finalWrongs: VocabWord[]) => {
     setChunkFinished(true);
@@ -267,31 +307,18 @@ export const VocabReviewSession: React.FC<VocabReviewSessionProps> = ({
     }
   };
 
-  const handleSelectMc = (optId: string) => {
-    if (selectedMcId || !currentWord) return;
-    setSelectedMcId(optId);
-    const isCorrect = optId === currentWord.id;
-    if (isCorrect) {
-      setScore((s) => s + 1);
-    } else {
-      setWrongWords((prev) =>
-        prev.some((w) => w.id === currentWord.id) ? prev : [...prev, currentWord]
-      );
-    }
-  };
-
   const handleCheckTypedAnswer = (skipAsWrong = false) => {
     if (checkedState.checked || !currentWord) return;
     const normalizedUser = normalizeAnswer(typedValue);
     let isCorrect = false;
 
     if (!skipAsWrong && normalizedUser) {
-      if (format === 'type_word') {
-        isCorrect = normalizedUser === normalizeAnswer(currentWord.word);
-      } else if (format === 'context_cloze' && currentCloze) {
+      if (currentTaskType === 'context_cloze' && currentCloze) {
         isCorrect = currentCloze.acceptableAnswers.some(
           (ans) => normalizeAnswer(ans) === normalizedUser
         );
+      } else {
+        isCorrect = normalizedUser === normalizeAnswer(currentWord.word);
       }
     }
 
@@ -347,23 +374,36 @@ export const VocabReviewSession: React.FC<VocabReviewSessionProps> = ({
     };
   }, [chunkSummaries]);
 
-  const formatMeta = {
-    multiple_choice: {
-      title: 'Dò Trắc Nghiệm',
-      badge: '4 phương án',
-    },
+  const formatTitleMap: Record<ReviewTestFormat, string> = {
+    mixed_random: 'Random 3 dạng tự điền',
+    type_word: 'Nghĩa Việt → Điền từ',
+    context_cloze: 'Điền từ vào câu tiếng Anh',
+    listen_type: 'Nghe & Điền từ',
+  };
+
+  const taskBadge = {
     type_word: {
-      title: 'Dò Điền Từ (Việt → Anh)',
-      badge: 'Gõ từ tiếng Anh',
+      label: 'Tiếng Việt → Điền từ',
+      icon: Keyboard,
+      cls: 'bg-indigo-50 text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-300',
     },
     context_cloze: {
-      title: 'Nâng Cao: Điền Từ Vào Câu Tiếng Anh',
-      badge: 'Câu mới không trùng lặp',
+      label: 'Điền từ vào câu tiếng Anh',
+      icon: FileText,
+      cls: 'bg-purple-50 text-purple-700 dark:bg-purple-500/20 dark:text-purple-300',
     },
-  }[format];
+    listen_type: {
+      label: 'Nghe & Điền từ',
+      icon: Headphones,
+      cls: 'bg-sky-50 text-sky-700 dark:bg-sky-500/20 dark:text-sky-300',
+    },
+  }[currentTaskType];
 
-  const isAnswered =
-    format === 'multiple_choice' ? Boolean(selectedMcId) : checkedState.checked;
+  const TaskBadgeIcon = taskBadge.icon;
+  const expectedDisplayAnswer =
+    currentTaskType === 'context_cloze' && currentCloze
+      ? currentCloze.expectedAnswer
+      : currentWord?.word || '';
 
   return (
     <div className="space-y-4">
@@ -380,8 +420,9 @@ export const VocabReviewSession: React.FC<VocabReviewSessionProps> = ({
           </button>
 
           <div className="flex flex-wrap items-center gap-1.5 text-xs">
-            <span className="rounded-lg bg-indigo-50 px-2.5 py-1 font-bold text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-300">
-              {formatMeta.title}
+            <span className="inline-flex items-center gap-1 rounded-lg bg-indigo-50 px-2.5 py-1 font-bold text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-300">
+              {format === 'mixed_random' && <Shuffle className="h-3 w-3" />}
+              {formatTitleMap[format]}
             </span>
             <span className="rounded-lg bg-slate-100 px-2.5 py-1 font-semibold text-slate-600 dark:bg-slate-800 dark:text-slate-300">
               {scopeLabel} • {words.length} từ
@@ -457,18 +498,18 @@ export const VocabReviewSession: React.FC<VocabReviewSessionProps> = ({
       </div>
 
       {/* Loading State for AI Cloze Generation */}
-      {format === 'context_cloze' && clozeLoading && (
+      {clozeLoading && (
         <div className="mx-auto max-w-xl rounded-3xl border border-indigo-200 bg-white p-8 text-center shadow-sm dark:border-indigo-900/60 dark:bg-slate-900">
           <Loader2 className="mx-auto h-10 w-10 animate-spin text-indigo-600 dark:text-indigo-400" />
           <h3 className="mt-4 text-base font-bold text-slate-900 dark:text-white">
-            Đang tạo {activeWords.length} câu tiếng Anh mới không trùng lặp...
+            Đang tạo {clozeTargetWords.length} câu tiếng Anh điền chỗ trống không trùng lặp...
           </h3>
           <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
-            Gemini AI đang đặt câu ngữ cảnh mới hoàn toàn cho Phần {chunkIdx + 1}/{chunks.length} (tiến độ:{' '}
+            Gemini AI đang đặt câu ngữ cảnh mới cho Phần {chunkIdx + 1}/{chunks.length} (tiến độ:{' '}
             <strong>
               {clozeProgress.done}/{clozeProgress.total}
             </strong>{' '}
-            từ).
+            câu).
           </p>
           <div className="mx-auto mt-4 h-2 max-w-xs overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
             <div
@@ -515,7 +556,6 @@ export const VocabReviewSession: React.FC<VocabReviewSessionProps> = ({
             )}
 
             <div className="mt-6 flex flex-wrap items-center justify-center gap-2.5">
-              {/* Nút nổi bật chuyển ngay sang Phần 50 câu tiếp theo */}
               {!retryWrongList && chunkIdx + 1 < chunks.length && (
                 <button
                   type="button"
@@ -554,9 +594,7 @@ export const VocabReviewSession: React.FC<VocabReviewSessionProps> = ({
                 className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-bold text-white hover:bg-indigo-700"
               >
                 <RefreshCw className="h-4 w-4" />
-                {format === 'context_cloze'
-                  ? 'Lượt mới (tạo câu khác không trùng)'
-                  : 'Xáo trộn làm lượt mới'}
+                Lượt mới (xáo trộn + sinh câu mới)
               </button>
             </div>
           </div>
@@ -596,38 +634,12 @@ export const VocabReviewSession: React.FC<VocabReviewSessionProps> = ({
         </div>
       )}
 
-      {/* Active Question View */}
+      {/* Active Typing Question View */}
       {!clozeLoading && !chunkFinished && currentWord && (
         <div className="mx-auto max-w-2xl space-y-4">
           {/* Sub-controls + Progress */}
           <div className="flex flex-wrap items-center justify-between gap-2">
-            {format === 'multiple_choice' ? (
-              <div className="flex flex-wrap gap-1.5">
-                {(
-                  [
-                    { id: 'en_to_vi', label: 'Anh → Việt' },
-                    { id: 'vi_to_en', label: 'Việt → Anh' },
-                    { id: 'listen_to_en', label: 'Nghe → Chọn từ' },
-                  ] as const
-                ).map((m) => (
-                  <button
-                    key={m.id}
-                    type="button"
-                    onClick={() => {
-                      setMcSubMode(m.id);
-                      resetQuestionInputs();
-                    }}
-                    className={`rounded-xl px-3 py-1.5 text-xs font-semibold transition ${
-                      mcSubMode === m.id
-                        ? 'bg-indigo-600 text-white'
-                        : 'border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300'
-                    }`}
-                  >
-                    {m.label}
-                  </button>
-                ))}
-              </div>
-            ) : format === 'context_cloze' ? (
+            {clozeTargetWords.length > 0 ? (
               <button
                 type="button"
                 onClick={() => {
@@ -640,11 +652,11 @@ export const VocabReviewSession: React.FC<VocabReviewSessionProps> = ({
                 className="inline-flex items-center gap-1.5 rounded-xl border border-indigo-200 bg-indigo-50 px-3 py-1.5 text-xs font-semibold text-indigo-700 hover:bg-indigo-100 dark:border-indigo-800 dark:bg-indigo-500/15 dark:text-indigo-300"
               >
                 <RefreshCw className="h-3.5 w-3.5" />
-                Tạo bộ câu mới khác (tránh trùng)
+                Random lại &amp; tạo bộ câu mới khác
               </button>
             ) : (
               <span className="text-xs font-semibold text-slate-500">
-                Gõ từ tiếng Anh tương ứng (nhấn Enter để chấm nhanh)
+                Tự gõ đáp án (Enter để chấm • Enter lần 2 qua câu tiếp)
               </span>
             )}
 
@@ -659,12 +671,12 @@ export const VocabReviewSession: React.FC<VocabReviewSessionProps> = ({
             <div
               className="h-full rounded-full bg-indigo-600 transition-all"
               style={{
-                width: `${((qIdx + (isAnswered ? 1 : 0)) / Math.max(activeWords.length, 1)) * 100}%`,
+                width: `${((qIdx + (checkedState.checked ? 1 : 0)) / Math.max(activeWords.length, 1)) * 100}%`,
               }}
             />
           </div>
 
-          {format === 'context_cloze' && clozeNotice && (
+          {clozeNotice && clozeTargetWords.length > 0 && (
             <div className="flex items-center gap-2 rounded-2xl bg-indigo-50/70 px-3.5 py-2 text-xs text-indigo-700 dark:bg-indigo-950/40 dark:text-indigo-300">
               <Sparkles className="h-3.5 w-3.5 shrink-0" />
               <span>{clozeNotice}</span>
@@ -673,125 +685,39 @@ export const VocabReviewSession: React.FC<VocabReviewSessionProps> = ({
 
           {/* Main Question Card */}
           <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-            {/* ===== FORMAT 1: MULTIPLE CHOICE ===== */}
-            {format === 'multiple_choice' && (
-              <>
-                <div className="text-center">
-                  {mcSubMode === 'en_to_vi' && (
-                    <>
-                      <div className="text-xs font-semibold uppercase text-slate-400">
-                        Chọn nghĩa tiếng Việt đúng
-                      </div>
-                      <div className="mt-2 text-3xl font-extrabold text-slate-900 dark:text-white">
-                        {currentWord.word}
-                      </div>
-                      <div className="mt-1 flex items-center justify-center gap-2">
-                        <span className="font-mono text-sm text-indigo-600 dark:text-indigo-400">
-                          {currentWord.ipa}
-                        </span>
-                        <button
-                          type="button"
-                          onClick={() => speakEnglish(currentWord.word, accent)}
-                          className="rounded-lg p-1.5 text-indigo-600 hover:bg-indigo-50 dark:text-indigo-400 dark:hover:bg-slate-800"
-                        >
-                          <Volume2 className="h-4 w-4" />
-                        </button>
-                      </div>
-                    </>
-                  )}
+            {/* Task Type Header */}
+            <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+              <span
+                className={`inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1 text-xs font-bold ${taskBadge.cls}`}
+              >
+                <TaskBadgeIcon className="h-3.5 w-3.5" />
+                {taskBadge.label}
+              </span>
+              <div className="flex items-center gap-1.5 text-[11px]">
+                <span className="rounded-md bg-slate-100 px-2 py-0.5 font-bold text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+                  {currentWord.pos}
+                </span>
+                <span className="rounded-md bg-amber-50 px-2 py-0.5 font-bold text-amber-700 dark:bg-amber-500/20 dark:text-amber-300">
+                  {currentWord.level}
+                </span>
+                <span className="rounded-md bg-slate-100 px-2 py-0.5 font-semibold text-slate-500 dark:bg-slate-800 dark:text-slate-400">
+                  {expectedDisplayAnswer.length} ký tự
+                </span>
+              </div>
+            </div>
 
-                  {mcSubMode === 'vi_to_en' && (
-                    <>
-                      <div className="text-xs font-semibold uppercase text-slate-400">
-                        Chọn từ tiếng Anh tương ứng
-                      </div>
-                      <div className="mt-2 text-2xl font-extrabold text-slate-900 dark:text-white">
-                        {currentWord.meaning}
-                      </div>
-                      <span className="mt-1.5 inline-block rounded-md bg-slate-100 px-2.5 py-0.5 text-xs font-semibold text-slate-500 dark:bg-slate-800">
-                        Từ loại: {currentWord.pos} • {currentWord.level}
-                      </span>
-                    </>
-                  )}
-
-                  {mcSubMode === 'listen_to_en' && (
-                    <>
-                      <div className="text-xs font-semibold uppercase text-slate-400">
-                        Bấm loa nghe phát âm và chọn đúng từ
-                      </div>
-                      <button
-                        type="button"
-                        onClick={() => speakEnglish(currentWord.word, accent)}
-                        className="mt-4 inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-6 py-3.5 text-sm font-bold text-white shadow-md shadow-indigo-500/20 hover:bg-indigo-700"
-                      >
-                        <Volume2 className="h-5 w-5" />
-                        Nghe phát âm ({accent === 'en-US' ? 'US' : 'UK'})
-                      </button>
-                    </>
-                  )}
-                </div>
-
-                <div className="mt-6 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
-                  {(mcOptionsByWordId.get(currentWord.id) || []).map((opt) => {
-                    const isChosen = selectedMcId === opt.id;
-                    const isCorrect = opt.id === currentWord.id;
-                    let cls =
-                      'border-slate-200 bg-slate-50/70 hover:border-indigo-400 hover:bg-indigo-50/40 dark:border-slate-700 dark:bg-slate-800/50';
-                    if (selectedMcId) {
-                      if (isCorrect) {
-                        cls =
-                          'border-emerald-500 bg-emerald-50 text-emerald-900 dark:bg-emerald-500/20 dark:text-emerald-200';
-                      } else if (isChosen) {
-                        cls =
-                          'border-rose-500 bg-rose-50 text-rose-900 dark:bg-rose-500/20 dark:text-rose-200';
-                      }
-                    }
-                    return (
-                      <button
-                        key={opt.id}
-                        type="button"
-                        disabled={Boolean(selectedMcId)}
-                        onClick={() => handleSelectMc(opt.id)}
-                        className={`flex items-center justify-between gap-2 rounded-2xl border px-4 py-3.5 text-left text-sm font-semibold transition ${cls}`}
-                      >
-                        <span>{mcSubMode === 'en_to_vi' ? opt.meaning : opt.word}</span>
-                        {selectedMcId && isCorrect && (
-                          <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" />
-                        )}
-                        {selectedMcId && isChosen && !isCorrect && (
-                          <XCircle className="h-4 w-4 shrink-0 text-rose-600" />
-                        )}
-                      </button>
-                    );
-                  })}
-                </div>
-              </>
-            )}
-
-            {/* ===== FORMAT 2: TYPE ENGLISH WORD FROM VIETNAMESE ===== */}
-            {format === 'type_word' && (
-              <div className="space-y-5">
-                <div className="text-center">
+            {/* ===== DẠNG 1: TIẾNG VIỆT → ĐIỀN TỪ ===== */}
+            {currentTaskType === 'type_word' && (
+              <div className="space-y-4">
+                <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 text-center dark:border-slate-700 dark:bg-slate-800/50">
                   <div className="text-xs font-semibold uppercase tracking-wide text-slate-400">
-                    Điền từ tiếng Anh tương ứng với nghĩa tiếng Việt
+                    Gõ từ vựng tiếng Anh đúng với nghĩa tiếng Việt sau
                   </div>
-                  <div className="mt-2.5 text-2xl font-extrabold text-slate-900 sm:text-3xl dark:text-white">
+                  <div className="mt-2 text-2xl font-extrabold text-slate-900 sm:text-3xl dark:text-white">
                     {currentWord.meaning}
                   </div>
-                  <div className="mt-2 flex flex-wrap items-center justify-center gap-2 text-xs">
-                    <span className="rounded-lg bg-slate-100 px-2.5 py-1 font-bold text-slate-600 dark:bg-slate-800 dark:text-slate-300">
-                      Loại từ: {currentWord.pos}
-                    </span>
-                    <span className="rounded-lg bg-amber-50 px-2.5 py-1 font-bold text-amber-700 dark:bg-amber-500/20 dark:text-amber-300">
-                      {currentWord.level}
-                    </span>
-                    <span className="rounded-lg bg-indigo-50 px-2.5 py-1 font-semibold text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-300">
-                      {currentWord.word.length} ký tự
-                    </span>
-                  </div>
                 </div>
 
-                {/* Hint pills before checking */}
                 {!checkedState.checked && (
                   <div className="flex flex-wrap items-center justify-center gap-2">
                     <button
@@ -818,78 +744,25 @@ export const VocabReviewSession: React.FC<VocabReviewSessionProps> = ({
                     {buildMaskHint(currentWord.word)}
                   </div>
                 )}
-
-                {/* Input & Submit */}
-                <div className="space-y-2.5">
-                  <input
-                    ref={inputRef}
-                    type="text"
-                    value={typedValue}
-                    readOnly={checkedState.checked}
-                    onChange={(e) => {
-                      if (!checkedState.checked) setTypedValue(e.target.value);
-                    }}
-                    onKeyDown={handleInputKeyDown}
-                    placeholder="Gõ từ tiếng Anh vào đây..."
-                    autoComplete="off"
-                    autoCapitalize="off"
-                    spellCheck={false}
-                    className={`w-full rounded-2xl border px-4 py-3.5 text-center text-lg font-bold outline-none transition ${
-                      checkedState.checked
-                        ? checkedState.isCorrect
-                          ? 'border-emerald-500 bg-emerald-50 text-emerald-800 dark:bg-emerald-500/15 dark:text-emerald-200'
-                          : 'border-rose-500 bg-rose-50 text-rose-800 dark:bg-rose-500/15 dark:text-rose-200'
-                        : 'border-slate-300 bg-slate-50/70 focus:border-indigo-500 focus:bg-white focus:ring-2 focus:ring-indigo-500/20 dark:border-slate-700 dark:bg-slate-800'
-                    }`}
-                  />
-
-                  {!checkedState.checked && (
-                    <div className="flex flex-wrap items-center justify-center gap-2">
-                      <button
-                        type="button"
-                        disabled={!typedValue.trim()}
-                        onClick={() => handleCheckTypedAnswer(false)}
-                        className="rounded-xl bg-indigo-600 px-6 py-2.5 text-sm font-bold text-white shadow-sm hover:bg-indigo-700 disabled:opacity-40"
-                      >
-                        Kiểm tra (Enter)
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => handleCheckTypedAnswer(true)}
-                        className="inline-flex items-center gap-1 rounded-xl border border-slate-200 px-4 py-2.5 text-xs font-semibold text-slate-500 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-400 dark:hover:bg-slate-800"
-                      >
-                        <Eye className="h-3.5 w-3.5" />
-                        Không nhớ / Xem đáp án
-                      </button>
-                    </div>
-                  )}
-                </div>
               </div>
             )}
 
-            {/* ===== FORMAT 3: ADVANCED CONTEXT CLOZE (FILL IN ENGLISH SENTENCE) ===== */}
-            {format === 'context_cloze' && currentCloze && (
-              <div className="space-y-5">
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <span className="inline-flex items-center gap-1 rounded-lg bg-purple-50 px-2.5 py-1 text-[11px] font-bold text-purple-700 dark:bg-purple-500/20 dark:text-purple-300">
+            {/* ===== DẠNG 2: CÂU TIẾNG ANH THIẾU 1 CHỖ TRỐNG → ĐIỀN TỪ ===== */}
+            {currentTaskType === 'context_cloze' && currentCloze && (
+              <div className="space-y-4">
+                <div className="rounded-2xl border border-purple-200/80 bg-purple-50/40 p-5 text-center dark:border-purple-900/50 dark:bg-purple-950/20">
+                  <div className="mb-2 flex items-center justify-center gap-1.5 text-[11px] font-semibold text-purple-600 dark:text-purple-300">
                     <Sparkles className="h-3 w-3" />
                     {currentCloze.source === 'ai'
-                      ? 'Câu mới tạo bởi Gemini AI'
+                      ? 'Câu mới tạo bởi Gemini AI (không trùng lặp)'
                       : 'Câu ngữ cảnh đa mẫu (không lặp)'}
-                  </span>
-                  <span className="rounded-lg bg-slate-100 px-2.5 py-1 text-[11px] font-bold text-slate-600 dark:bg-slate-800 dark:text-slate-300">
-                    Từ loại: {currentWord.pos} • {currentWord.level}
-                  </span>
-                </div>
-
-                {/* English sentence with highlighted blank */}
-                <div className="rounded-2xl border border-slate-200 bg-slate-50/80 p-5 text-center dark:border-slate-700 dark:bg-slate-800/60">
+                  </div>
                   <p className="text-lg font-bold leading-relaxed text-slate-900 sm:text-xl dark:text-white">
                     {currentCloze.sentenceWithBlank.split('_____').map((part, i, arr) => (
                       <React.Fragment key={i}>
                         {part}
                         {i < arr.length - 1 && (
-                          <span className="mx-1 inline-block min-w-[96px] rounded-lg border-b-2 border-indigo-500 bg-indigo-50 px-2.5 py-0.5 font-mono text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-300">
+                          <span className="mx-1 inline-block min-w-[96px] rounded-lg border-b-2 border-indigo-500 bg-white px-2.5 py-0.5 font-mono text-indigo-700 shadow-sm dark:bg-slate-900 dark:text-indigo-300">
                             {checkedState.checked ? currentCloze.expectedAnswer : '_____'}
                           </span>
                         )}
@@ -897,13 +770,12 @@ export const VocabReviewSession: React.FC<VocabReviewSessionProps> = ({
                     ))}
                   </p>
                   {currentCloze.vietnameseHint && (
-                    <p className="mt-3 text-xs leading-relaxed text-slate-500 dark:text-slate-400">
+                    <p className="mt-3 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
                       💡 <strong>Ngữ cảnh:</strong> {currentCloze.vietnameseHint}
                     </p>
                   )}
                 </div>
 
-                {/* Hints before checking */}
                 {!checkedState.checked && (
                   <div className="flex flex-wrap items-center justify-center gap-2">
                     <button
@@ -920,7 +792,7 @@ export const VocabReviewSession: React.FC<VocabReviewSessionProps> = ({
                       className="inline-flex items-center gap-1 rounded-xl border border-amber-200 bg-amber-50 px-3 py-1.5 text-xs font-semibold text-amber-700 hover:bg-amber-100 dark:border-amber-900/50 dark:bg-amber-950/40 dark:text-amber-300"
                     >
                       <HelpCircle className="h-3.5 w-3.5" />
-                      {showLetterHint ? 'Ẩn chữ cái đầu' : 'Gợi ý chữ cái'}
+                      {showLetterHint ? 'Ẩn gợi ý chữ cái' : 'Gợi ý chữ cái'}
                     </button>
                     <button
                       type="button"
@@ -947,83 +819,147 @@ export const VocabReviewSession: React.FC<VocabReviewSessionProps> = ({
                     )}
                   </div>
                 )}
-
-                {/* Input & Submit */}
-                <div className="space-y-2.5">
-                  <input
-                    ref={inputRef}
-                    type="text"
-                    value={typedValue}
-                    readOnly={checkedState.checked}
-                    onChange={(e) => {
-                      if (!checkedState.checked) setTypedValue(e.target.value);
-                    }}
-                    onKeyDown={handleInputKeyDown}
-                    placeholder="Điền từ tiếng Anh đúng vào ô trống..."
-                    autoComplete="off"
-                    autoCapitalize="off"
-                    spellCheck={false}
-                    className={`w-full rounded-2xl border px-4 py-3.5 text-center text-lg font-bold outline-none transition ${
-                      checkedState.checked
-                        ? checkedState.isCorrect
-                          ? 'border-emerald-500 bg-emerald-50 text-emerald-800 dark:bg-emerald-500/15 dark:text-emerald-200'
-                          : 'border-rose-500 bg-rose-50 text-rose-800 dark:bg-rose-500/15 dark:text-rose-200'
-                        : 'border-slate-300 bg-slate-50/70 focus:border-indigo-500 focus:bg-white focus:ring-2 focus:ring-indigo-500/20 dark:border-slate-700 dark:bg-slate-800'
-                    }`}
-                  />
-
-                  {!checkedState.checked && (
-                    <div className="flex flex-wrap items-center justify-center gap-2">
-                      <button
-                        type="button"
-                        disabled={!typedValue.trim()}
-                        onClick={() => handleCheckTypedAnswer(false)}
-                        className="rounded-xl bg-indigo-600 px-6 py-2.5 text-sm font-bold text-white shadow-sm hover:bg-indigo-700 disabled:opacity-40"
-                      >
-                        Kiểm tra (Enter)
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => handleCheckTypedAnswer(true)}
-                        className="inline-flex items-center gap-1 rounded-xl border border-slate-200 px-4 py-2.5 text-xs font-semibold text-slate-500 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-400 dark:hover:bg-slate-800"
-                      >
-                        <Eye className="h-3.5 w-3.5" />
-                        Xem đáp án
-                      </button>
-                    </div>
-                  )}
-                </div>
               </div>
             )}
 
+            {/* ===== DẠNG 3: NGHE & ĐIỀN TỪ ===== */}
+            {currentTaskType === 'listen_type' && (
+              <div className="space-y-4">
+                <div className="rounded-2xl border border-sky-200/80 bg-sky-50/50 p-6 text-center dark:border-sky-900/50 dark:bg-sky-950/20">
+                  <div className="text-xs font-semibold uppercase tracking-wide text-sky-700 dark:text-sky-300">
+                    Nghe phát âm và gõ đúng từ vựng tiếng Anh bạn nghe được
+                  </div>
+
+                  <div className="mt-4 flex flex-wrap items-center justify-center gap-2.5">
+                    <button
+                      type="button"
+                      onClick={() => speakEnglish(currentWord.word, accent, 0.92)}
+                      className="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-6 py-3.5 text-sm font-bold text-white shadow-md shadow-indigo-500/20 transition hover:bg-indigo-700"
+                    >
+                      <Volume2 className="h-5 w-5" />
+                      Nghe phát âm ({accent === 'en-US' ? 'US' : 'UK'})
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => speakEnglish(currentWord.word, accent, 0.65)}
+                      className="inline-flex items-center gap-1.5 rounded-2xl border border-sky-300 bg-white px-4 py-3.5 text-xs font-bold text-sky-700 hover:bg-sky-50 dark:border-sky-800 dark:bg-slate-900 dark:text-sky-300"
+                    >
+                      <Headphones className="h-4 w-4" />
+                      Nghe chậm (0.65x)
+                    </button>
+                  </div>
+                </div>
+
+                {!checkedState.checked && (
+                  <div className="flex flex-wrap items-center justify-center gap-2">
+                    <button
+                      type="button"
+                      onClick={() => setShowMeaningHint((v) => !v)}
+                      className="inline-flex items-center gap-1 rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-1.5 text-xs font-semibold text-emerald-700 hover:bg-emerald-100 dark:border-emerald-900/50 dark:bg-emerald-950/40 dark:text-emerald-300"
+                    >
+                      <HelpCircle className="h-3.5 w-3.5" />
+                      {showMeaningHint ? 'Ẩn gợi ý nghĩa Việt' : 'Gợi ý nghĩa tiếng Việt'}
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setShowLetterHint((v) => !v)}
+                      className="inline-flex items-center gap-1 rounded-xl border border-amber-200 bg-amber-50 px-3 py-1.5 text-xs font-semibold text-amber-700 hover:bg-amber-100 dark:border-amber-900/50 dark:bg-amber-950/40 dark:text-amber-300"
+                    >
+                      <HelpCircle className="h-3.5 w-3.5" />
+                      {showLetterHint ? 'Ẩn gợi ý chữ cái' : 'Gợi ý chữ cái'}
+                    </button>
+                  </div>
+                )}
+
+                {(showMeaningHint || showLetterHint) && !checkedState.checked && (
+                  <div className="flex flex-wrap items-center justify-center gap-3 rounded-xl bg-amber-50/70 px-4 py-2 text-xs dark:bg-amber-950/30">
+                    {showMeaningHint && (
+                      <span className="font-semibold text-emerald-700 dark:text-emerald-300">
+                        Nghĩa tiếng Việt: <strong>{currentWord.meaning}</strong>
+                      </span>
+                    )}
+                    {showLetterHint && (
+                      <span className="font-mono font-bold tracking-wider text-amber-800 dark:text-amber-300">
+                        {buildMaskHint(currentWord.word)}
+                      </span>
+                    )}
+                  </div>
+                )}
+              </div>
+            )}
+
+            {/* ===== UNIFIED TYPING INPUT & SUBMIT ===== */}
+            <div className="mt-5 space-y-2.5">
+              <input
+                ref={inputRef}
+                type="text"
+                value={typedValue}
+                readOnly={checkedState.checked}
+                onChange={(e) => {
+                  if (!checkedState.checked) setTypedValue(e.target.value);
+                }}
+                onKeyDown={handleInputKeyDown}
+                placeholder={
+                  currentTaskType === 'listen_type'
+                    ? 'Gõ lại từ tiếng Anh bạn vừa nghe...'
+                    : currentTaskType === 'context_cloze'
+                      ? 'Điền từ tiếng Anh đúng vào ô trống...'
+                      : 'Gõ từ tiếng Anh tương ứng...'
+                }
+                autoComplete="off"
+                autoCapitalize="off"
+                spellCheck={false}
+                className={`w-full rounded-2xl border px-4 py-3.5 text-center text-lg font-bold outline-none transition ${
+                  checkedState.checked
+                    ? checkedState.isCorrect
+                      ? 'border-emerald-500 bg-emerald-50 text-emerald-800 dark:bg-emerald-500/15 dark:text-emerald-200'
+                      : 'border-rose-500 bg-rose-50 text-rose-800 dark:bg-rose-500/15 dark:text-rose-200'
+                    : 'border-slate-300 bg-slate-50/70 focus:border-indigo-500 focus:bg-white focus:ring-2 focus:ring-indigo-500/20 dark:border-slate-700 dark:bg-slate-800'
+                }`}
+              />
+
+              {!checkedState.checked && (
+                <div className="flex flex-wrap items-center justify-center gap-2">
+                  <button
+                    type="button"
+                    disabled={!typedValue.trim()}
+                    onClick={() => handleCheckTypedAnswer(false)}
+                    className="rounded-xl bg-indigo-600 px-6 py-2.5 text-sm font-bold text-white shadow-sm hover:bg-indigo-700 disabled:opacity-40"
+                  >
+                    Kiểm tra (Enter)
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => handleCheckTypedAnswer(true)}
+                    className="inline-flex items-center gap-1 rounded-xl border border-slate-200 px-4 py-2.5 text-xs font-semibold text-slate-500 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-400 dark:hover:bg-slate-800"
+                  >
+                    <Eye className="h-3.5 w-3.5" />
+                    Không nhớ / Xem đáp án
+                  </button>
+                </div>
+              )}
+            </div>
+
             {/* ===== UNIFIED POST-ANSWER FEEDBACK & NEXT BUTTON ===== */}
-            {isAnswered && (
-              <div className="mt-5 space-y-3 border-t border-slate-100 pt-4 dark:border-slate-800">
+            {checkedState.checked && (
+              <div className="mt-5 border-t border-slate-100 pt-4 dark:border-slate-800">
                 <div
                   className={`flex flex-col gap-3 rounded-2xl p-4 sm:flex-row sm:items-center sm:justify-between ${
-                    (format === 'multiple_choice'
-                      ? selectedMcId === currentWord.id
-                      : checkedState.isCorrect)
+                    checkedState.isCorrect
                       ? 'bg-emerald-50/80 dark:bg-emerald-950/30'
                       : 'bg-rose-50/80 dark:bg-rose-950/30'
                   }`}
                 >
                   <div className="space-y-1 text-xs">
                     <div className="flex flex-wrap items-center gap-2">
-                      {(format === 'multiple_choice'
-                        ? selectedMcId === currentWord.id
-                        : checkedState.isCorrect) ? (
+                      {checkedState.isCorrect ? (
                         <span className="inline-flex items-center gap-1 font-bold text-emerald-700 dark:text-emerald-400">
                           <CheckCircle2 className="h-4 w-4" /> Chính xác!
                         </span>
                       ) : (
                         <span className="inline-flex items-center gap-1 font-bold text-rose-700 dark:text-rose-400">
                           <XCircle className="h-4 w-4" /> Chưa đúng — Đáp án:{' '}
-                          <strong className="text-sm underline">
-                            {format === 'context_cloze' && currentCloze
-                              ? currentCloze.expectedAnswer
-                              : currentWord.word}
-                          </strong>
+                          <strong className="text-sm underline">{expectedDisplayAnswer}</strong>
                         </span>
                       )}
                     </div>
@@ -1039,7 +975,7 @@ export const VocabReviewSession: React.FC<VocabReviewSessionProps> = ({
                       </span>
                     </div>
 
-                    {format === 'context_cloze' && currentCloze ? (
+                    {currentTaskType === 'context_cloze' && currentCloze ? (
                       <div className="flex items-center gap-2 text-slate-600 dark:text-slate-300">
                         <span>{currentCloze.fullSentence}</span>
                         <button

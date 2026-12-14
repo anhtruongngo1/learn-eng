@@ -1,13 +1,14 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import {
   ArrowLeft,
-  BrainCircuit,
   Calendar,
   CheckCircle2,
   FileText,
+  Headphones,
   Keyboard,
   Layers,
   Play,
+  Shuffle,
   Sparkles,
 } from 'lucide-react';
 import { VocabWord } from '../data/vocabulary';
@@ -34,7 +35,6 @@ interface VocabDailyReviewProps {
 
 export const VocabDailyReview: React.FC<VocabDailyReviewProps> = ({
   lessons,
-  allVocabWords,
   masteredVocabIds,
   accent,
   onToggleMasteredVocab,
@@ -47,8 +47,8 @@ export const VocabDailyReview: React.FC<VocabDailyReviewProps> = ({
     [lessons]
   );
 
-  // Bước 1: Chọn hình thức dò bài
-  const [selectedFormat, setSelectedFormat] = useState<ReviewModeChoice>('multiple_choice');
+  // Bước 1: Mặc định chọn Random 3 dạng tự điền (không trắc nghiệm!)
+  const [selectedFormat, setSelectedFormat] = useState<ReviewModeChoice>('mixed_random');
   const [useAiCloze, setUseAiCloze] = useState<boolean>(true);
 
   // Bước 2: Chọn phạm vi ngày (từng ngày hoặc tổng tất cả các ngày)
@@ -66,7 +66,6 @@ export const VocabDailyReview: React.FC<VocabDailyReviewProps> = ({
     [learnedLessons]
   );
 
-  // Đồng bộ danh sách ngày chọn khi người dùng học thêm ngày mới
   useEffect(() => {
     const allIds = learnedLessons.map((l) => l.day);
     if (scopeType === 'all_learned') {
@@ -86,7 +85,6 @@ export const VocabDailyReview: React.FC<VocabDailyReviewProps> = ({
     if (nextScope === 'all_learned') {
       setSelectedDays(learnedLessons.map((l) => l.day));
     } else if (learnedLessons.length > 0 && selectedDays.length === learnedLessons.length) {
-      // Mặc định chọn ngày gần nhất khi chuyển sang "Kiểm tra từng ngày"
       setSelectedDays([learnedLessons[learnedLessons.length - 1].day]);
     }
   };
@@ -192,7 +190,6 @@ export const VocabDailyReview: React.FC<VocabDailyReviewProps> = ({
     return (
       <VocabReviewSession
         words={reviewWords}
-        allVocabWords={allVocabWords}
         format={selectedFormat}
         useAiCloze={useAiCloze}
         accent={accent}
@@ -208,41 +205,52 @@ export const VocabDailyReview: React.FC<VocabDailyReviewProps> = ({
     title: string;
     subtitle: string;
     badge?: string;
+    fullWidth?: boolean;
     icon: React.FC<{ className?: string }>;
   }> = [
     {
-      id: 'multiple_choice',
-      title: 'Trắc nghiệm 4 đáp án',
-      subtitle: 'Hỗ trợ Anh → Việt, Việt → Anh và Nghe → Chọn từ.',
-      icon: BrainCircuit,
+      id: 'mixed_random',
+      title: 'Tổng hợp Random 3 dạng tự điền (Không trắc nghiệm)',
+      subtitle:
+        'Tự động trộn ngẫu nhiên 3 dạng: (1) Nghĩa tiếng Việt → gõ từ tiếng Anh, (2) Câu tiếng Anh thiếu 1 chỗ trống → điền từ đúng (tự tạo câu mới tránh trùng), (3) Nghe phát âm → gõ lại từ.',
+      badge: 'Khuyên dùng • Mặc định',
+      fullWidth: true,
+      icon: Shuffle,
     },
     {
       id: 'type_word',
-      title: 'Điền từ (Việt → Anh)',
-      subtitle: 'Hiển thị nghĩa tiếng Việt, bạn tự gõ từ vựng tiếng Anh tương ứng.',
+      title: 'Chỉ Tiếng Việt → Điền từ',
+      subtitle: 'Hiển thị nghĩa tiếng Việt, bạn tự điền từ tiếng Anh tương ứng.',
       icon: Keyboard,
     },
     {
       id: 'context_cloze',
-      title: 'Nâng cao: Điền từ vào câu tiếng Anh',
+      title: 'Chỉ Điền từ vào câu tiếng Anh',
       subtitle:
-        'Đọc câu tiếng Anh có ô trống _____, điền từ đúng ngữ cảnh. Tự sinh câu mới mỗi lượt, tránh trùng lặp.',
-      badge: 'Nâng cao • Không trùng lặp',
+        'Mỗi câu là 1 câu tiếng Anh mới thiếu 1 chỗ trống _____, tránh trùng lặp mỗi lượt.',
+      badge: 'Nâng cao',
       icon: FileText,
     },
     {
+      id: 'listen_type',
+      title: 'Chỉ Nghe & Điền từ',
+      subtitle: 'Nghe phát âm (tốc độ thường / chậm) rồi tự gõ chính xác từ vựng.',
+      icon: Headphones,
+    },
+    {
       id: 'flashcards',
-      title: 'Flashcard dò nhanh',
-      subtitle: 'Lật thẻ nhớ nghĩa, nghe phát âm và tự đánh dấu từ đã thuộc.',
+      title: 'Flashcard lật thẻ nhanh',
+      subtitle: 'Lật thẻ ôn nhanh nghĩa, phát âm và tự đánh dấu từ đã thuộc.',
       icon: Layers,
     },
   ];
 
   const hasAiKey = Boolean(geminiSettings.apiKey.trim());
+  const usesCloze = selectedFormat === 'mixed_random' || selectedFormat === 'context_cloze';
 
   return (
     <div className="space-y-5">
-      {/* STEP 1: CHỌN HÌNH THỨC DÒ BÀI */}
+      {/* STEP 1: CHỌN HÌNH THỨC DÒ BÀI (KHÔNG TRẮC NGHIỆM) */}
       <div className="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6 dark:border-slate-800 dark:bg-slate-900">
         <div className="flex items-center gap-2.5">
           <span className="flex h-7 w-7 items-center justify-center rounded-full bg-indigo-600 text-xs font-extrabold text-white">
@@ -250,10 +258,10 @@ export const VocabDailyReview: React.FC<VocabDailyReviewProps> = ({
           </span>
           <div>
             <h2 className="text-base font-extrabold text-slate-900 sm:text-lg dark:text-white">
-              Chọn hình thức dò bài
+              Chọn hình thức dò bài (100% Tự điền từ)
             </h2>
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              Chọn cách kiểm tra phù hợp với mục tiêu ôn tập của bạn.
+              Không dùng trắc nghiệm chọn đáp án — luyện nhớ mặt chữ, ngữ cảnh và nghe viết chủ động.
             </p>
           </div>
         </div>
@@ -268,6 +276,8 @@ export const VocabDailyReview: React.FC<VocabDailyReviewProps> = ({
                 type="button"
                 onClick={() => setSelectedFormat(card.id)}
                 className={`flex items-start gap-3.5 rounded-2xl border p-4 text-left transition ${
+                  card.fullWidth ? 'sm:col-span-2' : ''
+                } ${
                   active
                     ? 'border-indigo-600 bg-indigo-50/70 ring-2 ring-indigo-500/20 dark:border-indigo-500 dark:bg-indigo-500/15'
                     : 'border-slate-200 bg-slate-50/50 hover:border-indigo-300 dark:border-slate-700 dark:bg-slate-800/40'
@@ -302,8 +312,8 @@ export const VocabDailyReview: React.FC<VocabDailyReviewProps> = ({
           })}
         </div>
 
-        {/* Tùy chọn AI cho chế độ Nâng cao */}
-        {selectedFormat === 'context_cloze' && (
+        {/* Tùy chọn AI cho các câu Điền từ vào câu tiếng Anh */}
+        {usesCloze && (
           <div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-purple-200 bg-purple-50/60 px-4 py-3 text-xs dark:border-purple-900/50 dark:bg-purple-950/25">
             <label className="inline-flex cursor-pointer items-center gap-2 font-semibold text-purple-900 dark:text-purple-200">
               <input
@@ -313,12 +323,12 @@ export const VocabDailyReview: React.FC<VocabDailyReviewProps> = ({
                 className="rounded accent-purple-600"
               />
               <Sparkles className="h-3.5 w-3.5 text-purple-600 dark:text-purple-300" />
-              Dùng Gemini AI đặt câu tiếng Anh mới hoàn toàn cho từng phần (tránh lặp câu cũ)
+              Dùng Gemini AI đặt câu tiếng Anh mới hoàn toàn cho các câu điền ô trống (tránh lặp câu cũ)
             </label>
             <span className="text-[11px] text-purple-700 dark:text-purple-300">
               {useAiCloze && hasAiKey && isOnline
                 ? 'Sẵn sàng dùng Gemini AI'
-                : 'Đang bật chế độ sinh đa mẫu Offline (tự tránh trùng)'}
+                : 'Đang dùng bộ sinh đa mẫu Offline (tự tránh trùng)'}
             </span>
           </div>
         )}
@@ -341,7 +351,6 @@ export const VocabDailyReview: React.FC<VocabDailyReviewProps> = ({
             </div>
           </div>
 
-          {/* 2 nút chính: Kiểm tra từng ngày vs Tổng tất cả các ngày */}
           <div className="inline-flex rounded-xl border border-slate-200 bg-slate-50 p-1 text-xs font-bold dark:border-slate-700 dark:bg-slate-800">
             <button
               type="button"
@@ -368,7 +377,6 @@ export const VocabDailyReview: React.FC<VocabDailyReviewProps> = ({
           </div>
         </div>
 
-        {/* Chọn nhanh + danh sách các ngày đã học */}
         <div className="mt-4 space-y-3">
           {scopeType === 'single_or_pick' && learnedLessons.length > 1 && (
             <div className="flex flex-wrap items-center gap-1.5 text-xs">
@@ -436,7 +444,6 @@ export const VocabDailyReview: React.FC<VocabDailyReviewProps> = ({
           </div>
         </div>
 
-        {/* Bộ lọc phụ + Tóm tắt số câu / số phần 50 câu & Nút Bắt đầu */}
         <div className="mt-5 flex flex-col gap-4 border-t border-slate-100 pt-4 sm:flex-row sm:items-center sm:justify-between dark:border-slate-800">
           <div className="space-y-1.5">
             <label className="inline-flex cursor-pointer items-center gap-2 text-xs font-medium text-slate-600 dark:text-slate-300">

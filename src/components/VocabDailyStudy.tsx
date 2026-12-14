@@ -16,7 +16,7 @@ import { VocabWord, VOCAB_TOPICS } from '../data/vocabulary';
 import { DAILY_VOCAB_SIZE, DailyVocabLesson } from '../lib/vocabDaily';
 import { speakEnglish } from '../lib/speech';
 import { VocabFlashcards } from './VocabFlashcards';
-import { VocabQuiz } from './VocabQuiz';
+import { VocabReviewSession } from './VocabReviewSession';
 
 type DailyStudyTab = 'list' | 'flashcards' | 'quiz';
 
@@ -33,7 +33,6 @@ interface VocabDailyStudyProps {
 
 export const VocabDailyStudy: React.FC<VocabDailyStudyProps> = ({
   lessons,
-  allVocabWords,
   masteredVocabIds,
   accent,
   onToggleMasteredVocab,
@@ -440,13 +439,16 @@ export const VocabDailyStudy: React.FC<VocabDailyStudyProps> = ({
         />
       )}
 
-      {/* TAB 3: DAILY QUIZ */}
+      {/* TAB 3: DAILY TYPING REVIEW (RANDOM 3 MODES, NO MULTIPLE CHOICE) */}
       {studyTab === 'quiz' && (
-        <VocabQuiz
+        <VocabReviewSession
+          key={activeLesson.day}
           words={activeLesson.words}
-          distractorPool={allVocabWords}
+          format="mixed_random"
+          useAiCloze={true}
           accent={accent}
-          defaultCount={activeLesson.words.length}
+          scopeLabel={`Ngày ${activeLesson.day}`}
+          onBackToSetup={() => setStudyTab('list')}
         />
       )}
     </div>
