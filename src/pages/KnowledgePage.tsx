@@ -1,5 +1,5 @@
-import React, { useMemo, useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import React, { useEffect, useMemo, useState } from 'react';
+import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import {
   BookOpen,
   CheckCircle2,
@@ -13,6 +13,7 @@ import {
   Play,
   Star,
   ChevronRight,
+  AudioLines,
 } from 'lucide-react';
 import { ALL_TENSES, CORE_TENSES } from '../data/tenses';
 import { GRAMMAR_TOPICS } from '../data/grammar';
@@ -34,15 +35,40 @@ import { useApp } from '../context/AppContext';
 import { speakEnglish } from '../lib/speech';
 import { TenseDetailCard, TENSE_GROUP_STYLES } from '../components/TenseDetailCard';
 import { IrregularVerbsSection } from '../components/IrregularVerbsSection';
+import { PronunciationRulesSection } from '../components/PronunciationRulesSection';
 
-type TabMode = 'tenses' | 'foundations' | 'compare' | 'grammar' | 'irregular';
+type TabMode = 'tenses' | 'foundations' | 'pronunciation' | 'compare' | 'grammar' | 'irregular';
 type TenseFilter = 'core' | 'all' | 'present' | 'past' | 'future';
 
 export const KnowledgePage: React.FC = () => {
   const navigate = useNavigate();
+  const [searchParams] = useSearchParams();
   const { masteredTopics } = useApp();
 
-  const [tab, setTab] = useState<TabMode>('tenses');
+  const initialTab = searchParams.get('tab');
+  const [tab, setTab] = useState<TabMode>(
+    initialTab === 'pronunciation' ||
+      initialTab === 'foundations' ||
+      initialTab === 'compare' ||
+      initialTab === 'grammar' ||
+      initialTab === 'irregular'
+      ? initialTab
+      : 'tenses'
+  );
+
+  useEffect(() => {
+    const qTab = searchParams.get('tab');
+    if (
+      qTab === 'pronunciation' ||
+      qTab === 'foundations' ||
+      qTab === 'compare' ||
+      qTab === 'grammar' ||
+      qTab === 'irregular' ||
+      qTab === 'tenses'
+    ) {
+      setTab(qTab);
+    }
+  }, [searchParams]);
   const [groupFilter, setGroupFilter] = useState<TenseFilter>('core');
   const [selectedTenseId, setSelectedTenseId] = useState<string>(CORE_TENSES[0].id);
 
@@ -95,6 +121,7 @@ export const KnowledgePage: React.FC = () => {
       <div className="flex flex-wrap gap-1.5 rounded-2xl border border-slate-200 bg-white p-1.5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
         {[
           { id: 'tenses', label: 'Các Thì Tiếng Anh', icon: BookOpen },
+          { id: 'pronunciation', label: 'Trọng âm, Nối âm, Âm câm & Nuốt âm', icon: AudioLines },
           { id: 'irregular', label: 'Động Từ BQT & V3 (360 từ)', icon: ListChecks },
           { id: 'foundations', label: 'Nền Tảng & Phát Âm -s/-es, -ed', icon: Layers },
           { id: 'compare', label: 'Bảng So Sánh Nhanh', icon: Table2 },
@@ -818,6 +845,9 @@ export const KnowledgePage: React.FC = () => {
 
       {/* TAB 5: Irregular Verbs (6 nhóm + 360 từ đầy đủ) */}
       {tab === 'irregular' && <IrregularVerbsSection />}
+
+      {/* TAB 6: Pronunciation Handbook (Trọng âm câu, 4 Quy tắc Nối âm, Âm câm, Nuốt âm) */}
+      {tab === 'pronunciation' && <PronunciationRulesSection />}
     </div>
   );
 };

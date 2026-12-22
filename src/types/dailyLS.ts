@@ -101,6 +101,30 @@ export interface SpeechDeliveryMetrics {
   expectedMatchRatio?: number; // 0..1 when comparing against target sentence
 }
 
+export interface SentenceCheckWordGuide {
+  word: string;
+  ipa: string;
+  easyReadVi: string;
+  tipVi: string;
+}
+
+export interface SentenceLinkingRule {
+  phrase: string;
+  linkedSound: string;
+  explanationVi: string;
+}
+
+export interface SentenceSilentSound {
+  word: string;
+  silentPart: string;
+  explanationVi: string;
+}
+
+export interface SentenceGrammarVocabNote {
+  item: string;
+  explanationVi: string;
+}
+
 export interface SentenceCheckResult {
   passed: boolean;
   score: number; // 0..100
@@ -109,6 +133,12 @@ export interface SentenceCheckResult {
   missingOrWrongWords: string[];
   pronunciationTipsVi: string[];
   verdictVi: string;
+  fullSentenceIpa?: string;
+  rhythmAndStressVi?: string;
+  wordGuides?: SentenceCheckWordGuide[];
+  linkingSounds?: SentenceLinkingRule[];
+  silentOrReducedSounds?: SentenceSilentSound[];
+  knowledgeNotes?: SentenceGrammarVocabNote[];
 }
 
 export interface SpeakingFeedbackResult {

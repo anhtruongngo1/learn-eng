@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import {
   BookOpen,
   BookA,
+  MessagesSquare,
   Headphones,
   Mic,
   BarChart3,
@@ -20,6 +21,7 @@ import { ALL_TENSES, CORE_TENSES } from '../data/tenses';
 import { VOCAB_GOAL_TOTAL } from '../data/vocabulary';
 import { loadExamAttempts } from '../lib/examStorage';
 import { getDueSRSItems, getMonthForDay, loadDailyLSProgress, loadSRSItems } from '../lib/dailyLSStorage';
+import { DAILY_CHAT_GOAL_TURNS, getTodayDateKey, loadDailyChatState } from '../lib/dailyChatStorage';
 
 export const DashboardPage: React.FC = () => {
   const {
@@ -41,6 +43,9 @@ export const DashboardPage: React.FC = () => {
   const dailyLS = loadDailyLSProgress();
   const dailyLSMonth = getMonthForDay(dailyLS.currentDay);
   const dueSrsCount = getDueSRSItems(loadSRSItems()).length;
+  const dailyChat = loadDailyChatState();
+  const todayChatSess = dailyChat.sessionsByDate[getTodayDateKey()];
+  const todayChatTurns = todayChatSess?.userTurns || 0;
 
   return (
     <div className="space-y-6">
@@ -58,6 +63,13 @@ export const DashboardPage: React.FC = () => {
             Nắm vững 12 thì tiếng Anh, tự biên soạn bộ đề hoặc để Gemini Pro tạo bài tập cá nhân hóa và giải thích chi tiết từng lỗi sai.
           </p>
           <div className="mt-5 flex flex-wrap gap-3">
+            <Link
+              to="/daily-chat"
+              className="inline-flex items-center gap-2 rounded-xl bg-teal-300 px-4 py-2.5 text-sm font-extrabold text-slate-950 shadow-sm transition hover:bg-teal-200"
+            >
+              <MessagesSquare className="h-4 w-4" />
+              Chat AI hôm nay ({todayChatTurns}/{DAILY_CHAT_GOAL_TURNS})
+            </Link>
             <Link
               to={`/listening?day=${dailyLS.currentDay}`}
               className="inline-flex items-center gap-2 rounded-xl bg-emerald-400 px-4 py-2.5 text-sm font-bold text-slate-950 shadow-sm transition hover:bg-emerald-300"

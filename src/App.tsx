@@ -14,6 +14,7 @@ import { ExamsPage } from './pages/ExamsPage';
 import { ExamTakePage } from './pages/ExamTakePage';
 import { ListeningPage } from './pages/ListeningPage';
 import { SpeakingPage } from './pages/SpeakingPage';
+import { DailyChatPage } from './pages/DailyChatPage';
 import { ProgressPage } from './pages/ProgressPage';
 import { SettingsPage } from './pages/SettingsPage';
 
@@ -28,6 +29,7 @@ export function App() {
             <Route path="/knowledge/tense/:tenseId" element={<TenseDetailPage />} />
             <Route path="/vocabulary" element={<VocabularyPage />} />
             <Route path="/vocabulary/:topicId" element={<VocabularyPage />} />
+            <Route path="/daily-chat" element={<DailyChatPage />} />
             <Route path="/listening" element={<ListeningPage />} />
             <Route path="/speaking" element={<SpeakingPage />} />
             <Route path="/progress" element={<ProgressPage />} />

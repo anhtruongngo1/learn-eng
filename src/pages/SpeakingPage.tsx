@@ -845,6 +845,7 @@ export const SpeakingPage: React.FC = () => {
                             }
                           />
                           <SentenceCheckBadge
+                            targetSentence={sent.text}
                             loading={pronLoading[idx]}
                             result={pronResults[idx]}
                             error={pronErrors[idx]}

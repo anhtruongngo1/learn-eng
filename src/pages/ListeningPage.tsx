@@ -946,6 +946,7 @@ export const ListeningPage: React.FC = () => {
                       }
                     />
                     <SentenceCheckBadge
+                      targetSentence={lesson.listening.dialogue[shadowIndex].text}
                       loading={shadowLoading[shadowIndex]}
                       result={shadowResults[shadowIndex]}
                       error={shadowErrors[shadowIndex]}

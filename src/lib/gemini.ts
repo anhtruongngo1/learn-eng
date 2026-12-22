@@ -1181,6 +1181,160 @@ function blobToBase64(blob: Blob): Promise<string> {
   });
 }
 
+function detectOfflineLinkingAndSilent(sentence: string) {
+  const words = sentence
+    .replace(/[.,!?;:"()]/g, ' ')
+    .split(/\s+/)
+    .filter(Boolean);
+
+  const silentOrReducedSounds: Array<{ word: string; silentPart: string; explanationVi: string }> = [];
+  const silentPatterns: Array<{ test: RegExp; part: string; note: string }> = [
+    { test: /mb$/i, part: 'Chữ "b" câm (sau m)', note: 'Âm B đứng sau M ở cuối từ thường câm (VD: climb /klaɪm/, bomb /bɒm/).' },
+    { test: /^(debt|doubt|subtle)/i, part: 'Chữ "b" câm (trước t)', note: 'Âm B đứng trước T bị câm (VD: debt /det/, doubt /daʊt/).' },
+    { test: /^(muscle|scissors|science|scene)/i, part: 'Chữ "c" câm (sau s)', note: 'Chữ C đi sau S không phát âm riêng (VD: muscle /ˈmʌs.əl/).' },
+    { test: /(dge$|handsome|wednesday|sandwich)/i, part: 'Chữ "d" câm', note: 'Âm D thường câm trong cụm -dge hoặc các từ như handsome, Wednesday.' },
+    { test: /(gn$|gn[aeiou]|foreign|design|sign)/i, part: 'Chữ "g" câm (trước n)', note: 'Âm G đứng trước N bị câm (VD: sign /saɪn/, foreign /ˈfɒr.ən/).' },
+    { test: /^(what|where|when|why|which|while|white|hour|honest|honor|heir)/i, part: 'Chữ "h" câm', note: 'Âm H câm sau W (what, why) hoặc đầu một số từ gốc (hour /ˈaʊər/, honest).' },
+    { test: /^kn/i, part: 'Chữ "k" câm (trước n)', note: 'Đứng đầu từ trước N nên K hoàn toàn không đọc (VD: know /noʊ/, knife /naɪf/).' },
+    { test: /^(would|could|should|talk|walk|calm|palm|half|salmon|chalk)/i, part: 'Chữ "l" câm', note: 'Âm L thường câm trước F, M, K, D (VD: talk /tɔːk/, should /ʃʊd/, half /hæf/).' },
+    { test: /^(psychology|receipt|pneumonia|cupboard)/i, part: 'Chữ "p" câm', note: 'Âm P câm trước N, S, T trong các từ gốc Hy Lạp/Pháp (VD: receipt /rɪˈsiːt/).' },
+    { test: /^(listen|often|castle|fasten|whistle|christmas)/i, part: 'Chữ "t" câm', note: 'Âm T câm trong các từ như listen /ˈlɪs.ən/, castle, often.' },
+    { test: /^(wr|answer|sword|two|whole)/i, part: 'Chữ "w" câm', note: 'Âm W câm trước R (write /raɪt/, wrong) hoặc trong answer /ˈæn.sər/.' },
+    { test: /^gu[aeiou]/i, part: 'Chữ "u" câm (sau g)', note: 'Âm U sau G trước nguyên âm thường câm (VD: guess /ɡes/, guitar /ɡɪˈtɑːr/).' },
+    { test: /^(business)$/i, part: 'Chữ "i" câm', note: 'Từ business đọc 2 âm tiết /ˈbɪz.nɪs/, chữ I ở giữa câm.' },
+    { test: /^(potato|polite|confuse|tonight|today|support)$/i, part: 'Nuốt nguyên âm /ə/ (Elision)', note: 'Nguyên âm yếu /ə/ sau /p, t, k/ thường được đọc rất nhẹ hoặc nuốt khi nói nhanh.' },
+    { test: /^(interview|internet|international|center|twenty|wanted)$/i, part: 'Lược bỏ /t/ sau /n/ (tiếng Mỹ)', note: 'Trong tiếng Anh Mỹ nói nhanh, âm /t/ sau /n/ thường lược bỏ (VD: internet /ˈɪn.ər.net/).' },
+    { test: /^(city|water|better|later|tomato|little|meeting|party)$/i, part: 'Flap T (/t/ → /d/ nhẹ)', note: 'Âm /t/ kẹp giữa hai nguyên âm không nhấn mạnh đọc lướt thành âm /d/ nhẹ (city → si-đi).' },
+    { test: /^(to|for|of|and|the|at)$/i, part: 'Âm đọc lướt (Weak form)', note: 'Từ cấu trúc (structure word) đọc nhẹ, không nhấn mạnh; riêng "of" trước phụ âm thường nuốt /v/ thành /ə/.' },
+  ];
+
+  const seenSilent = new Set<string>();
+  for (const w of words) {
+    const lw = w.toLowerCase();
+    if (seenSilent.has(lw)) continue;
+    for (const pat of silentPatterns) {
+      if (pat.test.test(lw)) {
+        seenSilent.add(lw);
+        silentOrReducedSounds.push({
+          word: w,
+          silentPart: pat.part,
+          explanationVi: pat.note,
+        });
+        break;
+      }
+    }
+  }
+
+  const linkingSounds: Array<{ phrase: string; linkedSound: string; explanationVi: string }> = [];
+  for (let i = 0; i < words.length - 1; i++) {
+    const a = words[i];
+    const b = words[i + 1];
+    const la = a.toLowerCase();
+    const lb = b.toLowerCase();
+    const lastChar = la[la.length - 1] || '';
+    const firstChar = lb[0] || '';
+
+    // Quy tắc 4: Nối đặc biệt với /j/ (you / your / yet / year)
+    if (/^(you|your|yours|yourself|yet|year|years)$/.test(lb)) {
+      if (lastChar === 't' || la.endsWith("n't")) {
+        linkingSounds.push({
+          phrase: `${a} ${b}`,
+          linkedSound: `t + y → /tʃ/ (ch)`,
+          explanationVi: `Quy tắc 4: Âm /t/ nối với /j/ trong "${b}" biến thành âm /tʃ/ (VD: don't you → /doʊntʃuː/, not yet → /nɑːtʃet/).`,
+        });
+        continue;
+      }
+      if (lastChar === 'd') {
+        linkingSounds.push({
+          phrase: `${a} ${b}`,
+          linkedSound: `d + y → /dʒ/ (tr/gi)`,
+          explanationVi: `Quy tắc 4: Âm /d/ nối với /j/ trong "${b}" biến thành âm /dʒ/ (VD: could you → /kʊdʒuː/).`,
+        });
+        continue;
+      }
+      if (lastChar === 's' && !la.endsWith("'s")) {
+        linkingSounds.push({
+          phrase: `${a} ${b}`,
+          linkedSound: `s + y → /ʃ/ (sh)`,
+          explanationVi: `Quy tắc 4: Âm /s/ nối với /j/ trong "${b}" đọc thành /ʃ/ (VD: miss you → /mɪʃuː/).`,
+        });
+        continue;
+      }
+      if (la.endsWith("'s") || lastChar === 'z') {
+        linkingSounds.push({
+          phrase: `${a} ${b}`,
+          linkedSound: `z + y → /ʒ/ (zh)`,
+          explanationVi: `Quy tắc 4: Âm /z/ nối với /j/ trong "${b}" biến thành âm /ʒ/ (VD: who's your → /huːʒər/).`,
+        });
+        continue;
+      }
+    }
+
+    // Nuốt /h/ trong he/him/his/her
+    if (/^(he|him|his|her|hers)$/.test(lb) && /[bcdfgklmnprstvz]/.test(lastChar)) {
+      linkingSounds.push({
+        phrase: `${a} ${b}`,
+        linkedSound: `${a}‿${lb.slice(1)} (lược /h/)`,
+        explanationVi: `Quy tắc 1 & Nuốt /h/: Khi nói nhanh, âm /h/ ở "${b}" thường được lược bỏ, nối phụ âm cuối của "${a}" thẳng sang nguyên âm sau.`,
+      });
+      continue;
+    }
+
+    // Nuốt /v/ trong "of" trước phụ âm
+    if (la === 'of' && /[bcdfghjklmnpqrstvwxz]/.test(firstChar)) {
+      linkingSounds.push({
+        phrase: `${a} ${b}`,
+        linkedSound: `/ə/ ${b} (nuốt /v/)`,
+        explanationVi: `Nuốt phụ âm /v/: Từ "of" đứng trước phụ âm thường đọc gọn thành /ə/ (VD: a lot of → /ə lɑːt ə/).`,
+      });
+      continue;
+    }
+
+    // Quy tắc 2: Nguyên âm + Nguyên âm
+    const isVowelEnd = /[aeiouy]/.test(lastChar) && !la.endsWith('e');
+    const isVowelStart = /[aeiou]/.test(firstChar);
+    if ((isVowelEnd || /^(i|she|he|we|me|be|see|free|say|day|they|go|so|do|too|you|no|how|now)$/.test(la)) && isVowelStart) {
+      const roundVowel = /^(go|so|do|too|you|no|to|who|how|now|know)$/.test(la) || /[ou]$/.test(la);
+      linkingSounds.push({
+        phrase: `${a} ${b}`,
+        linkedSound: roundVowel ? `${a}‿w‿${b}` : `${a}‿y‿${b}`,
+        explanationVi: roundVowel
+          ? `Quy tắc 2 (Nối bằng /w/): "${a}" kết thúc bằng nguyên âm tròn môi nên chèn nhẹ âm /w/ nối sang "${b}".`
+          : `Quy tắc 2 (Nối bằng /j/ - y): "${a}" kết thúc bằng nguyên âm dẹt môi nên chèn nhẹ âm /j/ nối sang "${b}".`,
+      });
+      continue;
+    }
+
+    // Quy tắc 1: Phụ âm + Nguyên âm
+    const isConsonantEnd = /[bcdfghjklmnpqrstvwxz]/.test(lastChar);
+    if (isConsonantEnd && isVowelStart) {
+      linkingSounds.push({
+        phrase: `${a} ${b}`,
+        linkedSound: `${a}‿${b}`,
+        explanationVi: `Quy tắc 1 (Phụ âm + Nguyên âm): Nối phụ âm cuối "${lastChar}" của "${a}" liền mạch sang nguyên âm đầu của "${b}".`,
+      });
+      continue;
+    }
+
+    // Quy tắc 3: Phụ âm + Phụ âm giống nhau hoặc đồng hóa t/d
+    if (
+      (lastChar === firstChar && /[bcdfgklmnprstvz]/.test(lastChar)) ||
+      ((lastChar === 't' || lastChar === 'd') && (firstChar === 't' || firstChar === 'd'))
+    ) {
+      linkingSounds.push({
+        phrase: `${a} ${b}`,
+        linkedSound: `${a}‿${b} (gộp/đồng hóa phụ âm)`,
+        explanationVi: `Quy tắc 3 (Phụ âm + Phụ âm): Hai phụ âm giống/gần giống nhau đứng sát nhau — giữ hơi nhẹ rồi bật thành 1 âm nối liền, không tách đôi.`,
+      });
+    }
+  }
+
+  return {
+    linkingSounds: linkingSounds.slice(0, 4),
+    silentOrReducedSounds: silentOrReducedSounds.slice(0, 4),
+  };
+}
+
 export function evaluateSentenceSpeakingOffline(params: {
   targetSentence: string;
   transcript: string;
@@ -1195,6 +1349,9 @@ export function evaluateSentenceSpeakingOffline(params: {
   const targetWords = cleanWords(params.targetSentence);
   const spokenWords = cleanWords(params.transcript);
   const spokenSet = new Set(spokenWords);
+  const { linkingSounds, silentOrReducedSounds } = detectOfflineLinkingAndSilent(
+    params.targetSentence
+  );
 
   if (spokenWords.length === 0) {
     return {
@@ -1207,6 +1364,10 @@ export function evaluateSentenceSpeakingOffline(params: {
         'Trình duyệt chưa nhận diện được giọng nói (hoặc bạn chưa bật Gemini API Key để AI nghe trực tiếp file ghi âm). Hãy nói to, rõ hơn gần micro rồi thử lại.',
       ],
       verdictVi: 'Chưa đạt — chưa nhận được lời nói rõ ràng.',
+      rhythmAndStressVi:
+        'Nhấn mạnh vào các từ mang nghĩa chính (danh từ, động từ chính, tính từ) và đọc lướt nhẹ các từ nối như to, a, the, in.',
+      linkingSounds,
+      silentOrReducedSounds,
     };
   }
 
@@ -1228,7 +1389,7 @@ export function evaluateSentenceSpeakingOffline(params: {
     missingOrWrongWords: missing,
     pronunciationTipsVi: passed
       ? [
-          'Bạn đã đọc khớp hầu hết các từ khóa của câu! Nhập Gemini API Key trong Cài đặt để AI nghe trực tiếp giọng ghi âm và chấm chi tiết ngữ điệu/âm cuối.',
+          'Bạn đã đọc khớp hầu hết các từ khóa của câu! Nhập Gemini API Key trong Cài đặt để AI nghe trực tiếp giọng ghi âm và phân tích IPA từng từ, nối âm và ngữ pháp chi tiết hơn.',
         ]
       : [
           `Còn thiếu hoặc chưa rõ ${missing.length} từ: ${missing.slice(0, 6).join(', ')}. Hãy nghe lại câu mẫu chậm (0.72x) rồi đọc lại rõ âm cuối nhé.`,
@@ -1236,12 +1397,17 @@ export function evaluateSentenceSpeakingOffline(params: {
     verdictVi: passed
       ? `Đạt (${score}/100) — Đọc rõ và khớp nội dung câu mẫu!`
       : `Chưa đạt (${score}/100) — Hãy đọc lại rõ hơn các từ còn thiếu.`,
+    rhythmAndStressVi:
+      'Nhấn mạnh vào các từ khóa mang nghĩa chính và đọc nối các từ đứng sát nhau để câu nghe tự nhiên như người Mỹ.',
+    linkingSounds,
+    silentOrReducedSounds,
   };
 }
 
 /**
  * Sends the actual recorded audio blob to Gemini so AI listens directly to the
- * learner's pronunciation and returns a clear Đạt (Pass) / Chưa đạt (Fail) result.
+ * learner's pronunciation and returns a clear Đạt (Pass) / Chưa đạt (Fail) result
+ * along with deep phonetic coaching (IPA, linking, silent/reduced sounds, grammar notes).
  */
 export async function evaluateSentenceSpeakingWithGemini(params: {
   apiKey: string;
@@ -1265,28 +1431,58 @@ export async function evaluateSentenceSpeakingWithGemini(params: {
     });
   }
 
-  const prompt = `Bạn là giáo viên luyện phát âm tiếng Anh Mỹ (American English).
-Hãy NGHE TRỰC TIẾP đoạn ghi âm đính kèm (nếu có) và chấm xem học viên đọc câu mục tiêu dưới đây đã **ĐẠT** hay **CHƯA ĐẠT**.
+  const prompt = `Bạn là giáo viên luyện phát âm và giao tiếp tiếng Anh Mỹ (American English) cực kỳ tận tâm cho học viên Việt Nam.
+Hãy NGHE TRỰC TIẾP đoạn ghi âm đính kèm (nếu có), chấm xem học viên đọc câu mục tiêu dưới đây đã **ĐẠT** hay **CHƯA ĐẠT**, đồng thời soạn phần **KIẾN THỨC & HƯỚNG DẪN CÁCH ĐỌC CHI TIẾT** cho câu này để học viên nhớ lâu và ôn tập lại kiến thức.
 
 CÂU MỤC TIÊU: "${params.targetSentence}"
 ${params.focusTip ? `TRỌNG TÂM PHÁT ÂM: ${params.focusTip}` : ''}
 ${params.transcript ? `Bản ghi phụ từ STT trình duyệt (chỉ tham khảo): "${params.transcript}"` : ''}
 
 TIÊU CHÍ CHẤM:
-- **Đạt (passed: true)** khi: điểm >= 75/100, học viên đọc đúng gần như đầy đủ câu mục tiêu, phát âm đủ rõ để người bản xứ hiểu tự nhiên (không yêu cầu hoàn hảo 100% như người bản xứ, nhưng không được đọc thiếu nhiều từ, nói sai hẳn từ hoặc im lặng/nhiễu).
-- **Chưa đạt (passed: false)** khi: điểm < 75/100, đọc thiếu từ quan trọng, phát âm sai gây hiểu nhầm, đọc quá ngập ngừng/không rõ, hoặc không nghe thấy giọng đọc câu mục tiêu.
+- **Đạt (passed: true)** khi: điểm >= 75/100, đọc đúng gần như đầy đủ câu mục tiêu, phát âm đủ rõ để người bản xứ hiểu tự nhiên.
+- **Chưa đạt (passed: false)** khi: điểm < 75/100, đọc thiếu từ quan trọng, phát âm sai gây hiểu nhầm, quá ngập ngừng hoặc không nghe rõ câu mục tiêu.
 
-Trả về DUY NHẤT 1 JSON hợp lệ (giải thích bằng TIẾNG VIỆT ngắn gọn, khích lệ):
+YÊU CẦU CHI TIẾT PHẦN KIẾN THỨC & CÁCH ĐỌC (viết bằng TIẾNG VIỆT dễ hiểu, thực tế, bám sát hệ thống quy tắc chuẩn, KHÔNG bịa đặt):
+1. "fullSentenceIpa": Phiên âm IPA chuẩn tiếng Anh Mỹ cho cả câu (dùng dấu ‿ ở chỗ nối âm).
+2. "rhythmAndStressVi": Phân tách rõ **Từ nội dung (Content words — NHẤN MẠNH: động từ chính, danh từ, tính từ, trạng từ, phủ định don't/can't, từ để hỏi)** vs **Từ cấu trúc (Structure words — đọc nhẹ/lướt: đại từ, giới từ, mạo từ a/an/the, trợ động từ, to be)** và ngữ điệu lên/xuống giọng ở cuối câu.
+3. "wordGuides": Tách 4–7 từ/cụm quan trọng nhất trong câu (ưu tiên các từ học viên đọc chưa rõ hoặc hay đọc sai), mỗi mục gồm:
+   - "word": từ/cụm tiếng Anh
+   - "ipa": phiên âm Mỹ chuẩn (VD: /ˈrɪəli/)
+   - "easyReadVi": cách đọc mô phỏng dễ hình dung cho người Việt (VD: "ría-lì", "gờ-lát(đ)")
+   - "tipVi": mẹo đặt lưỡi, âm cuối, hoặc lỗi người Việt hay mắc
+4. "linkingSounds": Áp dụng đúng 4 Quy tắc Nối âm tiếng Anh cho các chỗ THỰC SỰ CÓ trong câu:
+   - Quy tắc 1 (Phụ âm + Nguyên âm, gồm cả lược /h/ trong he/him/his/her: tell him → /tɛl‿ɪm/)
+   - Quy tắc 2 (Nguyên âm + Nguyên âm: dẹt môi /iː, ɪ, aɪ, eɪ, ɔɪ/ chèn /j/; tròn môi /uː, oʊ, aʊ/ chèn /w/)
+   - Quy tắc 3 (Phụ âm + Phụ âm: gộp phụ âm trùng như "good day" hoặc đồng hóa như "sit down", "first time")
+   - Quy tắc 4 (Nối với /j/: t+j→/tʃ/ "not yet", d+j→/dʒ/ "could you", s+j→/ʃ/ "miss you", z+j→/ʒ/ "who's your"; hoặc Flap T /t/→/d/ giữa 2 nguyên âm không nhấn / lược /t/ sau /n/ như "internet", "interview").
+5. "silentOrReducedSounds": Phân tích chính xác **Âm câm** (B sau M/trước T, C sau S, D trong -dge/handsome, G trước N, H sau W/hour, K trước N, L trước F/M/K/D, P trước N/S/T, T trong listen/often, W trước R, Magic E cuối từ, U sau G, I trong business...) VÀ **Hiện tượng Nuốt âm (Elision)** thực sự có trong câu (nuốt /ə/ sau p/t/k như tonight/potato, nuốt /t, d/ giữa cụm phụ âm như friendship/next door/spend money, nuốt /v/ trong "of" trước phụ âm, nuốt /h/ trong him/her/he/his). Tuyệt đối không bịa chữ câm sai kiến thức!
+6. "knowledgeNotes": 2–3 gạch đầu dòng **Kiến thức Ngữ pháp / Mẫu câu / Từ vựng** rút ra từ câu này (VD: cấu trúc "be glad to + V", thì đang dùng, phân biệt từ dễ nhầm, cách dùng giao tiếp tương tự) để học viên ôn tập lại kiến thức luôn.
+
+Trả về DUY NHẤT 1 JSON hợp lệ:
 {
-  "passed": true,
-  "score": 84,
+  "passed": false,
+  "score": 55,
   "heardText": "Nội dung tiếng Anh thực tế bạn nghe được từ file ghi âm",
   "missingOrWrongWords": ["từ đọc thiếu hoặc phát âm chưa rõ"],
   "pronunciationTipsVi": [
-    "Góp ý cụ thể 1 về phát âm âm cuối / trọng âm / nối âm tiếng Mỹ",
-    "Góp ý cụ thể 2 (nếu cần)"
+    "Góp ý trực tiếp 1 sửa lỗi vừa nghe thấy trong bản ghi âm",
+    "Góp ý trực tiếp 2"
   ],
-  "verdictVi": "Đạt! Phát âm rõ ràng và tự nhiên..."
+  "verdictVi": "Tóm tắt Đạt hoặc Chưa đạt kèm lời động viên ngắn.",
+  "fullSentenceIpa": "/.../",
+  "rhythmAndStressVi": "Nhấn mạnh: ... | Ngữ điệu: ...",
+  "wordGuides": [
+    { "word": "really", "ipa": "/ˈrɪə.li/", "easyReadVi": "ría-lì", "tipVi": "Uốn lưỡi nhẹ âm /r/, nhấn âm tiết đầu." }
+  ],
+  "linkingSounds": [
+    { "phrase": "glad to", "linkedSound": "glæd‿tə", "explanationVi": "Chặn nhẹ âm /d/ ở cuối 'glad' rồi chuyển mượt sang 'to' đọc lướt /tə/." }
+  ],
+  "silentOrReducedSounds": [
+    { "word": "there", "silentPart": "Chữ 'e' cuối câm", "explanationVi": "Chữ 'e' ở cuối không phát âm; đưa đầu lưỡi nhẹ ra giữa hai răng cho âm /ð/ và cong lưỡi âm /r/ cuối." }
+  ],
+  "knowledgeNotes": [
+    { "item": "be glad to + V", "explanationVi": "Rất vui khi làm gì đó (VD: I'm glad to meet you / I'm glad to help)." }
+  ]
 }`;
 
   parts.push({ text: prompt });
@@ -1294,8 +1490,8 @@ Trả về DUY NHẤT 1 JSON hợp lệ (giải thích bằng TIẾNG VIỆT ng�
   const data = (await callGeminiGenerate(params.apiKey, params.model, {
     contents: [{ role: 'user', parts }],
     generationConfig: {
-      temperature: 0.2,
-      maxOutputTokens: 1024,
+      temperature: 0.25,
+      maxOutputTokens: 2048,
       responseMimeType: 'application/json',
     },
   })) as { candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }> };
@@ -1323,5 +1519,155 @@ Trả về DUY NHẤT 1 JSON hợp lệ (giải thích bằng TIẾNG VIỆT ng�
       (passed
         ? `Đạt (${score}/100) — Phát âm rõ ràng, dễ hiểu!`
         : `Chưa đạt (${score}/100) — Bạn hãy nghe lại mẫu và đọc rõ hơn nhé.`),
+    fullSentenceIpa: parsed.fullSentenceIpa ? String(parsed.fullSentenceIpa).trim() : undefined,
+    rhythmAndStressVi: parsed.rhythmAndStressVi
+      ? String(parsed.rhythmAndStressVi).trim()
+      : undefined,
+    wordGuides: Array.isArray(parsed.wordGuides)
+      ? parsed.wordGuides
+          .filter((w) => w && w.word)
+          .map((w) => ({
+            word: String(w.word),
+            ipa: String(w.ipa || ''),
+            easyReadVi: String(w.easyReadVi || ''),
+            tipVi: String(w.tipVi || ''),
+          }))
+      : [],
+    linkingSounds: Array.isArray(parsed.linkingSounds)
+      ? parsed.linkingSounds
+          .filter((l) => l && l.phrase)
+          .map((l) => ({
+            phrase: String(l.phrase),
+            linkedSound: String(l.linkedSound || ''),
+            explanationVi: String(l.explanationVi || ''),
+          }))
+      : [],
+    silentOrReducedSounds: Array.isArray(parsed.silentOrReducedSounds)
+      ? parsed.silentOrReducedSounds
+          .filter((s) => s && s.word)
+          .map((s) => ({
+            word: String(s.word),
+            silentPart: String(s.silentPart || ''),
+            explanationVi: String(s.explanationVi || ''),
+          }))
+      : [],
+    knowledgeNotes: Array.isArray(parsed.knowledgeNotes)
+      ? parsed.knowledgeNotes
+          .filter((k) => k && k.item)
+          .map((k) => ({
+            item: String(k.item),
+            explanationVi: String(k.explanationVi || ''),
+          }))
+      : [],
+  };
+}
+
+export interface DailyChatAiReply {
+  heardUserText: string;
+  detectedName: string | null;
+  replyEn: string;
+  replyVi: string;
+  suggestedReplies: Array<{ en: string; vi: string }>;
+  gentleTipVi?: string;
+}
+
+/**
+ * Powers the casual Daily AI Buddy Chat ("Trò chuyện AI mỗi ngày").
+ * Supports direct audio input (if learner spoke via mic) as well as text,
+ * remembers the learner's name, asks 1 natural follow-up question at a time,
+ * and bundles Vietnamese translation + reply hints in a single cost-efficient call.
+ */
+export async function replyDailyChatWithGemini(params: {
+  apiKey: string;
+  model: string;
+  userName: string;
+  learnerLevel: string;
+  history: Array<{ role: 'ai' | 'user'; text: string }>;
+  latestUserText: string;
+  audioBlob?: Blob | null;
+  audioMimeType?: string | null;
+  userTurnNumber: number;
+  dailyGoalTurns: number;
+}): Promise<DailyChatAiReply> {
+  const parts: Array<Record<string, unknown>> = [];
+
+  if (params.audioBlob && params.audioBlob.size > 0) {
+    const base64Audio = await blobToBase64(params.audioBlob);
+    const mimeType = (params.audioMimeType || params.audioBlob.type || 'audio/webm').split(';')[0];
+    parts.push({
+      inlineData: {
+        mimeType,
+        data: base64Audio,
+      },
+    });
+  }
+
+  const recentHistory = params.history
+    .slice(-8)
+    .map((m) => `${m.role === 'ai' ? 'Sam' : params.userName || 'Learner'}: ${m.text}`)
+    .join('\n');
+
+  const prompt = `You are Sam, a warm, friendly American English daily conversation buddy.
+You are having a short, relaxed everyday check-in chat with a Vietnamese learner (Level: ${params.learnerLevel}).
+Known learner name: ${params.userName ? `"${params.userName}"` : 'UNKNOWN (if they tell you their name, extract it into detectedName!)'}.
+Current learner turn: ${params.userTurnNumber} / ${params.dailyGoalTurns}.
+
+RECENT CHAT:
+${recentHistory}
+
+LATEST MESSAGE FROM LEARNER:
+${params.latestUserText ? `Text/STT: "${params.latestUserText}"` : '(Listen directly to the attached audio recording to understand what the learner said.)'}
+
+RULES:
+1. Respond warmly and naturally in everyday American English (2–3 short sentences max, suitable for ${params.learnerLevel}).
+2. Ask ONLY ONE easy, natural follow-up question about their day, mood, food, work/study, hobbies, or plans so they keep talking naturally.
+3. If this is turn ${params.dailyGoalTurns}, warmly congratulate them for finishing today's daily chat goal while leaving an open door if they want to keep chatting.
+4. Do NOT lecture or interrupt with harsh grammar corrections in replyEn. If they made a noticeable mistake, optionally put 1 super short, friendly tip in "gentleTipVi" (otherwise null).
+5. Always provide a natural Vietnamese translation of your reply in "replyVi", and 2–3 natural casual English starter ideas in "suggestedReplies" so the learner never feels stuck.
+
+Return ONLY valid JSON:
+{
+  "heardUserText": "Exact clean English text of what the learner said",
+  "detectedName": null,
+  "replyEn": "Your warm, natural American English response + 1 follow-up question",
+  "replyVi": "Bản dịch tiếng Việt tự nhiên của replyEn",
+  "suggestedReplies": [
+    { "en": "Short natural way to reply 1", "vi": "Nghĩa tiếng Việt 1" },
+    { "en": "Short natural way to reply 2", "vi": "Nghĩa tiếng Việt 2" }
+  ],
+  "gentleTipVi": null
+}`;
+
+  parts.push({ text: prompt });
+
+  const data = (await callGeminiGenerate(params.apiKey, params.model, {
+    contents: [{ role: 'user', parts }],
+    generationConfig: {
+      temperature: 0.7,
+      maxOutputTokens: 1024,
+      responseMimeType: 'application/json',
+    },
+  })) as { candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }> };
+
+  const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+  if (!rawText) throw new Error('Gemini không trả về phản hồi trò chuyện.');
+
+  const parsed = JSON.parse(extractJsonObject(rawText)) as Partial<DailyChatAiReply>;
+  return {
+    heardUserText: String(parsed.heardUserText || params.latestUserText || '').trim(),
+    detectedName: parsed.detectedName ? String(parsed.detectedName).trim() : null,
+    replyEn:
+      String(parsed.replyEn || '').trim() ||
+      "That's awesome to hear! What else are you planning to do today?",
+    replyVi:
+      String(parsed.replyVi || '').trim() ||
+      'Nghe tuyệt quá! Hôm nay bạn còn dự định làm gì nữa không?',
+    suggestedReplies: Array.isArray(parsed.suggestedReplies)
+      ? parsed.suggestedReplies
+          .filter((s) => s && s.en)
+          .slice(0, 3)
+          .map((s) => ({ en: String(s.en), vi: String(s.vi || '') }))
+      : [],
+    gentleTipVi: parsed.gentleTipVi ? String(parsed.gentleTipVi).trim() : undefined,
   };
 }

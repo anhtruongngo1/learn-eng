@@ -4,6 +4,7 @@ import {
   LayoutDashboard,
   BookOpen,
   BookA,
+  MessagesSquare,
   Headphones,
   Mic,
   BarChart3,
@@ -25,6 +26,7 @@ import { useApp } from '../context/AppContext';
 
 const NAV_ITEMS = [
   { to: '/', label: 'Trang chủ', icon: LayoutDashboard, end: true },
+  { to: '/daily-chat', label: 'Chat AI mỗi ngày', icon: MessagesSquare },
   { to: '/vocabulary', label: 'Từ vựng 3000', icon: BookA },
   { to: '/knowledge', label: 'Ngữ pháp & Thì', icon: BookOpen },
   { to: '/listening', label: 'Luyện Nghe (7 tháng)', icon: Headphones },
@@ -38,10 +40,10 @@ const NAV_ITEMS = [
 ];
 
 const MOBILE_NAV_ITEMS = [
-  { to: '/vocabulary', label: 'Từ vựng', icon: BookA },
-  { to: '/knowledge', label: 'Ngữ pháp', icon: BookOpen },
+  { to: '/daily-chat', label: 'Chat AI', icon: MessagesSquare },
   { to: '/listening', label: 'Nghe', icon: Headphones },
   { to: '/speaking', label: 'Nói', icon: Mic },
+  { to: '/vocabulary', label: 'Từ vựng', icon: BookA },
   { to: '/progress', label: 'Tiến độ', icon: BarChart3 },
   { to: '/exams', label: 'Đề thi', icon: GraduationCap },
 ];

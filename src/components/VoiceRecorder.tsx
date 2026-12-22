@@ -339,9 +339,13 @@ export const VoiceRecorder: React.FC<VoiceRecorderProps> = ({
 
   const handleManualSubmit = () => {
     const clean = transcript.trim();
-    if (!clean) return;
-    const dur = Math.max(elapsedSec || 1, Math.round((clean.split(/\s+/).length / 110) * 60));
-    const metrics = lastMetrics && lastMetrics.wordCount > 0 ? { ...lastMetrics, wordCount: clean.split(/\s+/).length } : buildMetrics(clean, dur);
+    if (!clean && !audioBlob) return;
+    const wordLen = clean ? clean.split(/\s+/).length : 0;
+    const dur = Math.max(elapsedSec || 1, wordLen > 0 ? Math.round((wordLen / 110) * 60) : 1);
+    const metrics =
+      lastMetrics && lastMetrics.wordCount > 0
+        ? { ...lastMetrics, wordCount: wordLen }
+        : buildMetrics(clean, dur);
     setLastMetrics(metrics);
     onComplete({ transcript: clean, audioUrl, audioBlob, audioMimeType, metrics });
   };
@@ -472,7 +476,7 @@ export const VoiceRecorder: React.FC<VoiceRecorderProps> = ({
         {submitLabel && (
           <button
             type="button"
-            disabled={!transcript.trim() || isRecording}
+            disabled={(!transcript.trim() && !audioBlob) || isRecording}
             onClick={handleManualSubmit}
             className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-3.5 py-2 text-xs font-bold text-white shadow-sm hover:bg-indigo-700 disabled:opacity-40"
           >
