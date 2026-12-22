@@ -3,6 +3,7 @@ import { onAuthStateChanged } from 'firebase/auth';
 import { ExerciseSet, GeminiSettings, PracticeAttempt } from '../types';
 import { BUILTIN_VOCAB_WORDS, VocabWord } from '../data/vocabulary';
 import { CompactVocabTuple } from '../data/vocabTopics';
+import { syncDailyLSWithFirebase } from '../lib/dailyLSStorage';
 import { isSupabaseConfigured, supabase } from '../lib/supabase';
 import {
   deleteFirebaseCustomVocab,
@@ -299,6 +300,9 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
             completedVocabDays: mergedCompletedDays,
           });
         }
+
+        // 5. Sync Daily Listening & Speaking progress + SRS
+        await syncDailyLSWithFirebase(targetUser.id);
 
         setSyncStatus('synced');
         setSyncMessage('Đã đồng bộ đầy đủ lên Firebase Firestore');

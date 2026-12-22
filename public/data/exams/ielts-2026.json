@@ -1,0 +1,1086 @@
+[
+  {
+    "id": "ielts-2026-01",
+    "examType": "ielts",
+    "track": "academic",
+    "year": 2026,
+    "testNumber": 1,
+    "code": "IELTS-2026-T01",
+    "title": "Đề luyện IELTS Academic 2026 — Test 01",
+    "subtitle": "Vi khí hậu đô thị, thành phố bọt biển và thích ứng ngập lụt",
+    "theme": "Urban Microclimates & Sponge Cities",
+    "difficulty": "Trung bình",
+    "targetScore": "Band 6.5–8.0",
+    "durationMinutes": 30,
+    "totalQuestions": 18,
+    "listeningCount": 8,
+    "readingCount": 10,
+    "hasWritingTask": true,
+    "tags": ["IELTS 2026", "Academic", "Environment", "Urban Planning"],
+    "dataFile": "/data/exams/ielts-2026.json",
+    "sections": [
+      {
+        "id": "ielts-2026-01-s1",
+        "skill": "listening",
+        "partLabel": "Listening Part 1: Everyday Dialogue",
+        "title": "Enquiring about a Municipal Green Roof Workshop",
+        "instructions": "Listen to a resident calling the city council's sustainability office about a rooftop garden and rainwater harvesting workshop. Answer Questions 1–4.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Officer",
+            "gender": "female",
+            "text": "Good morning, Sustainability Grants Office, Claire speaking. How can I help you today?"
+          },
+          {
+            "speaker": "Resident",
+            "gender": "male",
+            "text": "Hi Claire. I saw a flyer about the council's Green Roof and Rainwater Workshop next Saturday, and I'd like to book a place."
+          },
+          {
+            "speaker": "Officer",
+            "gender": "female",
+            "text": "Certainly. Could you give me your postcode? We're prioritizing residents in flood-prone zones, though the course is open to everyone."
+          },
+          {
+            "speaker": "Resident",
+            "gender": "male",
+            "text": "Sure, it's M14 6LP. Is the registration fee still forty-five pounds? That's what the poster at the library said."
+          },
+          {
+            "speaker": "Officer",
+            "gender": "female",
+            "text": "That's the standard rate, yes, but because you're booking before Friday, the early-bird discount brings it down to 25 pounds, which includes a starter drainage kit."
+          },
+          {
+            "speaker": "Resident",
+            "gender": "male",
+            "text": "Oh, brilliant! And it starts at nine thirty at the Town Hall, right?"
+          },
+          {
+            "speaker": "Officer",
+            "gender": "female",
+            "text": "We actually had to shift both the time and the venue due to roof repairs at the Town Hall. We're meeting at Civic Hall now, and the session begins at 10:30 instead."
+          },
+          {
+            "speaker": "Resident",
+            "gender": "male",
+            "text": "Good thing I checked! Do I need to bring anything with me on the day?"
+          },
+          {
+            "speaker": "Officer",
+            "gender": "female",
+            "text": "Just rough measurements of your roof and a recent water bill so we can verify your address for the installation rebate. No gardening tools are needed."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2026-01-q1",
+            "number": 1,
+            "type": "fill_blank",
+            "prompt": "Complete the note below. Write ONE WORD AND/OR A NUMBER.\nDiscounted early-bird workshop fee: £______",
+            "correctAnswer": "25",
+            "acceptableAnswers": ["25", "£25", "25 pounds", "twenty-five", "twenty five"],
+            "explanation": "Nhân viên đính chính mức phí tiêu chuẩn là £45, nhưng đặt trước thứ Sáu được giảm còn £25: 'the early-bird discount brings it down to 25 pounds'.",
+            "hint": "Chú ý bẫy thông tin cũ £45 trên áp phích và mức giá ưu đãi thực tế."
+          },
+          {
+            "id": "ielts-2026-01-q2",
+            "number": 2,
+            "type": "fill_blank",
+            "prompt": "Complete the note below. Write ONE WORD AND/OR A NUMBER.\nUpdated starting time of the workshop: ______",
+            "correctAnswer": "10:30",
+            "acceptableAnswers": ["10:30", "10:30 am", "10:30 a.m.", "10.30", "ten thirty", "half past ten"],
+            "explanation": "Nhân viên thông báo buổi học đã dời từ 9:30 sang 10:30: 'the session begins at 10:30 instead'.",
+            "hint": "Nghe kỹ phần thay đổi giờ so với thông tin 9:30 ban đầu."
+          },
+          {
+            "id": "ielts-2026-01-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Why was the workshop relocated to Civic Hall?",
+            "options": [
+              "Civic Hall has a larger rooftop demonstration area",
+              "The Town Hall is undergoing roof repairs",
+              "Parking near the Town Hall is temporarily closed",
+              "More residents enrolled than originally expected"
+            ],
+            "correctAnswer": "The Town Hall is undergoing roof repairs",
+            "explanation": "Nhân viên giải thích rõ: 'We actually had to shift both the time and the venue due to roof repairs at the Town Hall.'",
+            "hint": "Chú ý cụm từ chỉ nguyên nhân 'due to...' khi nhắc đến Town Hall."
+          },
+          {
+            "id": "ielts-2026-01-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Which document must the caller bring to qualify for the installation rebate?",
+            "options": [
+              "A property ownership deed",
+              "A signed letter from a local builder",
+              "A recent water bill",
+              "Photographs of previous flood damage"
+            ],
+            "correctAnswer": "A recent water bill",
+            "explanation": "Nhân viên dặn mang số đo sơ bộ của mái nhà và hóa đơn nước gần đây: 'a recent water bill so we can verify your address for the installation rebate.'",
+            "hint": "Nghe kỹ vật dụng cần mang ở lượt thoại cuối cùng."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2026-01-s2",
+        "skill": "listening",
+        "partLabel": "Listening Part 4: Lecture / Briefing",
+        "title": "Sponge Cities and Urban Heat Mitigation",
+        "instructions": "Listen to part of an urban geography lecture about sponge-city engineering. Answer Questions 5–8.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "Today we're examining why conventional urban drainage fails under extreme rainfall and how 'sponge city' architecture offers a dual solution to flooding and urban heat."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "For over a century, cities relied on grey infrastructure—impermeable concrete pipes and tarmac roads designed to expel rainwater as rapidly as possible. Yet sealing the ground prevents aquifers from recharging and traps solar radiation, pushing downtown temperatures up to four degrees higher than surrounding rural valleys."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "By contrast, sponge cities mimic natural hydrology. Instead of fighting water with taller floodwalls, planners construct sunken parks, porous pavements, and vegetated channels called bioswales, which capture heavy runoff and filter heavy metals before water seeps into underground reserves."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "Field monitoring in restored wetland corridors across Melbourne and Wuhan shows these landscapes can absorb up to 70% of storm runoff during peak monsoon events while cooling nearby streets through shade and evaporation."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "However, implementation isn't effortless. The chief operational hurdle after construction is fine silt gradually clogging porous asphalt, which means municipalities must fund regular vacuum sweeping rather than treating permeable streets as maintenance-free."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2026-01-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "According to the lecturer, what is a major drawback of traditional 'grey infrastructure'?",
+            "options": [
+              "It costs significantly more to maintain than restored wetlands",
+              "It stops groundwater replenishment and intensifies city heat",
+              "It cannot be built in cities with high population density",
+              "It causes underground pipes to freeze during winter storms"
+            ],
+            "correctAnswer": "It stops groundwater replenishment and intensifies city heat",
+            "explanation": "Giảng viên nêu rõ: 'sealing the ground prevents aquifers from recharging and traps solar radiation, pushing downtown temperatures up to four degrees higher'.",
+            "hint": "Liên hệ 'aquifers from recharging' với việc bổ cập nước ngầm và 'traps solar radiation' với nhiệt độ đô thị."
+          },
+          {
+            "id": "ielts-2026-01-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "What is the main long-term challenge for cities after building permeable streets?",
+            "options": [
+              "Plant roots cracking underground utility cables",
+              "Public opposition to losing roadside parking spaces",
+              "Fine sediment blocking the pores in the road surface",
+              "Difficulty sourcing locally grown wetland vegetation"
+            ],
+            "correctAnswer": "Fine sediment blocking the pores in the road surface",
+            "explanation": "Đoạn cuối bài giảng chỉ rõ: 'The chief operational hurdle after construction is fine silt gradually clogging porous asphalt'. ('fine silt' = trầm tích/bùn mịn).",
+            "hint": "Nghe phần cuối khi giảng viên dùng từ 'However' và 'chief operational hurdle'."
+          },
+          {
+            "id": "ielts-2026-01-q7",
+            "number": 7,
+            "type": "fill_blank",
+            "prompt": "Complete the lecture notes below. Write ONE WORD ONLY.\nPlanners build vegetated channels known as ______ to trap and purify stormwater runoff.",
+            "correctAnswer": "bioswales",
+            "acceptableAnswers": ["bioswales", "Bioswales", "bioswale"],
+            "explanation": "Bài giảng nói trực tiếp: 'vegetated channels called bioswales, which capture heavy runoff and filter heavy metals'.",
+            "hint": "Tìm thuật ngữ chuyên ngành đứng ngay sau cụm 'vegetated channels called...'."
+          },
+          {
+            "id": "ielts-2026-01-q8",
+            "number": 8,
+            "type": "fill_blank",
+            "prompt": "Complete the lecture notes below. Write ONE WORD AND/OR A NUMBER.\nRestored wetland corridors in Melbourne and Wuhan can absorb up to ______ of peak storm runoff.",
+            "correctAnswer": "70%",
+            "acceptableAnswers": ["70%", "70 percent", "70 per cent", "seventy percent", "seventy per cent", "70"],
+            "explanation": "Số liệu thực địa được nêu: 'these landscapes can absorb up to 70% of storm runoff during peak monsoon events'.",
+            "hint": "Nghe tỷ lệ phần trăm nước mưa được hấp thụ tại Melbourne và Wuhan."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2026-01-s3",
+        "skill": "reading",
+        "partLabel": "Reading Passage",
+        "title": "Re-engineering Rain: How Sponge Cities Reshape Urban Microclimates",
+        "instructions": "Read the passage carefully and answer Questions 9–18.",
+        "passageTitle": "Re-engineering Rain: How Sponge Cities Reshape Urban Microclimates",
+        "passageType": "Academic Passage",
+        "passage": "[A] Across rapidly urbanizing continents, centuries of paving soil under concrete and dark asphalt have produced two intertwined hazards: violent flash floods and relentless summer heat. Traditional stormwater networks treat rainfall as a nuisance to be rushed out of sight through underground drains. When cloudbursts exceed pipe capacity, water surges across impervious streets, while during dry spells those same heat-absorbing surfaces radiate warmth long after sunset, locking metropolitan cores into an enduring urban heat island.\n\n[B] Seeking to break this cycle, landscape architect Kongjian Yu championed the 'sponge city' paradigm—an approach that replaces rigid floodwalls with distributed blue-green infrastructure. Rather than accelerating runoff, sponge districts slow, absorb, and clean rainwater where it falls using permeable pavements, terraced wetlands, and sunken neighborhood gardens. Stored water can later irrigate street trees during drought, turning a seasonal threat into a dependable municipal resource.\n\n[C] Longitudinal data from pilot zones in Wuhan, Shenzhen, and Copenhagen underscore the microclimatic payoff of this strategy. Districts combining continuous tree canopies with water-retention parks recorded daytime peak temperatures between 2.5 and 3.8 degrees Celsius lower than adjacent concrete blocks. Researchers attribute much of this relief to evapotranspiration—the combined release of moisture from soil, water bodies, and plant leaves—which consumes ambient heat energy and trims peak summer electricity demand for air conditioning.\n\n[D] Despite these measurable gains, skeptics point to steep upfront capital costs and fragmented governance, as transport, parks, and water authorities rarely share budgets. Even so, independent life-cycle assessments demonstrate that avoided flood repairs, reduced healthcare admissions during heatwaves, and lower cooling expenses typically offset initial construction outlays within twelve years—provided city councils ring-fence dedicated maintenance funds to keep permeable surfaces unclogged.",
+        "questions": [
+          {
+            "id": "ielts-2026-01-q9",
+            "number": 9,
+            "type": "true_false_ng",
+            "prompt": "Conventional stormwater systems are designed to store rainfall locally for use during dry periods.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [A] nêu ngược lại: 'Traditional stormwater networks treat rainfall as a nuisance to be rushed out of sight through underground drains' — chúng xả nước đi nhanh nhất có thể chứ không lưu trữ tại chỗ.",
+            "hint": "Đối chiếu cách hệ thống thoát nước truyền thống xử lý nước mưa ở đoạn [A]."
+          },
+          {
+            "id": "ielts-2026-01-q10",
+            "number": 10,
+            "type": "true_false_ng",
+            "prompt": "Kongjian Yu's sponge-city model integrates water storage with vegetation to manage rainfall on site.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Đoạn [B] xác nhận: mô hình này dùng 'permeable pavements, terraced wetlands, and sunken neighborhood gardens' để hấp thụ, làm sạch và trữ nước tại chỗ nhằm tưới cây đô thị khi hạn hán.",
+            "hint": "Xem đoạn [B] về cơ chế hoạt động của mô hình do Kongjian Yu đề xướng."
+          },
+          {
+            "id": "ielts-2026-01-q11",
+            "number": 11,
+            "type": "true_false_ng",
+            "prompt": "Copenhagen invested more municipal funding per square kilometre in sponge-city pilots than Wuhan did.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "NOT GIVEN",
+            "explanation": "Đoạn [C] chỉ nhắc đến dữ liệu nhiệt độ tại Wuhan, Shenzhen và Copenhagen chứ hoàn toàn không so sánh mức ngân sách đầu tư trên mỗi km² giữa các thành phố này.",
+            "hint": "Kiểm tra xem bài đọc có bất kỳ so sánh chi tiêu tài chính nào giữa Copenhagen và Wuhan hay không."
+          },
+          {
+            "id": "ielts-2026-01-q12",
+            "number": 12,
+            "type": "true_false_ng",
+            "prompt": "Life-cycle studies suggest sponge-city investments can pay for themselves within twelve years if maintained properly.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Đoạn [D] nêu rõ: 'typically offset initial construction outlays within twelve years—provided city councils ring-fence dedicated maintenance funds to keep permeable surfaces unclogged.'",
+            "hint": "Đọc câu cuối cùng của đoạn [D]."
+          },
+          {
+            "id": "ielts-2026-01-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "Why do metropolitan cores remain hot even after nightfall according to Paragraph A?",
+            "options": [
+              "Underground drainage pipes generate friction heat",
+              "Dark, impervious surfaces release stored daytime heat after sunset",
+              "High-rise buildings block cool sea breezes from entering suburbs",
+              "Tree canopies trap humid air at street level overnight"
+            ],
+            "correctAnswer": "Dark, impervious surfaces release stored daytime heat after sunset",
+            "explanation": "Đoạn [A] giải thích: 'those same heat-absorbing surfaces radiate warmth long after sunset, locking metropolitan cores into an enduring urban heat island.'",
+            "hint": "Tìm cụm 'radiate warmth long after sunset' ở đoạn [A]."
+          },
+          {
+            "id": "ielts-2026-01-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "What additional benefit besides lower street temperatures is linked to cooling parks in Paragraph C?",
+            "options": [
+              "Higher commercial property rents along wetland corridors",
+              "Reduced summer peak demand for air-conditioning power",
+              "Faster drainage of industrial wastewater into rivers",
+              "Elimination of all seasonal flooding in historic centres"
+            ],
+            "correctAnswer": "Reduced summer peak demand for air-conditioning power",
+            "explanation": "Cuối đoạn [C] ghi: 'which consumes ambient heat energy and trims peak summer electricity demand for air conditioning.'",
+            "hint": "Xem kết quả kéo theo của quá trình bốc thoát hơi nước ở cuối đoạn [C]."
+          },
+          {
+            "id": "ielts-2026-01-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Which institutional obstacle to adopting sponge cities is mentioned in Paragraph D?",
+            "options": [
+              "Shortages of qualified landscape architects",
+              "Strict national laws banning sunken public gardens",
+              "Municipal departments operating with separate budgets",
+              "Resistance from local air-conditioning manufacturers"
+            ],
+            "correctAnswer": "Municipal departments operating with separate budgets",
+            "explanation": "Đoạn [D] chỉ ra vấn đề quản trị phân mảnh: 'fragmented governance, as transport, parks, and water authorities rarely share budgets.'",
+            "hint": "Tìm cụm từ đồng nghĩa với 'fragmented governance' trong đoạn [D]."
+          },
+          {
+            "id": "ielts-2026-01-q16",
+            "number": 16,
+            "type": "fill_blank",
+            "prompt": "Complete the summary below. Choose ONE WORD ONLY from the passage.\nThe cooling effect observed in pilot districts relies largely on ______, whereby moisture released from surfaces and foliage absorbs surrounding heat.",
+            "correctAnswer": "evapotranspiration",
+            "acceptableAnswers": ["evapotranspiration", "Evapotranspiration"],
+            "explanation": "Đoạn [C] định nghĩa chính xác quá trình này: 'Researchers attribute much of this relief to evapotranspiration—the combined release of moisture from soil, water bodies, and plant leaves'.",
+            "hint": "Tìm danh từ khoa học chỉ sự kết hợp thoát hơi nước từ đất, mặt nước và lá cây ở đoạn [C]."
+          },
+          {
+            "id": "ielts-2026-01-q17",
+            "number": 17,
+            "type": "fill_blank",
+            "prompt": "Complete the sentence below. Choose NO MORE THAN TWO WORDS from the passage.\nTo guarantee long-term financial returns, municipalities must set aside dedicated ______ so permeable surfaces do not become blocked.",
+            "correctAnswer": "maintenance funds",
+            "acceptableAnswers": ["maintenance funds", "Maintenance funds"],
+            "explanation": "Câu cuối đoạn [D]: 'provided city councils ring-fence dedicated maintenance funds to keep permeable surfaces unclogged.'",
+            "hint": "Tìm cụm 2 từ ngay sau 'ring-fence dedicated...' ở đoạn [D]."
+          },
+          {
+            "id": "ielts-2026-01-q18",
+            "number": 18,
+            "type": "matching",
+            "prompt": "Which paragraph discusses the long-term economic payback and governance barriers of sponge-city projects?",
+            "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"],
+            "correctAnswer": "Paragraph D",
+            "explanation": "Đoạn [D] phân tích cả rào cản chi phí/quản trị ('steep upfront capital costs and fragmented governance') lẫn thời gian hoàn vốn 12 năm từ phân tích vòng đời dự án.",
+            "hint": "Xác định đoạn tập trung vào khía cạnh tài chính và phối hợp giữa các cơ quan."
+          }
+        ]
+      }
+    ],
+    "writingTask": {
+      "taskType": "Task 2",
+      "prompt": "As urban populations expand, some planners argue that cities should prioritize green infrastructure and natural flood defenses over new highways and commercial high-rises. To what extent do you agree or disagree?",
+      "minWords": 250,
+      "suggestedTimeMinutes": 40,
+      "band8Outline": [
+        "Introduction: Paraphrase the tension between grey commercial expansion and nature-based urban planning; state a clear position (strongly agree that green infrastructure must take priority while integrating compact transit).",
+        "Body Paragraph 1 (Climate resilience & cost-effectiveness): Explain how permeable parks, urban wetlands, and tree canopies mitigate both flash flooding and heatwaves, reducing healthcare and disaster-recovery costs.",
+        "Body Paragraph 2 (Concession & balanced urban growth): Acknowledge that cities still need housing and transport capacity, then argue that compact transit-oriented development paired with green roofs outperforms car-centric highways.",
+        "Conclusion: Summarize why treating blue-green infrastructure as foundational rather than decorative secures both economic vitality and livability."
+      ],
+      "keyVocabulary": [
+        { "term": "urban heat island effect", "meaning": "hiệu ứng đảo nhiệt đô thị" },
+        { "term": "nature-based solutions", "meaning": "các giải pháp dựa vào tự nhiên" },
+        { "term": "impervious surfaces", "meaning": "bề mặt không thấm nước (bê tông, nhựa đường)" },
+        { "term": "upfront capital outlay", "meaning": "chi phí vốn đầu tư ban đầu" },
+        { "term": "climate-resilient infrastructure", "meaning": "hạ tầng chống chịu biến đổi khí hậu" }
+      ],
+      "sampleParagraph": "Prioritizing green infrastructure over car-centric highways delivers far greater long-term resilience for densely populated cities. Conventional concrete expansion seals natural drainage channels and amplifies the urban heat island effect, leaving municipalities exposed to recurring flash floods and soaring summer energy bills. By contrast, integrating permeable plazas, restored riverbanks, and continuous tree canopies absorbs extreme rainfall at source while lowering neighborhood temperatures through evapotranspiration. Although skeptics often highlight the upfront capital outlay of ecological retrofitting, life-cycle evidence consistently demonstrates that avoided flood damage and reduced strain on public health systems more than justify the initial public investment."
+    }
+  },
+  {
+    "id": "ielts-2026-02",
+    "examType": "ielts",
+    "track": "academic",
+    "year": 2026,
+    "testNumber": 2,
+    "code": "IELTS-2026-T02",
+    "title": "Đề luyện IELTS Academic 2026 — Test 02",
+    "subtitle": "Trí tuệ nhân tạo tạo sinh và hiện tượng ủy thác nhận thức",
+    "theme": "Artificial Intelligence & Cognitive Offloading",
+    "difficulty": "Nâng cao",
+    "targetScore": "Band 7.0–8.5",
+    "durationMinutes": 30,
+    "totalQuestions": 18,
+    "listeningCount": 8,
+    "readingCount": 10,
+    "hasWritingTask": true,
+    "tags": ["IELTS 2026", "Academic", "Technology", "Psychology"],
+    "dataFile": "/data/exams/ielts-2026.json",
+    "sections": [
+      {
+        "id": "ielts-2026-02-s1",
+        "skill": "listening",
+        "partLabel": "Listening Part 1: Everyday Dialogue",
+        "title": "Registering for an AI & Critical Research Short Course",
+        "instructions": "Listen to a postgraduate student enquiring at the University Digital Literacy Centre about a short course on using AI critically in research. Answer Questions 1–4.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Coordinator",
+            "gender": "male",
+            "text": "Digital Literacy Centre, Owen speaking. How may I assist you?"
+          },
+          {
+            "speaker": "Student",
+            "gender": "female",
+            "text": "Hi Owen, I'm a master's student in sociology, and I'd like to enroll in the five-week course on AI and Critical Research Skills."
+          },
+          {
+            "speaker": "Coordinator",
+            "gender": "male",
+            "text": "Great choice—that's course code DL309. Just to check, have you seen the revised timetable? We originally scheduled it for Tuesday afternoons, but Dr. Hargreaves moved it to Wednesday evenings at six o'clock."
+          },
+          {
+            "speaker": "Student",
+            "gender": "female",
+            "text": "Wednesdays at six actually suit me better. Is there any tuition charge for postgraduate students?"
+          },
+          {
+            "speaker": "Coordinator",
+            "gender": "male",
+            "text": "The classes themselves are free, though we collect a fifteen-pound refundable deposit to discourage no-shows. You get the full amount back as long as you attend at least four of the five sessions."
+          },
+          {
+            "speaker": "Student",
+            "gender": "female",
+            "text": "That seems fair. Where are the workshops held—in the main computer lab?"
+          },
+          {
+            "speaker": "Coordinator",
+            "gender": "male",
+            "text": "Not this term, because the desktop terminals in the main lab are being upgraded. We'll be in Seminar Room 4 in the West Annex, so please bring your own laptop with you."
+          },
+          {
+            "speaker": "Student",
+            "gender": "female",
+            "text": "No problem at all. I'll bring my laptop and pay the deposit online this afternoon."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2026-02-q1",
+            "number": 1,
+            "type": "fill_blank",
+            "prompt": "Complete the registration note. Write ONE WORD AND/OR A NUMBER.\nCourse reference code: ______",
+            "correctAnswer": "DL309",
+            "acceptableAnswers": ["DL309", "dl309", "DL 309"],
+            "explanation": "Điều phối viên cung cấp mã khóa học trực tiếp: 'that's course code DL309.'",
+            "hint": "Nghe kỹ chuỗi gồm 2 chữ cái và 3 chữ số ở lượt thoại thứ ba."
+          },
+          {
+            "id": "ielts-2026-02-q2",
+            "number": 2,
+            "type": "fill_blank",
+            "prompt": "Complete the registration note. Write ONE WORD ONLY.\nRevised day for the weekly workshop: ______",
+            "correctAnswer": "Wednesday",
+            "acceptableAnswers": ["Wednesday", "wednesday", "Wednesdays", "wednesdays"],
+            "explanation": "Lịch học ban đầu là chiều thứ Ba, nhưng đã được dời sang tối thứ Tư: 'Dr. Hargreaves moved it to Wednesday evenings at six o'clock.'",
+            "hint": "Tránh bẫy 'Tuesday' — nghe ngày học mới sau khi thay đổi."
+          },
+          {
+            "id": "ielts-2026-02-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Under what condition is the £15 deposit refunded?",
+            "options": [
+              "Submitting a final research essay on time",
+              "Attending a minimum of four out of five workshops",
+              "Returning borrowed software licenses at the end of term",
+              "Registering at least two weeks before the course begins"
+            ],
+            "correctAnswer": "Attending a minimum of four out of five workshops",
+            "explanation": "Owen giải thích: 'You get the full amount back as long as you attend at least four of the five sessions.'",
+            "hint": "Nghe kỹ điều kiện sau cụm 'as long as...'."
+          },
+          {
+            "id": "ielts-2026-02-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Why must participants bring their own laptops this term?",
+            "options": [
+              "The course requires specialized software not permitted on campus PCs",
+              "The West Annex has faster wireless internet than the main lab",
+              "The desktop computers in the main lab are being upgraded",
+              "University laptops are reserved exclusively for undergraduate exams"
+            ],
+            "correctAnswer": "The desktop computers in the main lab are being upgraded",
+            "explanation": "Owen nói rõ: 'because the desktop terminals in the main lab are being upgraded. We'll be in Seminar Room 4 in the West Annex, so please bring your own laptop'.",
+            "hint": "Tìm lý do khiến lớp không học ở phòng máy tính chính."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2026-02-s2",
+        "skill": "listening",
+        "partLabel": "Listening Part 4: Lecture / Briefing",
+        "title": "Cognitive Offloading in the Era of Generative AI",
+        "instructions": "Listen to a cognitive psychology seminar on how generative AI changes human memory and reasoning. Answer Questions 5–8.",
+        "accent": "en-US",
+        "audioScript": [
+          {
+            "speaker": "Professor",
+            "gender": "female",
+            "text": "In cognitive science, 'cognitive offloading' refers to delegating mental effort to an external aid—writing a grocery list on paper or saving phone numbers in a smartphone."
+          },
+          {
+            "speaker": "Professor",
+            "gender": "female",
+            "text": "Earlier neuroimaging studies of GPS navigation already showed that habitual reliance on turn-by-turn directions reduces neural activation in the hippocampus, the brain region central to spatial mapping."
+          },
+          {
+            "speaker": "Professor",
+            "gender": "female",
+            "text": "Generative AI, however, represents a qualitative leap. Unlike search engines that merely retrieve facts, large language models synthesize arguments, draft prose, and evaluate hypotheses—offloading executive reasoning rather than simple storage."
+          },
+          {
+            "speaker": "Professor",
+            "gender": "female",
+            "text": "One documented consequence is 'automation bias': when an AI output reads fluently and authoritatively, users often overlook fabricated citations or subtle logical leaps they would otherwise catch."
+          },
+          {
+            "speaker": "Professor",
+            "gender": "female",
+            "text": "To counter this erosion of critical judgment, many instructional designers now advocate friction-based learning—requiring students to outline arguments manually and justify sources before consulting any automated assistant."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2026-02-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "How does generative AI differ from earlier search engines according to the speaker?",
+            "options": [
+              "It stores larger volumes of historical reference books",
+              "It takes over higher-order synthesis and reasoning tasks",
+              "It eliminates the need for spatial navigation skills",
+              "It processes visual diagrams faster than written text"
+            ],
+            "correctAnswer": "It takes over higher-order synthesis and reasoning tasks",
+            "explanation": "Giáo sư đối chiếu: 'Unlike search engines that merely retrieve facts, large language models synthesize arguments, draft prose, and evaluate hypotheses—offloading executive reasoning rather than simple storage.'",
+            "hint": "Nghe phần so sánh 'Unlike search engines...'."
+          },
+          {
+            "id": "ielts-2026-02-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "What does 'automation bias' cause users to do?",
+            "options": [
+              "Avoid using digital tools for simple factual lookups",
+              "Miss errors or invented references in fluent AI responses",
+              "Prefer slower manual methods over automated editing",
+              "Rely exclusively on peer-reviewed academic journals"
+            ],
+            "correctAnswer": "Miss errors or invented references in fluent AI responses",
+            "explanation": "Giáo sư định nghĩa: 'when an AI output reads fluently and authoritatively, users often overlook fabricated citations or subtle logical leaps'.",
+            "hint": "Chú ý cụm 'fabricated citations' (trích dẫn bịa đặt) và 'overlook' (bỏ sót)."
+          },
+          {
+            "id": "ielts-2026-02-q7",
+            "number": 7,
+            "type": "fill_blank",
+            "prompt": "Complete the seminar note below. Write ONE WORD ONLY.\nFrequent dependence on GPS directions has been linked to reduced activity in the ______.",
+            "correctAnswer": "hippocampus",
+            "acceptableAnswers": ["hippocampus", "Hippocampus"],
+            "explanation": "Bài giảng nêu rõ: 'habitual reliance on turn-by-turn directions reduces neural activation in the hippocampus'.",
+            "hint": "Tên một vùng não liên quan đến định vị không gian (hải mã)."
+          },
+          {
+            "id": "ielts-2026-02-q8",
+            "number": 8,
+            "type": "fill_blank",
+            "prompt": "Complete the seminar note below. Write ONE WORD ONLY (hyphenated words count as one word).\nInstructional designers recommend ______ learning so students structure ideas manually before using AI.",
+            "correctAnswer": "friction-based",
+            "acceptableAnswers": ["friction-based", "friction based", "Friction-based"],
+            "explanation": "Cuối bài giảng nêu giải pháp: 'many instructional designers now advocate friction-based learning—requiring students to outline arguments manually'.",
+            "hint": "Tìm tính từ ghép đứng ngay trước từ 'learning' ở câu cuối."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2026-02-s3",
+        "skill": "reading",
+        "partLabel": "Reading Passage",
+        "title": "The Outsourced Mind: Navigating Cognitive Offloading in the Age of AI",
+        "instructions": "Read the passage carefully and answer Questions 9–18.",
+        "passageTitle": "The Outsourced Mind: Navigating Cognitive Offloading in the Age of AI",
+        "passageType": "Academic Passage",
+        "passage": "[A] Humans have outsourced mental labor to external artifacts for millennia, from Mesopotamian clay tablets to pocket calculators. Historically, such tools liberated limited working memory so thinkers could concentrate on abstract pattern recognition and invention. Contemporary generative AI, however, redraws that boundary: rather than merely storing numbers or retrieving references, conversational models now draft persuasive prose, structure literature reviews, and propose diagnostic hypotheses—encroaching directly on the core acts of synthesis and critical judgment.\n\n[B] Controlled laboratory experiments highlight a subtle cognitive trade-off. In a recent multi-university trial, participants assisted by an AI co-writer completed analytical policy briefs 34 percent faster than an unaided control group. Yet when retested seven days later without digital access, the AI-assisted cohort recalled significantly fewer causal links and struggled to defend their own recommendations. Neuroscientists explain this gap through 'desirable difficulty': the productive mental friction of wrestling with ambiguity is precisely what consolidates durable neural pathways.\n\n[C] Even so, sweeping warnings of universal intellectual atrophy overlook how prior domain expertise shapes human–AI interaction. Empirical workplace studies reveal a pronounced divergence: experienced engineers and legal analysts tend to interrogate algorithmic outputs skeptically, using generated drafts as sounding boards to uncover blind spots. Novices, by contrast, frequently accept fluent prose at face value, bypassing the foundational practice needed to develop independent discernment in the first place.\n\n[D] Recognizing this asymmetry, forward-thinking universities are shifting away from blanket bans toward 'staged collaboration'. Under this framework, students must formulate research questions, assemble primary evidence, and pass an oral defense before introducing AI tools to stress-test counterarguments or refine clarity. By deliberately preserving unassisted effort at pivotal milestones, educators aim to cultivate hybrid intelligence—harnessing computational speed without surrendering human authorship.",
+        "questions": [
+          {
+            "id": "ielts-2026-02-q9",
+            "number": 9,
+            "type": "true_false_ng",
+            "prompt": "Historically, external cognitive tools mainly prevented humans from engaging in abstract thinking.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [A] nói điều ngược lại: 'Historically, such tools liberated limited working memory so thinkers could concentrate on abstract pattern recognition and invention.'",
+            "hint": "Xem tác động lịch sử của các công cụ hỗ trợ trí nhớ ở câu thứ hai đoạn [A]."
+          },
+          {
+            "id": "ielts-2026-02-q10",
+            "number": 10,
+            "type": "true_false_ng",
+            "prompt": "In the multi-university trial, participants using AI wrote faster but retained weaker mastery of their arguments a week later.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Đoạn [B] xác nhận cả hai vế: họ hoàn thành nhanh hơn 34% ('completed analytical policy briefs 34 percent faster'), nhưng sau 7 ngày lại nhớ ít mối liên hệ nhân quả hơn và chật vật bảo vệ đề xuất của mình.",
+            "hint": "Đối chiếu kết quả thí nghiệm trong đoạn [B]."
+          },
+          {
+            "id": "ielts-2026-02-q11",
+            "number": 11,
+            "type": "true_false_ng",
+            "prompt": "Legal analysts are less likely than engineers to question errors produced by generative AI.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "NOT GIVEN",
+            "explanation": "Đoạn [C] gộp chung 'experienced engineers and legal analysts' là nhóm chuyên gia có xu hướng chất vấn đầu ra AI, chứ không hề so sánh kỹ sư với chuyên viên pháp lý.",
+            "hint": "Kiểm tra xem đoạn [C] có so sánh giữa hai ngành nghề này hay không."
+          },
+          {
+            "id": "ielts-2026-02-q12",
+            "number": 12,
+            "type": "true_false_ng",
+            "prompt": "Under 'staged collaboration', students are completely prohibited from using AI at every phase of an assignment.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [D] nêu rõ các trường đang rời bỏ lệnh cấm hoàn toàn ('shifting away from blanket bans') và cho phép dùng AI ở giai đoạn sau để 'stress-test counterarguments or refine clarity'.",
+            "hint": "Đọc kỹ cách vận hành của 'staged collaboration' trong đoạn [D]."
+          },
+          {
+            "id": "ielts-2026-02-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "According to Paragraph B, why did AI-assisted participants perform worse during the follow-up test?",
+            "options": [
+              "The AI tool provided factually inaccurate statistics",
+              "They bypassed the mental effort required to build lasting memory",
+              "They were given less time to read the original policy prompt",
+              "Their digital notes were deleted before the retest"
+            ],
+            "correctAnswer": "They bypassed the mental effort required to build lasting memory",
+            "explanation": "Đoạn [B] viện dẫn khái niệm 'desirable difficulty': 'the productive mental friction of wrestling with ambiguity is precisely what consolidates durable neural pathways.'",
+            "hint": "Xem lời giải thích của các nhà khoa học thần kinh ở cuối đoạn [B]."
+          },
+          {
+            "id": "ielts-2026-02-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "What risk do novice users face when relying heavily on generative AI, according to Paragraph C?",
+            "options": [
+              "They spend excessive time rewriting acceptable drafts",
+              "They struggle to afford subscription fees for advanced models",
+              "They fail to acquire the foundational judgment needed to evaluate outputs",
+              "They become overly skeptical of reliable human mentors"
+            ],
+            "correctAnswer": "They fail to acquire the foundational judgment needed to evaluate outputs",
+            "explanation": "Cuối đoạn [C] ghi rõ: 'Novices, by contrast, frequently accept fluent prose at face value, bypassing the foundational practice needed to develop independent discernment in the first place.'",
+            "hint": "Tìm câu đối lập bắt đầu bằng 'Novices, by contrast...' ở đoạn [C]."
+          },
+          {
+            "id": "ielts-2026-02-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "What is the primary goal of the 'staged collaboration' model described in Paragraph D?",
+            "options": [
+              "To replace written coursework entirely with spoken interviews",
+              "To combine AI efficiency with deliberate human reasoning",
+              "To train students to program custom language models from scratch",
+              "To reduce grading workloads for university faculty"
+            ],
+            "correctAnswer": "To combine AI efficiency with deliberate human reasoning",
+            "explanation": "Câu cuối đoạn [D]: 'educators aim to cultivate hybrid intelligence—harnessing computational speed without surrendering human authorship.'",
+            "hint": "Đọc câu kết luận của đoạn [D] về 'hybrid intelligence'."
+          },
+          {
+            "id": "ielts-2026-02-q16",
+            "number": 16,
+            "type": "fill_blank",
+            "prompt": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage.\nNeuroscientists refer to the productive mental struggle that strengthens long-term learning as ______.",
+            "correctAnswer": "desirable difficulty",
+            "acceptableAnswers": ["desirable difficulty", "Desirable difficulty"],
+            "explanation": "Đoạn [B] nêu chính xác thuật ngữ: \"Neuroscientists explain this gap through 'desirable difficulty': the productive mental friction of wrestling with ambiguity\".",
+            "hint": "Tìm cụm 2 từ đặt trong dấu nháy đơn ở đoạn [B]."
+          },
+          {
+            "id": "ielts-2026-02-q17",
+            "number": 17,
+            "type": "fill_blank",
+            "prompt": "Complete the sentence below. Choose NO MORE THAN TWO WORDS from the passage.\nBefore using AI to test counterarguments, students in staged-collaboration courses must complete an ______.",
+            "correctAnswer": "oral defense",
+            "acceptableAnswers": ["oral defense", "Oral defense"],
+            "explanation": "Đoạn [D] viết: 'students must formulate research questions, assemble primary evidence, and pass an oral defense before introducing AI tools to stress-test counterarguments'.",
+            "hint": "Tìm cụm 2 từ ngay sau 'pass an...' ở đoạn [D]."
+          },
+          {
+            "id": "ielts-2026-02-q18",
+            "number": 18,
+            "type": "matching",
+            "prompt": "Which paragraph contrasts how seasoned professionals and beginners interact differently with AI-generated content?",
+            "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"],
+            "correctAnswer": "Paragraph C",
+            "explanation": "Đoạn [C] phân tích sự khác biệt rõ rệt ('a pronounced divergence') giữa 'experienced engineers and legal analysts' và 'Novices'.",
+            "hint": "Tìm đoạn so sánh nhóm có kinh nghiệm chuyên môn với người mới bắt đầu."
+          }
+        ]
+      }
+    ],
+    "writingTask": {
+      "taskType": "Task 2",
+      "prompt": "Because generative artificial intelligence can now draft essays and solve complex analytical problems, some educators argue that traditional written assignments are no longer an effective way to evaluate students. To what extent do you agree or disagree?",
+      "minWords": 250,
+      "suggestedTimeMinutes": 40,
+      "band8Outline": [
+        "Introduction: Acknowledge the disruption generative AI poses to unsupervised take-home essays; state a nuanced position (agree that unmonitored essays alone are obsolete, but disagree with abandoning written assessment altogether).",
+        "Body Paragraph 1 (Why traditional take-home essays fall short): Explain how effortless AI prose undermines academic integrity and masks whether learners have engaged in desirable cognitive struggle.",
+        "Body Paragraph 2 (How writing assessment should evolve): Propose staged assessments—combining in-class drafting, process portfolios, and brief oral defenses—to preserve writing as a tool for structured thinking.",
+        "Conclusion: Reaffirm that assessment should adapt its format rather than discard writing, ensuring students build independent analytical judgment alongside digital fluency."
+      ],
+      "keyVocabulary": [
+        { "term": "cognitive offloading", "meaning": "sự ủy thác gánh nặng nhận thức cho công cụ bên ngoài" },
+        { "term": "desirable difficulty", "meaning": "độ khó cần thiết giúp củng cố tư duy và trí nhớ sâu" },
+        { "term": "intellectual atrophy", "meaning": "sự suy giảm năng lực tư duy do ít rèn luyện" },
+        { "term": "academic integrity", "meaning": "tính liêm chính học thuật" },
+        { "term": "staged assessment", "meaning": "đánh giá theo từng giai đoạn quá trình" }
+      ],
+      "sampleParagraph": "While unsupervised take-home essays have undoubtedly lost reliability as standalone indicators of student mastery, abandoning written assessment altogether would be deeply counterproductive. Writing is not merely a vehicle for displaying memorized information; it is the primary discipline through which learners test logical coherence, weigh conflicting evidence, and refine nuanced arguments. Rather than discarding essays, universities should modernize them through staged assessment—requiring students to submit annotated research notes, draft core outlines in invigilated settings, and defend their conclusions orally. Such reforms preserve the irreplaceable cognitive rigor of writing while neutralizing passive reliance on algorithmic shortcuts."
+    }
+  },
+  {
+    "id": "ielts-2026-03",
+    "examType": "ielts",
+    "track": "general",
+    "year": 2026,
+    "testNumber": 3,
+    "code": "IELTS-2026-T03",
+    "title": "Đề luyện IELTS General 2026 — Test 03",
+    "subtitle": "Tình nguyện cộng đồng và hòa nhập khi chuyển nơi làm việc",
+    "theme": "Community Volunteering & Workplace Relocation",
+    "difficulty": "Cơ bản",
+    "targetScore": "Band 5.5–7.0",
+    "durationMinutes": 30,
+    "totalQuestions": 18,
+    "listeningCount": 8,
+    "readingCount": 10,
+    "hasWritingTask": true,
+    "tags": ["IELTS 2026", "General", "Community", "Workplace"],
+    "dataFile": "/data/exams/ielts-2026.json",
+    "sections": [
+      {
+        "id": "ielts-2026-03-s1",
+        "skill": "listening",
+        "partLabel": "Listening Part 1: Everyday Dialogue",
+        "title": "Signing Up for a Weekend Riverbank Clean-Up",
+        "instructions": "Listen to a new resident calling a community volunteer hub in Brisbane to register for a weekend volunteering project. Answer Questions 1–4.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Coordinator",
+            "gender": "female",
+            "text": "Hello, Brisbane Community Volunteer Hub, Tessa speaking. How can I help?"
+          },
+          {
+            "speaker": "Caller",
+            "gender": "male",
+            "text": "Hi Tessa. I just relocated here for work last week, and I'd love to join this Sunday's riverbank clean-up to meet people locally."
+          },
+          {
+            "speaker": "Coordinator",
+            "gender": "female",
+            "text": "Welcome to Brisbane! We'd be delighted to have you. Could I take your full name for the attendance sheet?"
+          },
+          {
+            "speaker": "Caller",
+            "gender": "male",
+            "text": "Sure, it's Daniel Kowalski—that's K-O-W-A-L-S-K-I."
+          },
+          {
+            "speaker": "Coordinator",
+            "gender": "female",
+            "text": "Got it, thank you. We meet at Riverside Jetty, Gate 3. The clean-up shift starts at 8:15 and wraps up around 11:45, followed by a free barbecue."
+          },
+          {
+            "speaker": "Caller",
+            "gender": "male",
+            "text": "Sounds great! Is there parking close to Gate 3?"
+          },
+          {
+            "speaker": "Coordinator",
+            "gender": "female",
+            "text": "Use the North car park—it's free for volunteers. Don't try the South lot because council crews are resurfacing it all weekend."
+          },
+          {
+            "speaker": "Caller",
+            "gender": "male",
+            "text": "Thanks for the heads-up. Do I need to bring gloves or rubbish bags?"
+          },
+          {
+            "speaker": "Coordinator",
+            "gender": "female",
+            "text": "We supply heavy-duty gloves, litter pickers, and high-visibility vests, so just wear closed-toe boots and bring a reusable water bottle."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2026-03-q1",
+            "number": 1,
+            "type": "fill_blank",
+            "prompt": "Complete the volunteer form. Write ONE WORD ONLY.\nVolunteer name: Daniel ______",
+            "correctAnswer": "Kowalski",
+            "acceptableAnswers": ["Kowalski", "kowalski"],
+            "explanation": "Người gọi đánh vần rõ họ của mình: 'Daniel Kowalski—that's K-O-W-A-L-S-K-I.'",
+            "hint": "Nghe phần đánh vần từng chữ cái của họ người gọi."
+          },
+          {
+            "id": "ielts-2026-03-q2",
+            "number": 2,
+            "type": "fill_blank",
+            "prompt": "Complete the volunteer form. Write ONE WORD AND/OR A NUMBER.\nClean-up shift start time: ______",
+            "correctAnswer": "8:15",
+            "acceptableAnswers": ["8:15", "8:15 am", "8:15 a.m.", "8.15", "eight fifteen", "quarter past eight"],
+            "explanation": "Điều phối viên cho biết giờ bắt đầu ca dọn dẹp: 'The clean-up shift starts at 8:15 and wraps up around 11:45'.",
+            "hint": "Chú ý phân biệt giờ bắt đầu (start) và giờ kết thúc (wraps up)."
+          },
+          {
+            "id": "ielts-2026-03-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Why should volunteers avoid parking in the South car park?",
+            "options": [
+              "It charges a high hourly fee on Sundays",
+              "It is reserved for ferry passengers only",
+              "Road crews are resurfacing it over the weekend",
+              "It is too far from Riverside Jetty Gate 3"
+            ],
+            "correctAnswer": "Road crews are resurfacing it over the weekend",
+            "explanation": "Tessa dặn rõ: \"Don't try the South lot because council crews are resurfacing it all weekend.\"",
+            "hint": "Nghe lý do ngay sau câu 'Don't try the South lot...'."
+          },
+          {
+            "id": "ielts-2026-03-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Which item must volunteers bring themselves?",
+            "options": [
+              "Heavy-duty gardening gloves",
+              "A high-visibility safety vest",
+              "A reusable water bottle",
+              "Large rubbish collection bags"
+            ],
+            "correctAnswer": "A reusable water bottle",
+            "explanation": "Ban tổ chức cấp găng tay, kẹp gắp rác và áo phản quang; tình nguyện viên cần tự mang giày bít mũi và bình nước tái sử dụng: 'wear closed-toe boots and bring a reusable water bottle.'",
+            "hint": "Phân biệt đồ ban tổ chức cung cấp ('We supply...') và đồ tự mang ('bring...')."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2026-03-s2",
+        "skill": "listening",
+        "partLabel": "Listening Part 4: Lecture / Briefing",
+        "title": "Staff Briefing: Manchester Office Relocation Package",
+        "instructions": "Listen to a Human Resources manager briefing employees who are transferring to a new regional office. Answer Questions 5–8.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "HR Manager",
+            "gender": "male",
+            "text": "Good afternoon, everyone, and thank you for joining today's relocation briefing ahead of our Manchester regional hub opening in September."
+          },
+          {
+            "speaker": "HR Manager",
+            "gender": "male",
+            "text": "First, regarding housing: to give you breathing room while house-hunting, the company provides fully furnished corporate apartments near the city centre for up to 6 weeks free of charge."
+          },
+          {
+            "speaker": "HR Manager",
+            "gender": "male",
+            "text": "In addition, each transferring employee receives a moving allowance of up to two thousand five hundred pounds for removal vans and utility setup. Please keep all itemized receipts and upload them to the HR portal within thirty days so payroll can reimburse you."
+          },
+          {
+            "speaker": "HR Manager",
+            "gender": "male",
+            "text": "Once your first month of in-office onboarding finishes, you may switch to our hybrid schedule—three days in Manchester and two remote—and we subsidize 40% of an annual commuter rail pass."
+          },
+          {
+            "speaker": "HR Manager",
+            "gender": "male",
+            "text": "Finally, every transferee is automatically paired with a Manchester-based colleague through our buddy scheme, giving you a friendly local contact for advice on neighbourhoods, local doctors, and community clubs."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2026-03-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "How do employees receive payment for their moving expenses?",
+            "options": [
+              "As a cash advance paid two months before moving",
+              "By submitting itemized receipts online within 30 days",
+              "Through direct invoices sent by removal firms to payroll",
+              "As an automatic bonus added to their December salary"
+            ],
+            "correctAnswer": "By submitting itemized receipts online within 30 days",
+            "explanation": "Quản lý nhân sự hướng dẫn: 'Please keep all itemized receipts and upload them to the HR portal within thirty days so payroll can reimburse you.'",
+            "hint": "Nghe thủ tục hoàn chi phí chuyển nhà ở đoạn giữa."
+          },
+          {
+            "id": "ielts-2026-03-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "What is the main purpose of the company's 'buddy scheme'?",
+            "options": [
+              "To share commuter carpool costs with teammates",
+              "To train new hires on regional accounting software",
+              "To offer practical local guidance on settling into Manchester",
+              "To negotiate lower rent with city-centre landlords"
+            ],
+            "correctAnswer": "To offer practical local guidance on settling into Manchester",
+            "explanation": "Đoạn cuối nêu rõ: 'giving you a friendly local contact for advice on neighbourhoods, local doctors, and community clubs.'",
+            "hint": "Nghe mục đích ghép đôi với đồng nghiệp bản địa ở lượt cuối."
+          },
+          {
+            "id": "ielts-2026-03-q7",
+            "number": 7,
+            "type": "fill_blank",
+            "prompt": "Complete the briefing note. Write ONE WORD AND/OR A NUMBER.\nFree furnished corporate apartments are available for up to ______ weeks.",
+            "correctAnswer": "6",
+            "acceptableAnswers": ["6", "six", "Six"],
+            "explanation": "Thông tin nhà ở tạm thời: 'the company provides fully furnished corporate apartments near the city centre for up to 6 weeks free of charge.'",
+            "hint": "Nghe số tuần tối đa được ở căn hộ công ty miễn phí."
+          },
+          {
+            "id": "ielts-2026-03-q8",
+            "number": 8,
+            "type": "fill_blank",
+            "prompt": "Complete the briefing note. Write ONE WORD AND/OR A NUMBER.\nThe employer covers ______ of the price of an annual commuter rail pass.",
+            "correctAnswer": "40%",
+            "acceptableAnswers": ["40%", "40 percent", "40 per cent", "forty percent", "forty per cent", "40"],
+            "explanation": "Chính sách đi lại nêu rõ: 'we subsidize 40% of an annual commuter rail pass.'",
+            "hint": "Nghe tỷ lệ phần trăm hỗ trợ vé tàu năm."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2026-03-s3",
+        "skill": "reading",
+        "partLabel": "Reading Passage",
+        "title": "Settling In: A Practical Guide to Workplace Relocation and Local Volunteering",
+        "instructions": "Read the information text carefully and answer Questions 9–18.",
+        "passageTitle": "Settling In: A Practical Guide to Workplace Relocation and Local Volunteering",
+        "passageType": "General Reading Text",
+        "passage": "[A] Relocating to a new city for a job promotion or company transfer involves far more than booking a removal van and signing a lease. While human resources teams typically arrange furniture shipping and temporary accommodation, the less visible challenge of building a social circle often determines whether an employee genuinely thrives after the initial excitement fades.\n\n[B] Before committing to a long-term flat, relocation advisors recommend visiting shortlisted neighbourhoods twice: once during a weekday morning rush hour and again on a Saturday evening. Testing actual bus or train intervals, checking supermarket hours, and listening for late-night street noise can prevent costly regrets once you are locked into a twelve-month tenancy agreement.\n\n[C] After everyday logistics are in place, joining a local volunteer group is among the quickest ways to feel at home. Helping out at a community food pantry, restoring coastal trails, or tutoring local teenagers introduces newcomers to neighbours from varied ages and professions beyond their immediate office. Even committing three hours every second weekend creates a reliable routine and a genuine sense of belonging.\n\n[D] Most municipal councils maintain searchable online volunteer directories that let applicants filter roles by schedule, physical activity level, and required paperwork. Keep in mind that positions involving children or elderly residents normally require a standard background clearance that can take up to two weeks to process. New arrivals are therefore advised to register early and start with one-off park clean-ups or cultural festivals while waiting for approval.",
+        "questions": [
+          {
+            "id": "ielts-2026-03-q9",
+            "number": 9,
+            "type": "true_false_ng",
+            "prompt": "Employer relocation teams usually handle both furniture shipping and helping staff make personal friends.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [A] nêu rõ bộ phận nhân sự thường sắp xếp vận chuyển đồ và chỗ ở tạm, còn việc xây dựng vòng tròn xã hội là thách thức âm thầm mà bản thân người chuyển đến phải đối mặt.",
+            "hint": "Đọc câu thứ hai của đoạn [A] để phân biệt việc HR làm và việc không thuộc HR."
+          },
+          {
+            "id": "ielts-2026-03-q10",
+            "number": 10,
+            "type": "true_false_ng",
+            "prompt": "Inspecting a prospective neighbourhood at two different times of the week helps renters avoid unexpected issues.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Đoạn [B] khuyên nên đến xem vào sáng ngày thường giờ cao điểm và tối thứ Bảy để kiểm tra giao thông, siêu thị và tiếng ồn, giúp tránh hối tiếc sau khi ký hợp đồng thuê.",
+            "hint": "Xem lời khuyên của cố vấn chuyển chỗ ở trong đoạn [B]."
+          },
+          {
+            "id": "ielts-2026-03-q11",
+            "number": 11,
+            "type": "true_false_ng",
+            "prompt": "Most volunteers in municipal directories prefer environmental projects over mentoring teenagers.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "NOT GIVEN",
+            "explanation": "Đoạn [C] chỉ liệt kê ví dụ các hoạt động tình nguyện khác nhau chứ không hề so sánh sở thích hay mức độ phổ biến giữa dự án môi trường và kèm cặp thanh thiếu niên.",
+            "hint": "Kiểm tra xem bài có thống kê hoạt động nào được ưa chuộng hơn không."
+          },
+          {
+            "id": "ielts-2026-03-q12",
+            "number": 12,
+            "type": "true_false_ng",
+            "prompt": "All community volunteer roles require applicants to wait two weeks for a background check before starting.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [D] nêu rõ chỉ những vị trí liên quan đến trẻ em hoặc người cao tuổi mới thường cần kiểm tra lý lịch; người mới có thể tham gia ngay các sự kiện dọn công viên hoặc lễ hội một lần trong lúc chờ.",
+            "hint": "Chú ý từ tuyệt đối 'All' và so sánh với đoạn [D]."
+          },
+          {
+            "id": "ielts-2026-03-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "Why does Paragraph B suggest visiting a shortlisted district on a weekday morning?",
+            "options": [
+              "To negotiate lower deposits directly with landlords",
+              "To observe real rush-hour public transport frequency",
+              "To meet local council volunteer coordinators in person",
+              "To compare rental prices across neighbouring towns"
+            ],
+            "correctAnswer": "To observe real rush-hour public transport frequency",
+            "explanation": "Đoạn [B] gợi ý đi vào giờ cao điểm sáng ngày thường để 'Testing actual bus or train intervals' (kiểm tra tần suất xe buýt/tàu thực tế).",
+            "hint": "Liên hệ 'weekday morning rush hour' với các việc cần kiểm tra ở câu kế tiếp."
+          },
+          {
+            "id": "ielts-2026-03-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "What benefit of local volunteering is emphasized in Paragraph C?",
+            "options": [
+              "It counts toward paid leave at most large companies",
+              "It connects newcomers with residents outside their workplace",
+              "It provides free accommodation during the first month",
+              "It guarantees faster promotion within regional offices"
+            ],
+            "correctAnswer": "It connects newcomers with residents outside their workplace",
+            "explanation": "Đoạn [C] viết: 'introduces newcomers to neighbours from varied ages and professions beyond their immediate office.'",
+            "hint": "Xem lợi ích kết nối xã hội được nhấn mạnh ở đoạn [C]."
+          },
+          {
+            "id": "ielts-2026-03-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "What should newcomers do if they want to volunteer immediately while awaiting clearance?",
+            "options": [
+              "Apply for paid administrative work at the council",
+              "Join one-off outdoor clean-ups or local festivals",
+              "Submit a recommendation letter from a former landlord",
+              "Wait until they have lived in the city for six months"
+            ],
+            "correctAnswer": "Join one-off outdoor clean-ups or local festivals",
+            "explanation": "Câu cuối đoạn [D]: 'start with one-off park clean-ups or cultural festivals while waiting for approval.'",
+            "hint": "Đọc câu cuối cùng của đoạn [D]."
+          },
+          {
+            "id": "ielts-2026-03-q16",
+            "number": 16,
+            "type": "fill_blank",
+            "prompt": "Complete the sentence below. Choose NO MORE THAN TWO WORDS from the passage.\nInspecting a district carefully helps renters avoid regrets after signing a twelve-month ______.",
+            "correctAnswer": "tenancy agreement",
+            "acceptableAnswers": ["tenancy agreement", "Tenancy agreement"],
+            "explanation": "Cuối đoạn [B]: 'once you are locked into a twelve-month tenancy agreement.'",
+            "hint": "Tìm cụm 2 từ đứng ngay sau 'twelve-month' ở đoạn [B]."
+          },
+          {
+            "id": "ielts-2026-03-q17",
+            "number": 17,
+            "type": "fill_blank",
+            "prompt": "Complete the sentence below. Choose NO MORE THAN TWO WORDS from the passage.\nVolunteer roles involving children or older adults usually require a standard ______ before you can begin.",
+            "correctAnswer": "background clearance",
+            "acceptableAnswers": ["background clearance", "Background clearance"],
+            "explanation": "Đoạn [D] ghi rõ: 'positions involving children or elderly residents normally require a standard background clearance'.",
+            "hint": "Tìm cụm 2 từ đứng sau 'require a standard...' ở đoạn [D]."
+          },
+          {
+            "id": "ielts-2026-03-q18",
+            "number": 18,
+            "type": "matching",
+            "prompt": "Which paragraph gives advice on evaluating potential residential areas prior to renting?",
+            "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"],
+            "correctAnswer": "Paragraph B",
+            "explanation": "Đoạn [B] đưa ra hướng dẫn cụ thể về việc khảo sát khu dân cư vào sáng ngày thường và tối thứ Bảy trước khi thuê nhà dài hạn.",
+            "hint": "Tìm đoạn nói về việc kiểm tra khu phố trước khi ký hợp đồng thuê."
+          }
+        ]
+      }
+    ],
+    "writingTask": {
+      "taskType": "Task 1",
+      "prompt": "You have recently relocated to a new city for your job and would like to join a local community volunteer organization. Write a letter to the volunteer coordinator. In your letter:\n- explain why you recently moved to the area\n- describe what skills or experience you can offer\n- ask about upcoming weekend projects and any registration requirements.",
+      "minWords": 150,
+      "suggestedTimeMinutes": 20,
+      "band8Outline": [
+        "Salutation & Purpose (Semi-formal): Open politely ('Dear Volunteer Coordinator,') and state that you recently relocated for work and wish to contribute to local weekend projects.",
+        "Bullet 1 (Reason for moving): Briefly explain your job transfer to the regional branch and your desire to settle in and meet residents outside the office.",
+        "Bullet 2 (Skills & experience): Highlight practical strengths such as event logistics, basic first aid, or prior park conservation work.",
+        "Bullet 3 & Closing (Questions & sign-off): Ask about upcoming Saturday/Sunday opportunities, whether a background check is needed, and close warmly ('Yours faithfully,')."
+      ],
+      "keyVocabulary": [
+        { "term": "relocate for work", "meaning": "chuyển nơi sinh sống vì công việc" },
+        { "term": "put down roots", "meaning": "ổn định cuộc sống và gắn bó với nơi ở mới" },
+        { "term": "hands-on experience", "meaning": "kinh nghiệm thực tế trực tiếp" },
+        { "term": "background clearance", "meaning": "giấy xác nhận lý lịch tư pháp / kiểm tra lý lịch" },
+        { "term": "make a meaningful contribution", "meaning": "đóng góp thiết thực, ý nghĩa" }
+      ],
+      "sampleParagraph": "I relocated to Brisbane three weeks ago after accepting a transfer to my company's regional logistics office, and I am eager to put down roots by contributing to the local community outside working hours. In my previous city, I spent two years helping organize neighbourhood tree-planting days and coordinating donation drives at a community food bank, so I bring hands-on experience in both outdoor conservation and event scheduling. Could you let me know which weekend projects are open to new volunteers this month, and whether I need to submit any identification or complete a background clearance before attending?"
+    }
+  }
+]

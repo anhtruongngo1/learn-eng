@@ -1,0 +1,1366 @@
+[
+  {
+    "id": "ielts-2023-01",
+    "examType": "ielts",
+    "track": "academic",
+    "year": 2023,
+    "testNumber": 1,
+    "code": "IELTS-2023-T01",
+    "title": "Đề luyện IELTS Academic 2023 — Test 01",
+    "subtitle": "Bảo tồn loài thụ phấn & Nuôi ong đô thị",
+    "theme": "Pollinator Conservation & Urban Beekeeping",
+    "difficulty": "Trung bình",
+    "targetScore": "Band 6.5–8.0",
+    "durationMinutes": 30,
+    "totalQuestions": 18,
+    "listeningCount": 8,
+    "readingCount": 10,
+    "hasWritingTask": true,
+    "tags": ["Academic", "Ecology", "Pollinators", "Urban Nature"],
+    "dataFile": "/data/exams/ielts-2023.json",
+    "sections": [
+      {
+        "id": "ielts-2023-01-s1",
+        "skill": "listening",
+        "partLabel": "Listening Part 1: Everyday Dialogue",
+        "title": "Joining a Community Rooftop Beekeeping Course",
+        "instructions": "Listen to a telephone conversation between a resident and a community garden coordinator about a beginner beekeeping course. Answer questions 1 to 4.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Coordinator",
+            "gender": "female",
+            "text": "Good afternoon, Meadowbrook Community Apiary. Tessa speaking. How can I help?"
+          },
+          {
+            "speaker": "Oliver",
+            "gender": "male",
+            "text": "Hi Tessa. I'd like to sign up for the weekend beginner beekeeping course starting in April. Are there still places left?"
+          },
+          {
+            "speaker": "Coordinator",
+            "gender": "female",
+            "text": "The April intake is actually full, I'm sorry, because we cap each class at ten people. However, we've just opened an extra cohort starting on the thirteenth of May."
+          },
+          {
+            "speaker": "Oliver",
+            "gender": "male",
+            "text": "May thirteenth suits me even better. How much does the four-week course cost, and do I have to buy my own protective suit?"
+          },
+          {
+            "speaker": "Coordinator",
+            "gender": "female",
+            "text": "The fee is seventy-five pounds, which covers all handouts and hive inspections. We lend out veiled jackets and smokers during class, though you must bring your own sturdy leather gloves and Wellington boots."
+          },
+          {
+            "speaker": "Oliver",
+            "gender": "male",
+            "text": "Fair enough. Where exactly do the practical sessions take place?"
+          },
+          {
+            "speaker": "Coordinator",
+            "gender": "female",
+            "text": "We meet on the rooftop terrace of the Old Mill Library—enter via the side staircase on Bramble Lane, as the main library doors are locked on Sundays."
+          },
+          {
+            "speaker": "Oliver",
+            "gender": "male",
+            "text": "Got it, Bramble Lane side stairs. Please reserve a place for Oliver Bennett."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2023-01-q1",
+            "number": 1,
+            "type": "fill_blank",
+            "prompt": "Write ONE NUMBER ONLY. How much does the four-week beginner beekeeping course cost (in pounds)? £____",
+            "correctAnswer": "75",
+            "acceptableAnswers": ["75", "£75", "seventy-five", "seventy five"],
+            "explanation": "Tessa cho biết học phí: \"The fee is seventy-five pounds, which covers all handouts and hive inspections.\"",
+            "hint": "Nghe mức học phí của khóa học kéo dài bốn tuần."
+          },
+          {
+            "id": "ielts-2023-01-q2",
+            "number": 2,
+            "type": "fill_blank",
+            "prompt": "Write NO MORE THAN TWO WORDS. On Sundays, course participants must use the side staircase on ____ to reach the rooftop.",
+            "correctAnswer": "Bramble Lane",
+            "acceptableAnswers": ["Bramble Lane", "bramble lane"],
+            "explanation": "Tessa hướng dẫn: \"enter via the side staircase on Bramble Lane, as the main library doors are locked on Sundays.\"",
+            "hint": "Tên con đường nơi có cầu thang bên hông thư viện."
+          },
+          {
+            "id": "ielts-2023-01-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Why can Oliver NOT join the April beekeeping class?",
+            "options": [
+              "The instructor is away in April",
+              "The rooftop terrace is being repaired",
+              "All ten places in the April class are already taken",
+              "April weather is too cold to open beehives"
+            ],
+            "correctAnswer": "All ten places in the April class are already taken",
+            "explanation": "Tessa giải thích: \"The April intake is actually full, I'm sorry, because we cap each class at ten people.\""
+          },
+          {
+            "id": "ielts-2023-01-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Which items must students supply themselves for the practical sessions?",
+            "options": [
+              "Veiled jackets and hive smokers",
+              "Leather gloves and Wellington boots",
+              "Printed course handouts and notebooks",
+              "Empty honey jars and wax frames"
+            ],
+            "correctAnswer": "Leather gloves and Wellington boots",
+            "explanation": "Tessa nói: \"We lend out veiled jackets and smokers during class, though you must bring your own sturdy leather gloves and Wellington boots.\""
+          }
+        ]
+      },
+      {
+        "id": "ielts-2023-01-s2",
+        "skill": "listening",
+        "partLabel": "Listening Part 4: Lecture / Briefing",
+        "title": "Why Wild Solitary Bees Matter More Than We Think",
+        "instructions": "Listen to an ecology lecture on native pollinators and crop production. Answer questions 5 to 8.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "When campaigns urge the public to save the bees, most people immediately picture the European honeybee living in bustling wooden hives. Yet honeybees represent just one species out of more than twenty thousand bee species worldwide, the vast majority of which are wild and solitary."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "Unlike hive-dwelling honeybees, solitary bees such as mason bees and leafcutter bees do not produce honey or defend a queen, so they almost never sting. Roughly seventy percent of wild bee species nest in bare sandy soil rather than hollow stems."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "From an agricultural standpoint, wild bees are surprisingly superior pollinators for many orchard crops. Honeybees pack pollen neatly into damp pellets on their hind legs, whereas mason bees carry loose dry pollen across their hairy bellies, transferring up to ten times more grains per flower visit."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "Moreover, bumblebees can perform 'buzz pollination'—vibrating their flight muscles to shake tightly locked pollen out of tomato and blueberry blossoms, a technique honeybees are physically unable to perform."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2023-01-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "Why are mason bees more effective than honeybees at pollinating many orchard flowers?",
+            "options": [
+              "They fly longer distances during rainy weather",
+              "They carry loose dry pollen on their undersides rather than damp pellets",
+              "They live in much larger colonies inside orchards",
+              "They stay active throughout the winter months"
+            ],
+            "correctAnswer": "They carry loose dry pollen on their undersides rather than damp pellets",
+            "explanation": "Giảng viên giải thích: \"Honeybees pack pollen neatly into damp pellets on their hind legs, whereas mason bees carry loose dry pollen across their hairy bellies, transferring up to ten times more grains per flower visit.\""
+          },
+          {
+            "id": "ielts-2023-01-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "What distinguishes bumblebees from honeybees when pollinating tomatoes and blueberries?",
+            "options": [
+              "Bumblebees chew holes in the petals to reach nectar",
+              "Bumblebees vibrate their flight muscles to shake pollen free",
+              "Bumblebees only visit flowers early in the morning",
+              "Bumblebees build their nests directly under blueberry bushes"
+            ],
+            "correctAnswer": "Bumblebees vibrate their flight muscles to shake pollen free",
+            "explanation": "Bài giảng nêu: \"bumblebees can perform 'buzz pollination'—vibrating their flight muscles to shake tightly locked pollen out of tomato and blueberry blossoms, a technique honeybees are physically unable to perform.\""
+          },
+          {
+            "id": "ielts-2023-01-q7",
+            "number": 7,
+            "type": "fill_blank",
+            "prompt": "Write ONE NUMBER ONLY. Approximately ____ percent of wild bee species build their nests in bare sandy soil.",
+            "correctAnswer": "70",
+            "acceptableAnswers": ["70", "seventy"],
+            "explanation": "Giảng viên nói: \"Roughly seventy percent of wild bee species nest in bare sandy soil rather than hollow stems.\"",
+            "hint": "Tỷ lệ phần trăm các loài ong hoang dã làm tổ trong đất cát."
+          },
+          {
+            "id": "ielts-2023-01-q8",
+            "number": 8,
+            "type": "fill_blank",
+            "prompt": "Write ONE WORD ONLY. Bumblebees release pollen from tomato flowers through a vibration technique called ____ pollination.",
+            "correctAnswer": "buzz",
+            "acceptableAnswers": ["buzz", "Buzz"],
+            "explanation": "Giảng viên nói rõ: \"bumblebees can perform 'buzz pollination'\".",
+            "hint": "Thuật ngữ đứng trước từ 'pollination' ở đoạn cuối bài giảng."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2023-01-s3",
+        "skill": "reading",
+        "partLabel": "Reading Passage",
+        "title": "The Unintended Side Effects of Rooftop Beekeeping",
+        "instructions": "Read the passage carefully and answer questions 9 to 18.",
+        "passageTitle": "The Unintended Side Effects of Rooftop Beekeeping",
+        "passageType": "Environmental Science Feature",
+        "passage": "[A] Over the past decade, installing honeybee hives on hotel roofs, corporate towers, and university campuses has become a fashionable emblem of urban sustainability. In London alone, the density of registered hives rose from fewer than two per square kilometre in 2010 to more than ten by 2022, while Paris and Montreal witnessed similar booms. Corporations frequently advertise rooftop honey jars as proof that they are rescuing endangered pollinators from global decline.\n\n[B] Ecologists, however, increasingly warn that equating honeybee keeping with wildlife conservation rests on a biological misunderstanding. The Western honeybee (Apis mellifera) is a managed livestock species—not an endangered wild animal—comparable to raising chickens in order to save native songbirds. A single well-tended hive houses up to fifty thousand foraging workers that rapidly strip nectar and pollen from urban parks, leaving far less food for rare native bumblebees, hoverflies, and solitary bees.\n\n[C] Field surveys in Montreal and Zurich have documented clear ecological spillover effects. In neighbourhoods with high concentrations of rooftop hives, wild bee species richness fell by up to thirty percent within two kilometres of dense apiaries. Equally concerning is pathogen transmission: when managed honeybees and wild insects visit the same flower heads, viruses such as deformed wing virus can pass onto native bumblebees via contaminated pollen grains, weakening colonies that lack human veterinary care.\n\n[D] Conservationists do not call for banning urban beekeeping altogether, acknowledging its educational power in reconnecting city dwellers with food systems. Instead, researchers recommend a shift in priorities: before adding another rooftop hive, cities should calculate local floral carrying capacity and expand year-round nectar corridors. Replacing manicured grass lawns with native clover, thyme, and flowering shrubs—alongside leaving small patches of unmulched soil for ground-nesting insects—delivers far broader biodiversity gains than installing hives ever could.",
+        "questions": [
+          {
+            "id": "ielts-2023-01-q9",
+            "number": 9,
+            "type": "true_false_ng",
+            "prompt": "Between 2010 and 2022, the density of registered honeybee hives in London increased more than fivefold.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Đoạn [A] ghi: \"the density of registered hives rose from fewer than two per square kilometre in 2010 to more than ten by 2022\" (từ dưới 2 lên hơn 10, tức tăng hơn 5 lần)."
+          },
+          {
+            "id": "ielts-2023-01-q10",
+            "number": 10,
+            "type": "true_false_ng",
+            "prompt": "Ecologists classify the Western honeybee as an endangered wild species.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [B] khẳng định ngược lại: \"The Western honeybee (Apis mellifera) is a managed livestock species—not an endangered wild animal\"."
+          },
+          {
+            "id": "ielts-2023-01-q11",
+            "number": 11,
+            "type": "true_false_ng",
+            "prompt": "Montreal has recently introduced a municipal law restricting the number of hives allowed per rooftop.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "NOT GIVEN",
+            "explanation": "Đoạn [A] và [C] chỉ đề cập sự bùng nổ tổ ong và khảo sát thực địa ở Montreal, không hề nhắc tới việc thành phố này ban hành luật hạn chế số lượng tổ ong."
+          },
+          {
+            "id": "ielts-2023-01-q12",
+            "number": 12,
+            "type": "true_false_ng",
+            "prompt": "Most conservation scientists argue that all beekeeping inside cities should be completely prohibited.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Câu đầu đoạn [D] nêu rõ: \"Conservationists do not call for banning urban beekeeping altogether, acknowledging its educational power\"."
+          },
+          {
+            "id": "ielts-2023-01-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "Why does the author compare keeping honeybees for conservation to raising chickens to protect wild songbirds?",
+            "options": [
+              "Because chickens and honeybees both eat native insects",
+              "Because honeybees are a domesticated species rather than threatened wildlife",
+              "Because both animals require expensive rooftop shelters",
+              "Because honeybees cannot survive without bird populations"
+            ],
+            "correctAnswer": "Because honeybees are a domesticated species rather than threatened wildlife",
+            "explanation": "Đoạn [B] viết: \"The Western honeybee (Apis mellifera) is a managed livestock species—not an endangered wild animal—comparable to raising chickens in order to save native songbirds.\""
+          },
+          {
+            "id": "ielts-2023-01-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "How can viruses spread from managed honeybees to wild bumblebees according to paragraph C?",
+            "options": [
+              "Through rainwater runoff from rooftop hives",
+              "When wild bees steal honey from wooden boxes",
+              "Via contaminated pollen left on shared flowers",
+              "Through soil bacteria found in city parks"
+            ],
+            "correctAnswer": "Via contaminated pollen left on shared flowers",
+            "explanation": "Đoạn [C] nêu rõ: \"when managed honeybees and wild insects visit the same flower heads, viruses such as deformed wing virus can pass onto native bumblebees via contaminated pollen grains\"."
+          },
+          {
+            "id": "ielts-2023-01-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Which measure do researchers recommend as a better way to boost urban biodiversity?",
+            "options": [
+              "Replacing short grass lawns with native flowering plants and bare soil patches",
+              "Covering all park soil with thick layers of wood mulch",
+              "Importing solitary bee colonies from rural farms",
+              "Taxing hotels that sell rooftop honey to tourists"
+            ],
+            "correctAnswer": "Replacing short grass lawns with native flowering plants and bare soil patches",
+            "explanation": "Đoạn [D] khuyến nghị: \"Replacing manicured grass lawns with native clover, thyme, and flowering shrubs—alongside leaving small patches of unmulched soil for ground-nesting insects—delivers far broader biodiversity gains\"."
+          },
+          {
+            "id": "ielts-2023-01-q16",
+            "number": 16,
+            "type": "fill_blank",
+            "prompt": "Write ONE NUMBER ONLY from the passage. A single well-managed honeybee hive can contain as many as ____ foraging workers.",
+            "correctAnswer": "50,000",
+            "acceptableAnswers": ["50,000", "50000", "fifty thousand"],
+            "explanation": "Đoạn [B] viết: \"A single well-tended hive houses up to fifty thousand foraging workers\".",
+            "hint": "Số lượng ong thợ đi kiếm ăn trong một tổ ong ở đoạn [B]."
+          },
+          {
+            "id": "ielts-2023-01-q17",
+            "number": 17,
+            "type": "fill_blank",
+            "prompt": "Write NO MORE THAN TWO WORDS from the passage. In neighbourhoods dense with rooftop hives, wild bee ____ declined by up to thirty percent.",
+            "correctAnswer": "species richness",
+            "acceptableAnswers": ["species richness", "Species richness"],
+            "explanation": "Đoạn [C] ghi: \"wild bee species richness fell by up to thirty percent within two kilometres of dense apiaries.\"",
+            "hint": "Cụm danh từ 2 từ chỉ mức độ đa dạng loài ong hoang dã ở đoạn [C]."
+          },
+          {
+            "id": "ielts-2023-01-q18",
+            "number": 18,
+            "type": "matching",
+            "prompt": "Which paragraph presents field evidence of both reduced wild bee diversity and disease transmission?",
+            "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"],
+            "correctAnswer": "Paragraph C",
+            "explanation": "Đoạn [C] dẫn khảo sát tại Montreal và Zurich cho thấy đa dạng loài ong hoang dã giảm 30% và virus cánh biến dạng lây lan qua phấn hoa."
+          }
+        ]
+      }
+    ],
+    "writingTask": {
+      "taskType": "Task 2",
+      "prompt": "Cities are increasingly replacing natural green spaces with concrete buildings, contributing to a steep decline in local wildlife and pollinating insects. What are the main causes of this loss, and what practical steps can urban planners and citizens take to reverse it?",
+      "minWords": 250,
+      "suggestedTimeMinutes": 40,
+      "band8Outline": [
+        "Introduction: Paraphrase tình trạng suy giảm động vật hoang dã và côn trùng thụ phấn tại đô thị; nêu rõ bài viết phân tích nguyên nhân chính và giải pháp thực tế.",
+        "Body 1 (Nguyên nhân chính): Mất sinh cảnh do bê tông hóa và bãi cỏ nhân tạo đơn điệu; ô nhiễm ánh sáng ban đêm và lạm dụng thuốc trừ sâu trong công viên.",
+        "Body 2 (Giải pháp từ nhà quy hoạch & người dân): Chính quyền tạo hành lang thực vật bản địa, giảm tần suất cắt cỏ và hạn chế hóa chất; người dân trồng hoa bản địa ở ban công và tránh dùng thuốc diệt cỏ.",
+        "Conclusion: Tóm lược lại rằng bảo vệ đa dạng sinh học đô thị không đòi hỏi những dự án xa xỉ mà bắt đầu từ thay đổi cách quản lý không gian xanh hiện có."
+      ],
+      "keyVocabulary": [
+        { "term": "habitat fragmentation", "meaning": "sự phân mảnh môi trường sống" },
+        { "term": "monoculture lawns", "meaning": "bãi cỏ đơn canh (một loài duy nhất)" },
+        { "term": "ecological corridors", "meaning": "hành lang sinh thái" },
+        { "term": "chemical pesticides", "meaning": "thuốc trừ sâu hóa học" },
+        { "term": "native flora", "meaning": "hệ thực vật bản địa" }
+      ],
+      "sampleParagraph": "Restoring urban biodiversity requires coordinated action from municipal planners and individual residents alike. City councils can make an immediate impact by converting sterile, closely mown lawns in parks and roadside verges into wildflower meadows that provide continuous nectar from spring to autumn, while phasing out synthetic herbicides on public land. At the household level, citizens can transform balconies, courtyards, and window boxes into stepping-stone habitats using pesticide-free native plants and small dishes of shallow water. When linked across neighbourhoods, even modest patches of greenery weave together resilient ecological corridors capable of sustaining native pollinators."
+    }
+  },
+  {
+    "id": "ielts-2023-02",
+    "examType": "ielts",
+    "track": "academic",
+    "year": 2023,
+    "testNumber": 2,
+    "code": "IELTS-2023-T02",
+    "title": "Đề luyện IELTS Academic 2023 — Test 02",
+    "subtitle": "Tâm lý học về tình trạng mệt mỏi quyết định (Decision Fatigue)",
+    "theme": "The Psychology of Decision Fatigue",
+    "difficulty": "Nâng cao",
+    "targetScore": "Band 7.0–8.5",
+    "durationMinutes": 30,
+    "totalQuestions": 18,
+    "listeningCount": 8,
+    "readingCount": 10,
+    "hasWritingTask": true,
+    "tags": ["Academic", "Psychology", "Behavioural Science", "Productivity"],
+    "dataFile": "/data/exams/ielts-2023.json",
+    "sections": [
+      {
+        "id": "ielts-2023-02-s1",
+        "skill": "listening",
+        "partLabel": "Listening Part 1: Everyday Dialogue",
+        "title": "Booking a Psychology Seminar Room",
+        "instructions": "Listen to a conversation between a postgraduate student and a university facilities officer about reserving a room for a behavioural psychology seminar. Answer questions 1 to 4.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Officer",
+            "gender": "male",
+            "text": "Room Bookings Office, Alistair speaking. How can I help you?"
+          },
+          {
+            "speaker": "Nadia",
+            "gender": "female",
+            "text": "Hi Alistair. I'm organising a guest lecture on cognitive psychology next Wednesday, and we need a seminar room for around forty-five attendees."
+          },
+          {
+            "speaker": "Officer",
+            "gender": "male",
+            "text": "Let's check availability for Wednesday afternoon. Room 204 in the Darwin Wing only holds thirty, so that's too small. Room 312 in the Turing Block seats sixty and is free from three to five p.m."
+          },
+          {
+            "speaker": "Nadia",
+            "gender": "female",
+            "text": "Room 312 sounds ideal. Does it have dual projectors and a lapel microphone? Our speaker is running a live polling exercise."
+          },
+          {
+            "speaker": "Officer",
+            "gender": "male",
+            "text": "It has one ceiling projector and an interactive whiteboard, plus two handheld wireless microphones. If you specifically want a lapel mic, you'll need to borrow one from the Media Desk at least twenty-four hours ahead."
+          },
+          {
+            "speaker": "Nadia",
+            "gender": "female",
+            "text": "I'll pop by the Media Desk tomorrow then. Can we serve tea and biscuits inside the room during the break?"
+          },
+          {
+            "speaker": "Officer",
+            "gender": "male",
+            "text": "Food and hot drinks aren't permitted inside seminar rooms because of the carpeted flooring, so catering must be set up in the Atrium Foyer outside. Also, remember to quote your department budget code when submitting the online form."
+          },
+          {
+            "speaker": "Nadia",
+            "gender": "female",
+            "text": "Understood—I have code PSY-408 right here. Thanks so much for your help!"
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2023-02-q1",
+            "number": 1,
+            "type": "fill_blank",
+            "prompt": "Write ONE NUMBER ONLY. Which room number in the Turing Block does Nadia reserve for the guest lecture? Room ____",
+            "correctAnswer": "312",
+            "acceptableAnswers": ["312"],
+            "explanation": "Alistair gợi ý phòng đủ sức chứa cho 45 người: \"Room 312 in the Turing Block seats sixty and is free from three to five p.m.\" (Room 204 quá nhỏ chỉ chứa 30 người).",
+            "hint": "Số phòng có sức chứa 60 chỗ ở tòa Turing Block."
+          },
+          {
+            "id": "ielts-2023-02-q2",
+            "number": 2,
+            "type": "fill_blank",
+            "prompt": "Write NO MORE THAN TWO WORDS. Refreshments such as tea and biscuits must be served in the ____ outside the room.",
+            "correctAnswer": "Atrium Foyer",
+            "acceptableAnswers": ["Atrium Foyer", "atrium foyer", "foyer"],
+            "explanation": "Alistair thông báo quy định: \"catering must be set up in the Atrium Foyer outside.\"",
+            "hint": "Khu vực bên ngoài phòng hội thảo nơi được phép bày tiệc trà."
+          },
+          {
+            "id": "ielts-2023-02-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "What must Nadia do if the guest speaker needs a lapel microphone?",
+            "options": [
+              "Pay an extra audio-visual equipment fee",
+              "Request one from the Media Desk at least 24 hours in advance",
+              "Switch the booking to Room 204 in the Darwin Wing",
+              "Ask the speaker to bring a personal microphone"
+            ],
+            "correctAnswer": "Request one from the Media Desk at least 24 hours in advance",
+            "explanation": "Alistair hướng dẫn: \"If you specifically want a lapel mic, you'll need to borrow one from the Media Desk at least twenty-four hours ahead.\""
+          },
+          {
+            "id": "ielts-2023-02-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Why are hot drinks banned inside the seminar room?",
+            "options": [
+              "They might damage the electronic polling consoles",
+              "The room has carpeted floors",
+              "There are no waste bins available inside",
+              "University policy prohibits catering after 3:00 p.m."
+            ],
+            "correctAnswer": "The room has carpeted floors",
+            "explanation": "Alistair nói rõ: \"Food and hot drinks aren't permitted inside seminar rooms because of the carpeted flooring\"."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2023-02-s2",
+        "skill": "listening",
+        "partLabel": "Listening Part 4: Lecture / Briefing",
+        "title": "Choice Overload in Consumer Behaviour",
+        "instructions": "Listen to a behavioural economics lecture on how excessive options influence human choices. Answer questions 5 to 8.",
+        "accent": "en-US",
+        "audioScript": [
+          {
+            "speaker": "Professor",
+            "gender": "male",
+            "text": "Classical economics assumes that adding more options can only make consumers better off. In practice, psychologists have repeatedly observed the opposite phenomenon, termed 'choice overload', where abundant alternatives paralyse decision-making."
+          },
+          {
+            "speaker": "Professor",
+            "gender": "male",
+            "text": "In a landmark 2000 field experiment by Sheena Iyengar and Mark Lepper, shoppers at an upscale California grocery store encountered a tasting booth displaying either twenty-four varieties of jam or just six."
+          },
+          {
+            "speaker": "Professor",
+            "gender": "male",
+            "text": "The larger display attracted sixty percent of passers-by to stop and sample, compared with forty percent at the smaller display. Yet when it came to actual purchases, only three percent of visitors to the twenty-four-jam table bought a jar, whereas thirty percent of shoppers at the six-jam table completed a purchase."
+          },
+          {
+            "speaker": "Professor",
+            "gender": "male",
+            "text": "Follow-up meta-analyses clarify that choice overload does not strike every situation equally. It peaks when options are difficult to compare, when buyers lack clear prior preferences, and when choosing wrongly carries a fear of regret—explaining why curated shortlists outperform endless digital catalogues."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2023-02-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "What happened at the grocery store tasting booth that displayed 24 varieties of jam?",
+            "options": [
+              "Fewer shoppers stopped to look than at the six-jam booth",
+              "It drew more browsers to sample, but far fewer people actually bought jam",
+              "Thirty percent of tasters purchased more than one jar",
+              "Shoppers complained that the samples tasted identical"
+            ],
+            "correctAnswer": "It drew more browsers to sample, but far fewer people actually bought jam",
+            "explanation": "Giáo sư trình bày: \"The larger display attracted sixty percent of passers-by to stop and sample... Yet when it came to actual purchases, only three percent of visitors to the twenty-four-jam table bought a jar, whereas thirty percent of shoppers at the six-jam table completed a purchase.\""
+          },
+          {
+            "id": "ielts-2023-02-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "According to follow-up meta-analyses, when is choice overload MOST likely to occur?",
+            "options": [
+              "When consumers already know the exact brand they prefer",
+              "When alternatives are hard to compare and buyers lack firm preferences",
+              "When products are offered free of charge",
+              "When shoppers purchase everyday essentials in small stores"
+            ],
+            "correctAnswer": "When alternatives are hard to compare and buyers lack firm preferences",
+            "explanation": "Đoạn cuối bài giảng nêu: \"It peaks when options are difficult to compare, when buyers lack clear prior preferences, and when choosing wrongly carries a fear of regret\"."
+          },
+          {
+            "id": "ielts-2023-02-q7",
+            "number": 7,
+            "type": "fill_blank",
+            "prompt": "Write ONE NUMBER ONLY. At the smaller tasting table offering six jams, ____ percent of shoppers ended up buying a jar.",
+            "correctAnswer": "30",
+            "acceptableAnswers": ["30", "thirty"],
+            "explanation": "Bài giảng nêu rõ: \"thirty percent of shoppers at the six-jam table completed a purchase.\"",
+            "hint": "Tỷ lệ phần trăm khách mua hàng tại quầy 6 loại mứt."
+          },
+          {
+            "id": "ielts-2023-02-q8",
+            "number": 8,
+            "type": "fill_blank",
+            "prompt": "Write ONE WORD ONLY. Choice overload is amplified when making a poor choice triggers a fear of ____.",
+            "correctAnswer": "regret",
+            "acceptableAnswers": ["regret", "Regret"],
+            "explanation": "Giáo sư nói: \"when choosing wrongly carries a fear of regret\".",
+            "hint": "Cảm xúc lo sợ sau khi chọn sai được nhắc đến ở câu cuối."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2023-02-s3",
+        "skill": "reading",
+        "partLabel": "Reading Passage",
+        "title": "Decision Fatigue: Mental Fuel Tank or Shifting Motivation?",
+        "instructions": "Read the passage carefully and answer questions 9 to 18.",
+        "passageTitle": "Decision Fatigue: Mental Fuel Tank or Shifting Motivation?",
+        "passageType": "Psychology Review Article",
+        "passage": "[A] From choosing breakfast cereals to evaluating complex work proposals, the average adult makes thousands of micro-decisions daily. The term 'decision fatigue' describes the observable drop in the quality of choices after prolonged periods of choosing. When mentally worn down, individuals tend to veer toward two cognitive shortcuts: either they act impulsively without weighing long-term consequences, or they default to the status quo—doing nothing at all simply because inaction requires the least mental effort.\n\n[B] Real-world clinical and legal records appear to reveal this pattern vividly. A widely cited study of primary-care doctors in the United States found that physicians were significantly more likely to prescribe unnecessary antibiotics during late-afternoon appointments than during early-morning clinics, as resisting a patient's request required persuasive energy. Similarly, a celebrated 2011 analysis of Israeli parole hearings suggested judges granted parole far more often right after meal breaks than immediately before them, seemingly favouring the safer 'deny' default when tired.\n\n[C] Yet in recent years, the original theory explaining decision fatigue—known as 'ego depletion', which compares willpower to a finite biological fuel tank powered by blood glucose—has faced serious replication failures. Large multi-lab experiments struggled to reproduce earlier glucose findings, and statisticians later noticed that the Israeli parole sequence was partly confounded by scheduling order: unrepresented prisoners, whose cases were routinely denied, were disproportionately scheduled just before lunch.\n\n[D] Rather than dismissing decision fatigue outright, contemporary neuroscientists reframe it through an 'opportunity-cost' model. Prolonged deliberation does not literally drain the brain of calories; instead, mounting mental discomfort acts as an adaptive signal prompting the mind to shift from effortful analysis toward rest or lower-effort routines. Practical countermeasures therefore focus less on sugary snacks and more on 'choice architecture': scheduling high-stakes deliberations early in the day, standardising trivial habits, and building structured checklists into high-pressure professions.",
+        "questions": [
+          {
+            "id": "ielts-2023-02-q9",
+            "number": 9,
+            "type": "true_false_ng",
+            "prompt": "People experiencing decision fatigue always become cautious and avoid impulsive choices.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [A] chỉ ra hai lối tắt trái ngược: \"either they act impulsively without weighing long-term consequences, or they default to the status quo\", không phải lúc nào cũng thận trọng."
+          },
+          {
+            "id": "ielts-2023-02-q10",
+            "number": 10,
+            "type": "true_false_ng",
+            "prompt": "US primary-care doctors prescribed unnecessary antibiotics more frequently late in the afternoon than in the morning.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Đoạn [B] khẳng định: \"physicians were significantly more likely to prescribe unnecessary antibiotics during late-afternoon appointments than during early-morning clinics\"."
+          },
+          {
+            "id": "ielts-2023-02-q11",
+            "number": 11,
+            "type": "true_false_ng",
+            "prompt": "Israeli courts have since banned parole hearings from taking place immediately before lunch breaks.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "NOT GIVEN",
+            "explanation": "Bài đọc chỉ thảo luận về phân tích năm 2011 và cách giải thích lại của giới thống kê ở đoạn [B] và [C], không đề cập tòa án Israel có ban hành lệnh cấm nào hay không."
+          },
+          {
+            "id": "ielts-2023-02-q12",
+            "number": 12,
+            "type": "true_false_ng",
+            "prompt": "Modern neuroscientists believe that eating sugary snacks is the most reliable cure for decision fatigue.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [D] nói ngược lại: \"Practical countermeasures therefore focus less on sugary snacks and more on 'choice architecture'\"."
+          },
+          {
+            "id": "ielts-2023-02-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "What flaw did statisticians later identify in the 2011 Israeli parole study?",
+            "options": [
+              "The researchers analysed fewer than fifty court hearings",
+              "Prisoners without legal representation were often scheduled right before lunch",
+              "Judges took longer lunch breaks on days with complex cases",
+              "Meal breaks actually reduced the rate of parole approvals"
+            ],
+            "correctAnswer": "Prisoners without legal representation were often scheduled right before lunch",
+            "explanation": "Đoạn [C] giải thích: \"the Israeli parole sequence was partly confounded by scheduling order: unrepresented prisoners, whose cases were routinely denied, were disproportionately scheduled just before lunch.\""
+          },
+          {
+            "id": "ielts-2023-02-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "How does the contemporary 'opportunity-cost' model explain mental fatigue during long periods of decision-making?",
+            "options": [
+              "The brain completely exhausts its supply of blood glucose",
+              "Rising discomfort serves as a signal to switch away from effortful thinking",
+              "Hormones temporarily shut down short-term memory regions",
+              "Decision fatigue occurs only in people with low motivation"
+            ],
+            "correctAnswer": "Rising discomfort serves as a signal to switch away from effortful thinking",
+            "explanation": "Đoạn [D] nêu rõ: \"mounting mental discomfort acts as an adaptive signal prompting the mind to shift from effortful analysis toward rest or lower-effort routines.\""
+          },
+          {
+            "id": "ielts-2023-02-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Which practical strategy is recommended in paragraph D to counter decision fatigue?",
+            "options": [
+              "Delegating all minor work emails to junior staff",
+              "Holding important meetings right after dinner",
+              "Automating trivial habits and using structured checklists",
+              "Drinking sweetened beverages between appointments"
+            ],
+            "correctAnswer": "Automating trivial habits and using structured checklists",
+            "explanation": "Đoạn [D] đề xuất: \"scheduling high-stakes deliberations early in the day, standardising trivial habits, and building structured checklists into high-pressure professions.\""
+          },
+          {
+            "id": "ielts-2023-02-q16",
+            "number": 16,
+            "type": "fill_blank",
+            "prompt": "Write NO MORE THAN TWO WORDS from the passage. The older psychological theory that likened willpower to a limited fuel supply was called ____.",
+            "correctAnswer": "ego depletion",
+            "acceptableAnswers": ["ego depletion", "'ego depletion'", "Ego depletion"],
+            "explanation": "Đoạn [C] ghi: \"the original theory explaining decision fatigue—known as 'ego depletion', which compares willpower to a finite biological fuel tank powered by blood glucose\".",
+            "hint": "Tên học thuyết cũ trong dấu ngoặc đơn ở đầu đoạn [C]."
+          },
+          {
+            "id": "ielts-2023-02-q17",
+            "number": 17,
+            "type": "fill_blank",
+            "prompt": "Write NO MORE THAN TWO WORDS from the passage. Modern countermeasures rely primarily on designing better ____, such as checklists and morning scheduling.",
+            "correctAnswer": "choice architecture",
+            "acceptableAnswers": ["choice architecture", "'choice architecture'", "Choice architecture"],
+            "explanation": "Đoạn [D] nêu: \"Practical countermeasures therefore focus less on sugary snacks and more on 'choice architecture'\".",
+            "hint": "Cụm từ hai từ nằm trong dấu ngoặc đơn ở đoạn [D]."
+          },
+          {
+            "id": "ielts-2023-02-q18",
+            "number": 18,
+            "type": "matching",
+            "prompt": "Which paragraph explains why earlier studies supporting decision fatigue came under scientific scrutiny?",
+            "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"],
+            "correctAnswer": "Paragraph C",
+            "explanation": "Đoạn [C] nêu thất bại trong việc lặp lại thí nghiệm glucose của học thuyết 'ego depletion' và yếu tố gây nhiễu về lịch xét xử trong nghiên cứu tại Israel."
+          }
+        ]
+      }
+    ],
+    "writingTask": {
+      "taskType": "Task 2",
+      "prompt": "Modern consumers have far more choices in shopping, entertainment, and careers than previous generations did. Does having a vast number of choices bring more advantages or disadvantages to individuals?",
+      "minWords": 250,
+      "suggestedTimeMinutes": 40,
+      "band8Outline": [
+        "Introduction: Paraphrase sự bùng nổ lựa chọn trong đời sống hiện đại; nêu lập trường (lợi ích vượt trội nếu biết sàng lọc, nhưng sự quá tải lựa chọn cũng gây căng thẳng đáng kể nếu thiếu giới hạn).",
+        "Body 1 (Lợi ích của đa dạng lựa chọn): Cá nhân hóa nhu cầu (chế độ ăn, nghề nghiệp phù hợp năng lực), thúc đẩy cạnh tranh giúp nâng chất lượng và hạ giá thành sản phẩm.",
+        "Body 2 (Bất lợi của lựa chọn quá mức): Hiện tượng mệt mỏi quyết định (decision fatigue), tâm lý sợ bỏ lỡ và hối tiếc sau khi chọn khiến mức độ hài lòng giảm sút.",
+        "Conclusion: Khẳng định tự do lựa chọn là tiến bộ tích cực, song cá nhân cần chiến lược giới hạn tiêu chí để tận hưởng lợi ích mà không rơi vào tê liệt quyết định."
+      ],
+      "keyVocabulary": [
+        { "term": "choice paralysis", "meaning": "tình trạng tê liệt khi có quá nhiều lựa chọn" },
+        { "term": "cognitive overload", "meaning": "quá tải nhận thức" },
+        { "term": "buyer's remorse", "meaning": "sự hối tiếc sau khi mua sắm/lựa chọn" },
+        { "term": "personal autonomy", "meaning": "quyền tự chủ cá nhân" },
+        { "term": "curated options", "meaning": "các lựa chọn đã được tuyển lọc" }
+      ],
+      "sampleParagraph": "While expanded choice empowers individuals to tailor careers, diets, and lifestyles to their unique needs, an unchecked abundance of options can quietly erode everyday wellbeing. Psychologists note that comparing dozens of near-identical products or career paths drains mental energy and intensifies fear of regret, leaving people dissatisfied even after making a sensible decision. In contrast, when options are abundant yet thoughtfully filtered through clear personal criteria or trusted recommendations, consumers reap the rewards of market competition without suffering cognitive overload. Thus, the benefit of modern choice depends less on raw quantity than on our ability to set deliberate boundaries."
+    }
+  },
+  {
+    "id": "ielts-2023-03",
+    "examType": "ielts",
+    "track": "academic",
+    "year": 2023,
+    "testNumber": 3,
+    "code": "IELTS-2023-T03",
+    "title": "Đề luyện IELTS Academic 2023 — Test 03",
+    "subtitle": "Nông nghiệp thẳng đứng (Vertical Farming) & An ninh lương thực",
+    "theme": "Vertical Farming & Food Security",
+    "difficulty": "Trung bình",
+    "targetScore": "Band 6.5–8.0",
+    "durationMinutes": 30,
+    "totalQuestions": 18,
+    "listeningCount": 8,
+    "readingCount": 10,
+    "hasWritingTask": true,
+    "tags": ["Academic", "Agriculture", "Food Security", "AgriTech"],
+    "dataFile": "/data/exams/ielts-2023.json",
+    "sections": [
+      {
+        "id": "ielts-2023-03-s1",
+        "skill": "listening",
+        "partLabel": "Listening Part 1: Everyday Dialogue",
+        "title": "Ordering Produce From an Urban Hydroponic Farm",
+        "instructions": "Listen to a phone conversation between a restaurant manager and a sales representative at an urban vertical farm. Answer questions 1 to 4.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Sales Rep",
+            "gender": "female",
+            "text": "Good morning, SkyGreens Hydroponics. Chloe speaking. How can I help?"
+          },
+          {
+            "speaker": "Marco",
+            "gender": "male",
+            "text": "Hi Chloe, this is Marco from Harbour Bistro. We'd like to set up a weekly wholesale delivery of mixed salad greens and fresh basil."
+          },
+          {
+            "speaker": "Sales Rep",
+            "gender": "female",
+            "text": "Wonderful! Our minimum weekly order for commercial kitchens is fifteen kilograms. At that tier, baby spinach and rocket are twelve dollars a kilo, while sweet basil is eighteen dollars a kilo."
+          },
+          {
+            "speaker": "Marco",
+            "gender": "male",
+            "text": "That fits our budget well. We'll start with twelve kilos of mixed greens and four kilos of basil. When do your refrigerated vans deliver to the city centre?"
+          },
+          {
+            "speaker": "Sales Rep",
+            "gender": "female",
+            "text": "We used to run Monday and Thursday routes, though starting next month we're switching to Tuesday and Friday mornings between six and eight a.m."
+          },
+          {
+            "speaker": "Marco",
+            "gender": "male",
+            "text": "Tuesday morning works great. Are the herbs packed in plastic clamshells? We're trying to cut single-use packaging."
+          },
+          {
+            "speaker": "Sales Rep",
+            "gender": "female",
+            "text": "Not at all—commercial orders arrive in sanitised reusable crates, which our driver swaps out on the following delivery. You just pay a refundable forty-dollar crate deposit on your first invoice."
+          },
+          {
+            "speaker": "Marco",
+            "gender": "male",
+            "text": "Brilliant! Let's register our account under Harbour Bistro, 28 Quay Street."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2023-03-q1",
+            "number": 1,
+            "type": "fill_blank",
+            "prompt": "Write ONE NUMBER ONLY. What is the minimum weekly order weight (in kilograms) for commercial kitchens? ____ kg",
+            "correctAnswer": "15",
+            "acceptableAnswers": ["15", "fifteen"],
+            "explanation": "Chloe nói rõ: \"Our minimum weekly order for commercial kitchens is fifteen kilograms.\"",
+            "hint": "Trọng lượng đơn hàng tối thiểu mỗi tuần cho nhà hàng."
+          },
+          {
+            "id": "ielts-2023-03-q2",
+            "number": 2,
+            "type": "fill_blank",
+            "prompt": "Write ONE NUMBER ONLY. How much is the refundable deposit for the reusable delivery crates (in dollars)? $____",
+            "correctAnswer": "40",
+            "acceptableAnswers": ["40", "$40", "forty"],
+            "explanation": "Chloe thông báo: \"You just pay a refundable forty-dollar crate deposit on your first invoice.\"",
+            "hint": "Tiền đặt cọc hoàn lại cho thùng nhựa tái sử dụng."
+          },
+          {
+            "id": "ielts-2023-03-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "On which days will SkyGreens deliver to the city centre starting next month?",
+            "options": [
+              "Monday and Thursday mornings",
+              "Tuesday and Friday mornings",
+              "Wednesday and Saturday mornings",
+              "Every weekday between 6:00 and 8:00 a.m."
+            ],
+            "correctAnswer": "Tuesday and Friday mornings",
+            "explanation": "Chloe đính chính lịch mới: \"We used to run Monday and Thursday routes, though starting next month we're switching to Tuesday and Friday mornings between six and eight a.m.\""
+          },
+          {
+            "id": "ielts-2023-03-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "How does the farm package wholesale produce for restaurants?",
+            "options": [
+              "In disposable plastic clamshells",
+              "In waxed cardboard boxes",
+              "In sanitised reusable crates swapped each week",
+              "In vacuum-sealed compostable pouches"
+            ],
+            "correctAnswer": "In sanitised reusable crates swapped each week",
+            "explanation": "Chloe nói: \"commercial orders arrive in sanitised reusable crates, which our driver swaps out on the following delivery.\""
+          }
+        ]
+      },
+      {
+        "id": "ielts-2023-03-s2",
+        "skill": "listening",
+        "partLabel": "Listening Part 4: Lecture / Briefing",
+        "title": "How Closed-Loop Aeroponic Towers Operate",
+        "instructions": "Listen to an agricultural engineering lecture explaining aeroponic vertical farming systems. Answer questions 5 to 8.",
+        "accent": "en-US",
+        "audioScript": [
+          {
+            "speaker": "Lecturer",
+            "gender": "female",
+            "text": "Most people associate indoor farming with hydroponics, where plant roots rest directly inside troughs of nutrient-rich water. A newer technique called aeroponics eliminates even those water troughs: roots hang freely in enclosed dark chambers and are sprayed every few minutes with a fine nutrient mist."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "female",
+            "text": "Because roots suspended in air receive abundant oxygen, plants grow roughly thirty percent faster than in soil and consume up to ninety-five percent less water than open-field irrigation, since unused mist condenses on the chamber walls and is filtered back into the main reservoir."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "female",
+            "text": "Above the trays, custom LED arrays emit only the red and blue light wavelengths that chlorophyll absorbs most efficiently, creating the purple glow characteristic of modern vertical farms while avoiding the wasted heat of green wavelengths."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "female",
+            "text": "The Achilles' heel of aeroponics, however, is technical fragility. Without soil or standing water to buffer roots, a pump failure or power cut lasting just one hour can cause delicate crops to wilt permanently unless backup generators kick in immediately."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2023-03-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "Why do indoor aeroponic farms often glow purple?",
+            "options": [
+              "Purple glass walls block ultraviolet rays from damaging seedlings",
+              "The LEDs focus on red and blue wavelengths absorbed best by chlorophyll",
+              "Nutrient mist reflects blue light off white plastic trays",
+              "Purple light repels insects without chemical sprays"
+            ],
+            "correctAnswer": "The LEDs focus on red and blue wavelengths absorbed best by chlorophyll",
+            "explanation": "Bài giảng giải thích: \"custom LED arrays emit only the red and blue light wavelengths that chlorophyll absorbs most efficiently, creating the purple glow characteristic of modern vertical farms\"."
+          },
+          {
+            "id": "ielts-2023-03-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "What major risk does the lecturer highlight regarding aeroponic systems?",
+            "options": [
+              "Roots rot quickly because they stay submerged in water",
+              "Crops can wilt permanently within an hour if pumps or power fail",
+              "Unused mist evaporates and raises warehouse humidity dangerously",
+              "Plants absorb too much oxygen and stop producing leaves"
+            ],
+            "correctAnswer": "Crops can wilt permanently within an hour if pumps or power fail",
+            "explanation": "Giảng viên cảnh báo ở cuối bài: \"a pump failure or power cut lasting just one hour can cause delicate crops to wilt permanently unless backup generators kick in immediately.\""
+          },
+          {
+            "id": "ielts-2023-03-q7",
+            "number": 7,
+            "type": "fill_blank",
+            "prompt": "Write ONE NUMBER ONLY. Closed-loop aeroponic towers can use up to ____ percent less water than conventional open-field farming.",
+            "correctAnswer": "95",
+            "acceptableAnswers": ["95", "ninety-five", "ninety five"],
+            "explanation": "Bài giảng nêu: \"consume up to ninety-five percent less water than open-field irrigation\".",
+            "hint": "Tỷ lệ phần trăm tiết kiệm nước của hệ thống khí canh."
+          },
+          {
+            "id": "ielts-2023-03-q8",
+            "number": 8,
+            "type": "fill_blank",
+            "prompt": "Write ONE WORD ONLY. In aeroponic chambers, plant roots are nourished every few minutes with a fine nutrient ____.",
+            "correctAnswer": "mist",
+            "acceptableAnswers": ["mist", "Mist"],
+            "explanation": "Giảng viên mô tả: \"roots hang freely in enclosed dark chambers and are sprayed every few minutes with a fine nutrient mist.\"",
+            "hint": "Danh từ chỉ dạng sương dinh dưỡng phun lên rễ cây."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2023-03-s3",
+        "skill": "reading",
+        "partLabel": "Reading Passage",
+        "title": "Can Skyscraper Farms Feed a Crowded Planet?",
+        "instructions": "Read the passage carefully and answer questions 9 to 18.",
+        "passageTitle": "Can Skyscraper Farms Feed a Crowded Planet?",
+        "passageType": "Technology & Sustainability Analysis",
+        "passage": "[A] With global food demand projected to rise by fifty percent by 2050 and climate volatility threatening harvests, investors poured billions of dollars into vertical farming startups over the past decade. Stacked inside climate-controlled warehouses on the outskirts of megacities, vertical farms promise year-round harvests immune to drought, frost, and agricultural runoff. Because greens are picked mere kilometres from supermarket shelves, food miles plunge and post-harvest spoilage drops dramatically compared with lettuce trucked thousands of kilometres across continents.\n\n[B] Yet a wave of high-profile bankruptcies in 2022 and 2023 forced the industry to confront unforgiving physics. Sunlight on open farmland is free; replacing it with artificial LEDs and air-handling units requires immense amounts of electricity. When European and North American energy prices spiked, operating costs quickly outstripped retail prices. Constructing automated multi-storey growing racks also demands heavy upfront capital, leaving startups burdened with debt long before achieving commercial scale.\n\n[C] Equally decisive is the narrow menu of crops suited to vertical towers. Fast-growing, high-margin leafy greens—such as microgreens, basil, and butterhead lettuce—thrive indoors because almost the entire plant is edible and harvest cycles take under thirty days. Calorie-dense staple crops like wheat, rice, and maize, however, require far more vertical headroom, intense light energy, and pollination, making indoor production economically unviable. Feeding a single city's bread demand from LED warehouses would consume more electricity than entire national grids could spare.\n\n[D] Rather than replacing traditional agriculture, analysts now envision vertical farming occupying a specialised niche alongside glasshouses and regenerative outdoor fields. Facilities co-located beside geothermal power stations in Iceland or powered by surplus wind energy in northern Europe already demonstrate much leaner carbon footprints. In land-scarce city-states such as Singapore, where over ninety percent of food is imported, vertical farms serve not to grow grain, but to guarantee a resilient domestic buffer of fresh, nutrient-rich produce during supply-chain shocks.",
+        "questions": [
+          {
+            "id": "ielts-2023-03-q9",
+            "number": 9,
+            "type": "true_false_ng",
+            "prompt": "Vertical farms located near cities significantly reduce food spoilage compared with long-distance transport.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Đoạn [A] khẳng định: \"Because greens are picked mere kilometres from supermarket shelves, food miles plunge and post-harvest spoilage drops dramatically compared with lettuce trucked thousands of kilometres across continents.\""
+          },
+          {
+            "id": "ielts-2023-03-q10",
+            "number": 10,
+            "type": "true_false_ng",
+            "prompt": "Rising electricity prices were a major contributor to the financial difficulties faced by vertical farming startups in 2022 and 2023.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Đoạn [B] nêu rõ: \"replacing it with artificial LEDs and air-handling units requires immense amounts of electricity. When European and North American energy prices spiked, operating costs quickly outstripped retail prices.\""
+          },
+          {
+            "id": "ielts-2023-03-q11",
+            "number": 11,
+            "type": "true_false_ng",
+            "prompt": "Consumers generally prefer the flavour of indoor-grown basil over basil grown in outdoor soil.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "NOT GIVEN",
+            "explanation": "Đoạn [C] chỉ nói húng quế (basil) phát triển tốt và có biên lợi nhuận cao trong nhà, hoàn toàn không so sánh sở thích hương vị của người tiêu dùng."
+          },
+          {
+            "id": "ielts-2023-03-q12",
+            "number": 12,
+            "type": "true_false_ng",
+            "prompt": "Vertical farming is expected to supply most of the world's wheat and rice in the coming decades.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [C] và [D] bác bỏ hoàn toàn: việc trồng lúa mì, gạo, ngô trong nhà là \"economically unviable\" và nông nghiệp thẳng đứng sẽ chỉ giữ vai trò ngách bổ trợ chứ không thay thế trồng trọt truyền thống."
+          },
+          {
+            "id": "ielts-2023-03-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "Why are leafy greens well suited to vertical farming warehouses?",
+            "options": [
+              "They require intense pollination by indoor bees",
+              "Nearly the whole plant is edible and harvest cycles are under a month",
+              "They can grow in total darkness without LED lighting",
+              "They supply more calories per square metre than maize"
+            ],
+            "correctAnswer": "Nearly the whole plant is edible and harvest cycles are under a month",
+            "explanation": "Đoạn [C] giải thích: \"Fast-growing, high-margin leafy greens... thrive indoors because almost the entire plant is edible and harvest cycles take under thirty days.\""
+          },
+          {
+            "id": "ielts-2023-03-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "How have some vertical farms in Iceland reduced their environmental footprint?",
+            "options": [
+              "By building facilities next to geothermal power stations",
+              "By switching exclusively to root vegetables",
+              "By shipping harvested produce by rail instead of trucks",
+              "By removing climate controls during summer months"
+            ],
+            "correctAnswer": "By building facilities next to geothermal power stations",
+            "explanation": "Đoạn [D] nêu: \"Facilities co-located beside geothermal power stations in Iceland or powered by surplus wind energy in northern Europe already demonstrate much leaner carbon footprints.\""
+          },
+          {
+            "id": "ielts-2023-03-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "What strategic role do vertical farms play in Singapore according to paragraph D?",
+            "options": [
+              "Exporting surplus lettuce to neighbouring countries",
+              "Replacing rice imports with indoor grain crops",
+              "Providing a reliable local supply of fresh produce during disruptions",
+              "Training farmers to manage outdoor regenerative fields"
+            ],
+            "correctAnswer": "Providing a reliable local supply of fresh produce during disruptions",
+            "explanation": "Đoạn [D] viết: \"vertical farms serve not to grow grain, but to guarantee a resilient domestic buffer of fresh, nutrient-rich produce during supply-chain shocks.\""
+          },
+          {
+            "id": "ielts-2023-03-q16",
+            "number": 16,
+            "type": "fill_blank",
+            "prompt": "Write ONE NUMBER ONLY from the passage. Leafy greens grown in indoor towers typically reach harvest in fewer than ____ days.",
+            "correctAnswer": "30",
+            "acceptableAnswers": ["30", "thirty"],
+            "explanation": "Đoạn [C] ghi: \"harvest cycles take under thirty days.\"",
+            "hint": "Số ngày của một chu kỳ thu hoạch rau ăn lá ở đoạn [C]."
+          },
+          {
+            "id": "ielts-2023-03-q17",
+            "number": 17,
+            "type": "fill_blank",
+            "prompt": "Write ONE NUMBER ONLY from the passage. Singapore currently imports more than ____ percent of its food supply.",
+            "correctAnswer": "90",
+            "acceptableAnswers": ["90", "ninety"],
+            "explanation": "Đoạn [D] nêu rõ: \"In land-scarce city-states such as Singapore, where over ninety percent of food is imported\".",
+            "hint": "Tỷ lệ phần trăm lương thực nhập khẩu của Singapore ở đoạn [D]."
+          },
+          {
+            "id": "ielts-2023-03-q18",
+            "number": 18,
+            "type": "matching",
+            "prompt": "Which paragraph explains why high energy bills and debt caused several vertical farming companies to fail?",
+            "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"],
+            "correctAnswer": "Paragraph B",
+            "explanation": "Đoạn [B] phân tích làn sóng phá sản 2022–2023 do chi phí điện năng tăng vọt cho hệ thống đèn LED và gánh nặng vốn đầu tư ban đầu lớn."
+          }
+        ]
+      }
+    ],
+    "writingTask": {
+      "taskType": "Task 2",
+      "prompt": "Some people believe that high-tech solutions such as vertical farming and laboratory-grown food are the best way to ensure future food security, whereas others think supporting traditional local farmers is more effective. Discuss both views and give your own opinion.",
+      "minWords": 250,
+      "suggestedTimeMinutes": 40,
+      "band8Outline": [
+        "Introduction: Paraphrase tranh luận giữa nông nghiệp công nghệ cao và hỗ trợ nông dân địa phương truyền thống; nêu lập trường kết hợp (nông nghiệp truyền thống vẫn là trụ cột cung cấp lương thực cơ bản, công nghệ cao đóng vai trò bổ trợ chiến lược).",
+        "Body 1 (Lợi ích nông nghiệp công nghệ cao): Tiết kiệm đất và nước (đến 95%), chống chịu thời tiết cực đoan, đảm bảo nguồn rau tươi tại đô thị thiếu đất.",
+        "Body 2 (Vai trò thiết yếu của nông dân địa phương): Cung cấp ngũ cốc thiết yếu (lúa gạo, lúa mì) với chi phí thấp nhờ ánh sáng mặt trời miễn phí; bảo vệ sinh kế nông thôn và hệ sinh thái đất.",
+        "Conclusion: Khẳng định an ninh lương thực bền vững đòi hỏi một hệ thống lai: hiện đại hóa canh tác truyền thống bằng công nghệ tưới thông minh song song với đầu tư nông trại thẳng đứng dùng năng lượng tái tạo."
+      ],
+      "keyVocabulary": [
+        { "term": "staple crops", "meaning": "cây lương thực thiết yếu (gạo, lúa mì, ngô)" },
+        { "term": "climate resilience", "meaning": "khả năng chống chịu trước biến đổi khí hậu" },
+        { "term": "capital-intensive", "meaning": "đòi hỏi vốn đầu tư lớn" },
+        { "term": "supply-chain disruption", "meaning": "gián đoạn chuỗi cung ứng" },
+        { "term": "hybrid food system", "meaning": "hệ thống lương thực kết hợp" }
+      ],
+      "sampleParagraph": "Ensuring global food security in an era of extreme weather requires combining agricultural innovation with sustained investment in traditional farming rather than choosing one over the other. High-tech indoor farms excel at supplying urban populations with fresh herbs and leafy greens using minimal water and zero pesticides, insulating cities from transport shocks. Yet staple grains that provide the bulk of human calories still depend on sunlight-powered open fields tended by rural farmers. Directing public subsidies toward drought-resistant seeds, soil restoration, and fair farm-gate prices—while deploying vertical farming selectively where renewable energy is abundant—offers the most realistic safeguard against future shortages."
+    }
+  },
+  {
+    "id": "ielts-2023-04",
+    "examType": "ielts",
+    "track": "general",
+    "year": 2023,
+    "testNumber": 4,
+    "code": "IELTS-2023-T04",
+    "title": "Đề luyện IELTS General 2023 — Test 04",
+    "subtitle": "Quyền lợi thuê nhà & Hướng dẫn dành cho người thuê căn hộ",
+    "theme": "Rental Housing Rights & Tenant Guides",
+    "difficulty": "Cơ bản",
+    "targetScore": "Band 5.5–7.0",
+    "durationMinutes": 30,
+    "totalQuestions": 18,
+    "listeningCount": 8,
+    "readingCount": 10,
+    "hasWritingTask": true,
+    "tags": ["General Training", "Housing", "Tenant Rights", "Everyday Life"],
+    "dataFile": "/data/exams/ielts-2023.json",
+    "sections": [
+      {
+        "id": "ielts-2023-04-s1",
+        "skill": "listening",
+        "partLabel": "Listening Part 1: Everyday Dialogue",
+        "title": "Reporting a Maintenance Issue to a Letting Agency",
+        "instructions": "Listen to a phone call between a tenant and a property manager about an apartment repair. Answer questions 1 to 4.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Manager",
+            "gender": "female",
+            "text": "Oakridge Lettings, Rebecca speaking. How can I help you today?"
+          },
+          {
+            "speaker": "Kenji",
+            "gender": "male",
+            "text": "Hi Rebecca, I'm Kenji Sato from Flat 4B at Maple Court. Our kitchen sink pipe started leaking under the cupboard this morning, and the wooden shelf is already soaked."
+          },
+          {
+            "speaker": "Manager",
+            "gender": "female",
+            "text": "I'm sorry to hear that, Kenji. First, have you turned off the small isolation valve underneath the sink?"
+          },
+          {
+            "speaker": "Kenji",
+            "gender": "male",
+            "text": "Yes, I shut it off right away and put a bucket underneath, so the dripping has stopped for now. Will the landlord cover the plumber's fee?"
+          },
+          {
+            "speaker": "Manager",
+            "gender": "female",
+            "text": "Absolutely—structural plumbing repairs are always the landlord's responsibility, at zero cost to you. Our approved plumber can visit tomorrow morning between nine and eleven."
+          },
+          {
+            "speaker": "Kenji",
+            "gender": "male",
+            "text": "I have a client meeting at nine thirty tomorrow. Can I authorise your agency to let him in using the spare management key?"
+          },
+          {
+            "speaker": "Manager",
+            "gender": "female",
+            "text": "Yes, we just need brief written permission by email before five p.m. today. Please send it to repairs at oakridgelettings dot co dot uk with reference number M-719."
+          },
+          {
+            "speaker": "Kenji",
+            "gender": "male",
+            "text": "M-719—I'll email that across right after this call. Thanks, Rebecca."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2023-04-q1",
+            "number": 1,
+            "type": "fill_blank",
+            "prompt": "Write ONE WORD AND/OR A NUMBER. What is Kenji's flat number at Maple Court? Flat ____",
+            "correctAnswer": "4B",
+            "acceptableAnswers": ["4B", "4b"],
+            "explanation": "Kenji tự giới thiệu: \"I'm Kenji Sato from Flat 4B at Maple Court.\"",
+            "hint": "Số căn hộ của Kenji được nêu ở đầu cuộc gọi."
+          },
+          {
+            "id": "ielts-2023-04-q2",
+            "number": 2,
+            "type": "fill_blank",
+            "prompt": "Write A CODE (LETTER AND NUMBERS). What reference number must Kenji include in his permission email?",
+            "correctAnswer": "M-719",
+            "acceptableAnswers": ["M-719", "m-719", "M719", "m719"],
+            "explanation": "Rebecca nhắc rõ: \"send it to repairs at oakridgelettings dot co dot uk with reference number M-719.\"",
+            "hint": "Mã tham chiếu sửa chữa gồm 1 chữ cái và 3 chữ số ở gần cuối hội thoại."
+          },
+          {
+            "id": "ielts-2023-04-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Who is responsible for paying the plumber's repair bill?",
+            "options": [
+              "The tenant, because the wooden shelf was damaged",
+              "The landlord, because it is a structural plumbing issue",
+              "The tenant and landlord split the cost equally",
+              "The building's insurance company"
+            ],
+            "correctAnswer": "The landlord, because it is a structural plumbing issue",
+            "explanation": "Rebecca khẳng định: \"structural plumbing repairs are always the landlord's responsibility, at zero cost to you.\""
+          },
+          {
+            "id": "ielts-2023-04-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Why does Kenji ask the agency to use the spare key tomorrow morning?",
+            "options": [
+              "He lost his own apartment keys",
+              "He is travelling abroad for a week",
+              "He has a client meeting scheduled at 9:30 a.m.",
+              "His flatmate will still be asleep"
+            ],
+            "correctAnswer": "He has a client meeting scheduled at 9:30 a.m.",
+            "explanation": "Kenji nói: \"I have a client meeting at nine thirty tomorrow. Can I authorise your agency to let him in using the spare management key?\""
+          }
+        ]
+      },
+      {
+        "id": "ielts-2023-04-s2",
+        "skill": "listening",
+        "partLabel": "Listening Part 4: Lecture / Briefing",
+        "title": "Tenant Orientation: Protecting Your Security Deposit",
+        "instructions": "Listen to a housing advisor briefing international students and new renters on tenancy deposits. Answer questions 5 to 8.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Advisor",
+            "gender": "male",
+            "text": "Welcome to today's housing rights session. The number-one dispute we help new renters resolve involves security deposits—also called rental bonds—at the end of a lease."
+          },
+          {
+            "speaker": "Advisor",
+            "gender": "male",
+            "text": "Under state tenancy law, a landlord cannot charge more than four weeks' rent as a bond for an unfurnished property, and they must lodge that money with the independent Rental Bond Authority within ten business days rather than keeping it in a personal bank account."
+          },
+          {
+            "speaker": "Advisor",
+            "gender": "male",
+            "text": "Your strongest safeguard happens on day one: the Entry Condition Report. Walk through every room carefully, photograph any existing carpet stains, wall scuffs, or cracked tiles with timestamps, and return the signed report within seven days of collecting your keys."
+          },
+          {
+            "speaker": "Advisor",
+            "gender": "male",
+            "text": "When your lease finishes, remember that landlords cannot deduct money for 'fair wear and tear', such as faded curtains or minor carpet flattening from normal walking. If a landlord proposes unfair deductions, never sign a blank release form—instead, apply directly online to the tenancy tribunal for a free mediation hearing."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2023-04-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "Where must a landlord deposit a tenant's security bond?",
+            "options": [
+              "In a joint savings account shared with the tenant",
+              "With the independent Rental Bond Authority within ten business days",
+              "In the letting agency's emergency repair fund",
+              "In cash inside a sealed envelope until the lease ends"
+            ],
+            "correctAnswer": "With the independent Rental Bond Authority within ten business days",
+            "explanation": "Cố vấn nhà ở nêu rõ: \"they must lodge that money with the independent Rental Bond Authority within ten business days rather than keeping it in a personal bank account.\""
+          },
+          {
+            "id": "ielts-2023-04-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "Which type of damage can a landlord NOT charge a tenant for at the end of a lease?",
+            "options": [
+              "Holes hammered into walls without permission",
+              "Broken kitchen cupboard doors",
+              "Normal ageing such as faded curtains or flattened carpet",
+              "Unpaid electricity bills from the final month"
+            ],
+            "correctAnswer": "Normal ageing such as faded curtains or flattened carpet",
+            "explanation": "Bài hướng dẫn nêu: \"landlords cannot deduct money for 'fair wear and tear', such as faded curtains or minor carpet flattening from normal walking.\""
+          },
+          {
+            "id": "ielts-2023-04-q7",
+            "number": 7,
+            "type": "fill_blank",
+            "prompt": "Write ONE NUMBER ONLY. For an unfurnished rental home, the legal maximum security bond is ____ weeks' rent.",
+            "correctAnswer": "4",
+            "acceptableAnswers": ["4", "four"],
+            "explanation": "Cố vấn nói: \"a landlord cannot charge more than four weeks' rent as a bond for an unfurnished property\".",
+            "hint": "Số tuần tiền thuê tối đa cho khoản đặt cọc nhà không nội thất."
+          },
+          {
+            "id": "ielts-2023-04-q8",
+            "number": 8,
+            "type": "fill_blank",
+            "prompt": "Write ONE NUMBER ONLY. New tenants must return their signed Entry Condition Report within ____ days of receiving the keys.",
+            "correctAnswer": "7",
+            "acceptableAnswers": ["7", "seven"],
+            "explanation": "Bài hướng dẫn nêu rõ: \"return the signed report within seven days of collecting your keys.\"",
+            "hint": "Thời hạn nộp lại biên bản tình trạng nhà khi nhận chìa khóa."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2023-04-s3",
+        "skill": "reading",
+        "partLabel": "Reading Passage",
+        "title": "Residential Tenants' Handbook: Leases, Privacy & Repairs",
+        "instructions": "Read the tenant handbook excerpt carefully and answer questions 9 to 18.",
+        "passageTitle": "Residential Tenants' Handbook: Leases, Privacy & Repairs",
+        "passageType": "Public Housing Advice Guide",
+        "passage": "[A] Before paying any holding fee or signing a tenancy agreement, renters have the legal right to receive a complete copy of the written lease along with the latest gas and electrical safety certificates. Standard fixed-term leases run for six or twelve months; during this fixed period, a landlord cannot increase the rent unless a specific review clause was agreed in writing beforehand. Once a fixed term expires, if neither party gives notice to end the tenancy, the contract automatically rolls over into a periodic month-to-month lease under the same terms.\n\n[B] Every tenant is entitled to 'quiet enjoyment' of their rented home, meaning landlords and agents cannot drop by unannounced. For routine property inspections—which are legally capped at four visits per year—the landlord must provide at least seven days' written notice specifying an entry window during reasonable daytime hours. Shorter notice of twenty-four hours applies only for pre-arranged tradesperson repairs, while immediate entry without notice is strictly limited to genuine emergencies such as a burst water main or fire.\n\n[C] Maintenance duties are divided into urgent and non-urgent categories. Urgent repairs include broken exterior door locks, heating failures in winter, blocked toilets, and dangerous electrical faults; landlords must arrange an urgent fix within forty-eight hours of being notified. Non-urgent issues, such as a stiff bedroom window or peeling bathroom paint, should be addressed within fourteen days. Tenants should always report faults in writing by email or text so there is a dated paper trail.\n\n[D] If a tenant decides to move out at the end of a periodic lease, they must give at least twenty-one days' written notice, whereas a landlord wishing to regain possession for personal occupation must give a minimum of sixty days' notice. Tenants must never withhold rent to protest slow repairs, as falling into rent arrears can legally trigger eviction proceedings; instead, renters should contact the Residential Tenancy Advisory Service for formal repair orders.",
+        "questions": [
+          {
+            "id": "ielts-2023-04-q9",
+            "number": 9,
+            "type": "true_false_ng",
+            "prompt": "A landlord may raise the rent at any time during a twelve-month fixed lease even if no review clause was written into the contract.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [A] nêu rõ: \"during this fixed period, a landlord cannot increase the rent unless a specific review clause was agreed in writing beforehand.\""
+          },
+          {
+            "id": "ielts-2023-04-q10",
+            "number": 10,
+            "type": "true_false_ng",
+            "prompt": "Landlords are legally allowed to conduct up to four routine property inspections each year.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Đoạn [B] khẳng định: \"routine property inspections—which are legally capped at four visits per year\"."
+          },
+          {
+            "id": "ielts-2023-04-q11",
+            "number": 11,
+            "type": "true_false_ng",
+            "prompt": "Tenants are permitted to keep small indoor pets as long as they pay an additional cleaning fee.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "NOT GIVEN",
+            "explanation": "Cả bốn đoạn văn hoàn toàn không đề cập đến quy định nuôi thú cưng hay phí vệ sinh bổ sung."
+          },
+          {
+            "id": "ielts-2023-04-q12",
+            "number": 12,
+            "type": "true_false_ng",
+            "prompt": "Stopping rent payments is a safe legal method for tenants to force landlords to complete slow repairs.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [D] cảnh báo rõ: \"Tenants must never withhold rent to protest slow repairs, as falling into rent arrears can legally trigger eviction proceedings\"."
+          },
+          {
+            "id": "ielts-2023-04-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "What happens automatically when a fixed-term lease ends and neither the landlord nor the tenant gives notice?",
+            "options": [
+              "The tenant must vacate the property within seven days",
+              "The agreement converts into a month-to-month periodic lease on the same terms",
+              "The rent rises automatically by five percent",
+              "A new twelve-month fixed contract starts automatically"
+            ],
+            "correctAnswer": "The agreement converts into a month-to-month periodic lease on the same terms",
+            "explanation": "Đoạn [A] viết: \"if neither party gives notice to end the tenancy, the contract automatically rolls over into a periodic month-to-month lease under the same terms.\""
+          },
+          {
+            "id": "ielts-2023-04-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Under what circumstance may a landlord enter a rented property immediately without advance notice?",
+            "options": [
+              "To show the apartment to prospective buyers",
+              "To carry out one of the four annual routine inspections",
+              "During a genuine emergency such as a burst water pipe or fire",
+              "When the tenant fails to answer phone calls for 24 hours"
+            ],
+            "correctAnswer": "During a genuine emergency such as a burst water pipe or fire",
+            "explanation": "Đoạn [B] ghi rõ: \"immediate entry without notice is strictly limited to genuine emergencies such as a burst water main or fire.\""
+          },
+          {
+            "id": "ielts-2023-04-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Which of the following is classified as an URGENT repair that must be arranged within 48 hours?",
+            "options": [
+              "Peeling paint on a bathroom ceiling",
+              "A bedroom window that is stiff to open",
+              "A broken exterior door lock",
+              "A scratched kitchen countertop"
+            ],
+            "correctAnswer": "A broken exterior door lock",
+            "explanation": "Đoạn [C] liệt kê: \"Urgent repairs include broken exterior door locks, heating failures in winter, blocked toilets, and dangerous electrical faults; landlords must arrange an urgent fix within forty-eight hours\"."
+          },
+          {
+            "id": "ielts-2023-04-q16",
+            "number": 16,
+            "type": "fill_blank",
+            "prompt": "Write ONE NUMBER ONLY from the passage. Non-urgent maintenance issues should be resolved by the landlord within ____ days.",
+            "correctAnswer": "14",
+            "acceptableAnswers": ["14", "fourteen"],
+            "explanation": "Đoạn [C] nêu: \"Non-urgent issues, such as a stiff bedroom window or peeling bathroom paint, should be addressed within fourteen days.\"",
+            "hint": "Số ngày tối đa để xử lý các hạng mục sửa chữa không khẩn cấp ở đoạn [C]."
+          },
+          {
+            "id": "ielts-2023-04-q17",
+            "number": 17,
+            "type": "fill_blank",
+            "prompt": "Write ONE NUMBER ONLY from the passage. A tenant ending a periodic lease must provide at least ____ days' written notice.",
+            "correctAnswer": "21",
+            "acceptableAnswers": ["21", "twenty-one", "twenty one"],
+            "explanation": "Câu đầu đoạn [D] ghi: \"If a tenant decides to move out at the end of a periodic lease, they must give at least twenty-one days' written notice\".",
+            "hint": "Số ngày báo trước tối thiểu dành cho người thuê ở đoạn [D]."
+          },
+          {
+            "id": "ielts-2023-04-q18",
+            "number": 18,
+            "type": "matching",
+            "prompt": "Which paragraph sets out rules about tenant privacy and notice periods before a landlord can enter the home?",
+            "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"],
+            "correctAnswer": "Paragraph B",
+            "explanation": "Đoạn [B] trình bày quyền 'quiet enjoyment' của người thuê và các mốc báo trước (7 ngày, 24 giờ, hoặc khẩn cấp) khi chủ nhà muốn vào căn hộ."
+          }
+        ]
+      }
+    ],
+    "writingTask": {
+      "taskType": "Task 1",
+      "prompt": "You have recently moved out of a rented apartment after living there for a year, and your landlord has deducted money from your security deposit for repairs you believe are unfair. Write a formal letter to your landlord. In your letter: (1) state the property address and the date you moved out, (2) explain why you disagree with the deductions, and (3) state what action you expect the landlord to take.",
+      "minWords": 150,
+      "suggestedTimeMinutes": 20,
+      "band8Outline": [
+        "Salutation & Opening: Chào chủ nhà trang trọng ('Dear Mr/Ms [Name]') và nêu rõ địa chỉ căn hộ, ngày trả nhà cùng lý do viết thư phản đối khoản khấu trừ tiền cọc.",
+        "Body 1 (Lý giải các khoản trừ không hợp lý): Dẫn chứng biên bản bàn giao lúc nhận nhà (Entry Condition Report) kèm ảnh chụp có ngày tháng; giải thích vết mòn nhẹ thuộc diện hao mòn tự nhiên ('fair wear and tear').",
+        "Body 2 (Yêu cầu hành động cụ thể): Đề nghị chủ nhà hoàn trả phần tiền cọc còn lại trong vòng 7 ngày làm việc, nếu không sẽ gửi đơn hòa giải lên cơ quan quản lý thuê nhà.",
+        "Closing: Giữ giọng điệu lịch sự, chuyên nghiệp nhưng kiên quyết, kèm lời chào kết thư ('Yours sincerely')."
+      ],
+      "keyVocabulary": [
+        { "term": "security deposit", "meaning": "tiền đặt cọc thuê nhà" },
+        { "term": "fair wear and tear", "meaning": "hao mòn tự nhiên trong quá trình sử dụng bình thường" },
+        { "term": "entry condition report", "meaning": "biên bản kiểm tra tình trạng nhà khi bàn giao" },
+        { "term": "itemised invoice", "meaning": "hóa đơn kê khai chi tiết từng hạng mục" },
+        { "term": "formal dispute resolution", "meaning": "giải quyết tranh chấp chính thức" }
+      ],
+      "sampleParagraph": "Dear Mr Henderson, I am writing regarding the £320 deduction recently proposed from my security deposit for Flat 4B, Maple Court, which I vacated on 30 November. According to your statement, £200 was charged for repainting scuffed hallway walls and £120 for carpet wear near the sofa. However, my signed Entry Condition Report and timestamped photographs from last November confirm that the hallway marks predated my tenancy, while light carpet flattening after twelve months of normal use clearly falls under fair wear and tear. I respectfully request a full refund of the disputed £320 within seven working days so we can avoid referring the matter to the Tenancy Deposit Service."
+    }
+  }
+]

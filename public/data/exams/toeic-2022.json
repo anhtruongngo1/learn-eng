@@ -1,0 +1,1624 @@
+[
+  {
+    "id": "toeic-2022-01",
+    "examType": "toeic",
+    "year": 2022,
+    "testNumber": 1,
+    "code": "ETS-2022-T01",
+    "title": "Đề luyện TOEIC 2022 — Test 01",
+    "subtitle": "Hỗ trợ CNTT, hạ tầng đám mây & vận hành hệ thống doanh nghiệp",
+    "theme": "IT Support & Cloud Infrastructure",
+    "difficulty": "Trung bình",
+    "targetScore": "650–850+ TOEIC",
+    "durationMinutes": 25,
+    "totalQuestions": 20,
+    "listeningCount": 8,
+    "readingCount": 12,
+    "tags": ["IT Support", "Cloud Infrastructure", "Security", "ETS 2022"],
+    "dataFile": "/data/exams/toeic-2022.json",
+    "sections": [
+      {
+        "id": "toeic-2022-01-s1",
+        "skill": "listening",
+        "partLabel": "Part 2: Question-Response",
+        "title": "Hỏi đáp ngắn — Hỗ trợ kỹ thuật & Hệ thống",
+        "instructions": "Nghe từng câu hỏi hoặc câu phát biểu và chọn câu phản hồi tự nhiên, phù hợp nhất trong ba phương án.",
+        "accent": "en-US",
+        "audioScript": [
+          {
+            "speaker": "Speaker 1",
+            "gender": "female",
+            "text": "Question 1: Has the help desk closed the ticket about the accounting software?"
+          },
+          {
+            "speaker": "Speaker 2",
+            "gender": "male",
+            "text": "Question 2: Where should we store the backup drives after the server migration?"
+          },
+          {
+            "speaker": "Speaker 3",
+            "gender": "female",
+            "text": "Question 3: Why couldn't you connect to the company VPN from the hotel?"
+          },
+          {
+            "speaker": "Speaker 4",
+            "gender": "male",
+            "text": "Question 4: Would you prefer a replacement laptop today or wait for the newer model on Friday?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2022-01-q1",
+            "number": 1,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 1.",
+            "options": [
+              "The office closes at six every evening.",
+              "Not yet, they are still testing the patch.",
+              "Yes, I bought a round-trip ticket online."
+            ],
+            "correctAnswer": "Not yet, they are still testing the patch.",
+            "explanation": "Câu hỏi dùng thì hiện tại hoàn thành hỏi bộ phận hỗ trợ đã đóng phiếu sự cố phần mềm kế toán chưa. Đáp án 'Not yet, they are still testing the patch.' (Chưa, họ vẫn đang kiểm tra bản vá lỗi) phản hồi trực tiếp và đúng ngữ cảnh CNTT. Hai đáp án kia bẫy đồng âm 'closes' và 'ticket'."
+          },
+          {
+            "id": "toeic-2022-01-q2",
+            "number": 2,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 2.",
+            "options": [
+              "The migration took nearly four hours.",
+              "David usually drives to the data center.",
+              "In the locked cabinet on the third floor."
+            ],
+            "correctAnswer": "In the locked cabinet on the third floor.",
+            "explanation": "Câu hỏi bắt đầu bằng 'Where' hỏi vị trí cất giữ ổ đĩa sao lưu. 'In the locked cabinet on the third floor.' chỉ địa điểm cụ thể. Hai phương án còn lại bẫy lặp từ 'migration' và 'drives'."
+          },
+          {
+            "id": "toeic-2022-01-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 3.",
+            "options": [
+              "My security token had expired.",
+              "The hotel is near the convention center.",
+              "I connected the printer yesterday afternoon."
+            ],
+            "correctAnswer": "My security token had expired.",
+            "explanation": "Câu hỏi 'Why' yêu cầu lý do không thể kết nối VPN. 'My security token had expired.' (Mã bảo mật của tôi đã hết hạn) nêu rõ nguyên nhân kỹ thuật hợp lý."
+          },
+          {
+            "id": "toeic-2022-01-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 4.",
+            "options": [
+              "No, the new model is quite expensive.",
+              "I can wait until Friday since my tablet still works.",
+              "The replacement arrived last Tuesday."
+            ],
+            "correctAnswer": "I can wait until Friday since my tablet still works.",
+            "explanation": "Đây là câu hỏi lựa chọn với 'or' (lấy máy thay thế hôm nay hay đợi mẫu mới thứ Sáu). Đáp án đúng chọn một trong hai phương án một cách tự nhiên và không dùng Yes/No sai ngữ pháp."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2022-01-s2",
+        "skill": "listening",
+        "partLabel": "Part 3–4: Conversations & Short Talks",
+        "title": "Hội thoại — Chuyển đổi cụm cơ sở dữ liệu đám mây",
+        "instructions": "Nghe đoạn hội thoại giữa hai đồng nghiệp trong nhóm hạ tầng đám mây và trả lời các câu hỏi từ 5 đến 8.",
+        "accent": "en-US",
+        "audioScript": [
+          {
+            "speaker": "Maya",
+            "gender": "female",
+            "text": "David, did the staging tests for the client database migration pass this morning?"
+          },
+          {
+            "speaker": "David",
+            "gender": "male",
+            "text": "Mostly, yes. Query speeds improved by thirty percent on the new regional cloud cluster, though we noticed a minor delay in generating automated billing reports."
+          },
+          {
+            "speaker": "Maya",
+            "gender": "female",
+            "text": "Is that something we can resolve before our Sunday maintenance window?"
+          },
+          {
+            "speaker": "David",
+            "gender": "male",
+            "text": "Definitely. My team is updating the indexing script right now, and we will run a full backup verification by Friday afternoon."
+          },
+          {
+            "speaker": "Maya",
+            "gender": "female",
+            "text": "Great. Remember we promised our enterprise accounts at least forty-eight hours of advance notice before any downtime."
+          },
+          {
+            "speaker": "David",
+            "gender": "male",
+            "text": "Good catch. I will ask the communications specialist to send the maintenance alert before five o'clock today."
+          },
+          {
+            "speaker": "Maya",
+            "gender": "female",
+            "text": "Thanks. Let's schedule the actual cutover for two A.M. Sunday when user traffic is lowest."
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2022-01-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "What minor issue did David observe during the staging tests?",
+            "options": [
+              "Unexpected loss of enterprise client records",
+              "A thirty-percent drop in query performance",
+              "Slower creation of automated billing reports",
+              "Failed login attempts from regional servers"
+            ],
+            "correctAnswer": "Slower creation of automated billing reports",
+            "explanation": "David nói: 'we noticed a minor delay in generating automated billing reports' (chậm trễ nhỏ khi tạo báo cáo hóa đơn tự động), tương ứng với 'Slower creation of automated billing reports'."
+          },
+          {
+            "id": "toeic-2022-01-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "What will David's team complete by Friday afternoon?",
+            "options": [
+              "An audit of enterprise billing contracts",
+              "A full verification of backup data",
+              "The final cutover to the cloud cluster",
+              "Training for the communications specialist"
+            ],
+            "correctAnswer": "A full verification of backup data",
+            "explanation": "David cho biết: 'we will run a full backup verification by Friday afternoon.' (chạy kiểm tra xác minh bản sao lưu đầy đủ trước chiều thứ Sáu)."
+          },
+          {
+            "id": "toeic-2022-01-q7",
+            "number": 7,
+            "type": "multiple_choice",
+            "prompt": "Why does David need to contact the communications specialist today?",
+            "options": [
+              "To request an extension on the maintenance window",
+              "To confirm the updated indexing script syntax",
+              "To reschedule a meeting with regional managers",
+              "To give enterprise clients sufficient advance notice"
+            ],
+            "correctAnswer": "To give enterprise clients sufficient advance notice",
+            "explanation": "Maya nhắc rằng họ đã cam kết thông báo trước ít nhất 48 giờ cho khách hàng doanh nghiệp ('at least forty-eight hours of advance notice'), nên David cần nhờ chuyên viên truyền thông gửi thông báo ngay hôm nay."
+          },
+          {
+            "id": "toeic-2022-01-q8",
+            "number": 8,
+            "type": "multiple_choice",
+            "prompt": "Why does Maya propose starting the cutover at 2:00 A.M. on Sunday?",
+            "options": [
+              "System usage is at its minimum then.",
+              "The backup servers only run on Sundays.",
+              "Enterprise offices open at that hour.",
+              "Technical staff finish their shifts at midnight."
+            ],
+            "correctAnswer": "System usage is at its minimum then.",
+            "explanation": "Maya giải thích: 'when user traffic is lowest' (khi lưu lượng người dùng ở mức thấp nhất), đồng nghĩa với 'System usage is at its minimum then.'"
+          }
+        ]
+      },
+      {
+        "id": "toeic-2022-01-s3",
+        "skill": "reading",
+        "partLabel": "Part 5: Incomplete Sentences",
+        "title": "Hoàn thành câu — Ngữ pháp & Từ vựng CNTT",
+        "instructions": "Chọn từ hoặc cụm từ phù hợp nhất để hoàn thành mỗi câu dưới đây.",
+        "questions": [
+          {
+            "id": "toeic-2022-01-q9",
+            "number": 9,
+            "type": "multiple_choice",
+            "prompt": "The updated monitoring tool integrates _____ with our existing cloud architecture.",
+            "options": [
+              "seamless",
+              "seamlessly",
+              "seamlessness",
+              "more seamless"
+            ],
+            "correctAnswer": "seamlessly",
+            "explanation": "Vị trí trống đứng sau động từ thường 'integrates' nên cần một trạng từ bổ nghĩa cách thức: 'seamlessly' (một cách liền mạch)."
+          },
+          {
+            "id": "toeic-2022-01-q10",
+            "number": 10,
+            "type": "multiple_choice",
+            "prompt": "_____ the sudden surge in network traffic, the load balancer prevented any service interruption.",
+            "options": [
+              "Although",
+              "Whereas",
+              "However",
+              "Despite"
+            ],
+            "correctAnswer": "Despite",
+            "explanation": "Theo sau chỗ trống là một cụm danh từ ('the sudden surge in network traffic'), vì vậy cần giới từ chỉ sự nhượng bộ 'Despite' (Mặc dù). 'Although' và 'Whereas' đi với mệnh đề."
+          },
+          {
+            "id": "toeic-2022-01-q11",
+            "number": 11,
+            "type": "multiple_choice",
+            "prompt": "To guarantee high availability, every critical server has built-in hardware _____.",
+            "options": [
+              "redundancy",
+              "hospitality",
+              "eligibility",
+              "proximity"
+            ],
+            "correctAnswer": "redundancy",
+            "explanation": "Trong ngữ cảnh hạ tầng máy chủ, 'hardware redundancy' nghĩa là cơ chế dự phòng phần cứng giúp hệ thống luôn sẵn sàng (high availability)."
+          },
+          {
+            "id": "toeic-2022-01-q12",
+            "number": 12,
+            "type": "multiple_choice",
+            "prompt": "All firmware patches _____ for deployment this quarter must pass automated regression checks.",
+            "options": [
+              "scheduling",
+              "schedule",
+              "scheduled",
+              "schedules"
+            ],
+            "correctAnswer": "scheduled",
+            "explanation": "Rút gọn mệnh đề quan hệ dạng bị động: 'All firmware patches (which are) scheduled for deployment...' nên dùng quá khứ phân từ 'scheduled'."
+          },
+          {
+            "id": "toeic-2022-01-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "Third-party cloud vendors must strictly comply _____ regional data protection standards.",
+            "options": [
+              "to",
+              "with",
+              "on",
+              "from"
+            ],
+            "correctAnswer": "with",
+            "explanation": "Cụm động từ cố định trong TOEIC: 'comply with' (tuân thủ theo quy định/tiêu chuẩn)."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2022-01-s4",
+        "skill": "reading",
+        "partLabel": "Part 6: Text Completion",
+        "title": "Hoàn thành đoạn văn — Thông báo bảo mật nội bộ",
+        "instructions": "Đọc bản ghi nhớ nội bộ dưới đây và chọn phương án đúng nhất cho các vị trí [14], [15], [16].",
+        "passageTitle": "Mandatory Multi-Factor Authentication Rollout",
+        "passageType": "Internal IT Memo",
+        "passage": "To: All Staff\nFrom: Information Security Office\nDate: April 12\nSubject: Mandatory Multi-Factor Authentication\n\nStarting May 1, multi-factor authentication (MFA) will become [14] for all employees accessing corporate email and remote cloud workspaces. This upgrade protects sensitive customer files from unauthorized logins. [15] Detailed setup guides with screenshots are already posted on the IT intranet portal.\n\nPlease complete your device registration before April 28. Any unverified remote sessions [16] automatically on the launch date, and locked accounts will require manual reset by the help desk. If you need assistance configuring the authenticator app on your work phone, stop by Room 204 between 10:00 A.M. and 3:00 P.M. this week.",
+        "questions": [
+          {
+            "id": "toeic-2022-01-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Chọn từ phù hợp nhất cho vị trí [14].",
+            "options": [
+              "temporary",
+              "portable",
+              "mandatory",
+              "optional"
+            ],
+            "correctAnswer": "mandatory",
+            "explanation": "Tiêu đề ghi rõ 'Mandatory Multi-Factor Authentication' và câu sau nói tài khoản chưa xác minh sẽ bị khóa, nên 'mandatory' (bắt buộc) phù hợp về nghĩa và ngữ pháp sau 'become'."
+          },
+          {
+            "id": "toeic-2022-01-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu phù hợp nhất để điền vào vị trí [15].",
+            "options": [
+              "Our previous email vendor discontinued its mobile service last year.",
+              "Installing the verification app takes less than five minutes.",
+              "Room 204 will be closed for carpeting repairs throughout April.",
+              "Please submit your travel expense receipts before the end of May."
+            ],
+            "correctAnswer": "Installing the verification app takes less than five minutes.",
+            "explanation": "Câu đứng sau nhắc đến 'Detailed setup guides with screenshots' (hướng dẫn cài đặt chi tiết), do đó câu [15] giới thiệu việc cài đặt ứng dụng xác minh rất nhanh gọn giúp mạch văn liên kết chặt chẽ."
+          },
+          {
+            "id": "toeic-2022-01-q16",
+            "number": 16,
+            "type": "multiple_choice",
+            "prompt": "Chọn dạng động từ phù hợp nhất cho vị trí [16].",
+            "options": [
+              "expired",
+              "have expired",
+              "are expiring",
+              "will expire"
+            ],
+            "correctAnswer": "will expire",
+            "explanation": "Mốc thời gian trong đoạn là 'on the launch date' (ngày 1 tháng 5 - tương lai) và mệnh đề song song dùng 'will require', nên chọn thì tương lai đơn 'will expire'."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2022-01-s5",
+        "skill": "reading",
+        "partLabel": "Part 7: Reading Comprehension",
+        "title": "Đọc hiểu — Thông báo bảo trì hạ tầng NovaCloud",
+        "instructions": "Đọc thông báo dịch vụ dưới đây và trả lời các câu hỏi từ 17 đến 20.",
+        "passageTitle": "NovaCloud Systems — Scheduled Firmware Upgrade Bulletin",
+        "passageType": "Service Advisory",
+        "passage": "Dear Enterprise Administrator,\n\nNovaCloud Systems will perform a scheduled storage-node firmware upgrade across our North America East and Europe Central data centers on Saturday, June 18, from 01:00 UTC to 03:30 UTC. This maintenance introduces enhanced encryption throughput and patches a memory-allocation bug reported in version 4.2.\n\nMost hosted applications will remain online through live failover routing. However, clients operating dedicated SQL instances in the affected zones may experience two brief reconnection pauses lasting up to ninety seconds each. Our Asia-Pacific clusters are not included in this cycle and will operate normally.\n\nBefore June 18, we strongly recommend verifying that your applications support automatic connection retries and exporting a snapshot of any mission-critical databases. Our status dashboard at status.novacloud.example will post real-time progress updates every fifteen minutes during the window. For custom postponement requests, accounts on the Premier SLA tier may contact their assigned technical engineer no later than Wednesday, June 15, at 17:00 UTC.",
+        "questions": [
+          {
+            "id": "toeic-2022-01-q17",
+            "number": 17,
+            "type": "multiple_choice",
+            "prompt": "What is the main purpose of the bulletin?",
+            "options": [
+              "To announce the opening of a new Asia-Pacific data center",
+              "To notify administrators of an upcoming infrastructure upgrade",
+              "To apologize for an unexpected outage on June 15",
+              "To promote a discounted upgrade to the Premier SLA tier"
+            ],
+            "correctAnswer": "To notify administrators of an upcoming infrastructure upgrade",
+            "explanation": "Ngay câu mở đầu nêu rõ NovaCloud Systems sẽ thực hiện nâng cấp firmware nút lưu trữ định kỳ vào ngày 18/6, nhằm thông báo trước cho quản trị viên doanh nghiệp."
+          },
+          {
+            "id": "toeic-2022-01-q18",
+            "number": 18,
+            "type": "multiple_choice",
+            "prompt": "According to the bulletin, which group might notice brief reconnection pauses?",
+            "options": [
+              "All users hosted on Asia-Pacific cloud clusters",
+              "Administrators checking the status dashboard",
+              "Premier SLA clients who postponed maintenance",
+              "Customers running dedicated SQL instances in the upgraded zones"
+            ],
+            "correctAnswer": "Customers running dedicated SQL instances in the upgraded zones",
+            "explanation": "Đoạn 2 ghi rõ: 'clients operating dedicated SQL instances in the affected zones may experience two brief reconnection pauses lasting up to ninety seconds each.'"
+          },
+          {
+            "id": "toeic-2022-01-q19",
+            "number": 19,
+            "type": "multiple_choice",
+            "prompt": "What are administrators advised to do before June 18?",
+            "options": [
+              "Create a backup snapshot of essential databases",
+              "Manually shut down live failover routing",
+              "Migrate all workloads to Europe Central",
+              "Update their billing tier to version 4.2"
+            ],
+            "correctAnswer": "Create a backup snapshot of essential databases",
+            "explanation": "Đoạn 3 khuyến nghị: 'exporting a snapshot of any mission-critical databases' (xuất ảnh chụp sao lưu các cơ sở dữ liệu trọng yếu)."
+          },
+          {
+            "id": "toeic-2022-01-q20",
+            "number": 20,
+            "type": "multiple_choice",
+            "prompt": "Who can request a custom postponement of the upgrade?",
+            "options": [
+              "Any client experiencing memory-allocation bugs",
+              "Only customers located in North America East",
+              "Accounts enrolled in the Premier SLA tier",
+              "Administrators who submit a ticket on June 18"
+            ],
+            "correctAnswer": "Accounts enrolled in the Premier SLA tier",
+            "explanation": "Câu cuối nêu: 'For custom postponement requests, accounts on the Premier SLA tier may contact their assigned technical engineer no later than Wednesday, June 15'."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "toeic-2022-02",
+    "examType": "toeic",
+    "year": 2022,
+    "testNumber": 2,
+    "code": "ETS-2022-T02",
+    "title": "Đề luyện TOEIC 2022 — Test 02",
+    "subtitle": "Kiến trúc, xây dựng & hợp đồng phát triển đô thị",
+    "theme": "Architecture, Construction & Urban Contracts",
+    "difficulty": "Nâng cao",
+    "targetScore": "750–950 TOEIC",
+    "durationMinutes": 25,
+    "totalQuestions": 20,
+    "listeningCount": 8,
+    "readingCount": 12,
+    "tags": ["Architecture", "Construction", "Contracts", "ETS 2022"],
+    "dataFile": "/data/exams/toeic-2022.json",
+    "sections": [
+      {
+        "id": "toeic-2022-02-s1",
+        "skill": "listening",
+        "partLabel": "Part 2: Question-Response",
+        "title": "Hỏi đáp ngắn — Dự án kiến trúc & Công trình",
+        "instructions": "Nghe từng câu hỏi hoặc câu phát biểu và chọn câu phản hồi tự nhiên, chính xác nhất.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Speaker 1",
+            "gender": "male",
+            "text": "Question 1: Didn't the municipal board approve the revised zoning permit yesterday?"
+          },
+          {
+            "speaker": "Speaker 2",
+            "gender": "female",
+            "text": "Question 2: Who is overseeing the structural steel delivery at the north entrance?"
+          },
+          {
+            "speaker": "Speaker 3",
+            "gender": "male",
+            "text": "Question 3: The acoustic panels for the auditorium look slightly darker than the sample."
+          },
+          {
+            "speaker": "Speaker 4",
+            "gender": "female",
+            "text": "Question 4: How soon can the surveyors verify the boundary markers?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2022-02-q1",
+            "number": 1,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 1.",
+            "options": [
+              "The parking permit is on the dashboard.",
+              "Yes, the boardroom seats twenty people.",
+              "They deferred the vote until next Thursday."
+            ],
+            "correctAnswer": "They deferred the vote until next Thursday.",
+            "explanation": "Câu hỏi phủ định 'Didn't the municipal board approve...?' được trả lời gián tiếp kiểu TOEIC nâng cao: 'They deferred the vote until next Thursday.' (Họ đã hoãn cuộc bỏ phiếu sang thứ Năm tới)."
+          },
+          {
+            "id": "toeic-2022-02-q2",
+            "number": 2,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 2.",
+            "options": [
+              "Ask the site foreman; he reassigned the shifts this morning.",
+              "The delivery entrance is two blocks north.",
+              "It is made of reinforced galvanized steel."
+            ],
+            "correctAnswer": "Ask the site foreman; he reassigned the shifts this morning.",
+            "explanation": "Với câu hỏi 'Who', dạng trả lời gián tiếp chỉ người có thể cung cấp thông tin ('Ask the site foreman...') là cấu trúc rất điển hình của TOEIC Part 2 mức độ nâng cao."
+          },
+          {
+            "id": "toeic-2022-02-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 3.",
+            "options": [
+              "The concert starts at half past seven.",
+              "That might just be the overhead lighting in the lobby.",
+              "I packed three extra samples for the panel."
+            ],
+            "correctAnswer": "That might just be the overhead lighting in the lobby.",
+            "explanation": "Người nói nhận xét tấm tiêu âm trông hơi sẫm màu hơn mẫu thử. Câu phản hồi đưa ra lời giải thích hợp lý về ánh sáng ('That might just be the overhead lighting...')."
+          },
+          {
+            "id": "toeic-2022-02-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 4.",
+            "options": [
+              "About forty-five meters along the east fence.",
+              "We received nearly eighty survey responses.",
+              "Right after the morning rain clears up."
+            ],
+            "correctAnswer": "Right after the morning rain clears up.",
+            "explanation": "Câu hỏi 'How soon' hỏi về thời điểm sớm nhất. 'Right after the morning rain clears up.' (Ngay sau khi cơn mưa sáng tạnh) trả lời chính xác về thời gian."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2022-02-s2",
+        "skill": "listening",
+        "partLabel": "Part 3–4: Conversations & Short Talks",
+        "title": "Hội thoại — Điều chỉnh thiết kế mặt dựng trung tâm văn hóa",
+        "instructions": "Nghe đoạn hội thoại giữa hai lãnh đạo dự án kiến trúc và trả lời các câu hỏi từ 5 đến 8.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Claire",
+            "gender": "female",
+            "text": "Alistair, we just received a compliance memo from the city engineering office regarding the Riverside Civic Center facade."
+          },
+          {
+            "speaker": "Alistair",
+            "gender": "male",
+            "text": "Let me guess—is it about the updated coastal wind-load standards that took effect in March?"
+          },
+          {
+            "speaker": "Claire",
+            "gender": "female",
+            "text": "Exactly. The glass curtain wall on the upper atrium needs thicker aluminum mullions to meet the new deflection limits."
+          },
+          {
+            "speaker": "Alistair",
+            "gender": "male",
+            "text": "How much will that affect our fabrication schedule? Our main supplier in Bristol already has a six-week lead time."
+          },
+          {
+            "speaker": "Claire",
+            "gender": "female",
+            "text": "I checked with their production planner this morning. If we submit the revised CAD drawings by Wednesday noon, they can hold our original July slot."
+          },
+          {
+            "speaker": "Alistair",
+            "gender": "male",
+            "text": "That's a huge relief. What about the additional material cost?"
+          },
+          {
+            "speaker": "Claire",
+            "gender": "female",
+            "text": "It comes to roughly four percent of the facade budget, which fits comfortably within our contingency reserve. I'll draft a brief summary for tomorrow's client review."
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2022-02-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "Why does the Riverside Civic Center facade need to be modified?",
+            "options": [
+              "To reduce glare inside the lower atrium",
+              "To satisfy newly enforced wind-load regulations",
+              "To replace a discontinued glass finish",
+              "To lower the overall weight of the roof"
+            ],
+            "correctAnswer": "To satisfy newly enforced wind-load regulations",
+            "explanation": "Alistair hỏi có phải về 'updated coastal wind-load standards that took effect in March' và Claire xác nhận 'Exactly', cần thanh khung nhôm dày hơn để đạt giới hạn mới."
+          },
+          {
+            "id": "toeic-2022-02-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "What condition must the team meet to keep their July fabrication slot?",
+            "options": [
+              "Switch to a secondary supplier outside Bristol",
+              "Pay an expedited manufacturing surcharge",
+              "Reduce the height of the upper atrium",
+              "Send updated CAD drawings before Wednesday noon"
+            ],
+            "correctAnswer": "Send updated CAD drawings before Wednesday noon",
+            "explanation": "Claire nói: 'If we submit the revised CAD drawings by Wednesday noon, they can hold our original July slot.'"
+          },
+          {
+            "id": "toeic-2022-02-q7",
+            "number": 7,
+            "type": "multiple_choice",
+            "prompt": "How will the extra material expense be covered?",
+            "options": [
+              "By requesting supplementary municipal grants",
+              "By cutting lighting costs in the lobby",
+              "Through the existing contingency reserve",
+              "Through a discount from the Bristol supplier"
+            ],
+            "correctAnswer": "Through the existing contingency reserve",
+            "explanation": "Claire giải thích chi phí phát sinh khoảng 4% ngân sách mặt dựng và 'fits comfortably within our contingency reserve' (nằm gọn trong quỹ dự phòng)."
+          },
+          {
+            "id": "toeic-2022-02-q8",
+            "number": 8,
+            "type": "multiple_choice",
+            "prompt": "What does Claire say she will do next?",
+            "options": [
+              "Prepare a cost summary for the client meeting",
+              "Visit the fabrication plant in Bristol",
+              "Meet with the city engineering inspector",
+              "Recalculate the structural wind-load limits"
+            ],
+            "correctAnswer": "Prepare a cost summary for the client meeting",
+            "explanation": "Ở câu cuối, Claire nói: 'I'll draft a brief summary for tomorrow's client review.'"
+          }
+        ]
+      },
+      {
+        "id": "toeic-2022-02-s3",
+        "skill": "reading",
+        "partLabel": "Part 5: Incomplete Sentences",
+        "title": "Hoàn thành câu — Ngữ pháp & Từ vựng hợp đồng xây dựng",
+        "instructions": "Chọn đáp án chính xác nhất để điền vào chỗ trống trong mỗi câu.",
+        "questions": [
+          {
+            "id": "toeic-2022-02-q9",
+            "number": 9,
+            "type": "multiple_choice",
+            "prompt": "Clause 14 of the municipal agreement _____ that subcontractors carry full liability insurance.",
+            "options": [
+              "hesitates",
+              "annotates",
+              "stipulates",
+              "fluctuates"
+            ],
+            "correctAnswer": "stipulates",
+            "explanation": "'stipulate (that)' là động từ pháp lý/hợp đồng rất hay gặp trong TOEIC nâng cao, có nghĩa là 'quy định rõ ràng rằng'."
+          },
+          {
+            "id": "toeic-2022-02-q10",
+            "number": 10,
+            "type": "multiple_choice",
+            "prompt": "_____ the soil-compaction report meets safety benchmarks, foundation pouring will commence on Monday.",
+            "options": [
+              "Provided that",
+              "Regardless of",
+              "In addition to",
+              "Contrary to"
+            ],
+            "correctAnswer": "Provided that",
+            "explanation": "'Provided that' (= If / Miễn là) là liên từ điều kiện đứng trước một mệnh đề đầy đủ; các phương án còn lại là giới từ ghép đi với cụm danh từ."
+          },
+          {
+            "id": "toeic-2022-02-q11",
+            "number": 11,
+            "type": "multiple_choice",
+            "prompt": "An independent engineering firm was hired to assess the _____ integrity of the historic bridge.",
+            "options": [
+              "structure",
+              "structural",
+              "structurally",
+              "structured"
+            ],
+            "correctAnswer": "structural",
+            "explanation": "Cụm danh từ chuyên ngành 'structural integrity' (tính toàn vẹn kết cấu) cần tính từ 'structural' đứng trước danh từ 'integrity'."
+          },
+          {
+            "id": "toeic-2022-02-q12",
+            "number": 12,
+            "type": "multiple_choice",
+            "prompt": "Experienced project directors always maintain a _____ plan in case of severe winter weather.",
+            "options": [
+              "complacency",
+              "credibility",
+              "courtesy",
+              "contingency"
+            ],
+            "correctAnswer": "contingency",
+            "explanation": "'contingency plan' nghĩa là kế hoạch dự phòng cho các tình huống bất ngờ như thời tiết khắc nghiệt."
+          },
+          {
+            "id": "toeic-2022-02-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "All excavation machinery must undergo mandatory acoustic testing prior _____ entering the residential zone.",
+            "options": [
+              "than",
+              "from",
+              "to",
+              "by"
+            ],
+            "correctAnswer": "to",
+            "explanation": "Cấu trúc cố định 'prior to + N/V-ing' có nghĩa là 'trước khi'."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2022-02-s4",
+        "skill": "reading",
+        "partLabel": "Part 6: Text Completion",
+        "title": "Hoàn thành đoạn văn — Phụ lục tiến độ thi công",
+        "instructions": "Đọc thông báo phụ lục hợp đồng sau và chọn đáp án đúng cho [14], [15], [16].",
+        "passageTitle": "Contract Addendum #03 — Oakridge Plaza Excavation",
+        "passageType": "Contract Notice",
+        "passage": "Dear Ms. Lindqvist,\n\nThis letter serves as formal notification of a ten-day adjustment to Phase I of the Oakridge Plaza redevelopment. During preliminary trenching on October 4, our crews encountered [14] utility conduits that were absent from the 1978 municipal archive maps. Work in Sector B was halted immediately to prevent damage to active fiber-optic lines.\n\nThe utility relocation blueprint [15] by city engineers yesterday, allowing excavation to resume on Monday morning. [16] Because the revised sequence shifts framing tasks rather than extending final inspection dates, the overall completion deadline of November 15 remains unchanged.\n\nSincerely,\nJulian Mercer, Senior Contracts Manager",
+        "questions": [
+          {
+            "id": "toeic-2022-02-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Chọn tính từ phù hợp nhất cho vị trí [14].",
+            "options": [
+              "obsolete",
+              "unforeseen",
+              "redundant",
+              "ornamental"
+            ],
+            "correctAnswer": "unforeseen",
+            "explanation": "Các đường ống kỹ thuật không có trên bản đồ lưu trữ năm 1978 nên là trở ngại bất ngờ, chưa lường trước được ('unforeseen')."
+          },
+          {
+            "id": "toeic-2022-02-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Chọn dạng động từ đúng cho vị trí [15].",
+            "options": [
+              "approves",
+              "has approved",
+              "will be approving",
+              "was approved"
+            ],
+            "correctAnswer": "was approved",
+            "explanation": "Chủ ngữ 'The utility relocation blueprint' chịu tác động (bị động bởi 'by city engineers') và có trạng từ quá khứ 'yesterday', nên dùng 'was approved'."
+          },
+          {
+            "id": "toeic-2022-02-q16",
+            "number": 16,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu phù hợp nhất để điền vào vị trí [16].",
+            "options": [
+              "No additional mobilization fees will be billed for this adjustment.",
+              "The plaza landscaping contest has attracted over forty entries.",
+              "Please return the signed architectural portfolio to our front desk.",
+              "Heavy snowfall is expected to close the regional highway next week."
+            ],
+            "correctAnswer": "No additional mobilization fees will be billed for this adjustment.",
+            "explanation": "Đoạn cuối trấn an khách hàng về tác động của sự điều chỉnh tiến độ (không phát sinh phí điều động thêm và không đổi hạn chót bàn giao ngày 15/11), nên câu về chi phí nối mạch tự nhiên nhất."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2022-02-s5",
+        "skill": "reading",
+        "partLabel": "Part 7: Reading Comprehension",
+        "title": "Đọc hiểu — Thư trao thầu dự án giao thông đô thị",
+        "instructions": "Đọc thư thông báo trúng thầu dưới đây và trả lời các câu hỏi từ 17 đến 20.",
+        "passageTitle": "Notice of Contract Award — Harborview Transit Hub Phase II",
+        "passageType": "Official Award Letter",
+        "passage": "August 19\n\nMr. Desmond Vance, Managing Partner\nSterling & Vance Builders Ltd.\n\nDear Mr. Vance,\n\nThe Harborview City Planning Department is pleased to inform you that Sterling & Vance Builders Ltd. has been selected as the general contractor for the Harborview Transit Hub Phase II expansion (Solicitation #HV-2022-88). Your bid of $14.6 million earned the highest composite rating across technical methodology, lifecycle sustainability, and demonstrated experience with active commuter rail facilities.\n\nTo execute the formal agreement, please submit two mandatory documents to our Procurement Office by 4:00 P.M. on Friday, September 2: (1) a certified performance bond equal to 100 percent of the contract value, and (2) an updated environmental mitigation dossier addressing stormwater runoff along the waterfront promenade. Failure to deliver either document by the deadline may result in re-awarding the contract to the second-ranked bidder.\n\nOnce documentation is verified, our engineering director, Dr. Nadia Okafor, will chair a mandatory kickoff briefing on September 12 at City Hall Annex, Room 502. Please confirm the names of up to four key personnel attending on your firm's behalf.",
+        "questions": [
+          {
+            "id": "toeic-2022-02-q17",
+            "number": 17,
+            "type": "multiple_choice",
+            "prompt": "Why was Sterling & Vance Builders Ltd. chosen for the project?",
+            "options": [
+              "It submitted the only bid under $15 million.",
+              "It previously designed City Hall Annex.",
+              "Its proposal achieved the top overall evaluation score.",
+              "It offered to complete construction ahead of schedule."
+            ],
+            "correctAnswer": "Its proposal achieved the top overall evaluation score.",
+            "explanation": "Đoạn 1 nêu: 'Your bid of $14.6 million earned the highest composite rating across technical methodology, lifecycle sustainability, and demonstrated experience...' (đạt điểm tổng hợp cao nhất)."
+          },
+          {
+            "id": "toeic-2022-02-q18",
+            "number": 18,
+            "type": "multiple_choice",
+            "prompt": "What must Mr. Vance submit by September 2?",
+            "options": [
+              "A revised budget and a list of commuter rail schedules",
+              "A performance bond and an environmental mitigation dossier",
+              "Architectural sketches of the waterfront promenade",
+              "Signed resumes of all subcontractors on the site"
+            ],
+            "correctAnswer": "A performance bond and an environmental mitigation dossier",
+            "explanation": "Đoạn 2 liệt kê hai tài liệu bắt buộc trước 4:00 P.M. ngày 2/9: '(1) a certified performance bond... and (2) an updated environmental mitigation dossier'."
+          },
+          {
+            "id": "toeic-2022-02-q19",
+            "number": 19,
+            "type": "multiple_choice",
+            "prompt": "What could happen if Sterling & Vance misses the September 2 deadline?",
+            "options": [
+              "The firm will be fined ten percent of the bid amount.",
+              "The kickoff briefing will be moved online.",
+              "Phase II construction will be canceled permanently.",
+              "The city might offer the contract to another bidder."
+            ],
+            "correctAnswer": "The city might offer the contract to another bidder.",
+            "explanation": "Đoạn 2 cảnh báo: 'Failure to deliver either document by the deadline may result in re-awarding the contract to the second-ranked bidder.'"
+          },
+          {
+            "id": "toeic-2022-02-q20",
+            "number": 20,
+            "type": "multiple_choice",
+            "prompt": "Who will lead the September 12 kickoff briefing?",
+            "options": [
+              "Dr. Nadia Okafor",
+              "Mr. Desmond Vance",
+              "The waterfront promenade inspector",
+              "A representative of the second-ranked bidder"
+            ],
+            "correctAnswer": "Dr. Nadia Okafor",
+            "explanation": "Đoạn 3 nêu rõ: 'our engineering director, Dr. Nadia Okafor, will chair a mandatory kickoff briefing on September 12'."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "toeic-2022-03",
+    "examType": "toeic",
+    "year": 2022,
+    "testNumber": 3,
+    "code": "ETS-2022-T03",
+    "title": "Đề luyện TOEIC 2022 — Test 03",
+    "subtitle": "Dịch vụ ẩm thực, tiệc lưu động & tổ chức sự kiện",
+    "theme": "Food Service, Catering & Event Planning",
+    "difficulty": "Cơ bản",
+    "targetScore": "500–700 TOEIC",
+    "durationMinutes": 25,
+    "totalQuestions": 20,
+    "listeningCount": 8,
+    "readingCount": 12,
+    "tags": ["Catering", "Event Planning", "Food Service", "ETS 2022"],
+    "dataFile": "/data/exams/toeic-2022.json",
+    "sections": [
+      {
+        "id": "toeic-2022-03-s1",
+        "skill": "listening",
+        "partLabel": "Part 2: Question-Response",
+        "title": "Hỏi đáp ngắn — Chuẩn bị tiệc & Sự kiện",
+        "instructions": "Nghe từng câu hỏi và chọn câu trả lời tự nhiên, chính xác nhất.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Speaker 1",
+            "gender": "female",
+            "text": "Question 1: When will the floral centerpieces arrive at the ballroom?"
+          },
+          {
+            "speaker": "Speaker 2",
+            "gender": "male",
+            "text": "Question 2: How many vegetarian meals did the client request for tonight's banquet?"
+          },
+          {
+            "speaker": "Speaker 3",
+            "gender": "female",
+            "text": "Question 3: Could you set up an extra coffee urn near the registration table?"
+          },
+          {
+            "speaker": "Speaker 4",
+            "gender": "male",
+            "text": "Question 4: Where did you put the printed seating charts?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2022-03-q1",
+            "number": 1,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 1.",
+            "options": [
+              "The florist shop is on King Street.",
+              "They should be here around two o'clock.",
+              "Yes, we ordered twenty white tablecloths."
+            ],
+            "correctAnswer": "They should be here around two o'clock.",
+            "explanation": "Câu hỏi bắt đầu bằng 'When' hỏi thời gian giao hoa để bàn. 'They should be here around two o'clock.' cung cấp thời điểm rõ ràng."
+          },
+          {
+            "id": "toeic-2022-03-q2",
+            "number": 2,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 2.",
+            "options": [
+              "Twenty-five, including three vegan options.",
+              "The chef is roasting the vegetables now.",
+              "Dinner will be served at seven sharp."
+            ],
+            "correctAnswer": "Twenty-five, including three vegan options.",
+            "explanation": "Câu hỏi 'How many' yêu cầu số lượng suất ăn chay. 'Twenty-five, including three vegan options.' trả lời trực tiếp và chính xác."
+          },
+          {
+            "id": "toeic-2022-03-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 3.",
+            "options": [
+              "I usually take my coffee with milk.",
+              "Registration closed ten minutes ago.",
+              "Sure, I will bring one out from the kitchen."
+            ],
+            "correctAnswer": "Sure, I will bring one out from the kitchen.",
+            "explanation": "Câu yêu cầu lịch sự 'Could you set up...' nhận phản hồi đồng ý thực hiện hành động: 'Sure, I will bring one out from the kitchen.'"
+          },
+          {
+            "id": "toeic-2022-03-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 4.",
+            "options": [
+              "The printer ran out of blue ink.",
+              "Right next to the microphone stand on the stage.",
+              "Guests can choose their own seats."
+            ],
+            "correctAnswer": "Right next to the microphone stand on the stage.",
+            "explanation": "Câu hỏi 'Where' hỏi vị trí đặt sơ đồ chỗ ngồi đã in. 'Right next to the microphone stand on the stage.' chỉ rõ vị trí."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2022-03-s2",
+        "skill": "listening",
+        "partLabel": "Part 3–4: Conversations & Short Talks",
+        "title": "Hội thoại — Chuẩn bị tiệc trao giải Greenwood",
+        "instructions": "Nghe đoạn hội thoại giữa điều phối viên sự kiện và bếp trưởng, sau đó trả lời các câu hỏi từ 5 đến 8.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Chloe",
+            "gender": "female",
+            "text": "Hi Liam, I just got the final headcount for tonight's Greenwood Annual Awards Dinner. Ten extra guests registered this morning, bringing us to one hundred eighty."
+          },
+          {
+            "speaker": "Liam",
+            "gender": "male",
+            "text": "Thanks for letting me know early, Chloe. We already prepared extra salmon fillets and side salads, so the main course is covered."
+          },
+          {
+            "speaker": "Chloe",
+            "gender": "female",
+            "text": "That's wonderful. What about the chocolate tarts for dessert?"
+          },
+          {
+            "speaker": "Liam",
+            "gender": "male",
+            "text": "I'll ask our pastry assistant to plate twelve more fruit parfaits instead, since the tarts take too long to bake and chill."
+          },
+          {
+            "speaker": "Chloe",
+            "gender": "female",
+            "text": "Sounds great, and two of the new guests need gluten-free meals. I'll place small green cards at their seats so the servers can spot them easily."
+          },
+          {
+            "speaker": "Liam",
+            "gender": "male",
+            "text": "Perfect. Let's make sure all serving stations are fully arranged by five-thirty before the doors open at six."
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2022-03-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "Why does Chloe talk to Liam?",
+            "options": [
+              "To complain about the salmon fillets",
+              "To change the start time of the awards ceremony",
+              "To hire an extra pastry assistant",
+              "To update him on the final number of dinner guests"
+            ],
+            "correctAnswer": "To update him on the final number of dinner guests",
+            "explanation": "Chloe mở đầu bằng việc báo số lượng khách cuối cùng tăng thêm 10 người thành 180 khách ('final headcount')."
+          },
+          {
+            "id": "toeic-2022-03-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "How will Liam handle the extra dessert portions?",
+            "options": [
+              "By serving additional fruit parfaits",
+              "By baking another batch of chocolate tarts",
+              "By ordering cakes from a nearby bakery",
+              "By cutting the existing tarts into smaller pieces"
+            ],
+            "correctAnswer": "By serving additional fruit parfaits",
+            "explanation": "Liam nói: 'I'll ask our pastry assistant to plate twelve more fruit parfaits instead' vì bánh tart sô-cô-la tốn quá nhiều thời gian nướng và làm lạnh."
+          },
+          {
+            "id": "toeic-2022-03-q7",
+            "number": 7,
+            "type": "multiple_choice",
+            "prompt": "Why will Chloe put green cards at two seats?",
+            "options": [
+              "To reserve front-row seats for award winners",
+              "To mark where the serving stations belong",
+              "To identify guests requiring gluten-free meals",
+              "To show which tables ordered fruit parfaits"
+            ],
+            "correctAnswer": "To identify guests requiring gluten-free meals",
+            "explanation": "Chloe nói hai vị khách mới cần suất ăn không chứa gluten nên cô sẽ đặt thẻ xanh ở chỗ ngồi để nhân viên phục vụ dễ nhận biết."
+          },
+          {
+            "id": "toeic-2022-03-q8",
+            "number": 8,
+            "type": "multiple_choice",
+            "prompt": "When will the ballroom doors open to guests?",
+            "options": [
+              "At 5:30 P.M.",
+              "At 6:00 P.M.",
+              "At 6:30 P.M.",
+              "At 7:00 P.M."
+            ],
+            "correctAnswer": "At 6:00 P.M.",
+            "explanation": "Liam nói: 'arranged by five-thirty before the doors open at six.' (sắp xếp xong lúc 5:30 trước khi mở cửa đón khách lúc 6:00)."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2022-03-s3",
+        "skill": "reading",
+        "partLabel": "Part 5: Incomplete Sentences",
+        "title": "Hoàn thành câu — Ngữ pháp & Từ vựng nhà hàng, sự kiện",
+        "instructions": "Chọn phương án phù hợp nhất để hoàn thành mỗi câu.",
+        "questions": [
+          {
+            "id": "toeic-2022-03-q9",
+            "number": 9,
+            "type": "multiple_choice",
+            "prompt": "Because the decorating team was busy, we arranged the banquet tables _____.",
+            "options": [
+              "us",
+              "our",
+              "ourselves",
+              "ours"
+            ],
+            "correctAnswer": "ourselves",
+            "explanation": "Cần đại từ phản thân 'ourselves' (tự chúng tôi) để nhấn mạnh chủ ngữ 'we' tự thực hiện công việc."
+          },
+          {
+            "id": "toeic-2022-03-q10",
+            "number": 10,
+            "type": "multiple_choice",
+            "prompt": "The refrigerated delivery van _____ at the hotel loading dock twenty minutes ago.",
+            "options": [
+              "arrives",
+              "arrived",
+              "will arrive",
+              "arriving"
+            ],
+            "correctAnswer": "arrived",
+            "explanation": "Cụm thời gian 'twenty minutes ago' là dấu hiệu rõ ràng của thì quá khứ đơn, nên chọn 'arrived'."
+          },
+          {
+            "id": "toeic-2022-03-q11",
+            "number": 11,
+            "type": "multiple_choice",
+            "prompt": "Every morning, our bakery serves _____ brewed coffee alongside warm pastries.",
+            "options": [
+              "fresh",
+              "freshness",
+              "freshen",
+              "freshly"
+            ],
+            "correctAnswer": "freshly",
+            "explanation": "Trước phân từ tính từ 'brewed' cần một trạng từ bổ nghĩa: 'freshly brewed coffee' (cà phê mới pha)."
+          },
+          {
+            "id": "toeic-2022-03-q12",
+            "number": 12,
+            "type": "multiple_choice",
+            "prompt": "The conference package includes a buffet lunch and unlimited cold _____ throughout the day.",
+            "options": [
+              "beverages",
+              "receipts",
+              "luggage",
+              "schedules"
+            ],
+            "correctAnswer": "beverages",
+            "explanation": "'cold beverages' (đồ uống lạnh) phù hợp nhất với ngữ cảnh tiệc buffet hội nghị."
+          },
+          {
+            "id": "toeic-2022-03-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "Event guests may pick up their name badges at the desk located _____ the main lobby and the garden patio.",
+            "options": [
+              "among",
+              "between",
+              "during",
+              "until"
+            ],
+            "correctAnswer": "between",
+            "explanation": "Cấu trúc 'between A and B' (ở giữa hai địa điểm là main lobby và garden patio)."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2022-03-s4",
+        "skill": "reading",
+        "partLabel": "Part 6: Text Completion",
+        "title": "Hoàn thành đoạn văn — Email xác nhận đặt tiệc công ty",
+        "instructions": "Đọc email xác nhận đặt tiệc dưới đây và chọn phương án đúng cho [14], [15], [16].",
+        "passageTitle": "Catering Order Confirmation — Order #4921",
+        "passageType": "Confirmation Email",
+        "passage": "Dear Ms. Morales,\n\nThank you for choosing Olive Branch Catering for your quarterly staff luncheon on Thursday, May 19. We have confirmed your order for sixty Mediterranean lunch boxes, two fruit platters, and iced herbal tea.\n\nOur kitchen is happy to [14] special dietary requests at no extra charge. [15] Please confirm the final list of nut-free or dairy-free meals by Tuesday at 3:00 P.M.\n\nOur driver will deliver and set up the food in Conference Room B at 11:30 A.M. Disposable bamboo plates and napkins are included, and we can supply [16] serving tongs if needed. Feel free to call our office if you wish to adjust your order.\n\nWarm regards,\nOwen Bell, Catering Coordinator",
+        "questions": [
+          {
+            "id": "toeic-2022-03-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Chọn động từ phù hợp nhất cho vị trí [14].",
+            "options": [
+              "postpone",
+              "manufacture",
+              "interrupt",
+              "accommodate"
+            ],
+            "correctAnswer": "accommodate",
+            "explanation": "Cụm từ quen thuộc trong dịch vụ ẩm thực/khách sạn: 'accommodate special dietary requests' (đáp ứng các yêu cầu ăn kiêng đặc biệt)."
+          },
+          {
+            "id": "toeic-2022-03-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu phù hợp nhất để điền vào vị trí [15].",
+            "options": [
+              "The parking garage next door recently raised its hourly rate.",
+              "Our restaurant will be closed for holidays in late December.",
+              "Each specialty box will be clearly labeled with its ingredients.",
+              "Ms. Morales won first prize at last year's cooking festival."
+            ],
+            "correctAnswer": "Each specialty box will be clearly labeled with its ingredients.",
+            "explanation": "Đoạn văn đang nói về các yêu cầu ăn kiêng đặc biệt (không hạt, không sữa). Câu nói mỗi hộp suất đặc biệt sẽ được dán nhãn thành phần rõ ràng nối tiếp ý rất mạch lạc."
+          },
+          {
+            "id": "toeic-2022-03-q16",
+            "number": 16,
+            "type": "multiple_choice",
+            "prompt": "Chọn từ loại phù hợp nhất cho vị trí [16].",
+            "options": [
+              "addition",
+              "additional",
+              "additionally",
+              "add"
+            ],
+            "correctAnswer": "additional",
+            "explanation": "Trước cụm danh từ 'serving tongs' (kẹp gắp thức ăn) cần một tính từ bổ nghĩa: 'additional' (bổ sung/thêm)."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2022-03-s5",
+        "skill": "reading",
+        "partLabel": "Part 7: Reading Comprehension",
+        "title": "Đọc hiểu — Thông tin đặt sảnh sự kiện Bayside Pavilion",
+        "instructions": "Đọc tờ thông tin địa điểm tổ chức sự kiện và trả lời các câu hỏi từ 17 đến 20.",
+        "passageTitle": "Bayside Pavilion — Corporate Events & Banquet Bookings",
+        "passageType": "Venue Brochure",
+        "passage": "Host your next conference, workshop, or gala dinner at Bayside Pavilion, located just ten minutes from downtown along the waterfront. We offer three flexible event spaces: the Harbor Room (up to 60 guests), the Terrace Lounge (up to 120 guests), and the Grand Ballroom (up to 300 guests).\n\nAll corporate bookings include high-speed Wi-Fi, built-in projectors, wireless microphones, and four hours of complimentary parking in the underground garage. Our in-house culinary team provides customizable breakfast, buffet lunch, and plated dinner menus. Outside food and beverages are not permitted, except for specialty celebration cakes from licensed bakeries.\n\nTo reserve a date, clients must submit a signed booking form and a 25 percent deposit. Full guest counts and menu selections are due seven business days before the event. Cancellations made at least thirty days in advance receive a full deposit refund; cancellations made between fourteen and twenty-nine days prior receive a 50 percent credit toward a future booking within one year. Contact events@baysidepavilion.example to schedule a private venue tour.",
+        "questions": [
+          {
+            "id": "toeic-2022-03-q17",
+            "number": 17,
+            "type": "multiple_choice",
+            "prompt": "Which room should a company book for a workshop with 100 attendees?",
+            "options": [
+              "The Harbor Room",
+              "The Terrace Lounge",
+              "The Waterfront Patio",
+              "The Underground Garage"
+            ],
+            "correctAnswer": "The Terrace Lounge",
+            "explanation": "Harbor Room chỉ chứa tối đa 60 khách, còn Terrace Lounge chứa tối đa 120 khách — phù hợp cho hội thảo 100 người."
+          },
+          {
+            "id": "toeic-2022-03-q18",
+            "number": 18,
+            "type": "multiple_choice",
+            "prompt": "What is NOT included automatically with a corporate booking?",
+            "options": [
+              "Wireless microphones",
+              "High-speed Wi-Fi",
+              "Four hours of free parking",
+              "Specialty celebration cakes"
+            ],
+            "correctAnswer": "Specialty celebration cakes",
+            "explanation": "Đoạn 2 liệt kê Wi-Fi, máy chiếu, micro không dây và 4 giờ đỗ xe miễn phí được bao gồm; bánh kỷ niệm đặc biệt là ngoại lệ khách có thể mang từ tiệm bánh có giấy phép bên ngoài."
+          },
+          {
+            "id": "toeic-2022-03-q19",
+            "number": 19,
+            "type": "multiple_choice",
+            "prompt": "When must clients finalize their guest count and menu choices?",
+            "options": [
+              "Thirty days prior to the event",
+              "On the day the deposit is paid",
+              "Seven business days before the event",
+              "Fourteen days after the venue tour"
+            ],
+            "correctAnswer": "Seven business days before the event",
+            "explanation": "Đoạn 3 ghi rõ: 'Full guest counts and menu selections are due seven business days before the event.'"
+          },
+          {
+            "id": "toeic-2022-03-q20",
+            "number": 20,
+            "type": "multiple_choice",
+            "prompt": "What happens if a client cancels twenty days before the scheduled event?",
+            "options": [
+              "They receive a 50 percent credit for a future booking.",
+              "They receive a full cash refund of their deposit.",
+              "They must pay an additional 25 percent penalty.",
+              "They can transfer the room to another company."
+            ],
+            "correctAnswer": "They receive a 50 percent credit for a future booking.",
+            "explanation": "Hủy trong khoảng 14 đến 29 ngày trước sự kiện ('between fourteen and twenty-nine days prior') sẽ nhận khoản tín dụng 50% cho lần đặt sau trong vòng một năm."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "toeic-2022-04",
+    "examType": "toeic",
+    "year": 2022,
+    "testNumber": 4,
+    "code": "ETS-2022-T04",
+    "title": "Đề luyện TOEIC 2022 — Test 04",
+    "subtitle": "Hàng không, hãng bay & dịch vụ hành khách sân bay",
+    "theme": "Aviation, Airlines & Passenger Services",
+    "difficulty": "Trung bình",
+    "targetScore": "650–850+ TOEIC",
+    "durationMinutes": 25,
+    "totalQuestions": 20,
+    "listeningCount": 8,
+    "readingCount": 12,
+    "tags": ["Aviation", "Airlines", "Passenger Service", "ETS 2022"],
+    "dataFile": "/data/exams/toeic-2022.json",
+    "sections": [
+      {
+        "id": "toeic-2022-04-s1",
+        "skill": "listening",
+        "partLabel": "Part 2: Question-Response",
+        "title": "Hỏi đáp ngắn — Thủ tục bay & Dịch vụ sân bay",
+        "instructions": "Nghe từng câu hỏi và chọn phương án phản hồi tự nhiên nhất.",
+        "accent": "en-US",
+        "audioScript": [
+          {
+            "speaker": "Speaker 1",
+            "gender": "male",
+            "text": "Question 1: Which carousel is handling baggage from the Montreal flight?"
+          },
+          {
+            "speaker": "Speaker 2",
+            "gender": "female",
+            "text": "Question 2: Can I upgrade my economy seat to extra legroom at the boarding gate?"
+          },
+          {
+            "speaker": "Speaker 3",
+            "gender": "male",
+            "text": "Question 3: Did you hear that Flight 412 was moved to Gate B14?"
+          },
+          {
+            "speaker": "Speaker 4",
+            "gender": "female",
+            "text": "Question 4: How long does the shuttle take between Terminal 1 and the rental car center?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2022-04-q1",
+            "number": 1,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 1.",
+            "options": [
+              "The flight departed Montreal on time.",
+              "Only one carry-on bag is permitted.",
+              "Number six, right across from customs."
+            ],
+            "correctAnswer": "Number six, right across from customs.",
+            "explanation": "Câu hỏi 'Which carousel' hỏi băng chuyền hành lý số mấy. 'Number six, right across from customs.' chỉ đúng số băng chuyền và vị trí."
+          },
+          {
+            "id": "toeic-2022-04-q2",
+            "number": 2,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 2.",
+            "options": [
+              "The boarding pass is stored on my phone.",
+              "Let me check if any exit-row seats are still open.",
+              "Yes, the economy grew rapidly last year."
+            ],
+            "correctAnswer": "Let me check if any exit-row seats are still open.",
+            "explanation": "Nhân viên cửa khởi hành phản hồi yêu cầu nâng hạng ghế bằng cách kiểm tra ghế còn trống ở hàng thoát hiểm."
+          },
+          {
+            "id": "toeic-2022-04-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 3.",
+            "options": [
+              "No, thanks for telling me—I'll head over there now.",
+              "Yes, I moved to this neighborhood in April.",
+              "The ticket costs four hundred twelve dollars."
+            ],
+            "correctAnswer": "No, thanks for telling me—I'll head over there now.",
+            "explanation": "Câu hỏi xác nhận hành khách đã nghe tin đổi cửa bay sang B14 chưa. Phản hồi cảm ơn và đi sang cửa mới rất tự nhiên."
+          },
+          {
+            "id": "toeic-2022-04-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 4.",
+            "options": [
+              "Every fifteen minutes from the lower curb.",
+              "Usually about eight minutes, depending on traffic.",
+              "You can rent a compact car at Terminal 1."
+            ],
+            "correctAnswer": "Usually about eight minutes, depending on traffic.",
+            "explanation": "Câu hỏi 'How long' hỏi thời lượng di chuyển ('about eight minutes'), phân biệt với 'How often' (tần suất 15 phút một chuyến)."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2022-04-s2",
+        "skill": "listening",
+        "partLabel": "Part 3–4: Conversations & Short Talks",
+        "title": "Hội thoại — Xử lý chậm chuyến & Hỗ trợ nối chuyến",
+        "instructions": "Nghe cuộc trao đổi giữa giám sát cửa khởi hành và điều phối viên bay, sau đó trả lời các câu hỏi từ 5 đến 8.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Hannah",
+            "gender": "female",
+            "text": "Marcus, maintenance just informed me that the aircraft for Flight 412 to Zurich needs a forty-minute sensor calibration."
+          },
+          {
+            "speaker": "Marcus",
+            "gender": "male",
+            "text": "Understood. Since another regional jet is arriving at Gate B9 shortly, let's reassign Flight 412 passengers to Gate B14 right away."
+          },
+          {
+            "speaker": "Hannah",
+            "gender": "female",
+            "text": "I'll update the departure monitors and make an announcement. What should we do for the twelve passengers connecting onward to Milan?"
+          },
+          {
+            "speaker": "Marcus",
+            "gender": "male",
+            "text": "Their transfer window in Zurich will be very tight. I'm alerting our partner transfer desk so an agent meets them directly at the arrival jet bridge."
+          },
+          {
+            "speaker": "Hannah",
+            "gender": "female",
+            "text": "Good thinking. Should I also distribute complimentary refreshment vouchers while everyone waits?"
+          },
+          {
+            "speaker": "Marcus",
+            "gender": "male",
+            "text": "Yes, please issue ten-pound vouchers at the podium. As soon as engineering signs off on the logbook, we'll begin priority boarding immediately."
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2022-04-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "Why is Flight 412 to Zurich being delayed?",
+            "options": [
+              "The flight crew arrived late from Milan.",
+              "A sensor requires a forty-minute calibration.",
+              "Gate B14 is occupied by a regional jet.",
+              "Severe weather closed the Zurich runway."
+            ],
+            "correctAnswer": "A sensor requires a forty-minute calibration.",
+            "explanation": "Hannah nói ngay đầu đoạn: 'the aircraft for Flight 412 to Zurich needs a forty-minute sensor calibration.'"
+          },
+          {
+            "id": "toeic-2022-04-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "Why are passengers being moved to Gate B14?",
+            "options": [
+              "Gate B14 is closer to the refreshment shops.",
+              "The monitors at Gate B9 stopped working.",
+              "Another arriving plane needs Gate B9 soon.",
+              "Priority boarding is only available at Gate B14."
+            ],
+            "correctAnswer": "Another arriving plane needs Gate B9 soon.",
+            "explanation": "Marcus giải thích: 'Since another regional jet is arriving at Gate B9 shortly, let's reassign Flight 412 passengers to Gate B14'."
+          },
+          {
+            "id": "toeic-2022-04-q7",
+            "number": 7,
+            "type": "multiple_choice",
+            "prompt": "How will Marcus help passengers connecting to Milan?",
+            "options": [
+              "By rebooking them onto a direct evening flight",
+              "By upgrading their seats to business class",
+              "By refunding their connecting ticket fees",
+              "By arranging for a transfer agent to meet them upon arrival"
+            ],
+            "correctAnswer": "By arranging for a transfer agent to meet them upon arrival",
+            "explanation": "Marcus nói: 'I'm alerting our partner transfer desk so an agent meets them directly at the arrival jet bridge.'"
+          },
+          {
+            "id": "toeic-2022-04-q8",
+            "number": 8,
+            "type": "multiple_choice",
+            "prompt": "What will Hannah hand out at the gate podium?",
+            "options": [
+              "Ten-pound refreshment vouchers",
+              "Printed copies of the maintenance logbook",
+              "Updated boarding passes for Milan",
+              "Free passes to the executive lounge"
+            ],
+            "correctAnswer": "Ten-pound refreshment vouchers",
+            "explanation": "Hannah hỏi về việc phát phiếu ăn uống miễn phí và Marcus đồng ý: 'please issue ten-pound vouchers at the podium.'"
+          }
+        ]
+      },
+      {
+        "id": "toeic-2022-04-s3",
+        "skill": "reading",
+        "partLabel": "Part 5: Incomplete Sentences",
+        "title": "Hoàn thành câu — Ngữ pháp & Từ vựng hàng không",
+        "instructions": "Chọn phương án đúng nhất để hoàn thành mỗi câu.",
+        "questions": [
+          {
+            "id": "toeic-2022-04-q9",
+            "number": 9,
+            "type": "multiple_choice",
+            "prompt": "Passengers are advised to proceed _____ to the boarding gate once their zone is called.",
+            "options": [
+              "prompt",
+              "promptness",
+              "prompted",
+              "promptly"
+            ],
+            "correctAnswer": "promptly",
+            "explanation": "Cần trạng từ 'promptly' (nhanh chóng/ngay lập tức) để bổ nghĩa cho động từ 'proceed'."
+          },
+          {
+            "id": "toeic-2022-04-q10",
+            "number": 10,
+            "type": "multiple_choice",
+            "prompt": "Before departing for the airport, please review your electronic _____ to verify terminal details.",
+            "options": [
+              "inventory",
+              "itinerary",
+              "warranty",
+              "directory"
+            ],
+            "correctAnswer": "itinerary",
+            "explanation": "'electronic itinerary' (lịch trình bay điện tử) là từ vựng trọng tâm của chủ đề du lịch và hàng không."
+          },
+          {
+            "id": "toeic-2022-04-q11",
+            "number": 11,
+            "type": "multiple_choice",
+            "prompt": "_____ checked baggage weighs less than 23 kilograms, an overweight handling fee will apply.",
+            "options": [
+              "Unless",
+              "Except",
+              "Without",
+              "During"
+            ],
+            "correctAnswer": "Unless",
+            "explanation": "'Unless' (= If not / Trừ khi) đứng đầu mệnh đề điều kiện: Trừ khi hành lý ký gửi nặng dưới 23 kg, phí quá cân sẽ được áp dụng."
+          },
+          {
+            "id": "toeic-2022-04-q12",
+            "number": 12,
+            "type": "multiple_choice",
+            "prompt": "All international flights _____ from Concourse C now use automated biometric boarding gates.",
+            "options": [
+              "depart",
+              "departed",
+              "departing",
+              "departure"
+            ],
+            "correctAnswer": "departing",
+            "explanation": "Rút gọn mệnh đề quan hệ chủ động: 'international flights (which are) departing from Concourse C' nên dùng hiện tại phân từ 'departing'."
+          },
+          {
+            "id": "toeic-2022-04-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "_____ temporary runway resurfacing, minor arrival delays are anticipated between 1:00 and 3:00 P.M.",
+            "options": [
+              "Because",
+              "Due to",
+              "Since",
+              "Although"
+            ],
+            "correctAnswer": "Due to",
+            "explanation": "Sau chỗ trống là cụm danh từ 'temporary runway resurfacing', vì vậy dùng giới từ chỉ nguyên nhân 'Due to' (Do/Vì)."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2022-04-s4",
+        "skill": "reading",
+        "partLabel": "Part 6: Text Completion",
+        "title": "Hoàn thành đoạn văn — Cập nhật chương trình khách hàng thường xuyên",
+        "instructions": "Đọc thông báo dưới đây và chọn đáp án đúng cho các vị trí [14], [15], [16].",
+        "passageTitle": "Pacific Crest Rewards — 2022 Mileage Program Enhancements",
+        "passageType": "Member Update",
+        "passage": "Dear Valued Member,\n\nBeginning July 1, Pacific Crest Airlines is introducing more flexible ways to redeem your travel miles. Silver and Gold tier holders will now be [14] for complimentary same-day standby switches on all domestic routes.\n\nIn addition, bonus miles earned through partner hotels and car rental agencies will post [15] to your account within forty-eight hours of checkout. [16] Simply link your membership number in the Pacific Crest mobile app to view your updated balance and upcoming tier milestones.\n\nThank you for flying with us, and we look forward to welcoming you aboard soon.",
+        "questions": [
+          {
+            "id": "toeic-2022-04-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Chọn tính từ phù hợp nhất cho vị trí [14].",
+            "options": [
+              "audible",
+              "eligible",
+              "flexible",
+              "tangible"
+            ],
+            "correctAnswer": "eligible",
+            "explanation": "Cấu trúc cố định 'be eligible for + N' (đủ điều kiện hưởng quyền lợi gì)."
+          },
+          {
+            "id": "toeic-2022-04-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Chọn từ loại đúng cho vị trí [15].",
+            "options": [
+              "automate",
+              "automatic",
+              "automation",
+              "automatically"
+            ],
+            "correctAnswer": "automatically",
+            "explanation": "Cần trạng từ 'automatically' (tự động) để bổ nghĩa cho động từ 'post' (cộng điểm vào tài khoản)."
+          },
+          {
+            "id": "toeic-2022-04-q16",
+            "number": 16,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu phù hợp nhất để điền vào vị trí [16].",
+            "options": [
+              "Carry-on liquids must still be stored in clear plastic bags.",
+              "Our regional aircraft fleet received two safety awards in 2021.",
+              "Members will no longer need to submit paper receipts to claim partner points.",
+              "Airport parking spaces can be reserved up to six months in advance."
+            ],
+            "correctAnswer": "Members will no longer need to submit paper receipts to claim partner points.",
+            "explanation": "Câu trước nói điểm thưởng đối tác sẽ tự động cộng trong 48 giờ, câu [16] giải thích hệ quả trực tiếp là hội viên không còn phải nộp hóa đơn giấy để yêu cầu cộng điểm nữa."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2022-04-s5",
+        "skill": "reading",
+        "partLabel": "Part 7: Reading Comprehension",
+        "title": "Đọc hiểu — Thông báo nâng cấp cửa an ninh sân bay Northgate",
+        "instructions": "Đọc thông báo vận hành sân bay và trả lời các câu hỏi từ 17 đến 20.",
+        "passageTitle": "Northgate International Airport — Terminal 2 Security Modernization",
+        "passageType": "Passenger Travel Advisory",
+        "passage": "From September 5 through October 20, Northgate International Airport will modernize four screening lanes at the Terminal 2 Central Security Checkpoint. The project replaces legacy X-ray units with 3D computed tomography scanners, which will eventually allow travelers to keep laptops and approved liquids inside their carry-on bags.\n\nDuring installation, two of the six central lanes will remain closed at any given time. Passengers departing from Terminal 2 are strongly encouraged to arrive at least two hours before domestic flights and three hours before international departures. Travelers enrolled in the ExpressPass program may bypass the central checkpoint entirely by using the dedicated South Mezzanine entrance, open daily from 4:30 A.M. to 9:00 P.M.\n\nIn addition, construction vehicles will temporarily occupy curbside bays 1 through 4 on the departures level. Airport shuttle buses from the Long-Term Economy Lot will drop off passengers at Bay 7 instead. Uniformed customer-care ambassadors will be stationed near the ticket counters to direct travelers and provide real-time checkpoint wait estimates.",
+        "questions": [
+          {
+            "id": "toeic-2022-04-q17",
+            "number": 17,
+            "type": "multiple_choice",
+            "prompt": "What benefit will the new 3D scanners provide once installed?",
+            "options": [
+              "International passengers will skip customs inspection.",
+              "Checked baggage fees will be reduced at Terminal 2.",
+              "Travelers will not have to remove laptops from carry-on bags.",
+              "Ticket counters will operate twenty-four hours a day."
+            ],
+            "correctAnswer": "Travelers will not have to remove laptops from carry-on bags.",
+            "explanation": "Đoạn 1 nêu máy quét 3D mới 'will eventually allow travelers to keep laptops and approved liquids inside their carry-on bags.'"
+          },
+          {
+            "id": "toeic-2022-04-q18",
+            "number": 18,
+            "type": "multiple_choice",
+            "prompt": "How many central security lanes will stay open during the upgrade?",
+            "options": [
+              "Two",
+              "Four",
+              "Six",
+              "Seven"
+            ],
+            "correctAnswer": "Four",
+            "explanation": "Đoạn 2 cho biết: 'two of the six central lanes will remain closed at any given time' -> 6 trừ 2 còn 4 làn hoạt động."
+          },
+          {
+            "id": "toeic-2022-04-q19",
+            "number": 19,
+            "type": "multiple_choice",
+            "prompt": "What option is available for ExpressPass members?",
+            "options": [
+              "Boarding flights directly from curbside Bay 7",
+              "Arriving thirty minutes before international flights",
+              "Parking for free in the Long-Term Economy Lot",
+              "Using a separate checkpoint at the South Mezzanine"
+            ],
+            "correctAnswer": "Using a separate checkpoint at the South Mezzanine",
+            "explanation": "Đoạn 2 ghi rõ: 'Travelers enrolled in the ExpressPass program may bypass the central checkpoint entirely by using the dedicated South Mezzanine entrance'."
+          },
+          {
+            "id": "toeic-2022-04-q20",
+            "number": 20,
+            "type": "multiple_choice",
+            "prompt": "Where will Long-Term Economy Lot shuttle buses drop off departing passengers?",
+            "options": [
+              "At Bay 7",
+              "At Bays 1 through 4",
+              "At the South Mezzanine entrance",
+              "Inside the Terminal 2 baggage claim"
+            ],
+            "correctAnswer": "At Bay 7",
+            "explanation": "Đoạn 3 nêu rõ: 'Airport shuttle buses from the Long-Term Economy Lot will drop off passengers at Bay 7 instead.'"
+          }
+        ]
+      }
+    ]
+  }
+]

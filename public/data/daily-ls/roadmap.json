@@ -1,0 +1,149 @@
+[
+  {
+    "month": 1,
+    "title": "Month 1 – Listening & Speaking Foundations",
+    "titleVi": "Tháng 1 – Nền tảng Nghe & Nói tiếng Anh Mỹ",
+    "level": "Beginner",
+    "dayStart": 1,
+    "dayEnd": 30,
+    "topics": [
+      "Introducing yourself",
+      "Greetings and daily conversations",
+      "Family and friends",
+      "Daily routines",
+      "Time and schedules",
+      "Basic questions and answers"
+    ],
+    "listeningFocus": "Hội thoại ngắn (15–45 giây), giọng Mỹ chậm rõ, nhận diện từ khóa và ý chính.",
+    "speakingFocus": "Nhại lại câu cơ bản, hỏi đáp thông dụng, tự giới thiệu bản thân trong 30–60 giây.",
+    "targetSpeakingDuration": "30–60 giây",
+    "baseSpeed": 0.82,
+    "dataFile": "/data/daily-ls/month-1.json"
+  },
+  {
+    "month": 2,
+    "title": "Month 2 – Everyday Communication",
+    "titleVi": "Tháng 2 – Giao tiếp đời sống hằng ngày",
+    "level": "Beginner to Elementary",
+    "dayStart": 31,
+    "dayEnd": 60,
+    "topics": [
+      "Food and restaurants",
+      "Shopping",
+      "Hobbies",
+      "Weather",
+      "Directions",
+      "Making plans"
+    ],
+    "listeningFocus": "Hội thoại 30–90 giây, tăng dần tốc độ nói, bắt thông tin chi tiết cụ thể.",
+    "speakingFocus": "Trả lời bằng câu hoàn chỉnh, đóng vai tình huống đời thường, nói liên tục 1 phút.",
+    "targetSpeakingDuration": "1 phút",
+    "baseSpeed": 0.87,
+    "dataFile": "/data/daily-ls/month-2.json"
+  },
+  {
+    "month": 3,
+    "title": "Month 3 – Building Conversation Skills",
+    "titleVi": "Tháng 3 – Xây dựng kỹ năng duy trì hội thoại",
+    "level": "Elementary",
+    "dayStart": 61,
+    "dayEnd": 90,
+    "topics": [
+      "Work and careers",
+      "Education",
+      "Traveling",
+      "Past experiences",
+      "Future plans",
+      "Entertainment and movies"
+    ],
+    "listeningFocus": "Hội thoại 1–2 phút, nhiều giọng nói và cách diễn đạt tự nhiên, nghe không phụ đề.",
+    "speakingFocus": "Kể chuyện quá khứ, giải thích kế hoạch/quan điểm, đặt câu hỏi tiếp nối (2–3 lượt).",
+    "targetSpeakingDuration": "1–2 phút",
+    "baseSpeed": 0.92,
+    "dataFile": "/data/daily-ls/month-3.json"
+  },
+  {
+    "month": 4,
+    "title": "Month 4 – Natural English Communication",
+    "titleVi": "Tháng 4 – Giao tiếp tự nhiên & nối âm tiếng Mỹ",
+    "level": "Pre-Intermediate",
+    "dayStart": 91,
+    "dayEnd": 120,
+    "topics": [
+      "Workplace conversations",
+      "Meetings",
+      "Problems and solutions",
+      "Relationships",
+      "Health and lifestyle",
+      "Giving opinions"
+    ],
+    "listeningFocus": "Tốc độ tự nhiên, dạng rút gọn (gonna, wanna) và nối âm, hiểu ngữ cảnh & hàm ý.",
+    "speakingFocus": "Nêu quan điểm, giải thích lý do, đồng tình/phản đối lịch sự, nói liên tục 2 phút.",
+    "targetSpeakingDuration": "2 phút",
+    "baseSpeed": 0.96,
+    "dataFile": "/data/daily-ls/month-4.json"
+  },
+  {
+    "month": 5,
+    "title": "Month 5 – Improving Listening Reflexes",
+    "titleVi": "Tháng 5 – Nâng cao phản xạ nghe hiểu trực tiếp",
+    "level": "Intermediate",
+    "dayStart": 121,
+    "dayEnd": 150,
+    "topics": [
+      "Real-life situations",
+      "Job interviews",
+      "Technology",
+      "News and social topics",
+      "Storytelling",
+      "Problem-solving"
+    ],
+    "listeningFocus": "Tốc độ tự nhiên, nhiều người nói, hiểu ý chính trực tiếp không dịch từng từ sang tiếng Việt.",
+    "speakingFocus": "Xử lý câu hỏi bất ngờ, kể chuyện sinh động, trình bày vấn đề & giải pháp trong 2–3 phút.",
+    "targetSpeakingDuration": "2–3 phút",
+    "baseSpeed": 1.0,
+    "dataFile": "/data/daily-ls/month-5.json"
+  },
+  {
+    "month": 6,
+    "title": "Month 6 – Practical Communication",
+    "titleVi": "Tháng 6 – Giao tiếp ứng dụng & bảo vệ quan điểm",
+    "level": "Intermediate",
+    "dayStart": 151,
+    "dayEnd": 180,
+    "topics": [
+      "Professional communication",
+      "Social conversations",
+      "Travel situations",
+      "Discussing experiences",
+      "Explaining complex ideas",
+      "Small talk"
+    ],
+    "listeningFocus": "Hội thoại dài hơn (2–4 phút), nối âm tự nhiên, nắm chi tiết và ý định người nói.",
+    "speakingFocus": "Đóng vai thực tế, phản xạ tức thì, giải thích và bảo vệ quan điểm trong 3–4 phút.",
+    "targetSpeakingDuration": "3–4 phút",
+    "baseSpeed": 1.03,
+    "dataFile": "/data/daily-ls/month-6.json"
+  },
+  {
+    "month": 7,
+    "title": "Month 7 – Real Communication Challenge",
+    "titleVi": "Tháng 7 – Thử thách giao tiếp thực tế toàn diện",
+    "level": "Intermediate Target",
+    "dayStart": 181,
+    "dayEnd": 210,
+    "topics": [
+      "Free conversations",
+      "Work and career discussions",
+      "Personal experiences",
+      "Future goals",
+      "Unexpected situations",
+      "Open-ended discussions"
+    ],
+    "listeningFocus": "Audio tốc độ tự nhiên (3–5 phút), nghe không phụ đề và tóm tắt lại nội dung chính.",
+    "speakingFocus": "Nói tự phát không kịch bản, duy trì hội thoại mở, trình bày liên tục 3–5 phút.",
+    "targetSpeakingDuration": "3–5 phút",
+    "baseSpeed": 1.05,
+    "dataFile": "/data/daily-ls/month-7.json"
+  }
+]

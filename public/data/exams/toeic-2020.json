@@ -1,0 +1,1216 @@
+[
+  {
+    "id": "toeic-2020-01",
+    "examType": "toeic",
+    "year": 2020,
+    "testNumber": 1,
+    "code": "ETS-2020-T01",
+    "title": "Đề luyện TOEIC 2020 — Test 01",
+    "subtitle": "Quản trị văn phòng, mua sắm & cấp phát vật tư",
+    "theme": "Office Administration & Procurement",
+    "difficulty": "Cơ bản",
+    "targetScore": "500–700 TOEIC",
+    "durationMinutes": 25,
+    "totalQuestions": 20,
+    "listeningCount": 8,
+    "readingCount": 12,
+    "tags": ["Office Admin", "Procurement", "Supplies", "ETS 2020"],
+    "dataFile": "/data/exams/toeic-2020.json",
+    "sections": [
+      {
+        "id": "toeic-2020-01-s1",
+        "skill": "listening",
+        "partLabel": "Part 2: Question-Response",
+        "title": "Hỏi đáp ngắn — Vật tư & Hành chính văn phòng",
+        "instructions": "Nghe từng câu hỏi và chọn câu trả lời tự nhiên, phù hợp nhất.",
+        "accent": "en-US",
+        "audioScript": [
+          {
+            "speaker": "Speaker 1",
+            "gender": "female",
+            "text": "Question 1: Where can I find extra toner cartridges for the color printer?"
+          },
+          {
+            "speaker": "Speaker 2",
+            "gender": "male",
+            "text": "Question 2: When are the new ergonomic chairs being delivered?"
+          },
+          {
+            "speaker": "Speaker 3",
+            "gender": "female",
+            "text": "Question 3: Did you sign off on the stationery order for the sales department?"
+          },
+          {
+            "speaker": "Speaker 4",
+            "gender": "male",
+            "text": "Question 4: Who issues temporary visitor badges at the front desk?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2020-01-q1",
+            "number": 1,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 1.",
+            "options": [
+              "Please print twenty color brochures.",
+              "On the bottom shelf of the supply closet.",
+              "Yes, the printer was repaired this morning."
+            ],
+            "correctAnswer": "On the bottom shelf of the supply closet.",
+            "explanation": "Câu hỏi 'Where' hỏi vị trí hộp mực dự phòng. 'On the bottom shelf of the supply closet.' chỉ rõ vị trí cất giữ."
+          },
+          {
+            "id": "toeic-2020-01-q2",
+            "number": 2,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 2.",
+            "options": [
+              "Each chair comes in dark gray or navy blue.",
+              "They are much more comfortable than the old ones.",
+              "The vendor scheduled drop-off for Wednesday morning."
+            ],
+            "correctAnswer": "The vendor scheduled drop-off for Wednesday morning.",
+            "explanation": "Câu hỏi 'When' hỏi thời điểm giao ghế công thái học. 'The vendor scheduled drop-off for Wednesday morning.' trả lời chính xác về thời gian."
+          },
+          {
+            "id": "toeic-2020-01-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 3.",
+            "options": [
+              "Yes, I emailed the approved form to purchasing an hour ago.",
+              "The sales meeting is in Conference Room C.",
+              "No, the station is only two blocks away."
+            ],
+            "correctAnswer": "Yes, I emailed the approved form to purchasing an hour ago.",
+            "explanation": "Câu hỏi Yes/No hỏi đã ký duyệt đơn đặt văn phòng phẩm chưa ('sign off on'). Đáp án xác nhận đã gửi phiếu duyệt cho phòng mua hàng."
+          },
+          {
+            "id": "toeic-2020-01-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 4.",
+            "options": [
+              "Please wear your badge while inside the building.",
+              "Ms. Rivera handles all guest check-ins.",
+              "The visitor arrived ten minutes early."
+            ],
+            "correctAnswer": "Ms. Rivera handles all guest check-ins.",
+            "explanation": "Câu hỏi 'Who' yêu cầu tên hoặc chức danh người cấp thẻ khách tạm thời. 'Ms. Rivera handles all guest check-ins.' trả lời trực tiếp."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2020-01-s2",
+        "skill": "listening",
+        "partLabel": "Part 3–4: Conversations & Short Talks",
+        "title": "Hội thoại — Kiểm nhận lô hàng vật tư văn phòng",
+        "instructions": "Nghe đoạn hội thoại giữa quản lý hành chính và trợ lý mua sắm, sau đó trả lời các câu hỏi từ 5 đến 8.",
+        "accent": "en-US",
+        "audioScript": [
+          {
+            "speaker": "Grace",
+            "gender": "female",
+            "text": "Hi Kevin, did the quarterly office supply shipment from Apex Essentials arrive at the loading bay?"
+          },
+          {
+            "speaker": "Kevin",
+            "gender": "male",
+            "text": "Yes, Grace, the pallets just came in twenty minutes ago. All thirty boxes of recycled printer paper and the ten standing-desk converters are accounted for."
+          },
+          {
+            "speaker": "Grace",
+            "gender": "female",
+            "text": "Great! What about the dual monitor arms we ordered for the new graphic designers?"
+          },
+          {
+            "speaker": "Kevin",
+            "gender": "male",
+            "text": "Actually, there's a small problem with those. The packing slip lists ten units, but only five boxes were on the truck."
+          },
+          {
+            "speaker": "Grace",
+            "gender": "female",
+            "text": "Thanks for catching that right away. Please call our Apex account representative so they can send the missing five units by express courier."
+          },
+          {
+            "speaker": "Kevin",
+            "gender": "male",
+            "text": "Will do. After I get off the phone, I'll move the paper boxes up to the fourth-floor supply closet so the hallway stays clear."
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2020-01-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "What items arrived in the complete ordered quantity?",
+            "options": [
+              "Dual monitor arms and ergonomic chairs",
+              "Standing-desk converters and dual monitor arms",
+              "Recycled printer paper and standing-desk converters",
+              "Color toner cartridges and recycled paper"
+            ],
+            "correctAnswer": "Recycled printer paper and standing-desk converters",
+            "explanation": "Kevin nói: 'All thirty boxes of recycled printer paper and the ten standing-desk converters are accounted for.' (đã kiểm đủ số lượng)."
+          },
+          {
+            "id": "toeic-2020-01-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "What problem did Kevin discover while checking the shipment?",
+            "options": [
+              "The standing-desk converters were damaged on the truck.",
+              "Five dual monitor arms were missing from the delivery.",
+              "The packing slip showed the wrong billing address.",
+              "The loading bay was blocked by another delivery."
+            ],
+            "correctAnswer": "Five dual monitor arms were missing from the delivery.",
+            "explanation": "Kevin cho biết phiếu đóng gói ghi 10 bộ tay đỡ màn hình nhưng trên xe chỉ có 5 hộp ('only five boxes were on the truck'), tức là thiếu 5 bộ."
+          },
+          {
+            "id": "toeic-2020-01-q7",
+            "number": 7,
+            "type": "multiple_choice",
+            "prompt": "What does Grace ask Kevin to request from the supplier?",
+            "options": [
+              "A full refund for the quarterly order",
+              "A discount on future printer paper boxes",
+              "An updated invoice for the graphic designers",
+              "Express courier shipment of the missing items"
+            ],
+            "correctAnswer": "Express courier shipment of the missing items",
+            "explanation": "Grace nói: 'Please call our Apex account representative so they can send the missing five units by express courier.'"
+          },
+          {
+            "id": "toeic-2020-01-q8",
+            "number": 8,
+            "type": "multiple_choice",
+            "prompt": "Why will Kevin move the paper boxes to the fourth floor?",
+            "options": [
+              "To keep the hallway unobstructed",
+              "Because the graphic designers work on the fourth floor",
+              "To make space for the express courier",
+              "Because the third-floor closet is under repair"
+            ],
+            "correctAnswer": "To keep the hallway unobstructed",
+            "explanation": "Kevin nói ở cuối đoạn: 'I'll move the paper boxes up to the fourth-floor supply closet so the hallway stays clear.'"
+          }
+        ]
+      },
+      {
+        "id": "toeic-2020-01-s3",
+        "skill": "reading",
+        "partLabel": "Part 5: Incomplete Sentences",
+        "title": "Hoàn thành câu — Ngữ pháp & Từ vựng hành chính",
+        "instructions": "Chọn phương án phù hợp nhất để hoàn thành mỗi câu.",
+        "questions": [
+          {
+            "id": "toeic-2020-01-q9",
+            "number": 9,
+            "type": "multiple_choice",
+            "prompt": "Department managers must submit _____ monthly supply budgets before the twenty-fifth of each month.",
+            "options": [
+              "they",
+              "them",
+              "their",
+              "theirs"
+            ],
+            "correctAnswer": "their",
+            "explanation": "Trước cụm danh từ 'monthly supply budgets' cần tính từ sở hữu 'their' tương ứng với chủ ngữ số nhiều 'Department managers'."
+          },
+          {
+            "id": "toeic-2020-01-q10",
+            "number": 10,
+            "type": "multiple_choice",
+            "prompt": "The administrative team _____ twelve new whiteboard calendars from our approved vendor last week.",
+            "options": [
+              "orders",
+              "will order",
+              "ordering",
+              "ordered"
+            ],
+            "correctAnswer": "ordered",
+            "explanation": "Trạng ngữ chỉ thời gian 'last week' yêu cầu chia động từ ở thì quá khứ đơn: 'ordered'."
+          },
+          {
+            "id": "toeic-2020-01-q11",
+            "number": 11,
+            "type": "multiple_choice",
+            "prompt": "All shared storage shelves should be organized _____ so employees can locate folders quickly.",
+            "options": [
+              "neat",
+              "neatly",
+              "neatness",
+              "neater"
+            ],
+            "correctAnswer": "neatly",
+            "explanation": "Cần trạng từ 'neatly' (gọn gàng) để bổ nghĩa cho động từ 'be organized'."
+          },
+          {
+            "id": "toeic-2020-01-q12",
+            "number": 12,
+            "type": "multiple_choice",
+            "prompt": "To reduce shipping costs, the office consolidates all routine stationery _____ into a single Friday order.",
+            "options": [
+              "purchases",
+              "passengers",
+              "rehearsals",
+              "exhibits"
+            ],
+            "correctAnswer": "purchases",
+            "explanation": "'stationery purchases' (các đơn mua văn phòng phẩm) phù hợp nhất với ngữ cảnh gom đơn hàng để giảm chi phí vận chuyển."
+          },
+          {
+            "id": "toeic-2020-01-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "Employees may apply _____ a replacement key card at the building security desk.",
+            "options": [
+              "at",
+              "into",
+              "for",
+              "over"
+            ],
+            "correctAnswer": "for",
+            "explanation": "Cụm động từ cố định 'apply for + N' (nộp đơn xin cấp thẻ mới/vị trí mới)."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2020-01-s4",
+        "skill": "reading",
+        "partLabel": "Part 6: Text Completion",
+        "title": "Hoàn thành đoạn văn — Quy trình đặt mua văn phòng phẩm",
+        "instructions": "Đọc email thông báo hành chính dưới đây và chọn đáp án đúng cho [14], [15], [16].",
+        "passageTitle": "Centralized Office Supply Ordering Procedure",
+        "passageType": "Administrative Email",
+        "passage": "To: All Headquarters Staff\nFrom: Operations & Procurement Desk\nSubject: Streamlined Supply Requests\n\nStarting June 1, all routine office items—including notebooks, mailing envelopes, and printer paper—must be requested through the online Supply Hub. Orders under $150 no longer require supervisor [14], which should speed up fulfillment across all departments.\n\nItems submitted before 2:00 P.M. on Tuesdays will be [15] directly to your floor mailroom by Thursday afternoon. [16] For specialty ergonomic equipment or furniture exceeding $500, please continue submitting Form P-12 to the Finance Office for review.",
+        "questions": [
+          {
+            "id": "toeic-2020-01-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Chọn danh từ phù hợp nhất cho vị trí [14].",
+            "options": [
+              "arrival",
+              "approval",
+              "renewal",
+              "dismissal"
+            ],
+            "correctAnswer": "approval",
+            "explanation": "'supervisor approval' (sự phê duyệt của quản lý) là cụm từ hành chính quen thuộc: đơn hàng dưới 150 đô la không cần quản lý duyệt nữa."
+          },
+          {
+            "id": "toeic-2020-01-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Chọn dạng động từ đúng cho vị trí [15].",
+            "options": [
+              "deliver",
+              "delivering",
+              "delivery",
+              "delivered"
+            ],
+            "correctAnswer": "delivered",
+            "explanation": "Cấu trúc bị động thì tương lai đơn: 'will be + V3/ed' -> 'will be delivered' (sẽ được giao tới)."
+          },
+          {
+            "id": "toeic-2020-01-q16",
+            "number": 16,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu phù hợp nhất để điền vào vị trí [16].",
+            "options": [
+              "The cafeteria will serve vegetarian chili every Wednesday this summer.",
+              "Parking spaces on Level B2 are reserved for electric vehicles only.",
+              "You will receive an automatic email notice once your package is ready for pickup.",
+              "Please remember to turn off meeting room projectors before leaving."
+            ],
+            "correctAnswer": "You will receive an automatic email notice once your package is ready for pickup.",
+            "explanation": "Câu trước nói hàng sẽ được giao tới phòng thư tầng của nhân viên vào chiều thứ Năm; câu [16] giải thích nhân viên sẽ nhận email tự động khi có thể ra lấy gói hàng."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2020-01-s5",
+        "skill": "reading",
+        "partLabel": "Part 7: Reading Comprehension",
+        "title": "Đọc hiểu — Chính sách bán sỉ của Apex Office Essentials",
+        "instructions": "Đọc thông báo ưu đãi doanh nghiệp và trả lời các câu hỏi từ 17 đến 20.",
+        "passageTitle": "Apex Office Essentials — Corporate Account Benefits",
+        "passageType": "Vendor Notice",
+        "passage": "Open a free Corporate Advantage account with Apex Office Essentials and simplify how your organization stocks every workspace. Corporate members receive instant volume pricing on over 4,500 products, including a 15 percent discount when ordering ten or more cases of copy paper and 20 percent off all eco-friendly breakroom supplies.\n\nOrders totaling $75 or more qualify for complimentary next-business-day delivery to any commercial address within our metropolitan service zone. Orders placed under $75 carry a flat $8.95 shipping fee, or they may be picked up within two hours at any local Apex retail branch at no charge.\n\nWe also offer flexible net-30 monthly invoicing for verified business accounts, eliminating the need for employees to submit petty-cash receipts. Unopened office stationery may be returned within forty-five days for a full account credit, while desktop electronics such as shredders and label printers must be returned within twenty-one days in their original packaging. Visit apexessentials.example/corporate to enroll online in minutes.",
+        "questions": [
+          {
+            "id": "toeic-2020-01-q17",
+            "number": 17,
+            "type": "multiple_choice",
+            "prompt": "What discount is offered on eco-friendly breakroom supplies for corporate members?",
+            "options": [
+              "15 percent",
+              "20 percent",
+              "30 percent",
+              "45 percent"
+            ],
+            "correctAnswer": "20 percent",
+            "explanation": "Đoạn 1 nêu: '20 percent off all eco-friendly breakroom supplies'."
+          },
+          {
+            "id": "toeic-2020-01-q18",
+            "number": 18,
+            "type": "multiple_choice",
+            "prompt": "How can a business avoid the $8.95 shipping fee on a $50 order?",
+            "options": [
+              "By switching to net-30 monthly invoicing",
+              "By returning unopened stationery within forty-five days",
+              "By requesting delivery outside the metropolitan zone",
+              "By picking up the order at a local Apex retail branch"
+            ],
+            "correctAnswer": "By picking up the order at a local Apex retail branch",
+            "explanation": "Đoạn 2 nói đơn dưới $75 mất phí $8.95, 'or they may be picked up within two hours at any local Apex retail branch at no charge.'"
+          },
+          {
+            "id": "toeic-2020-01-q19",
+            "number": 19,
+            "type": "multiple_choice",
+            "prompt": "What advantage does net-30 monthly invoicing provide?",
+            "options": [
+              "Staff do not need to file petty-cash receipts.",
+              "Electronic items receive a longer return window.",
+              "Every order qualifies for free overnight air shipping.",
+              "Companies receive an extra 15 percent discount."
+            ],
+            "correctAnswer": "Staff do not need to file petty-cash receipts.",
+            "explanation": "Đoạn 3 nêu rõ: 'flexible net-30 monthly invoicing for verified business accounts, eliminating the need for employees to submit petty-cash receipts.'"
+          },
+          {
+            "id": "toeic-2020-01-q20",
+            "number": 20,
+            "type": "multiple_choice",
+            "prompt": "Within how many days must a desktop paper shredder be returned?",
+            "options": [
+              "10 days",
+              "30 days",
+              "21 days",
+              "45 days"
+            ],
+            "correctAnswer": "21 days",
+            "explanation": "Đoạn 3 ghi rõ: 'desktop electronics such as shredders and label printers must be returned within twenty-one days in their original packaging.'"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "toeic-2020-02",
+    "examType": "toeic",
+    "year": 2020,
+    "testNumber": 2,
+    "code": "ETS-2020-T02",
+    "title": "Đề luyện TOEIC 2020 — Test 02",
+    "subtitle": "Nghiên cứu dược phẩm, thử nghiệm lâm sàng & vận chuyển mẫu lạnh",
+    "theme": "Pharmaceutical Research & Lab Logistics",
+    "difficulty": "Nâng cao",
+    "targetScore": "750–950 TOEIC",
+    "durationMinutes": 25,
+    "totalQuestions": 20,
+    "listeningCount": 8,
+    "readingCount": 12,
+    "tags": ["Pharma", "Clinical Trials", "Cold Chain", "ETS 2020"],
+    "dataFile": "/data/exams/toeic-2020.json",
+    "sections": [
+      {
+        "id": "toeic-2020-02-s1",
+        "skill": "listening",
+        "partLabel": "Part 2: Question-Response",
+        "title": "Hỏi đáp ngắn — Phòng thí nghiệm & Chuỗi cung ứng lạnh",
+        "instructions": "Nghe từng câu hỏi hoặc câu phát biểu và chọn câu phản hồi tự nhiên, chính xác nhất.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Speaker 1",
+            "gender": "male",
+            "text": "Question 1: Has the mass spectrometer been recalibrated since the power outage?"
+          },
+          {
+            "speaker": "Speaker 2",
+            "gender": "female",
+            "text": "Question 2: Why was reagent batch 408 quarantined in the cold room?"
+          },
+          {
+            "speaker": "Speaker 3",
+            "gender": "male",
+            "text": "Question 3: The customs broker hasn't cleared our Basel biological shipment yet."
+          },
+          {
+            "speaker": "Speaker 4",
+            "gender": "female",
+            "text": "Question 4: Who authorized the protocol amendment for Cohort B?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2020-02-q1",
+            "number": 1,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 1.",
+            "options": [
+              "The power bill arrived earlier this week.",
+              "Yes, the cafeteria serves hot meals at noon.",
+              "A field engineer is running the validation check right now."
+            ],
+            "correctAnswer": "A field engineer is running the validation check right now.",
+            "explanation": "Câu hỏi hỏi máy quang phổ đã được hiệu chuẩn lại chưa sau sự cố mất điện. Phản hồi gián tiếp nêu kỹ sư hiện trường đang chạy kiểm định ngay lúc này rất tự nhiên."
+          },
+          {
+            "id": "toeic-2020-02-q2",
+            "number": 2,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 2.",
+            "options": [
+              "Its thermal indicator showed a brief temperature spike in transit.",
+              "Room 408 is reserved for the safety briefing.",
+              "We ordered twenty liters of distilled water."
+            ],
+            "correctAnswer": "Its thermal indicator showed a brief temperature spike in transit.",
+            "explanation": "Câu hỏi 'Why' hỏi lý do lô hóa chất bị cách ly. 'Its thermal indicator showed a brief temperature spike in transit.' (Cảm biến nhiệt ghi nhận mức tăng nhiệt thoáng qua khi vận chuyển) giải thích chuẩn xác."
+          },
+          {
+            "id": "toeic-2020-02-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 3.",
+            "options": [
+              "The dry ice container weighs twelve kilograms.",
+              "Better send them the signed import permit again immediately.",
+              "Basel is lovely during the spring months."
+            ],
+            "correctAnswer": "Better send them the signed import permit again immediately.",
+            "explanation": "Người nói báo đơn vị môi giới hải quan chưa thông quan lô mẫu sinh học; người nghe đưa ra đề xuất xử lý khẩn cấp ('Better send them the signed import permit again immediately.')."
+          },
+          {
+            "id": "toeic-2020-02-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 4.",
+            "options": [
+              "Cohort B meets every third Wednesday.",
+              "The author published two toxicology papers.",
+              "The clinical review board approved it on Monday."
+            ],
+            "correctAnswer": "The clinical review board approved it on Monday.",
+            "explanation": "Câu hỏi 'Who' hỏi ai đã phê duyệt bản sửa đổi quy trình thử nghiệm lâm sàng. 'The clinical review board...' nêu đúng tổ chức có thẩm quyền."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2020-02-s2",
+        "skill": "listening",
+        "partLabel": "Part 3–4: Conversations & Short Talks",
+        "title": "Hội thoại — Xử lý chậm trễ vận chuyển mẫu thử lâm sàng",
+        "instructions": "Nghe cuộc trao đổi giữa trưởng nhóm nghiên cứu lâm sàng và giám sát hậu cần phòng thí nghiệm, sau đó trả lời các câu hỏi từ 5 đến 8.",
+        "accent": "en-US",
+        "audioScript": [
+          {
+            "speaker": "Dr. Lin",
+            "gender": "female",
+            "text": "Owen, I just got a telemetry alert that our Phase II blood serum samples leaving Boston are still sitting at the cargo hub."
+          },
+          {
+            "speaker": "Owen",
+            "gender": "male",
+            "text": "I saw that, Dr. Lin. The original overnight freight flight to Basel was canceled due to an aircraft hydraulic fault."
+          },
+          {
+            "speaker": "Dr. Lin",
+            "gender": "female",
+            "text": "How long will the dry-ice liners hold minus seventy degrees Celsius? We cannot risk compromising specimen viability."
+          },
+          {
+            "speaker": "Owen",
+            "gender": "male",
+            "text": "The validated thermal containers are rated for ninety-six hours, and our live sensor reads minus seventy-four right now. Even so, I've already authorized our backup cold-chain carrier to replenish the dry ice at the tarmac facility."
+          },
+          {
+            "speaker": "Dr. Lin",
+            "gender": "female",
+            "text": "Smart move. When is the next available direct flight into Switzerland?"
+          },
+          {
+            "speaker": "Owen",
+            "gender": "male",
+            "text": "There's a priority medical cargo departure at eight P.M. tonight, putting the samples at our Basel laboratory by ten A.M. tomorrow."
+          },
+          {
+            "speaker": "Dr. Lin",
+            "gender": "female",
+            "text": "Excellent. Please upload the amended chain-of-custody logs to the regulatory portal as soon as the handover is signed."
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2020-02-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "Why were the Phase II serum samples delayed in Boston?",
+            "options": [
+              "The thermal container sensors stopped transmitting.",
+              "The scheduled cargo flight had a hydraulic fault.",
+              "The Basel laboratory was closed for maintenance.",
+              "Customs officers requested extra biological permits."
+            ],
+            "correctAnswer": "The scheduled cargo flight had a hydraulic fault.",
+            "explanation": "Owen giải thích: 'The original overnight freight flight to Basel was canceled due to an aircraft hydraulic fault.'"
+          },
+          {
+            "id": "toeic-2020-02-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "What precautionary measure has Owen already arranged?",
+            "options": [
+              "Returning the specimens to the Boston laboratory",
+              "Transferring the vials into liquid nitrogen tanks",
+              "Recollecting fresh blood serum from trial participants",
+              "Having a backup carrier replenish the dry ice"
+            ],
+            "correctAnswer": "Having a backup carrier replenish the dry ice",
+            "explanation": "Owen nói: 'I've already authorized our backup cold-chain carrier to replenish the dry ice at the tarmac facility.'"
+          },
+          {
+            "id": "toeic-2020-02-q7",
+            "number": 7,
+            "type": "multiple_choice",
+            "prompt": "When are the samples now expected to reach the Basel laboratory?",
+            "options": [
+              "At 8:00 P.M. tonight",
+              "In ninety-six hours",
+              "By 10:00 A.M. tomorrow",
+              "Next Monday morning"
+            ],
+            "correctAnswer": "By 10:00 A.M. tomorrow",
+            "explanation": "Owen thông báo chuyến hàng y tế ưu tiên cất cánh lúc 8 giờ tối nay và 'putting the samples at our Basel laboratory by ten A.M. tomorrow.'"
+          },
+          {
+            "id": "toeic-2020-02-q8",
+            "number": 8,
+            "type": "multiple_choice",
+            "prompt": "What does Dr. Lin ask Owen to do after the handover is signed?",
+            "options": [
+              "Upload updated chain-of-custody records online",
+              "Notify trial participants about the delay",
+              "Inspect the cargo aircraft's hydraulic system",
+              "Request a refund from the original freight airline"
+            ],
+            "correctAnswer": "Upload updated chain-of-custody records online",
+            "explanation": "Câu cuối, Dr. Lin yêu cầu: 'Please upload the amended chain-of-custody logs to the regulatory portal as soon as the handover is signed.'"
+          }
+        ]
+      },
+      {
+        "id": "toeic-2020-02-s3",
+        "skill": "reading",
+        "partLabel": "Part 5: Incomplete Sentences",
+        "title": "Hoàn thành câu — Ngữ pháp & Từ vựng nghiên cứu dược phẩm",
+        "instructions": "Chọn phương án chính xác nhất để hoàn thành mỗi câu.",
+        "questions": [
+          {
+            "id": "toeic-2020-02-q9",
+            "number": 9,
+            "type": "multiple_choice",
+            "prompt": "Preliminary Phase III data confirmed the vaccine's high _____ across older adult populations.",
+            "options": [
+              "vacancy",
+              "currency",
+              "efficacy",
+              "lenience"
+            ],
+            "correctAnswer": "efficacy",
+            "explanation": "'efficacy' (hiệu lực lâm sàng) là thuật ngữ chuẩn xác trong nghiên cứu dược phẩm và vắc-xin."
+          },
+          {
+            "id": "toeic-2020-02-q10",
+            "number": 10,
+            "type": "multiple_choice",
+            "prompt": "_____ minor supply-chain bottlenecks in April, the clinical trial enrolled all 600 volunteers on schedule.",
+            "options": [
+              "Although",
+              "Notwithstanding",
+              "Whereas",
+              "Provided"
+            ],
+            "correctAnswer": "Notwithstanding",
+            "explanation": "'Notwithstanding' (= Despite / Bất chấp) là giới từ trang trọng đi với cụm danh từ 'minor supply-chain bottlenecks in April'. Ba phương án kia là liên từ đi với mệnh đề."
+          },
+          {
+            "id": "toeic-2020-02-q11",
+            "number": 11,
+            "type": "multiple_choice",
+            "prompt": "Sterile compounding suites must adhere to _____ particulate-air filtration guidelines at all times.",
+            "options": [
+              "stringently",
+              "stringency",
+              "strung",
+              "stringent"
+            ],
+            "correctAnswer": "stringent",
+            "explanation": "Trước cụm danh từ 'particulate-air filtration guidelines' cần tính từ 'stringent' (nghiêm ngặt/chặt chẽ)."
+          },
+          {
+            "id": "toeic-2020-02-q12",
+            "number": 12,
+            "type": "multiple_choice",
+            "prompt": "Only analytical balances _____ within the past ninety days may be used for formulation assays.",
+            "options": [
+              "calibrated",
+              "calibrate",
+              "calibrating",
+              "calibration"
+            ],
+            "correctAnswer": "calibrated",
+            "explanation": "Rút gọn mệnh đề quan hệ bị động: 'analytical balances (which have been) calibrated within the past ninety days' -> dùng quá khứ phân từ 'calibrated'."
+          },
+          {
+            "id": "toeic-2020-02-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "Non-hazardous reference slides are exempt _____ specialized biological containment labeling.",
+            "options": [
+              "with",
+              "from",
+              "into",
+              "against"
+            ],
+            "correctAnswer": "from",
+            "explanation": "Cấu trúc cố định 'be exempt from + N' có nghĩa là 'được miễn trừ khỏi quy định gì'."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2020-02-s4",
+        "skill": "reading",
+        "partLabel": "Part 6: Text Completion",
+        "title": "Hoàn thành đoạn văn — Cập nhật quy trình bảo quản hóa chất",
+        "instructions": "Đọc thông báo cập nhật SOP phòng thí nghiệm và chọn phương án đúng cho [14], [15], [16].",
+        "passageTitle": "SOP Revision #2020-14 — Ultra-Low Freezer Monitoring",
+        "passageType": "Laboratory SOP Update",
+        "passage": "Effective August 10, BioVantage Diagnostics is tightening storage protocols for temperature-sensitive reagents in Building C. Because even brief thermal [14] can degrade enzyme stability, all ultra-low freezers have been fitted with wireless alarms linked directly to the on-call facilities desk.\n\n[15] Whenever a unit's temperature rises above minus sixty-five degrees Celsius for more than three minutes, technicians must transfer the affected racks to Backup Unit 4 immediately. Every corrective transfer [16] in the digital quality-assurance ledger within two hours, together with the operator's badge ID and batch numbers.",
+        "questions": [
+          {
+            "id": "toeic-2020-02-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Chọn danh từ phù hợp nhất cho vị trí [14].",
+            "options": [
+              "celebrations",
+              "nominations",
+              "fluctuations",
+              "negotiations"
+            ],
+            "correctAnswer": "fluctuations",
+            "explanation": "'thermal fluctuations' (sự biến động nhiệt độ) phù hợp hoàn toàn với ngữ cảnh bảo quản thuốc thử nhạy nhiệt và độ ổn định của enzyme."
+          },
+          {
+            "id": "toeic-2020-02-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu phù hợp nhất để điền vào vị trí [15].",
+            "options": [
+              "The annual company symposium will be hosted in Montreal next spring.",
+              "Building C's rooftop solar panels generated record electricity last July.",
+              "Visitors must return their parking passes before exiting the south gate.",
+              "Staff should therefore avoid propping freezer doors open during inventory counts."
+            ],
+            "correctAnswer": "Staff should therefore avoid propping freezer doors open during inventory counts.",
+            "explanation": "Từ nối 'therefore' (vì vậy) kết nối trực tiếp hệ quả từ đoạn 1 (biến động nhiệt làm hỏng enzyme) sang hướng dẫn thao tác (tránh mở cửa tủ đông quá lâu khi kiểm kê)."
+          },
+          {
+            "id": "toeic-2020-02-q16",
+            "number": 16,
+            "type": "multiple_choice",
+            "prompt": "Chọn dạng động từ đúng cho vị trí [16].",
+            "options": [
+              "must be logged",
+              "must log",
+              "is logging",
+              "has logged"
+            ],
+            "correctAnswer": "must be logged",
+            "explanation": "Chủ ngữ 'Every corrective transfer' (mỗi lần chuyển mẫu khắc phục) là đối tượng được ghi chép lại vào sổ đảm bảo chất lượng (bị động): 'must be logged'."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2020-02-s5",
+        "skill": "reading",
+        "partLabel": "Part 7: Reading Comprehension",
+        "title": "Đọc hiểu — Giới thiệu giải pháp chuỗi lạnh CryoLink BioLogistics",
+        "instructions": "Đọc bản tin dịch vụ vận tải sinh học và trả lời các câu hỏi từ 17 đến 20.",
+        "passageTitle": "CryoLink BioLogistics — Next-Generation Clinical Cold-Chain Service",
+        "passageType": "Industry Bulletin",
+        "passage": "CryoLink BioLogistics announces the launch of its CryoShield Pro fleet—next-generation vacuum-insulated shipping containers engineered for multi-center clinical trials across North America and Europe. Each reusable unit maintains strict interior bands of either 2°C to 8°C or -80°C to -60°C for up to 144 hours without external power.\n\nEvery CryoShield Pro container is equipped with dual-network cellular and satellite telemetry sensors that transmit interior temperature, humidity, tilt angle, and GPS coordinates every five minutes to our 24/7 Control Tower in Zurich. If an airport delay threatens to exceed pre-set safety margins, our control specialists automatically initiate dry-ice replenishment or reroute the parcel onto the next priority flight.\n\nTo eliminate border bottlenecks, CryoLink also provides a dedicated customs pre-clearance desk. Sponsors who upload commercial invoices and biosafety certificates at least twenty-four hours before pickup receive expedited clearance in eighteen European and North American gateway airports. Research organizations conducting three or more international trial shipments per month may enroll in CryoLink's quarterly flat-rate container leasing program, which includes complimentary post-delivery sanitization and return retrieval.",
+        "questions": [
+          {
+            "id": "toeic-2020-02-q17",
+            "number": 17,
+            "type": "multiple_choice",
+            "prompt": "How long can a CryoShield Pro container maintain its target temperature without external power?",
+            "options": [
+              "Up to 24 hours",
+              "Up to 72 hours",
+              "Up to 18 hours",
+              "Up to 144 hours"
+            ],
+            "correctAnswer": "Up to 144 hours",
+            "explanation": "Đoạn 1 nêu rõ: 'Each reusable unit maintains strict interior bands... for up to 144 hours without external power.'"
+          },
+          {
+            "id": "toeic-2020-02-q18",
+            "number": 18,
+            "type": "multiple_choice",
+            "prompt": "What data is NOT mentioned as being sent by the container's telemetry sensors?",
+            "options": [
+              "Interior temperature",
+              "Total parcel weight",
+              "Tilt angle",
+              "GPS coordinates"
+            ],
+            "correctAnswer": "Total parcel weight",
+            "explanation": "Đoạn 2 liệt kê: 'interior temperature, humidity, tilt angle, and GPS coordinates' — không đề cập đến tổng trọng lượng kiện hàng ('Total parcel weight')."
+          },
+          {
+            "id": "toeic-2020-02-q19",
+            "number": 19,
+            "type": "multiple_choice",
+            "prompt": "How can trial sponsors qualify for expedited customs clearance?",
+            "options": [
+              "By routing all parcels exclusively through the Zurich airport",
+              "By leasing at least eighteen CryoShield Pro containers",
+              "By uploading invoices and biosafety certificates 24 hours before pickup",
+              "By powering containers externally during border inspections"
+            ],
+            "correctAnswer": "By uploading invoices and biosafety certificates 24 hours before pickup",
+            "explanation": "Đoạn 3 nêu rõ: 'Sponsors who upload commercial invoices and biosafety certificates at least twenty-four hours before pickup receive expedited clearance'."
+          },
+          {
+            "id": "toeic-2020-02-q20",
+            "number": 20,
+            "type": "multiple_choice",
+            "prompt": "Who is eligible for CryoLink's quarterly flat-rate leasing program?",
+            "options": [
+              "Organizations shipping internationally at least three times per month",
+              "Any domestic clinic operating a single-center trial",
+              "Airlines partnering with the Zurich Control Tower",
+              "Suppliers providing vacuum-insulated packaging materials"
+            ],
+            "correctAnswer": "Organizations shipping internationally at least three times per month",
+            "explanation": "Câu cuối ghi: 'Research organizations conducting three or more international trial shipments per month may enroll in CryoLink's quarterly flat-rate container leasing program'."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "toeic-2020-03",
+    "examType": "toeic",
+    "year": 2020,
+    "testNumber": 3,
+    "code": "ETS-2020-T03",
+    "title": "Đề luyện TOEIC 2020 — Test 03",
+    "subtitle": "Du lịch, bảo tàng & tổ chức triển lãm văn hóa",
+    "theme": "Tourism, Museums & Cultural Exhibitions",
+    "difficulty": "Trung bình",
+    "targetScore": "650–850+ TOEIC",
+    "durationMinutes": 25,
+    "totalQuestions": 20,
+    "listeningCount": 8,
+    "readingCount": 12,
+    "tags": ["Tourism", "Museums", "Exhibitions", "ETS 2020"],
+    "dataFile": "/data/exams/toeic-2020.json",
+    "sections": [
+      {
+        "id": "toeic-2020-03-s1",
+        "skill": "listening",
+        "partLabel": "Part 2: Question-Response",
+        "title": "Hỏi đáp ngắn — Tham quan bảo tàng & Triển lãm",
+        "instructions": "Nghe từng câu hỏi và chọn phương án phản hồi tự nhiên, chính xác nhất.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Speaker 1",
+            "gender": "female",
+            "text": "Question 1: Do you offer multilingual audio guides for the sculpture gallery?"
+          },
+          {
+            "speaker": "Speaker 2",
+            "gender": "male",
+            "text": "Question 2: How much is group admission for a tour of twenty university students?"
+          },
+          {
+            "speaker": "Speaker 3",
+            "gender": "female",
+            "text": "Question 3: Why is the East Textile Wing closed this Thursday?"
+          },
+          {
+            "speaker": "Speaker 4",
+            "gender": "male",
+            "text": "Question 4: Would you prefer to join the ten-thirty curator walk or explore the courtyard first?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2020-03-q1",
+            "number": 1,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 1.",
+            "options": [
+              "The marble statue dates back to the seventeenth century.",
+              "Yes, headsets in eight languages are available at the information desk.",
+              "No, flash photography is not allowed inside."
+            ],
+            "correctAnswer": "Yes, headsets in eight languages are available at the information desk.",
+            "explanation": "Câu hỏi hỏi bảo tàng có cung cấp thiết bị thuyết minh đa ngôn ngữ không. Đáp án xác nhận có tai nghe 8 ngôn ngữ tại quầy thông tin."
+          },
+          {
+            "id": "toeic-2020-03-q2",
+            "number": 2,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 2.",
+            "options": [
+              "The campus bus stops outside the north entrance.",
+              "About forty-five minutes for the main collection.",
+              "It's nine dollars per person when booked in advance."
+            ],
+            "correctAnswer": "It's nine dollars per person when booked in advance.",
+            "explanation": "Câu hỏi 'How much' hỏi giá vé đoàn cho 20 sinh viên. 'It's nine dollars per person when booked in advance.' trả lời chính xác về chi phí."
+          },
+          {
+            "id": "toeic-2020-03-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 3.",
+            "options": [
+              "Our conservators are rotating delicate silk tapestries.",
+              "The museum stays open until nine on Fridays.",
+              "Take the stairs to the left of the gift shop."
+            ],
+            "correctAnswer": "Our conservators are rotating delicate silk tapestries.",
+            "explanation": "Câu hỏi 'Why' hỏi lý do khu trưng bày dệt may đóng cửa thứ Năm. Đáp án giải thích chuyên viên bảo tồn đang luân chuyển các tấm thảm lụa quý."
+          },
+          {
+            "id": "toeic-2020-03-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 4.",
+            "options": [
+              "Yes, the courtyard fountain was restored in May.",
+              "Let's catch the curator walk before it fills up.",
+              "I bought two postcards at the counter."
+            ],
+            "correctAnswer": "Let's catch the curator walk before it fills up.",
+            "explanation": "Câu hỏi lựa chọn 'A or B' nhận phản hồi chọn phương án đầu tiên ('Let's catch the curator walk...') một cách tự nhiên."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2020-03-s2",
+        "skill": "listening",
+        "partLabel": "Part 3–4: Conversations & Short Talks",
+        "title": "Hội thoại — Khai mạc triển lãm Di sản Hàng hải",
+        "instructions": "Nghe cuộc trao đổi giữa giám tuyển triển lãm và quản lý dịch vụ khách tham quan, sau đó trả lời các câu hỏi từ 5 đến 8.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Sophie",
+            "gender": "female",
+            "text": "Daniel, advance ticket reservations for this weekend's Maritime Heritage Gallery opening just passed two thousand."
+          },
+          {
+            "speaker": "Daniel",
+            "gender": "male",
+            "text": "That's incredible, Sophie—almost double what we projected! We should probably switch to timed fifteen-minute entry slots so the central compass room doesn't get overcrowded."
+          },
+          {
+            "speaker": "Sophie",
+            "gender": "female",
+            "text": "Agreed, especially around the eighteenth-century wooden ship model. Could we also place stanchions to guide visitors along a one-way loop?"
+          },
+          {
+            "speaker": "Daniel",
+            "gender": "male",
+            "text": "Definitely. I'll have the gallery attendants set those up Friday afternoon, and I'm holding a brief training session for our volunteer docents on how to demonstrate the new interactive voyage map."
+          },
+          {
+            "speaker": "Sophie",
+            "gender": "female",
+            "text": "Wonderful. Since we're hosting the twilight concert in the courtyard on Saturday, will the museum bookshop stay open later too?"
+          },
+          {
+            "speaker": "Daniel",
+            "gender": "male",
+            "text": "Yes, we extended bookshop hours until eight P.M. on Saturday, and we stocked extra copies of your illustrated exhibition catalog right by the register."
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2020-03-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "Why does Daniel recommend switching to timed fifteen-minute entry slots?",
+            "options": [
+              "Several gallery rooms are still being painted.",
+              "Volunteer docents are unavailable on Sunday.",
+              "Ticket reservations are far higher than expected.",
+              "The wooden ship model requires extra security checks."
+            ],
+            "correctAnswer": "Ticket reservations are far higher than expected.",
+            "explanation": "Sophie báo lượng đặt vé trước đã vượt 2.000, và Daniel nói 'almost double what we projected!' nên đề nghị chia khung giờ vào cửa 15 phút để tránh đông đúc."
+          },
+          {
+            "id": "toeic-2020-03-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "What does Sophie suggest to manage crowd flow near the ship model?",
+            "options": [
+              "Moving the ship model into the outdoor courtyard",
+              "Setting up barriers for a one-way walking path",
+              "Limiting photography near the central compass room",
+              "Canceling the twilight concert on Saturday"
+            ],
+            "correctAnswer": "Setting up barriers for a one-way walking path",
+            "explanation": "Sophie đề xuất: 'place stanchions to guide visitors along a one-way loop' (đặt trụ phân làn hướng dẫn khách đi theo vòng một chiều)."
+          },
+          {
+            "id": "toeic-2020-03-q7",
+            "number": 7,
+            "type": "multiple_choice",
+            "prompt": "What will the volunteer docents learn during Daniel's training session?",
+            "options": [
+              "How to sell tickets at the main register",
+              "How to clean eighteenth-century wooden artifacts",
+              "How to set up seating for the twilight concert",
+              "How to operate the interactive voyage map"
+            ],
+            "correctAnswer": "How to operate the interactive voyage map",
+            "explanation": "Daniel nói: 'holding a brief training session for our volunteer docents on how to demonstrate the new interactive voyage map.'"
+          },
+          {
+            "id": "toeic-2020-03-q8",
+            "number": 8,
+            "type": "multiple_choice",
+            "prompt": "What special arrangement has been made for the museum bookshop on Saturday?",
+            "options": [
+              "It will remain open until 8:00 P.M. with extra catalogs.",
+              "It will offer a twenty-percent discount to concert guests.",
+              "It will relocate temporarily to the central compass room.",
+              "It will host a live book signing by Sophie."
+            ],
+            "correctAnswer": "It will remain open until 8:00 P.M. with extra catalogs.",
+            "explanation": "Câu cuối, Daniel nói: 'we extended bookshop hours until eight P.M. on Saturday, and we stocked extra copies of your illustrated exhibition catalog right by the register.'"
+          }
+        ]
+      },
+      {
+        "id": "toeic-2020-03-s3",
+        "skill": "reading",
+        "partLabel": "Part 5: Incomplete Sentences",
+        "title": "Hoàn thành câu — Ngữ pháp & Từ vựng du lịch, bảo tàng",
+        "instructions": "Chọn phương án phù hợp nhất để hoàn thành mỗi câu.",
+        "questions": [
+          {
+            "id": "toeic-2020-03-q9",
+            "number": 9,
+            "type": "multiple_choice",
+            "prompt": "The waterfront warehouse was restored into a _____ accurate replica of an 1890s trading post.",
+            "options": [
+              "history",
+              "historic",
+              "historian",
+              "historically"
+            ],
+            "correctAnswer": "historically",
+            "explanation": "Trước tính từ 'accurate' cần trạng từ bổ nghĩa: 'historically accurate' (chính xác về mặt lịch sử)."
+          },
+          {
+            "id": "toeic-2020-03-q10",
+            "number": 10,
+            "type": "multiple_choice",
+            "prompt": "Over three hundred bronze _____ excavated from the harbor will debut in the winter showcase.",
+            "options": [
+              "invoices",
+              "artifacts",
+              "commuters",
+              "deductions"
+            ],
+            "correctAnswer": "artifacts",
+            "explanation": "'bronze artifacts' (các hiện vật bằng đồng được khai quật) là từ vựng tiêu chuẩn của lĩnh vực khảo cổ và bảo tàng."
+          },
+          {
+            "id": "toeic-2020-03-q11",
+            "number": 11,
+            "type": "multiple_choice",
+            "prompt": "_____ general admission to the permanent galleries is free, special touring exhibitions require a separate ticket.",
+            "options": [
+              "While",
+              "Because",
+              "Unless",
+              "During"
+            ],
+            "correctAnswer": "While",
+            "explanation": "'While' (Trong khi / Mặc dù) diễn đạt sự tương phản giữa hai mệnh đề: phòng trưng bày thường trực miễn phí, còn triển lãm lưu động cần mua vé riêng."
+          },
+          {
+            "id": "toeic-2020-03-q12",
+            "number": 12,
+            "type": "multiple_choice",
+            "prompt": "The rare botanical watercolors _____ by the Holloway estate are housed in the climate-controlled vault.",
+            "options": [
+              "donate",
+              "donating",
+              "donated",
+              "donation"
+            ],
+            "correctAnswer": "donated",
+            "explanation": "Rút gọn mệnh đề quan hệ bị động: 'watercolors (which were) donated by the Holloway estate' -> dùng quá khứ phân từ 'donated'."
+          },
+          {
+            "id": "toeic-2020-03-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "The newly conserved astronomical clock will remain _____ display in the rotunda through December.",
+            "options": [
+              "at",
+              "on",
+              "by",
+              "to"
+            ],
+            "correctAnswer": "on",
+            "explanation": "Cụm giới từ cố định 'on display' có nghĩa là 'đang được trưng bày'."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2020-03-s4",
+        "skill": "reading",
+        "partLabel": "Part 6: Text Completion",
+        "title": "Hoàn thành đoạn văn — Bản tin hội viên Bảo tàng Di sản",
+        "instructions": "Đọc bản tin gửi hội viên dưới đây và chọn đáp án đúng cho [14], [15], [16].",
+        "passageTitle": "Members' Preview Night — Ceramic Masters of East Asia",
+        "passageType": "Museum Newsletter",
+        "passage": "Dear Museum Member,\n\nBefore Ceramic Masters of East Asia opens to the general public on October 12, we invite you to an [14] preview evening on Friday, October 9, from 6:00 P.M. to 9:00 P.M. Showcasing more than ninety porcelain vases and stoneware tea bowls loaned from Kyoto, Seoul, and Taipei, this landmark exhibition highlights five centuries of kiln artistry.\n\nEach member may be [15] by one complimentary guest. [16] Light refreshments and live classical strings will be featured in the Sculpture Garden throughout the evening. Kindly RSVP via our members' portal by October 5 so we can prepare your admission badges.",
+        "questions": [
+          {
+            "id": "toeic-2020-03-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Chọn tính từ phù hợp nhất cho vị trí [14].",
+            "options": [
+              "excessive",
+              "defensive",
+              "hesitant",
+              "exclusive"
+            ],
+            "correctAnswer": "exclusive",
+            "explanation": "'an exclusive preview evening' (buổi xem trước dành riêng cho hội viên) phù hợp với ngữ cảnh mở cửa sớm trước công chúng."
+          },
+          {
+            "id": "toeic-2020-03-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Chọn dạng động từ đúng cho vị trí [15].",
+            "options": [
+              "accompany",
+              "accompanied",
+              "accompanying",
+              "accompaniment"
+            ],
+            "correctAnswer": "accompanied",
+            "explanation": "Cấu trúc bị động 'be accompanied by + someone' (được đi cùng bởi một khách mời miễn phí)."
+          },
+          {
+            "id": "toeic-2020-03-q16",
+            "number": 16,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu phù hợp nhất để điền vào vị trí [16].",
+            "options": [
+              "The underground subway station undergoes track maintenance every winter.",
+              "Applications for summer archival internships close on March 1.",
+              "Curators will also lead twenty-minute gallery talks on the hour starting at 6:30 P.M.",
+              "Large suitcases cannot be checked at the coatroom due to space limits."
+            ],
+            "correctAnswer": "Curators will also lead twenty-minute gallery talks on the hour starting at 6:30 P.M.",
+            "explanation": "Đoạn văn đang giới thiệu các hoạt động trong đêm xem trước (6:00–9:00 P.M.), nên câu nói về các buổi thuyết minh 20 phút của giám tuyển từ 6:30 P.M. nối tiếp mạch văn rất hợp lý."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2020-03-s5",
+        "skill": "reading",
+        "partLabel": "Part 7: Reading Comprehension",
+        "title": "Đọc hiểu — Vé liên tuyến Khu Phố Bảo tàng Mùa Thu",
+        "instructions": "Đọc tờ rơi du lịch văn hóa dưới đây và trả lời các câu hỏi từ 17 đến 20.",
+        "passageTitle": "Explore Four Landmarks with the Autumn Museum Quarter Pass",
+        "passageType": "Tourism Brochure",
+        "passage": "Discover the cultural heart of the city with the Autumn Museum Quarter Pass, valid from September 15 through November 30. For one flat price of $38 for adults ($24 for seniors aged 65+ and students with valid ID), pass holders receive unlimited general admission over three consecutive days to four premier institutions: the Contemporary Art Pavilion, the Natural History Hall, the Maritime Heritage Gallery, and the Observatory Science Center.\n\nThe pass also covers unlimited rides on the electric Heritage Shuttle, which loops continuously among all four venues every twelve minutes between 9:30 A.M. and 6:30 P.M. Simply scan your digital pass QR code when boarding. Pass holders receive a 15 percent discount at every participating museum café and gift shop.\n\nEach Saturday at 2:00 P.M., a different participating museum hosts a forty-five-minute Behind-the-Scenes Conservation Tour exclusively for pass holders at no extra charge. Because space is capped at fifteen visitors per session, advance online booking at museumquarter.example is required at least forty-eight hours beforehand. Passes may be purchased online or at any participating ticket counter, and they activate automatically on the date of your first museum scan.",
+        "questions": [
+          {
+            "id": "toeic-2020-03-q17",
+            "number": 17,
+            "type": "multiple_choice",
+            "prompt": "How long is an Autumn Museum Quarter Pass valid once activated?",
+            "options": [
+              "From September 15 through November 30",
+              "For three consecutive days",
+              "For forty-eight hours",
+              "For one Saturday afternoon"
+            ],
+            "correctAnswer": "For three consecutive days",
+            "explanation": "Đoạn 1 nêu: 'pass holders receive unlimited general admission over three consecutive days' và đoạn cuối bổ sung vé tự kích hoạt từ ngày quét đầu tiên."
+          },
+          {
+            "id": "toeic-2020-03-q18",
+            "number": 18,
+            "type": "multiple_choice",
+            "prompt": "How often does the electric Heritage Shuttle run between the four museums?",
+            "options": [
+              "Every fifteen minutes",
+              "Every forty-five minutes",
+              "Every twelve minutes",
+              "Once an hour"
+            ],
+            "correctAnswer": "Every twelve minutes",
+            "explanation": "Đoạn 2 ghi rõ: 'loops continuously among all four venues every twelve minutes between 9:30 A.M. and 6:30 P.M.'"
+          },
+          {
+            "id": "toeic-2020-03-q19",
+            "number": 19,
+            "type": "multiple_choice",
+            "prompt": "What must pass holders do to join the Saturday Behind-the-Scenes Conservation Tour?",
+            "options": [
+              "Pay a $15 supplementary conservation fee",
+              "Show a university student identification card",
+              "Check in at the Observatory Science Center at 9:30 A.M.",
+              "Reserve a spot online at least 48 hours in advance"
+            ],
+            "correctAnswer": "Reserve a spot online at least 48 hours in advance",
+            "explanation": "Đoạn 3 quy định: 'advance online booking at museumquarter.example is required at least forty-eight hours beforehand.'"
+          },
+          {
+            "id": "toeic-2020-03-q20",
+            "number": 20,
+            "type": "multiple_choice",
+            "prompt": "Which benefit is included for pass holders at participating museum cafés?",
+            "options": [
+              "A 15 percent discount",
+              "A complimentary hot beverage",
+              "Priority seating on Saturdays",
+              "Free entry for an extra guest"
+            ],
+            "correctAnswer": "A 15 percent discount",
+            "explanation": "Đoạn 2 nêu rõ: 'Pass holders receive a 15 percent discount at every participating museum café and gift shop.'"
+          }
+        ]
+      }
+    ]
+  }
+]

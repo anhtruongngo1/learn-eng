@@ -1,0 +1,1614 @@
+[
+  {
+    "id": "toeic-2023-01",
+    "examType": "toeic",
+    "year": 2023,
+    "testNumber": 1,
+    "code": "ETS-2023-T01",
+    "title": "Đề luyện TOEIC 2023 — Test 01",
+    "subtitle": "Kiểm soát chất lượng & An toàn sản xuất",
+    "theme": "Manufacturing Quality Control & Safety",
+    "difficulty": "Trung bình",
+    "targetScore": "650–850+ TOEIC",
+    "durationMinutes": 25,
+    "totalQuestions": 20,
+    "listeningCount": 8,
+    "readingCount": 12,
+    "tags": ["Manufacturing", "Quality Control", "Safety", "ETS 2023"],
+    "dataFile": "/data/exams/toeic-2023.json",
+    "sections": [
+      {
+        "id": "toeic-2023-01-s1",
+        "skill": "listening",
+        "partLabel": "Part 2: Question-Response",
+        "title": "Factory Floor & Safety Checks",
+        "instructions": "Nghe từng câu hỏi ngắn và chọn câu trả lời phù hợp nhất.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Narrator",
+            "gender": "male",
+            "text": "Question 1: Where can visiting auditors pick up protective goggles and ear protection?"
+          },
+          {
+            "speaker": "Narrator",
+            "gender": "female",
+            "text": "Question 2: Did the assembly line team finish testing the pressure gauges?"
+          },
+          {
+            "speaker": "Narrator",
+            "gender": "male",
+            "text": "Question 3: Who approved the revised welding safety checklist?"
+          },
+          {
+            "speaker": "Narrator",
+            "gender": "female",
+            "text": "Question 4: Why was Production Line 2 halted for thirty minutes this morning?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2023-01-q1",
+            "number": 1,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 1 and choose the best response.",
+            "options": [
+              "At the safety supply kiosk right inside Gate A.",
+              "Yes, they must be worn at all times.",
+              "The audit lasts until four o'clock."
+            ],
+            "correctAnswer": "At the safety supply kiosk right inside Gate A.",
+            "explanation": "Câu hỏi 'Where' hỏi địa điểm nhận kính bảo hộ và nút tai. 'At the safety supply kiosk right inside Gate A' chỉ rõ vị trí."
+          },
+          {
+            "id": "toeic-2023-01-q2",
+            "number": 2,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 2 and choose the best response.",
+            "options": [
+              "No, two units still need recalibration.",
+              "It measures hydraulic pressure.",
+              "At the end of the assembly corridor."
+            ],
+            "correctAnswer": "No, two units still need recalibration.",
+            "explanation": "Câu hỏi Yes/No hỏi tổ lắp ráp đã kiểm tra xong đồng hồ đo áp suất chưa. Đáp án phủ định kèm thông tin còn 2 chiếc cần hiệu chỉnh lại."
+          },
+          {
+            "id": "toeic-2023-01-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 3 and choose the best response.",
+            "options": [
+              "Last Friday afternoon.",
+              "Our plant safety officer signed off on it.",
+              "Because the ventilation ducts were upgraded."
+            ],
+            "correctAnswer": "Our plant safety officer signed off on it.",
+            "explanation": "Câu hỏi 'Who' hỏi ai đã phê duyệt danh mục an toàn hàn. 'Our plant safety officer signed off on it' trả lời đúng đối tượng."
+          },
+          {
+            "id": "toeic-2023-01-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 4 and choose the best response.",
+            "options": [
+              "A sensor detected overheating in the cooling pump.",
+              "About five hundred aluminum frames.",
+              "Turn left past the loading ramp."
+            ],
+            "correctAnswer": "A sensor detected overheating in the cooling pump.",
+            "explanation": "Câu hỏi 'Why' hỏi nguyên nhân dây chuyền 2 dừng 30 phút sáng nay. Đáp án nêu rõ nguyên nhân cảm biến phát hiện bơm làm mát quá nhiệt."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2023-01-s2",
+        "skill": "listening",
+        "partLabel": "Part 3–4: Conversations & Short Talks",
+        "title": "Resolving a Manufacturing Defect",
+        "instructions": "Nghe đoạn hội thoại giữa Giám sát nhà máy Carlos và Kỹ sư đảm bảo chất lượng Mei, sau đó chọn đáp án cho câu 5–8.",
+        "accent": "en-US",
+        "audioScript": [
+          {
+            "speaker": "Mei",
+            "gender": "female",
+            "text": "Carlos, I just finished inspecting aluminum casing batch 408 from the night shift. Unfortunately, four percent of the samples showed hairline cracks near the mounting holes."
+          },
+          {
+            "speaker": "Carlos",
+            "gender": "male",
+            "text": "Four percent is well above our tolerance limit. Do you think the raw alloy sheets were faulty, or is it a press issue?"
+          },
+          {
+            "speaker": "Mei",
+            "gender": "female",
+            "text": "The raw material certificates checked out fine. When I examined Stamping Press 3, the alignment pin had worn down slightly, applying uneven force."
+          },
+          {
+            "speaker": "Carlos",
+            "gender": "male",
+            "text": "Good catch. Let's quarantine the entire batch 408 immediately so none of those casings reach final assembly. How long will it take maintenance to swap the pin?"
+          },
+          {
+            "speaker": "Mei",
+            "gender": "female",
+            "text": "About two hours, plus thirty minutes for a test run. We keep spare alignment pins in the tool crib."
+          },
+          {
+            "speaker": "Carlos",
+            "gender": "male",
+            "text": "Alright. I'll call the maintenance lead right now and notify the shipping scheduler that the automotive order may move back by half a day."
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2023-01-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "What problem did Mei discover in batch 408?",
+            "options": [
+              "The aluminum sheets arrived late from the supplier.",
+              "Several casings had tiny cracks near the mounting holes.",
+              "The paint finish peeled off during heat testing.",
+              "The night shift packaged the wrong number of parts."
+            ],
+            "correctAnswer": "Several casings had tiny cracks near the mounting holes.",
+            "explanation": "Mei báo cáo: 'four percent of the samples showed hairline cracks near the mounting holes' (4% mẫu có vết nứt siêu nhỏ gần lỗ gắn)."
+          },
+          {
+            "id": "toeic-2023-01-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "What caused the defect according to Mei?",
+            "options": [
+              "Low-quality alloy materials",
+              "Improperly trained night-shift operators",
+              "A worn alignment pin on a stamping press",
+              "A power fluctuation during the night shift"
+            ],
+            "correctAnswer": "A worn alignment pin on a stamping press",
+            "explanation": "Mei xác định chốt căn chỉnh trên máy dập số 3 bị mòn ('the alignment pin had worn down slightly'), gây lực ép không đều."
+          },
+          {
+            "id": "toeic-2023-01-q7",
+            "number": 7,
+            "type": "multiple_choice",
+            "prompt": "How long will the repair and test run take in total?",
+            "options": [
+              "Thirty minutes",
+              "Two hours",
+              "Two and a half hours",
+              "Half a day"
+            ],
+            "correctAnswer": "Two and a half hours",
+            "explanation": "Mei nói: 'About two hours, plus thirty minutes for a test run' -> tổng cộng 2 tiếng rưỡi."
+          },
+          {
+            "id": "toeic-2023-01-q8",
+            "number": 8,
+            "type": "multiple_choice",
+            "prompt": "Who will Carlos contact next?",
+            "options": [
+              "The alloy supplier and the automotive client",
+              "The maintenance lead and the shipping scheduler",
+              "The tool crib clerk and the safety inspector",
+              "The night-shift supervisor and the plant director"
+            ],
+            "correctAnswer": "The maintenance lead and the shipping scheduler",
+            "explanation": "Ở câu cuối, Carlos nói sẽ gọi trưởng nhóm bảo trì ('maintenance lead') và báo cho người xếp lịch giao hàng ('shipping scheduler')."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2023-01-s3",
+        "skill": "reading",
+        "partLabel": "Part 5: Incomplete Sentences",
+        "title": "Grammar & Industrial Safety Vocabulary",
+        "instructions": "Chọn phương án phù hợp nhất để điền vào chỗ trống.",
+        "questions": [
+          {
+            "id": "toeic-2023-01-q9",
+            "number": 9,
+            "type": "multiple_choice",
+            "prompt": "Laser micrometers allow quality technicians to measure turbine blades far more _______ than manual calipers.",
+            "options": [
+              "precise",
+              "precision",
+              "precisely",
+              "preciseness"
+            ],
+            "correctAnswer": "precisely",
+            "explanation": "Cần trạng từ 'precisely' (một cách chính xác) trong cấu trúc so sánh hơn 'far more + adv + than' bổ nghĩa cho động từ 'measure'."
+          },
+          {
+            "id": "toeic-2023-01-q10",
+            "number": 10,
+            "type": "multiple_choice",
+            "prompt": "The plant installed automated fume extractors _______ minimize airborne dust in the grinding workshop.",
+            "options": [
+              "in order to",
+              "in case of",
+              "because of",
+              "according to"
+            ],
+            "correctAnswer": "in order to",
+            "explanation": "Sau chỗ trống là động từ nguyên mẫu 'minimize' chỉ mục đích, nên dùng 'in order to' (để)."
+          },
+          {
+            "id": "toeic-2023-01-q11",
+            "number": 11,
+            "type": "multiple_choice",
+            "prompt": "All chemical storage drums must be labeled in strict _______ with national occupational safety standards.",
+            "options": [
+              "comply",
+              "compliant",
+              "compliance",
+              "complied"
+            ],
+            "correctAnswer": "compliance",
+            "explanation": "Cụm giới từ cố định 'in (strict) compliance with' có nghĩa là 'tuân thủ nghiêm ngặt theo'."
+          },
+          {
+            "id": "toeic-2023-01-q12",
+            "number": 12,
+            "type": "multiple_choice",
+            "prompt": "Nearly 1,200 circuit breakers _______ from regional distributors after routine lab tests revealed faulty thermal switches.",
+            "options": [
+              "recalled",
+              "were recalled",
+              "have recalling",
+              "are recall"
+            ],
+            "correctAnswer": "were recalled",
+            "explanation": "Chủ ngữ 'circuit breakers' bị thu hồi (bị động) và vế sau ở quá khứ đơn ('revealed'), nên dùng 'were recalled'."
+          },
+          {
+            "id": "toeic-2023-01-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "Optical cameras automatically divert any _______ bottle off the bottling line before it reaches packaging.",
+            "options": [
+              "defective",
+              "attentive",
+              "hospitable",
+              "persuasive"
+            ],
+            "correctAnswer": "defective",
+            "explanation": "'Defective' (bị lỗi, khuyết tật) là tính từ chính xác để mô tả sản phẩm bị loại khỏi dây chuyền đóng chai."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2023-01-s4",
+        "skill": "reading",
+        "partLabel": "Part 6: Text Completion",
+        "title": "Lockout-Tagout Safety Directive",
+        "instructions": "Đọc chỉ thị an toàn nội bộ dưới đây và chọn đáp án đúng cho các vị trí [14], [15], [16].",
+        "passageTitle": "SAFETY DIRECTIVE: Updated Lockout-Tagout Procedures",
+        "passageType": "Safety Notice",
+        "passage": "To: All Maintenance & Production Personnel\nFrom: Safety Compliance Office\n\nBeginning May 1, all technicians performing preventive maintenance on hydraulic presses or conveyor drives must follow our updated Lockout-Tagout (LOTO) procedure. Before opening any machine guard, the lead technician must shut down the main breaker and attach a numbered padlock [14] the power disconnect switch.\n\n[15] No other employee is permitted to remove that padlock under any circumstances. Once servicing is complete, the technician must verify that all hand tools have been cleared from moving parts before restoring electrical power. Supervisors will conduct unannounced spot checks throughout May to ensure full [16] across all three shifts.",
+        "questions": [
+          {
+            "id": "toeic-2023-01-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Choose the best word for blank [14].",
+            "options": [
+              "to",
+              "from",
+              "with",
+              "over"
+            ],
+            "correctAnswer": "to",
+            "explanation": "Động từ 'attach something to something' (gắn/khóa cái gì vào cái gì) đi với giới từ 'to'."
+          },
+          {
+            "id": "toeic-2023-01-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Which sentence best fits blank [15]?",
+            "options": [
+              "The technician must keep the key in their personal possession until repairs conclude.",
+              "New ergonomic chairs have been ordered for the accounting department.",
+              "The annual company picnic will take place at Riverside Park in June.",
+              "Visitors should sign in at the front gate before parking."
+            ],
+            "correctAnswer": "The technician must keep the key in their personal possession until repairs conclude.",
+            "explanation": "Câu trước nói về việc gắn ổ khóa đánh số, câu sau nói 'không nhân viên nào khác được phép tháo ổ khóa đó', nên câu giữ chìa khóa cá nhân nối kết logic hoàn hảo."
+          },
+          {
+            "id": "toeic-2023-01-q16",
+            "number": 16,
+            "type": "multiple_choice",
+            "prompt": "Choose the best word for blank [16].",
+            "options": [
+              "adherence",
+              "admission",
+              "abundance",
+              "appearance"
+            ],
+            "correctAnswer": "adherence",
+            "explanation": "'Full adherence' (sự tuân thủ đầy đủ) phù hợp nhất với ngữ cảnh giám sát kiểm tra đột xuất quy trình an toàn."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2023-01-s5",
+        "skill": "reading",
+        "partLabel": "Part 7: Reading Comprehension",
+        "title": "PrecisionForge Quality Audit Bulletin",
+        "instructions": "Đọc bản tin chất lượng dưới đây và trả lời các câu hỏi từ 17 đến 20.",
+        "passageTitle": "PrecisionForge Achieves ISO-9001 Recertification and Sets 2024 Quality Goals",
+        "passageType": "Company Bulletin",
+        "passage": "DETROIT — PrecisionForge Manufacturing is proud to announce that both of its Michigan assembly plants have successfully passed the triennial ISO-9001 quality management audit with zero major non-conformities. Independent assessors spent four days interviewing floor operators, reviewing calibration histories, and tracing raw-material lot numbers from receiving docks to finished-goods shipping.\n\nThe audit highlighted significant gains achieved over the past eighteen months. By introducing statistical process control dashboards at every machining cell, PrecisionForge lowered its scrap rate from 3.1 percent to 1.4 percent and reduced customer warranty returns by nearly one-third. In addition, workplace lost-time injuries fell to a company record low following the installation of light-curtain safety sensors on all automated presses.\n\nLooking ahead, Vice President of Quality Helena Novak outlined two priorities for the coming year: cutting defect-detection response times to under fifteen minutes and extending our supplier audit program to twelve newly onboarded component vendors.\n\nTo recognize everyone's contribution to the audit's success, management will host a catered appreciation luncheon for all day, swing, and overnight shifts on Thursday, November 9.",
+        "questions": [
+          {
+            "id": "toeic-2023-01-q17",
+            "number": 17,
+            "type": "multiple_choice",
+            "prompt": "How often does PrecisionForge undergo the ISO-9001 quality audit?",
+            "options": [
+              "Every six months",
+              "Every year",
+              "Every eighteen months",
+              "Every three years"
+            ],
+            "correctAnswer": "Every three years",
+            "explanation": "Đoạn 1 dùng từ 'triennial ISO-9001 quality management audit' ('triennial' nghĩa là 3 năm một lần)."
+          },
+          {
+            "id": "toeic-2023-01-q18",
+            "number": 18,
+            "type": "multiple_choice",
+            "prompt": "What helped PrecisionForge reduce its scrap rate?",
+            "options": [
+              "Hiring independent quality assessors full-time",
+              "Installing process-control dashboards at machining cells",
+              "Closing one of its older Michigan assembly plants",
+              "Replacing automated presses with manual machines"
+            ],
+            "correctAnswer": "Installing process-control dashboards at machining cells",
+            "explanation": "Đoạn 2 nêu rõ: 'By introducing statistical process control dashboards at every machining cell, PrecisionForge lowered its scrap rate from 3.1 percent to 1.4 percent.'"
+          },
+          {
+            "id": "toeic-2023-01-q19",
+            "number": 19,
+            "type": "multiple_choice",
+            "prompt": "What is one of Helena Novak's goals for next year?",
+            "options": [
+              "Auditing twelve recently added component suppliers",
+              "Launching a third manufacturing facility outside Michigan",
+              "Increasing the number of overnight assembly shifts",
+              "Replacing light-curtain sensors with optical cameras"
+            ],
+            "correctAnswer": "Auditing twelve recently added component suppliers",
+            "explanation": "Đoạn 3 ghi hai mục tiêu của Helena Novak, trong đó có mở rộng chương trình kiểm định nhà cung cấp cho 12 đối tác linh kiện mới ('twelve newly onboarded component vendors')."
+          },
+          {
+            "id": "toeic-2023-01-q20",
+            "number": 20,
+            "type": "multiple_choice",
+            "prompt": "How will management celebrate passing the audit?",
+            "options": [
+              "By granting employees an extra paid vacation day",
+              "By hosting a catered luncheon for all shifts",
+              "By giving cash bonuses to floor operators",
+              "By upgrading the plant cafeteria equipment"
+            ],
+            "correctAnswer": "By hosting a catered luncheon for all shifts",
+            "explanation": "Đoạn cuối thông báo ban lãnh đạo sẽ tổ chức tiệc trưa tri ân ('catered appreciation luncheon') cho cả ba ca làm việc vào ngày 9/11."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "toeic-2023-02",
+    "examType": "toeic",
+    "year": 2023,
+    "testNumber": 2,
+    "code": "ETS-2023-T02",
+    "title": "Đề luyện TOEIC 2023 — Test 02",
+    "subtitle": "Đào tạo doanh nghiệp & Phát triển nghề nghiệp",
+    "theme": "Corporate Training & Professional Development",
+    "difficulty": "Cơ bản",
+    "targetScore": "500–700 TOEIC",
+    "durationMinutes": 25,
+    "totalQuestions": 20,
+    "listeningCount": 8,
+    "readingCount": 12,
+    "tags": ["HR", "Training", "Career Growth", "ETS 2023"],
+    "dataFile": "/data/exams/toeic-2023.json",
+    "sections": [
+      {
+        "id": "toeic-2023-02-s1",
+        "skill": "listening",
+        "partLabel": "Part 2: Question-Response",
+        "title": "Workshops & Staff Development",
+        "instructions": "Nghe từng câu hỏi ngắn và chọn phản hồi phù hợp nhất.",
+        "accent": "en-US",
+        "audioScript": [
+          {
+            "speaker": "Narrator",
+            "gender": "female",
+            "text": "Question 1: Which conference room is the Excel skills workshop being held in?"
+          },
+          {
+            "speaker": "Narrator",
+            "gender": "male",
+            "text": "Question 2: When is the deadline to sign up for the leadership seminar?"
+          },
+          {
+            "speaker": "Narrator",
+            "gender": "female",
+            "text": "Question 3: Will lunch be provided during tomorrow's orientation session?"
+          },
+          {
+            "speaker": "Narrator",
+            "gender": "male",
+            "text": "Question 4: Who is leading the customer communication course this month?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2023-02-q1",
+            "number": 1,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 1 and choose the best response.",
+            "options": [
+              "Room 304 on the third floor.",
+              "About twenty participants.",
+              "Yes, bring your laptop."
+            ],
+            "correctAnswer": "Room 304 on the third floor.",
+            "explanation": "Câu hỏi 'Which conference room' hỏi địa điểm phòng họp tổ chức buổi học Excel. 'Room 304 on the third floor' trả lời chính xác."
+          },
+          {
+            "id": "toeic-2023-02-q2",
+            "number": 2,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 2 and choose the best response.",
+            "options": [
+              "In the human resources portal.",
+              "You have to register by Wednesday at noon.",
+              "It's a two-day workshop."
+            ],
+            "correctAnswer": "You have to register by Wednesday at noon.",
+            "explanation": "Câu hỏi 'When is the deadline' hỏi hạn chót đăng ký hội thảo kỹ năng lãnh đạo. Đáp án nêu rõ hạn trưa thứ Tư."
+          },
+          {
+            "id": "toeic-2023-02-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 3 and choose the best response.",
+            "options": [
+              "Yes, sandwiches and fruit will be served at twelve-thirty.",
+              "Only for new employees.",
+              "No, the projector is working fine."
+            ],
+            "correctAnswer": "Yes, sandwiches and fruit will be served at twelve-thirty.",
+            "explanation": "Câu hỏi Yes/No hỏi buổi định hướng ngày mai có phục vụ bữa trưa không. Đáp án khẳng định và nêu rõ thực đơn cùng giờ ăn."
+          },
+          {
+            "id": "toeic-2023-02-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 4 and choose the best response.",
+            "options": [
+              "Every Tuesday and Thursday.",
+              "An external trainer named Sandra Lopez.",
+              "It's free for all full-time staff."
+            ],
+            "correctAnswer": "An external trainer named Sandra Lopez.",
+            "explanation": "Câu hỏi 'Who' hỏi người đứng lớp khóa giao tiếp khách hàng. Đáp án nêu tên giảng viên bên ngoài Sandra Lopez."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2023-02-s2",
+        "skill": "listening",
+        "partLabel": "Part 3–4: Conversations & Short Talks",
+        "title": "Enrolling in the Presentation Skills Seminar",
+        "instructions": "Nghe cuộc trò chuyện giữa chuyên viên nhân sự Tessa và trưởng nhóm Ben, sau đó chọn đáp án cho câu 5–8.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Ben",
+            "gender": "male",
+            "text": "Hi Tessa, do you have a minute? I saw the announcement about next month's Data Presentation seminar, and I'd like to enroll three analysts from my team."
+          },
+          {
+            "speaker": "Tessa",
+            "gender": "female",
+            "text": "Hi Ben! That's a very popular course. Let me check the enrollment list—right now there are only two seats left in the morning session on October 12."
+          },
+          {
+            "speaker": "Ben",
+            "gender": "male",
+            "text": "Oh, I was hoping all three of them could attend together so they can practice their quarterly client slides as a group."
+          },
+          {
+            "speaker": "Tessa",
+            "gender": "female",
+            "text": "Good news—we just opened an afternoon session on October 19, and it has ten seats open. It covers the exact same material and includes a digital workbook."
+          },
+          {
+            "speaker": "Ben",
+            "gender": "male",
+            "text": "October 19 works even better for our schedule. Do I need my department director's signature to reserve their spots?"
+          },
+          {
+            "speaker": "Tessa",
+            "gender": "female",
+            "text": "No signature is needed for in-house workshops. Just email me their names before Friday, and I'll register all three."
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2023-02-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "Why does Ben visit Tessa?",
+            "options": [
+              "To apply for a job in Human Resources",
+              "To sign up members of his team for a training seminar",
+              "To request help preparing quarterly client slides",
+              "To cancel his registration for an October workshop"
+            ],
+            "correctAnswer": "To sign up members of his team for a training seminar",
+            "explanation": "Ben muốn đăng ký cho 3 chuyên viên phân tích trong nhóm tham gia hội thảo Data Presentation vào tháng sau."
+          },
+          {
+            "id": "toeic-2023-02-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "Why does Ben decide not to choose the October 12 session?",
+            "options": [
+              "It does not include a digital workbook.",
+              "His department director cannot attend.",
+              "There are not enough open seats for his whole group.",
+              "It conflicts with an important client presentation."
+            ],
+            "correctAnswer": "There are not enough open seats for his whole group.",
+            "explanation": "Buổi sáng 12/10 chỉ còn 2 chỗ trống ('only two seats left'), trong khi Ben cần 3 chỗ để cả nhóm học cùng nhau."
+          },
+          {
+            "id": "toeic-2023-02-q7",
+            "number": 7,
+            "type": "multiple_choice",
+            "prompt": "What does Tessa say about the October 19 session?",
+            "options": [
+              "It will be held online instead of in person.",
+              "It teaches the same content as the earlier session.",
+              "It requires a small registration fee.",
+              "It is limited to senior managers only."
+            ],
+            "correctAnswer": "It teaches the same content as the earlier session.",
+            "explanation": "Tessa khẳng định: 'It covers the exact same material and includes a digital workbook.'"
+          },
+          {
+            "id": "toeic-2023-02-q8",
+            "number": 8,
+            "type": "multiple_choice",
+            "prompt": "What should Ben do before Friday?",
+            "options": [
+              "Get his director's written approval",
+              "Print three copies of the digital workbook",
+              "Send Tessa an email with his team members' names",
+              "Book a meeting room for October 19"
+            ],
+            "correctAnswer": "Send Tessa an email with his team members' names",
+            "explanation": "Tessa dặn: 'Just email me their names before Friday, and I'll register all three.'"
+          }
+        ]
+      },
+      {
+        "id": "toeic-2023-02-s3",
+        "skill": "reading",
+        "partLabel": "Part 5: Incomplete Sentences",
+        "title": "Grammar & Workplace Training Vocabulary",
+        "instructions": "Chọn phương án đúng nhất để hoàn thiện các câu sau.",
+        "questions": [
+          {
+            "id": "toeic-2023-02-q9",
+            "number": 9,
+            "type": "multiple_choice",
+            "prompt": "Employees can enroll _______ in online language courses through the company learning portal at any time.",
+            "options": [
+              "they",
+              "them",
+              "their",
+              "themselves"
+            ],
+            "correctAnswer": "themselves",
+            "explanation": "Chủ ngữ 'Employees' tự thực hiện hành động đăng ký cho chính họ, nên dùng đại từ phản thân 'themselves'."
+          },
+          {
+            "id": "toeic-2023-02-q10",
+            "number": 10,
+            "type": "multiple_choice",
+            "prompt": "The guest speaker offered several _______ tips on managing remote project teams effectively.",
+            "options": [
+              "help",
+              "helpful",
+              "helpfully",
+              "helpfulness"
+            ],
+            "correctAnswer": "helpful",
+            "explanation": "Trước danh từ 'tips' cần một tính từ bổ nghĩa. 'Helpful' (hữu ích) là đáp án đúng."
+          },
+          {
+            "id": "toeic-2023-02-q11",
+            "number": 11,
+            "type": "multiple_choice",
+            "prompt": "More than eighty new hires _______ the annual company welcome conference next Monday morning.",
+            "options": [
+              "will attend",
+              "attended",
+              "attending",
+              "have attended"
+            ],
+            "correctAnswer": "will attend",
+            "explanation": "Cụm từ chỉ thời gian tương lai 'next Monday morning' yêu cầu động từ chia thì tương lai đơn 'will attend'."
+          },
+          {
+            "id": "toeic-2023-02-q12",
+            "number": 12,
+            "type": "multiple_choice",
+            "prompt": "Each junior engineer is paired with an experienced _______ during their first six months at the company.",
+            "options": [
+              "mentor",
+              "invoice",
+              "brochure",
+              "receipt"
+            ],
+            "correctAnswer": "mentor",
+            "explanation": "'Experienced mentor' (người cố vấn giàu kinh nghiệm) là danh từ duy nhất chỉ người và phù hợp với chương trình đào tạo nhân viên mới."
+          },
+          {
+            "id": "toeic-2023-02-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "Course evaluation forms must be submitted _______ the end of the workshop so instructors can review your feedback.",
+            "options": [
+              "by",
+              "among",
+              "into",
+              "under"
+            ],
+            "correctAnswer": "by",
+            "explanation": "Giới từ 'by' đi với mốc thời gian ('by the end of the workshop') mang nghĩa 'trước hoặc muộn nhất vào thời điểm đó'."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2023-02-s4",
+        "skill": "reading",
+        "partLabel": "Part 6: Text Completion",
+        "title": "Tuition Reimbursement Program Email",
+        "instructions": "Đọc email thông báo chương trình hỗ trợ học phí và chọn đáp án đúng cho các vị trí [14], [15], [16].",
+        "passageTitle": "Subject: 2023 Professional Certification & Tuition Support",
+        "passageType": "Staff Email",
+        "passage": "Dear Team Members,\n\nWe are excited to remind all full-time employees that applications for our 2023 Tuition Reimbursement Program are now open. Eligible staff may receive up to $2,500 per calendar year to cover job-related university courses, industry workshops, [14] professional licensing exams.\n\nTo qualify for funding, please submit a short course-approval request through HR Connect at least two weeks before your class begins. Once you [15] the course with a passing grade, upload your official receipt and completion certificate to receive reimbursement in your next paycheck. [16]\n\nBest regards,\nLearning & Development Team",
+        "questions": [
+          {
+            "id": "toeic-2023-02-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Choose the best word for blank [14].",
+            "options": [
+              "and",
+              "but",
+              "nor",
+              "yet"
+            ],
+            "correctAnswer": "and",
+            "explanation": "Cấu trúc liệt kê ba hạng mục song song ('university courses, industry workshops, and professional licensing exams') cần liên từ 'and'."
+          },
+          {
+            "id": "toeic-2023-02-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Choose the best word for blank [15].",
+            "options": [
+              "complete",
+              "completed",
+              "completing",
+              "completion"
+            ],
+            "correctAnswer": "complete",
+            "explanation": "Sau liên từ thời gian 'Once' kết hợp câu mệnh lệnh hiện tại ('upload...'), động từ chia ở hiện tại đơn với chủ ngữ 'you' -> 'complete'."
+          },
+          {
+            "id": "toeic-2023-02-q16",
+            "number": 16,
+            "type": "multiple_choice",
+            "prompt": "Which sentence best fits blank [16]?",
+            "options": [
+              "If you have questions about eligible courses, please email training@northstarcorp.com.",
+              "The office parking lot will be repainted this Saturday morning.",
+              "Please remember to return all borrowed umbrellas to the lobby.",
+              "Our new coffee machines require whole espresso beans."
+            ],
+            "correctAnswer": "If you have questions about eligible courses, please email training@northstarcorp.com.",
+            "explanation": "Đoạn kết email thông báo chương trình đào tạo thường cung cấp địa chỉ liên hệ hỗ trợ giải đáp thắc mắc về các khóa học đủ điều kiện."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2023-02-s5",
+        "skill": "reading",
+        "partLabel": "Part 7: Reading Comprehension",
+        "title": "Summit Corp Autumn Training Series",
+        "instructions": "Đọc thông báo chuỗi khóa đào tạo mùa thu dưới đây và trả lời các câu hỏi từ 17 đến 20.",
+        "passageTitle": "Summit Corp Autumn Professional Development Series",
+        "passageType": "Training Notice",
+        "passage": "Summit Corp's Learning Center is pleased to present four practical skill-building workshops this autumn. All sessions are free for full-time and part-time employees, and participants who complete at least three workshops will earn a Digital Leadership Badge for their internal career profile.\n\n1. Effective Business Writing — October 5 (9:00 A.M.–12:00 P.M., Room 210)\nLearn how to write concise emails, clear project proposals, and structured executive summaries.\n\n2. Project Budgeting Essentials — October 14 (1:30 P.M.–4:30 P.M., Live Webinar)\nDesigned for first-time team leads, this online session covers cost estimation, expense tracking, and spreadsheet templates.\n\n3. Cross-Cultural Workplace Communication — October 26 (10:00 A.M.–1:00 P.M., Room 210)\nExplore practical strategies for collaborating smoothly with international clients and global branch offices.\n\n4. Time Management & Focus — November 3 (2:00 P.M.–4:00 P.M., Live Webinar)\nDiscover simple techniques for prioritizing tasks and reducing daily meeting fatigue.\n\nRegistration closes 48 hours before each session. Because in-person rooms are capped at 24 seats, early sign-up is encouraged. Light refreshments will be available for Room 210 sessions.",
+        "questions": [
+          {
+            "id": "toeic-2023-02-q17",
+            "number": 17,
+            "type": "multiple_choice",
+            "prompt": "How can an employee earn a Digital Leadership Badge?",
+            "options": [
+              "By teaching one of the autumn workshops",
+              "By finishing at least three of the listed workshops",
+              "By registering more than 48 hours in advance",
+              "By attending only the in-person sessions in Room 210"
+            ],
+            "correctAnswer": "By finishing at least three of the listed workshops",
+            "explanation": "Đoạn 1 ghi: 'participants who complete at least three workshops will earn a Digital Leadership Badge'."
+          },
+          {
+            "id": "toeic-2023-02-q18",
+            "number": 18,
+            "type": "multiple_choice",
+            "prompt": "Which workshop is specifically recommended for new team leads?",
+            "options": [
+              "Effective Business Writing",
+              "Project Budgeting Essentials",
+              "Cross-Cultural Workplace Communication",
+              "Time Management & Focus"
+            ],
+            "correctAnswer": "Project Budgeting Essentials",
+            "explanation": "Mô tả buổi số 2 (Project Budgeting Essentials) ghi rõ: 'Designed for first-time team leads'."
+          },
+          {
+            "id": "toeic-2023-02-q19",
+            "number": 19,
+            "type": "multiple_choice",
+            "prompt": "What do the October 14 and November 3 sessions have in common?",
+            "options": [
+              "Both are held in Room 210.",
+              "Both take place in the morning.",
+              "Both are conducted as live webinars.",
+              "Both include light refreshments."
+            ],
+            "correctAnswer": "Both are conducted as live webinars.",
+            "explanation": "Cả buổi ngày 14/10 và ngày 3/11 đều ghi hình thức là 'Live Webinar' (hội thảo trực tuyến)."
+          },
+          {
+            "id": "toeic-2023-02-q20",
+            "number": 20,
+            "type": "multiple_choice",
+            "prompt": "Why does the notice encourage early registration for Room 210 sessions?",
+            "options": [
+              "There is a discount for early applicants.",
+              "Attendance is limited to 24 people per room.",
+              "Materials must be mailed to participants' homes.",
+              "Only full-time staff may register during the final week."
+            ],
+            "correctAnswer": "Attendance is limited to 24 people per room.",
+            "explanation": "Đoạn cuối giải thích: 'Because in-person rooms are capped at 24 seats, early sign-up is encouraged.'"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "toeic-2023-03",
+    "examType": "toeic",
+    "year": 2023,
+    "testNumber": 3,
+    "code": "ETS-2023-T03",
+    "title": "Đề luyện TOEIC 2023 — Test 03",
+    "subtitle": "Ngân hàng, Tín dụng & Tư vấn đầu tư",
+    "theme": "Banking, Loans & Investment Advisory",
+    "difficulty": "Nâng cao",
+    "targetScore": "750–950 TOEIC",
+    "durationMinutes": 25,
+    "totalQuestions": 20,
+    "listeningCount": 8,
+    "readingCount": 12,
+    "tags": ["Banking", "Loans", "Investment", "ETS 2023"],
+    "dataFile": "/data/exams/toeic-2023.json",
+    "sections": [
+      {
+        "id": "toeic-2023-03-s1",
+        "skill": "listening",
+        "partLabel": "Part 2: Question-Response",
+        "title": "Commercial Lending & Wealth Advisory",
+        "instructions": "Nghe từng câu hỏi hoặc nhận định ngắn (gồm cả phản hồi gián tiếp) và chọn đáp án phù hợp nhất.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Narrator",
+            "gender": "male",
+            "text": "Question 1: Has the underwriting committee finalized the interest rate on the bridge loan?"
+          },
+          {
+            "speaker": "Narrator",
+            "gender": "female",
+            "text": "Question 2: Don't institutional clients need to sign an updated risk disclosure before rebalancing?"
+          },
+          {
+            "speaker": "Narrator",
+            "gender": "male",
+            "text": "Question 3: We've seen a sharp spike in commercial mortgage inquiries since Tuesday's rate announcement."
+          },
+          {
+            "speaker": "Narrator",
+            "gender": "female",
+            "text": "Question 4: How soon can the international wire transfer clear into the Frankfurt escrow account?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2023-03-q1",
+            "number": 1,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 1 and choose the best response.",
+            "options": [
+              "They're waiting on the updated property appraisal first.",
+              "At the branch across from the bridge.",
+              "Yes, it was repaid last quarter."
+            ],
+            "correctAnswer": "They're waiting on the updated property appraisal first.",
+            "explanation": "Phản hồi gián tiếp: hội đồng thẩm định vẫn đang chờ báo cáo định giá tài sản cập nhật trước (tức là chưa chốt lãi suất khoản vay bắc cầu)."
+          },
+          {
+            "id": "toeic-2023-03-q2",
+            "number": 2,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 2 and choose the best response.",
+            "options": [
+              "Only if their equity allocation exceeds seventy percent.",
+              "The market closed slightly higher today.",
+              "I signed the lease in January."
+            ],
+            "correctAnswer": "Only if their equity allocation exceeds seventy percent.",
+            "explanation": "Câu hỏi phủ định hỏi quy định ký bản công bố rủi ro. Phản hồi nêu điều kiện cụ thể ('chỉ khi tỷ trọng cổ phiếu vượt 70%') là chuẩn xác nhất."
+          },
+          {
+            "id": "toeic-2023-03-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 3 and choose the best response.",
+            "options": [
+              "Should we bring in two loan officers from the suburban branch to help?",
+              "The announcement was broadcast at noon.",
+              "Commercial rent is billed monthly."
+            ],
+            "correctAnswer": "Should we bring in two loan officers from the suburban branch to help?",
+            "explanation": "Câu phát biểu nêu lượng yêu cầu vay thế chấp thương mại tăng đột biến. Đáp án đề xuất giải pháp điều động thêm 2 chuyên viên tín dụng hỗ trợ."
+          },
+          {
+            "id": "toeic-2023-03-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 4 and choose the best response.",
+            "options": [
+              "By tomorrow morning if it's authorized before our three o'clock cutoff.",
+              "The Frankfurt office opens at nine.",
+              "We charge a twenty-five-dollar wire fee."
+            ],
+            "correctAnswer": "By tomorrow morning if it's authorized before our three o'clock cutoff.",
+            "explanation": "Câu hỏi 'How soon' hỏi thời gian sớm nhất lệnh chuyển tiền quốc tế hoàn tất. Đáp án nêu rõ mốc sáng mai kèm điều kiện duyệt trước giờ chốt 3 giờ."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2023-03-s2",
+        "skill": "listening",
+        "partLabel": "Part 3–4: Conversations & Short Talks",
+        "title": "Restructuring a Corporate Credit Facility",
+        "instructions": "Nghe cuộc trao đổi giữa Cố vấn tài chính cấp cao Arthur và Chuyên viên phân tích tín dụng Nadia, sau đó trả lời câu 5–8.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Arthur",
+            "gender": "male",
+            "text": "Nadia, thanks for reviewing the balance sheet for Kestrel Logistics. Their CFO wants to expand their revolving credit line from five million to eight million dollars before acquiring a regional fleet."
+          },
+          {
+            "speaker": "Nadia",
+            "gender": "female",
+            "text": "I ran our stress tests this morning, Arthur. Their operating cash flow is solid, and their debt-service coverage ratio sits comfortably above our benchmark. However, because their current facility carries a floating rate, two more central bank hikes would squeeze their margins."
+          },
+          {
+            "speaker": "Arthur",
+            "gender": "male",
+            "text": "That's a fair concern. What if we structure the additional three million as a five-year fixed-rate term loan secured by the new delivery vehicles?"
+          },
+          {
+            "speaker": "Nadia",
+            "gender": "female",
+            "text": "That would significantly lower both their interest-rate exposure and our collateral risk. I'd still recommend adding a quarterly liquidity covenant to the agreement."
+          },
+          {
+            "speaker": "Arthur",
+            "gender": "male",
+            "text": "Agreed. Could you draft the preliminary term sheet before I meet with their CFO on Wednesday morning?"
+          },
+          {
+            "speaker": "Nadia",
+            "gender": "female",
+            "text": "Will do. I'll include a side-by-side repayment comparison so they can see the long-term savings clearly."
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2023-03-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "Why does Kestrel Logistics want additional financing?",
+            "options": [
+              "To refinance an overdue real estate mortgage",
+              "To purchase a regional fleet of vehicles",
+              "To cover a drop in quarterly operating cash flow",
+              "To launch a public stock offering next year"
+            ],
+            "correctAnswer": "To purchase a regional fleet of vehicles",
+            "explanation": "Arthur nói rõ Giám đốc tài chính Kestrel muốn tăng hạn mức tín dụng trước khi mua lại một đội xe khu vực ('before acquiring a regional fleet')."
+          },
+          {
+            "id": "toeic-2023-03-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "What risk does Nadia identify in Kestrel's existing credit line?",
+            "options": [
+              "Its debt-service coverage ratio is below bank standards.",
+              "Its floating interest rate leaves it vulnerable to rate increases.",
+              "Its collateral has lost half of its market value.",
+              "Its repayment deadline expires next month."
+            ],
+            "correctAnswer": "Its floating interest rate leaves it vulnerable to rate increases.",
+            "explanation": "Nadia chỉ ra hạn mức hiện tại dùng lãi suất thả nổi ('carries a floating rate'), nên nếu ngân hàng trung ương tăng lãi suất thêm 2 lần sẽ thu hẹp biên lợi nhuận của khách hàng."
+          },
+          {
+            "id": "toeic-2023-03-q7",
+            "number": 7,
+            "type": "multiple_choice",
+            "prompt": "What does Arthur propose for the extra three million dollars?",
+            "options": [
+              "Issuing corporate bonds to retail investors",
+              "Extending the existing floating-rate line by ten years",
+              "Offering a fixed-rate term loan backed by the new vehicles",
+              "Waiving the bank's quarterly liquidity requirements"
+            ],
+            "correctAnswer": "Offering a fixed-rate term loan backed by the new vehicles",
+            "explanation": "Arthur đề xuất cấu trúc khoản 3 triệu đô la tăng thêm thành khoản vay kỳ hạn 5 năm lãi suất cố định, thế chấp bằng đội xe mới ('secured by the new delivery vehicles')."
+          },
+          {
+            "id": "toeic-2023-03-q8",
+            "number": 8,
+            "type": "multiple_choice",
+            "prompt": "What will Nadia include in the preliminary term sheet?",
+            "options": [
+              "A forecast of central bank policy meetings",
+              "A comparison of repayment options",
+              "A list of rival logistics companies",
+              "A revised fee schedule for wire transfers"
+            ],
+            "correctAnswer": "A comparison of repayment options",
+            "explanation": "Câu cuối Nadia nói sẽ đính kèm bảng so sánh phương án trả nợ song song ('a side-by-side repayment comparison') để khách hàng thấy rõ mức tiết kiệm dài hạn."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2023-03-s3",
+        "skill": "reading",
+        "partLabel": "Part 5: Incomplete Sentences",
+        "title": "Advanced Grammar & Financial Services Vocabulary",
+        "instructions": "Chọn phương án chính xác nhất để hoàn thành mỗi câu sau.",
+        "questions": [
+          {
+            "id": "toeic-2023-03-q9",
+            "number": 9,
+            "type": "multiple_choice",
+            "prompt": "Securities regulations require that every fiduciary advisor _______ potential conflicts of interest in writing prior to executing trades.",
+            "options": [
+              "disclose",
+              "discloses",
+              "disclosed",
+              "disclosing"
+            ],
+            "correctAnswer": "disclose",
+            "explanation": "Cấu trúc giả định thức (subjunctive) sau 'require that + S + V (nguyên mẫu không to)' -> dùng 'disclose' dù chủ ngữ là số ít ('every fiduciary advisor')."
+          },
+          {
+            "id": "toeic-2023-03-q10",
+            "number": 10,
+            "type": "multiple_choice",
+            "prompt": "_______ recent turbulence in global equity markets, our balanced income fund outperformed its benchmark by 1.8 percent.",
+            "options": [
+              "Notwithstanding",
+              "Even though",
+              "Provided",
+              "Inasmuch as"
+            ],
+            "correctAnswer": "Notwithstanding",
+            "explanation": "Phía sau là cụm danh từ ('recent turbulence in global equity markets'), nên cần giới từ mang nghĩa nhượng bộ 'Notwithstanding' (mặc dù, bất chấp)."
+          },
+          {
+            "id": "toeic-2023-03-q11",
+            "number": 11,
+            "type": "multiple_choice",
+            "prompt": "Conservative retirees are generally advised to limit exposure to highly _______ technology stocks during periods of inflation.",
+            "options": [
+              "volatile",
+              "amicable",
+              "audible",
+              "tangible"
+            ],
+            "correctAnswer": "volatile",
+            "explanation": "'Volatile stocks' (cổ phiếu biến động mạnh) là cụm từ chuyên ngành tài chính - đầu tư rất chuẩn xác."
+          },
+          {
+            "id": "toeic-2023-03-q12",
+            "number": 12,
+            "type": "multiple_choice",
+            "prompt": "The bank introduced a treasury sweep arrangement _______ idle checking balances are automatically transferred into overnight money-market accounts.",
+            "options": [
+              "whereby",
+              "whose",
+              "whom",
+              "which"
+            ],
+            "correctAnswer": "whereby",
+            "explanation": "Trạng từ quan hệ 'whereby' (nhờ đó mà, theo cơ chế đó) dùng sau các danh từ chỉ hệ thống/thỏa thuận ('arrangement') khi mệnh đề sau đã đủ chủ ngữ và động từ."
+          },
+          {
+            "id": "toeic-2023-03-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "Independent auditors confirmed the regional lender's long-term _______ after examining its tier-one capital reserves.",
+            "options": [
+              "solvency",
+              "courtesy",
+              "scenery",
+              "vacancy"
+            ],
+            "correctAnswer": "solvency",
+            "explanation": "'Solvency' (khả năng thanh toán dài hạn, năng lực tài chính vững mạnh) là thuật ngữ chuẩn khi đánh giá dự trữ vốn cấp 1 của ngân hàng."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2023-03-s4",
+        "skill": "reading",
+        "partLabel": "Part 6: Text Completion",
+        "title": "Commercial Refinancing Client Advisory",
+        "instructions": "Đọc thư tư vấn khách hàng doanh nghiệp dưới đây và chọn đáp án đúng cho vị trí [14], [15], [16].",
+        "passageTitle": "CLIENT ADVISORY: Fixed-Rate Commercial Refinancing Window",
+        "passageType": "Client Letter",
+        "passage": "Dear Commercial Banking Client,\n\nIn response to heightened interest-rate uncertainty this year, Sterling Trust Bank is pleased to offer qualified small- and mid-sized enterprises a limited-time fixed-rate refinancing option. Businesses currently holding variable-rate equipment or real-estate loans may lock in a competitive five-year fixed rate [14] incurring prepayment penalties.\n\n[15] To evaluate whether refinancing aligns with your capital plan, your dedicated relationship manager can prepare a customized amortization forecast at no obligation. Applications submitted prior to November 30 will also receive a 50 percent reduction in origination fees, [16] that all audited financial statements are received before the underwriting deadline.\n\nSincerely,\nSterling Trust Commercial Lending Group",
+        "questions": [
+          {
+            "id": "toeic-2023-03-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Choose the best word for blank [14].",
+            "options": [
+              "without",
+              "except",
+              "beyond",
+              "towards"
+            ],
+            "correctAnswer": "without",
+            "explanation": "'Without incurring prepayment penalties' (mà không phải chịu phí phạt trả nợ trước hạn) đúng cả ngữ pháp ('without + V-ing') lẫn ngữ nghĩa ưu đãi."
+          },
+          {
+            "id": "toeic-2023-03-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Which sentence best fits blank [15]?",
+            "options": [
+              "Locking in predictable monthly payments can simplify cash-flow forecasting for upcoming fiscal quarters.",
+              "Our downtown branch lobby recently installed new marble flooring.",
+              "Personal savings accounts require a minimum opening deposit of fifty dollars.",
+              "Travel insurance is included with all Platinum debit cards."
+            ],
+            "correctAnswer": "Locking in predictable monthly payments can simplify cash-flow forecasting for upcoming fiscal quarters.",
+            "explanation": "Đoạn trước nói về ưu đãi cố định lãi suất 5 năm; câu chèn nêu trực tiếp lợi ích của việc khóa khoản trả hàng tháng ổn định, kết nối mạch sang việc lập dự báo trả góp ('amortization forecast')."
+          },
+          {
+            "id": "toeic-2023-03-q16",
+            "number": 16,
+            "type": "multiple_choice",
+            "prompt": "Choose the best word for blank [16].",
+            "options": [
+              "provided",
+              "despite",
+              "unless",
+              "whereas"
+            ],
+            "correctAnswer": "provided",
+            "explanation": "Cụm liên từ điều kiện 'provided that' (với điều kiện là) khớp với từ 'that' đứng ngay sau chỗ trống."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2023-03-s5",
+        "skill": "reading",
+        "partLabel": "Part 7: Reading Comprehension",
+        "title": "Institutional Portfolio Diversification Brief",
+        "instructions": "Đọc bản tóm tắt nghiên cứu thị trường dưới đây và trả lời các câu hỏi từ 17 đến 20.",
+        "passageTitle": "Quarterly Research Brief: Rethinking Fixed-Income Allocation in a High-Yield Era",
+        "passageType": "Market Research Brief",
+        "passage": "For more than a decade following 2010, historically low sovereign bond yields forced pension funds and endowments to rely heavily on equities and private real estate to meet their annual return targets. Over the past eighteen months, however, sustained monetary tightening has pushed investment-grade bond yields to levels not observed since 2007, prompting institutional committees to reassess traditional 60/40 portfolio models.\n\nAccording to a May survey of 140 chief investment officers conducted by Aldridge Advisory, 68 percent of respondents plan to increase their holdings of short- and intermediate-duration Treasury and corporate bonds over the next two quarters. Advisors cite two primary drivers: attractive nominal income without equity-level volatility, and renewed downside protection should global manufacturing output slow.\n\nEven so, Aldridge strategists caution against moving abruptly into long-dated debt maturing in 20 to 30 years. Persistent core services inflation could still trigger unexpected yield spikes, eroding the market value of longer-duration bonds before maturity. Instead, the firm favors a 'barbell' liquidity strategy—pairing high-grade three-to-five-year corporate notes with inflation-protected government securities—to balance steady coupon income against macroeconomic risk.",
+        "questions": [
+          {
+            "id": "toeic-2023-03-q17",
+            "number": 17,
+            "type": "multiple_choice",
+            "prompt": "Why did pension funds rely heavily on equities after 2010?",
+            "options": [
+              "Government bond yields remained exceptionally low.",
+              "Regulations prohibited buying investment-grade corporate debt.",
+              "Global manufacturing output was declining sharply.",
+              "Inflation-protected securities were unavailable at the time."
+            ],
+            "correctAnswer": "Government bond yields remained exceptionally low.",
+            "explanation": "Đoạn 1 giải thích: 'historically low sovereign bond yields forced pension funds and endowments to rely heavily on equities... to meet their annual return targets.'"
+          },
+          {
+            "id": "toeic-2023-03-q18",
+            "number": 18,
+            "type": "multiple_choice",
+            "prompt": "What did the Aldridge Advisory survey reveal?",
+            "options": [
+              "Most chief investment officers plan to exit corporate bonds entirely.",
+              "A majority of surveyed leaders intend to expand short- and medium-term bond holdings.",
+              "Nearly seventy percent of endowments missed their return targets.",
+              "Private real estate has become the safest asset class this year."
+            ],
+            "correctAnswer": "A majority of surveyed leaders intend to expand short- and medium-term bond holdings.",
+            "explanation": "Đoạn 2 nêu: '68 percent of respondents plan to increase their holdings of short- and intermediate-duration Treasury and corporate bonds'."
+          },
+          {
+            "id": "toeic-2023-03-q19",
+            "number": 19,
+            "type": "multiple_choice",
+            "prompt": "Why do Aldridge strategists warn against buying 20- to 30-year bonds right now?",
+            "options": [
+              "Their transaction fees are double those of short-term notes.",
+              "Few governments are issuing long-dated securities.",
+              "Stubborn inflation could push yields higher and hurt bond prices.",
+              "Institutional committees are barred from holding debt past 15 years."
+            ],
+            "correctAnswer": "Stubborn inflation could push yields higher and hurt bond prices.",
+            "explanation": "Đoạn 3 cảnh báo lạm phát dịch vụ dai dẳng ('Persistent core services inflation') có thể khiến lợi suất tăng đột ngột, làm sụt giảm giá trị thị trường của trái phiếu kỳ hạn dài."
+          },
+          {
+            "id": "toeic-2023-03-q20",
+            "number": 20,
+            "type": "multiple_choice",
+            "prompt": "Which word is closest in meaning to 'eroding' as used in the final paragraph?",
+            "options": [
+              "Guaranteeing",
+              "Diminishing",
+              "Forecasting",
+              "Diversifying"
+            ],
+            "correctAnswer": "Diminishing",
+            "explanation": "Trong cụm 'eroding the market value' (làm xói mòn/sụt giảm giá trị thị trường), 'eroding' đồng nghĩa gần nhất với 'diminishing'."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "toeic-2023-04",
+    "examType": "toeic",
+    "year": 2023,
+    "testNumber": 4,
+    "code": "ETS-2023-T04",
+    "title": "Đề luyện TOEIC 2023 — Test 04",
+    "subtitle": "Nhượng quyền bán lẻ & Vận hành cửa hàng",
+    "theme": "Retail Franchising & Store Operations",
+    "difficulty": "Trung bình",
+    "targetScore": "650–850+ TOEIC",
+    "durationMinutes": 25,
+    "totalQuestions": 20,
+    "listeningCount": 8,
+    "readingCount": 12,
+    "tags": ["Retail", "Franchising", "Store Operations", "ETS 2023"],
+    "dataFile": "/data/exams/toeic-2023.json",
+    "sections": [
+      {
+        "id": "toeic-2023-04-s1",
+        "skill": "listening",
+        "partLabel": "Part 2: Question-Response",
+        "title": "Storefront & Franchise Logistics",
+        "instructions": "Nghe từng câu hỏi ngắn và chọn phản hồi phù hợp nhất.",
+        "accent": "en-US",
+        "audioScript": [
+          {
+            "speaker": "Narrator",
+            "gender": "female",
+            "text": "Question 1: When are the new point-of-sale registers being installed at the Oak Street store?"
+          },
+          {
+            "speaker": "Narrator",
+            "gender": "male",
+            "text": "Question 2: Who handles the city permit for our illuminated storefront sign?"
+          },
+          {
+            "speaker": "Narrator",
+            "gender": "female",
+            "text": "Question 3: Shouldn't we order extra seasonal gift bags before the holiday rush starts?"
+          },
+          {
+            "speaker": "Narrator",
+            "gender": "male",
+            "text": "Question 4: Where do franchise owners submit their monthly sales reports?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2023-04-q1",
+            "number": 1,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 1 and choose the best response.",
+            "options": [
+              "Sunday night after the store closes at eight.",
+              "Near the main checkout counter.",
+              "Yes, they accept contactless cards."
+            ],
+            "correctAnswer": "Sunday night after the store closes at eight.",
+            "explanation": "Câu hỏi 'When' hỏi thời điểm lắp máy tính tiền POS mới. Đáp án nêu rõ tối Chủ Nhật sau khi cửa hàng đóng cửa lúc 8 giờ."
+          },
+          {
+            "id": "toeic-2023-04-q2",
+            "number": 2,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 2 and choose the best response.",
+            "options": [
+              "Corporate's store-development team takes care of all municipal permits.",
+              "It's mounted above the glass doors.",
+              "About three meters wide."
+            ],
+            "correctAnswer": "Corporate's store-development team takes care of all municipal permits.",
+            "explanation": "Câu hỏi 'Who' hỏi bộ phận phụ trách giấy phép biển hiệu. Đáp án chỉ rõ nhóm phát triển cửa hàng của trụ sở chính."
+          },
+          {
+            "id": "toeic-2023-04-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 3 and choose the best response.",
+            "options": [
+              "I already doubled our standing order with the supply warehouse.",
+              "They're printed in green and gold.",
+              "The mall stays open until ten."
+            ],
+            "correctAnswer": "I already doubled our standing order with the supply warehouse.",
+            "explanation": "Câu gợi ý ('Shouldn't we order extra...?') được phản hồi tự nhiên rằng người kia đã tăng gấp đôi đơn hàng định kỳ với kho cung ứng rồi."
+          },
+          {
+            "id": "toeic-2023-04-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 4 and choose the best response.",
+            "options": [
+              "Before the fifth of every month.",
+              "Directly through the Franchise Partner Portal.",
+              "Sales rose twelve percent in August."
+            ],
+            "correctAnswer": "Directly through the Franchise Partner Portal.",
+            "explanation": "Câu hỏi 'Where' hỏi nơi các chủ cửa hàng nhượng quyền nộp báo cáo doanh thu hàng tháng. Đáp án nêu rõ qua cổng đối tác nhượng quyền."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2023-04-s2",
+        "skill": "listening",
+        "partLabel": "Part 3–4: Conversations & Short Talks",
+        "title": "Grand Opening of a Franchise Bakery-Café",
+        "instructions": "Nghe cuộc trao đổi giữa Giám đốc khu vực Owen và chủ cửa hàng nhượng quyền Sonia, sau đó trả lời câu 5–8.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Owen",
+            "gender": "male",
+            "text": "Sonia, congratulations—the interior fit-out for your Maplewood bakery-café looks spot-on. Are you on track for Saturday's soft opening?"
+          },
+          {
+            "speaker": "Sonia",
+            "gender": "female",
+            "text": "Almost, Owen. The espresso machines passed health inspection yesterday, and all twelve baristas finished their corporate recipe certification. My only headache is the refrigerated pastry display case—the glass door arrived with a crack."
+          },
+          {
+            "speaker": "Owen",
+            "gender": "male",
+            "text": "That's frustrating. Have you spoken with our approved equipment vendor about a rush replacement?"
+          },
+          {
+            "speaker": "Sonia",
+            "gender": "female",
+            "text": "I called them first thing this morning, and they can't ship a replacement pane until Tuesday. So I'm worried we won't have chilled pastries ready for Saturday's crowd."
+          },
+          {
+            "speaker": "Owen",
+            "gender": "male",
+            "text": "Don't worry—our flagship branch downtown just upgraded to a wider display unit and still has their smaller counter chiller in storage. I can arrange for our regional van to drop it off here tomorrow afternoon."
+          },
+          {
+            "speaker": "Sonia",
+            "gender": "female",
+            "text": "That would be a lifesaver, Owen! Meanwhile, I'll distribute the neighborhood opening-day coupons to nearby office buildings."
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2023-04-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "What has Sonia already completed in preparation for the soft opening?",
+            "options": [
+              "Distributing coupons to nearby office buildings",
+              "Passing the health inspection for the espresso machines",
+              "Replacing the cracked glass on the pastry case",
+              "Borrowing a chiller from the flagship store"
+            ],
+            "correctAnswer": "Passing the health inspection for the espresso machines",
+            "explanation": "Sonia nói: 'The espresso machines passed health inspection yesterday, and all twelve baristas finished their corporate recipe certification.'"
+          },
+          {
+            "id": "toeic-2023-04-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "What problem is Sonia facing?",
+            "options": [
+              "Several baristas have not completed their training.",
+              "The pastry display case was delivered with damaged glass.",
+              "The espresso vendor missed its delivery date.",
+              "The Maplewood branch failed its safety check."
+            ],
+            "correctAnswer": "The pastry display case was delivered with damaged glass.",
+            "explanation": "Sonia nêu vấn đề duy nhất là tủ trưng bày bánh lạnh bị nứt cửa kính khi giao đến ('the glass door arrived with a crack')."
+          },
+          {
+            "id": "toeic-2023-04-q7",
+            "number": 7,
+            "type": "multiple_choice",
+            "prompt": "How does Owen offer to help Sonia?",
+            "options": [
+              "By delaying the soft opening until Tuesday",
+              "By lending her a backup chiller from another branch",
+              "By negotiating a refund with the equipment vendor",
+              "By sending extra baristas for Saturday's shift"
+            ],
+            "correctAnswer": "By lending her a backup chiller from another branch",
+            "explanation": "Owen đề nghị điều xe tải khu vực chuyển tủ mát dự phòng từ chi nhánh trung tâm ('flagship branch downtown') sang vào chiều mai."
+          },
+          {
+            "id": "toeic-2023-04-q8",
+            "number": 8,
+            "type": "multiple_choice",
+            "prompt": "What will Sonia do in the meantime?",
+            "options": [
+              "Drive to the downtown branch to inspect the chiller",
+              "Order additional pastries from the central bakery",
+              "Hand out promotional coupons to local offices",
+              "Update the cafe's online opening hours"
+            ],
+            "correctAnswer": "Hand out promotional coupons to local offices",
+            "explanation": "Câu cuối Sonia nói: 'Meanwhile, I'll distribute the neighborhood opening-day coupons to nearby office buildings.'"
+          }
+        ]
+      },
+      {
+        "id": "toeic-2023-04-s3",
+        "skill": "reading",
+        "partLabel": "Part 5: Incomplete Sentences",
+        "title": "Grammar & Retail Operations Vocabulary",
+        "instructions": "Chọn phương án phù hợp nhất để điền vào chỗ trống.",
+        "questions": [
+          {
+            "id": "toeic-2023-04-q9",
+            "number": 9,
+            "type": "multiple_choice",
+            "prompt": "Top-performing stores _______ maintain spotless checkout areas and well-stocked promotional endcaps throughout the day.",
+            "options": [
+              "consistent",
+              "consistency",
+              "consistently",
+              "consist"
+            ],
+            "correctAnswer": "consistently",
+            "explanation": "Cần trạng từ 'consistently' (một cách nhất quán, đều đặn) để bổ nghĩa cho động từ 'maintain'."
+          },
+          {
+            "id": "toeic-2023-04-q10",
+            "number": 10,
+            "type": "multiple_choice",
+            "prompt": "Seasonal store displays must be arranged _______ the visual merchandising handbook issued by headquarters.",
+            "options": [
+              "in accordance with",
+              "in addition to",
+              "in contrast to",
+              "in place of"
+            ],
+            "correctAnswer": "in accordance with",
+            "explanation": "'In accordance with' (tuân theo, đúng với) diễn tả việc trưng bày theo đúng sổ tay hướng dẫn của trụ sở chính."
+          },
+          {
+            "id": "toeic-2023-04-q11",
+            "number": 11,
+            "type": "multiple_choice",
+            "prompt": "Every newly approved _______ attends a three-week operational residency at our flagship store in Austin before opening.",
+            "options": [
+              "franchisee",
+              "inventory",
+              "receipt",
+              "allowance"
+            ],
+            "correctAnswer": "franchisee",
+            "explanation": "'Franchisee' (bên nhận nhượng quyền) là danh từ chỉ người phù hợp nhất với động từ 'attends'."
+          },
+          {
+            "id": "toeic-2023-04-q12",
+            "number": 12,
+            "type": "multiple_choice",
+            "prompt": "Since adopting mobile self-checkout kiosks in 2021, FreshMart _______ to over ninety suburban locations nationwide.",
+            "options": [
+              "expands",
+              "has expanded",
+              "was expanding",
+              "will expand"
+            ],
+            "correctAnswer": "has expanded",
+            "explanation": "Mệnh đề có 'Since + mốc thời gian quá khứ (2021)' yêu cầu mệnh đề chính chia thì hiện tại hoàn thành 'has expanded'."
+          },
+          {
+            "id": "toeic-2023-04-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "The updated loyalty app includes an interactive store locator _______ real-time pickup wait times for every neighborhood branch.",
+            "options": [
+              "feature",
+              "featured",
+              "featuring",
+              "features"
+            ],
+            "correctAnswer": "featuring",
+            "explanation": "Mệnh đề quan hệ rút gọn dạng chủ động: 'store locator [which features] real-time pickup wait times' -> rút gọn thành 'featuring'."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2023-04-s4",
+        "skill": "reading",
+        "partLabel": "Part 6: Text Completion",
+        "title": "Franchise POS Loyalty Integration Memo",
+        "instructions": "Đọc thông báo vận hành nhượng quyền dưới đây và chọn đáp án đúng cho các vị trí [14], [15], [16].",
+        "passageTitle": "FRANCHISE OPERATIONS MEMO: Unified Loyalty Rewards Rollout",
+        "passageType": "Operations Memo",
+        "passage": "To: All GreenLeaf Market Franchise Owners & Store Managers\nFrom: Retail Systems Division\n\nOn September 1, GreenLeaf Market will launch our unified digital rewards program across all 65 franchised locations. Shoppers will be able to earn and redeem loyalty points seamlessly at any store, [14] of which franchise operator owns the branch.\n\nTo prepare for launch day, store managers must run the automated point-of-sale software update after closing on August 30. The update takes approximately twenty minutes per register and will [15] sync your product catalog with the national rewards database. [16] Please confirm completion via the Partner Portal by noon on August 31.",
+        "questions": [
+          {
+            "id": "toeic-2023-04-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Choose the best word for blank [14].",
+            "options": [
+              "regardless",
+              "instead",
+              "because",
+              "aware"
+            ],
+            "correctAnswer": "regardless",
+            "explanation": "Cụm giới từ cố định 'regardless of' (bất kể, không phân biệt) phù hợp với ý khách tích/đổi điểm tại mọi cửa hàng bất kể chủ nhượng quyền nào sở hữu."
+          },
+          {
+            "id": "toeic-2023-04-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Choose the best word for blank [15].",
+            "options": [
+              "automatic",
+              "automate",
+              "automatically",
+              "automation"
+            ],
+            "correctAnswer": "automatically",
+            "explanation": "Giữa trợ động từ 'will' và động từ thường 'sync' cần một trạng từ -> 'automatically' (một cách tự động)."
+          },
+          {
+            "id": "toeic-2023-04-q16",
+            "number": 16,
+            "type": "multiple_choice",
+            "prompt": "Which sentence best fits blank [16]?",
+            "options": [
+              "Our 24-hour technical desk will remain staffed overnight in case any terminal encounters an installation error.",
+              "Loyalty points earned before 2020 cannot be transferred to gift cards.",
+              "Customers who forget their reusable bags may purchase paper totes at checkout.",
+              "Store managers should review utility invoices at the end of each quarter."
+            ],
+            "correctAnswer": "Our 24-hour technical desk will remain staffed overnight in case any terminal encounters an installation error.",
+            "explanation": "Vì việc cập nhật phần mềm POS diễn ra sau giờ đóng cửa ngày 30/8, thông báo bố trí trực kỹ thuật qua đêm hỗ trợ lỗi cài đặt nối trực tiếp sang yêu cầu xác nhận hoàn tất vào trưa 31/8."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2023-04-s5",
+        "skill": "reading",
+        "partLabel": "Part 7: Reading Comprehension",
+        "title": "BrewCraft Coffee Multi-Unit Franchise Expansion",
+        "instructions": "Đọc bài viết kinh doanh dưới đây và trả lời các câu hỏi từ 17 đến 20.",
+        "passageTitle": "BrewCraft Coffee Accelerates Midwest Growth Through Multi-Unit Franchising",
+        "passageType": "Business Article",
+        "passage": "CHICAGO — Specialty café chain BrewCraft Coffee announced this week that it has signed development agreements to open 28 new franchised cafés across Illinois, Ohio, and Michigan over the next three years. Rather than awarding single-store licenses to first-time operators, the company is focusing almost exclusively on multi-unit franchisees who commit to launching at least three locations within a designated metropolitan territory.\n\nAccording to Chief Development Officer Victor Alvarez, the multi-unit strategy reduces onboarding overhead and helps preserve brand consistency. \"Experienced regional operators already understand local commercial real estate, labor scheduling, and municipal permitting,\" Alvarez explained. \"They can share assistant managers and bulk dry-goods deliveries across neighboring cafés, which boosts store-level profitability.\"\n\nUnder the updated franchise agreement, BrewCraft supplies every branch with small-batch beans roasted weekly at its Chicago commissary, along with centralized mobile-ordering analytics. In exchange, franchisees pay a 5.5 percent royalty on gross monthly sales and contribute 2 percent toward a regional advertising cooperative.\n\nBrewCraft currently operates 44 corporate-owned cafés and 36 franchised branches. Its first Midwest multi-unit site is slated to open in Columbus this November.",
+        "questions": [
+          {
+            "id": "toeic-2023-04-q17",
+            "number": 17,
+            "type": "multiple_choice",
+            "prompt": "How is BrewCraft Coffee changing its franchising approach in the Midwest?",
+            "options": [
+              "By converting all corporate-owned cafés into franchises",
+              "By partnering mainly with operators who open three or more stores",
+              "By eliminating royalty fees for first-time café owners",
+              "By allowing franchisees to roast their own coffee beans on-site"
+            ],
+            "correctAnswer": "By partnering mainly with operators who open three or more stores",
+            "explanation": "Đoạn 1 nêu rõ công ty tập trung gần như hoàn toàn vào đối tác đa điểm ('multi-unit franchisees') cam kết mở ít nhất 3 địa điểm."
+          },
+          {
+            "id": "toeic-2023-04-q18",
+            "number": 18,
+            "type": "multiple_choice",
+            "prompt": "According to Victor Alvarez, what is one advantage of multi-unit operators?",
+            "options": [
+              "They can share managers and bulk supply deliveries among nearby stores.",
+              "They require smaller storefronts than single-unit owners.",
+              "They pay lower commercial property taxes in Chicago.",
+              "They do not need to participate in regional advertising campaigns."
+            ],
+            "correctAnswer": "They can share managers and bulk supply deliveries among nearby stores.",
+            "explanation": "Victor Alvarez chỉ ra: 'They can share assistant managers and bulk dry-goods deliveries across neighboring cafés, which boosts store-level profitability.'"
+          },
+          {
+            "id": "toeic-2023-04-q19",
+            "number": 19,
+            "type": "multiple_choice",
+            "prompt": "What does BrewCraft headquarters provide to franchised cafés?",
+            "options": [
+              "Interest-free real estate construction loans",
+              "Weekly roasted coffee beans and mobile-ordering data",
+              "Full-time regional assistant managers",
+              "Local municipal permits free of charge"
+            ],
+            "correctAnswer": "Weekly roasted coffee beans and mobile-ordering data",
+            "explanation": "Đoạn 3 ghi: 'BrewCraft supplies every branch with small-batch beans roasted weekly at its Chicago commissary, along with centralized mobile-ordering analytics.'"
+          },
+          {
+            "id": "toeic-2023-04-q20",
+            "number": 20,
+            "type": "multiple_choice",
+            "prompt": "How many cafés does BrewCraft Coffee currently operate in total?",
+            "options": [
+              "28",
+              "36",
+              "44",
+              "80"
+            ],
+            "correctAnswer": "80",
+            "explanation": "Đoạn cuối ghi công ty hiện vận hành 44 cửa hàng sở hữu trực tiếp ('44 corporate-owned cafés') và 36 cửa hàng nhượng quyền ('36 franchised branches') -> tổng 44 + 36 = 80 cửa hàng."
+          }
+        ]
+      }
+    ]
+  }
+]

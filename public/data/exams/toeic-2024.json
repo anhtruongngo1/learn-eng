@@ -1,0 +1,1614 @@
+[
+  {
+    "id": "toeic-2024-01",
+    "examType": "toeic",
+    "year": 2024,
+    "testNumber": 1,
+    "code": "ETS-2024-T01",
+    "title": "Đề luyện TOEIC 2024 — Test 01",
+    "subtitle": "Thương mại điện tử & Tự động hóa kho vận",
+    "theme": "E-Commerce & Warehouse Automation",
+    "difficulty": "Trung bình",
+    "targetScore": "650–850+ TOEIC",
+    "durationMinutes": 25,
+    "totalQuestions": 20,
+    "listeningCount": 8,
+    "readingCount": 12,
+    "tags": ["E-Commerce", "Warehouse", "Automation", "ETS 2024"],
+    "dataFile": "/data/exams/toeic-2024.json",
+    "sections": [
+      {
+        "id": "toeic-2024-01-s1",
+        "skill": "listening",
+        "partLabel": "Part 2: Question-Response",
+        "title": "Warehouse & Fulfillment Operations",
+        "instructions": "Nghe từng câu hỏi hoặc câu phát biểu ngắn, sau đó chọn câu phản hồi phù hợp nhất.",
+        "accent": "en-US",
+        "audioScript": [
+          {
+            "speaker": "Narrator",
+            "gender": "male",
+            "text": "Question 1: When will the automated conveyor belt in Zone B be ready for testing?"
+          },
+          {
+            "speaker": "Narrator",
+            "gender": "female",
+            "text": "Question 2: Who is responsible for calibrating the barcode scanners before the morning shift?"
+          },
+          {
+            "speaker": "Narrator",
+            "gender": "male",
+            "text": "Question 3: Didn't we already confirm the rush delivery with the packaging supplier?"
+          },
+          {
+            "speaker": "Narrator",
+            "gender": "female",
+            "text": "Question 4: Where should the maintenance crew store the spare robotic arms?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2024-01-q1",
+            "number": 1,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 1 and choose the best response.",
+            "options": [
+              "Right after the technicians finish rewiring the sensors.",
+              "Yes, it was delivered to the loading dock.",
+              "About twelve meters long."
+            ],
+            "correctAnswer": "Right after the technicians finish rewiring the sensors.",
+            "explanation": "Câu hỏi 'When' hỏi về thời điểm băng chuyền tự động sẵn sàng kiểm tra. Đáp án nêu mốc thời gian ('Ngay sau khi kỹ thuật viên đi dây lại cảm biến') là phù hợp nhất."
+          },
+          {
+            "id": "toeic-2024-01-q2",
+            "number": 2,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 2 and choose the best response.",
+            "options": [
+              "Every morning at six o'clock.",
+              "Marcus handles all equipment checks.",
+              "The scanner battery needs to be replaced."
+            ],
+            "correctAnswer": "Marcus handles all equipment checks.",
+            "explanation": "Câu hỏi 'Who' hỏi về người chịu trách nhiệm hiệu chuẩn máy quét mã vạch. 'Marcus handles all equipment checks' trả lời trực tiếp tên người phụ trách."
+          },
+          {
+            "id": "toeic-2024-01-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 3 and choose the best response.",
+            "options": [
+              "No, they haven't sent back the signed quote yet.",
+              "In the cardboard recycling bin.",
+              "It costs forty dollars per pallet."
+            ],
+            "correctAnswer": "No, they haven't sent back the signed quote yet.",
+            "explanation": "Câu hỏi phủ định ('Didn't we already confirm...?') yêu cầu xác nhận tình trạng đơn giao gấp. Đáp án phủ định kèm lý do ('Chưa, họ vẫn chưa gửi lại báo giá đã ký') hợp ngữ cảnh nhất."
+          },
+          {
+            "id": "toeic-2024-01-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 4 and choose the best response.",
+            "options": [
+              "The repair took less than an hour.",
+              "We ordered six extra units.",
+              "Put them in the locked cabinet beside Bay 4."
+            ],
+            "correctAnswer": "Put them in the locked cabinet beside Bay 4.",
+            "explanation": "Câu hỏi 'Where' hỏi vị trí cất cánh tay robot dự phòng. 'Put them in the locked cabinet beside Bay 4' chỉ rõ địa điểm cụ thể."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2024-01-s2",
+        "skill": "listening",
+        "partLabel": "Part 3–4: Conversations & Short Talks",
+        "title": "Deploying Autonomous Sorting Robots",
+        "instructions": "Nghe đoạn hội thoại giữa hai đồng nghiệp tại trung tâm hoàn tất đơn hàng và chọn đáp án đúng cho các câu 5–8.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Hannah",
+            "gender": "female",
+            "text": "David, the new autonomous sorting robots arrived at our Eastside hub this morning. Have you reviewed the floor layout with the warehouse supervisors?"
+          },
+          {
+            "speaker": "David",
+            "gender": "male",
+            "text": "Mostly, yes. We cleared Aisle 3 and Aisle 4 so the units can move without obstructing the forklift lanes. However, the charging docks still need dedicated power outlets."
+          },
+          {
+            "speaker": "Hannah",
+            "gender": "female",
+            "text": "That could delay our pilot run if we don't act quickly. Online holiday orders are projected to jump by thirty-five percent next month."
+          },
+          {
+            "speaker": "David",
+            "gender": "male",
+            "text": "I already contacted our electrical contractor, and they promised to complete the wiring by Thursday afternoon."
+          },
+          {
+            "speaker": "Hannah",
+            "gender": "female",
+            "text": "Great. Once power is connected, let's schedule a two-day training workshop for the night-shift operators so everyone understands the safety shutoff controls."
+          },
+          {
+            "speaker": "David",
+            "gender": "male",
+            "text": "Good idea. I'll send out the training roster and the updated safety handbook before I leave today."
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2024-01-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "What is the main topic of the conversation?",
+            "options": [
+              "Preparing a fulfillment center for new sorting robots",
+              "Hiring seasonal forklift drivers for the holidays",
+              "Relocating the Eastside hub to a larger building",
+              "Negotiating shipping rates with an online retailer"
+            ],
+            "correctAnswer": "Preparing a fulfillment center for new sorting robots",
+            "explanation": "Hai nhân vật thảo luận việc bố trí mặt bằng, lắp ổ cắm trạm sạc và đào tạo nhân viên để vận hành robot phân loại tự động mới."
+          },
+          {
+            "id": "toeic-2024-01-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "What problem does David mention?",
+            "options": [
+              "Several robots were damaged during transit.",
+              "The charging stations lack dedicated electrical outlets.",
+              "Warehouse supervisors rejected the new floor plan.",
+              "Forklift lanes are too narrow for pallets."
+            ],
+            "correctAnswer": "The charging stations lack dedicated electrical outlets.",
+            "explanation": "David nói rõ: 'However, the charging docks still need dedicated power outlets' (các trạm sạc vẫn cần ổ cắm điện riêng)."
+          },
+          {
+            "id": "toeic-2024-01-q7",
+            "number": 7,
+            "type": "multiple_choice",
+            "prompt": "Why is Hannah concerned about a possible delay?",
+            "options": [
+              "The electrical contractor is raising its fees.",
+              "The warehouse lease expires at the end of the month.",
+              "Online holiday orders are expected to rise sharply.",
+              "The safety handbook has not been approved."
+            ],
+            "correctAnswer": "Online holiday orders are expected to rise sharply.",
+            "explanation": "Hannah giải thích rằng đơn hàng trực tuyến dịp lễ dự kiến tăng 35% vào tháng tới ('projected to jump by thirty-five percent next month')."
+          },
+          {
+            "id": "toeic-2024-01-q8",
+            "number": 8,
+            "type": "multiple_choice",
+            "prompt": "What will David do later today?",
+            "options": [
+              "Install the wiring in Aisle 3",
+              "Distribute the training schedule and safety guide",
+              "Inspect the incoming holiday inventory",
+              "Meet with night-shift supervisors"
+            ],
+            "correctAnswer": "Distribute the training schedule and safety guide",
+            "explanation": "Ở câu cuối, David nói sẽ gửi danh sách đào tạo ('training roster') và sổ tay an toàn cập nhật ('updated safety handbook') trước khi tan làm."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2024-01-s3",
+        "skill": "reading",
+        "partLabel": "Part 5: Incomplete Sentences",
+        "title": "Grammar & Business Vocabulary",
+        "instructions": "Chọn từ hoặc cụm từ thích hợp nhất để hoàn thành mỗi câu sau.",
+        "questions": [
+          {
+            "id": "toeic-2024-01-q9",
+            "number": 9,
+            "type": "multiple_choice",
+            "prompt": "By upgrading to cloud-based inventory software, CartWave was able to _______ order processing times across all regional warehouses.",
+            "options": [
+              "streamline",
+              "streamlining",
+              "streamlined",
+              "streamlines"
+            ],
+            "correctAnswer": "streamline",
+            "explanation": "Sau cấu trúc 'be able to' cần một động từ nguyên mẫu không 'to'. 'Streamline' (tối ưu hóa, tinh gọn) là đáp án đúng."
+          },
+          {
+            "id": "toeic-2024-01-q10",
+            "number": 10,
+            "type": "multiple_choice",
+            "prompt": "_______ heavy winter storms along the northern corridor, ninety-eight percent of express parcels arrived on schedule.",
+            "options": [
+              "Although",
+              "Despite",
+              "Even though",
+              "Whereas"
+            ],
+            "correctAnswer": "Despite",
+            "explanation": "Phía sau chỗ trống là cụm danh từ ('heavy winter storms...'), không có chủ ngữ và động từ chia thì, nên cần giới từ chỉ sự tương phản 'Despite'."
+          },
+          {
+            "id": "toeic-2024-01-q11",
+            "number": 11,
+            "type": "multiple_choice",
+            "prompt": "Warehouse managers praised the _______ of the optical sorting sensors during the peak November sales event.",
+            "options": [
+              "rely",
+              "reliable",
+              "reliably",
+              "reliability"
+            ],
+            "correctAnswer": "reliability",
+            "explanation": "Giữa mạo từ 'the' và giới từ 'of' cần một danh từ. 'Reliability' (độ tin cậy) là dạng danh từ phù hợp."
+          },
+          {
+            "id": "toeic-2024-01-q12",
+            "number": 12,
+            "type": "multiple_choice",
+            "prompt": "Customers receive an automated tracking link as soon as their package _______ from the distribution hub.",
+            "options": [
+              "dispatches",
+              "is dispatched",
+              "was dispatching",
+              "had dispatched"
+            ],
+            "correctAnswer": "is dispatched",
+            "explanation": "Chủ ngữ 'their package' là vật chịu tác động (được gửi đi) và câu diễn tả quy trình hiện tại lặp lại, nên dùng bị động hiện tại đơn 'is dispatched'."
+          },
+          {
+            "id": "toeic-2024-01-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "The logistics team conducted a _______ inspection of the refrigerated containers before loading perishable groceries.",
+            "options": [
+              "thorough",
+              "vacant",
+              "lenient",
+              "fluent"
+            ],
+            "correctAnswer": "thorough",
+            "explanation": "'Thorough inspection' (cuộc kiểm tra kỹ lưỡng) là cụm từ cố định phổ biến trong ngữ cảnh quản lý kho vận."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2024-01-s4",
+        "skill": "reading",
+        "partLabel": "Part 6: Text Completion",
+        "title": "Handheld Scanner Upgrade Memo",
+        "instructions": "Đọc thông báo nội bộ dưới đây và chọn đáp án đúng cho các vị trí [14], [15], [16].",
+        "passageTitle": "MEMORANDUM: Deployment of Gen-4 Handheld Scanners",
+        "passageType": "Internal Memo",
+        "passage": "To: All Northgate Distribution Center Staff\nFrom: Priya Nair, Operations Director\nDate: October 8\n\nStarting Monday, October 14, all picking and packing teams will transition to the new Gen-4 wireless barcode scanners. These devices feature longer battery life and faster optical recognition, which will reduce scanning errors [14] high-volume shifts.\n\nTeam leaders will distribute the assigned units at the beginning of each shift from the equipment cage. Please ensure that your current Gen-3 device is returned [15] its charging cradle no later than Friday at 5:00 P.M. [16] Anyone who needs assistance pairing a new headset with the scanner should contact the IT help desk.",
+        "questions": [
+          {
+            "id": "toeic-2024-01-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Choose the best word for blank [14].",
+            "options": [
+              "during",
+              "between",
+              "among",
+              "without"
+            ],
+            "correctAnswer": "during",
+            "explanation": "'During high-volume shifts' (trong suốt các ca làm việc khối lượng lớn) diễn tả khoảng thời gian phù hợp nhất."
+          },
+          {
+            "id": "toeic-2024-01-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Choose the best word for blank [15].",
+            "options": [
+              "for",
+              "to",
+              "at",
+              "by"
+            ],
+            "correctAnswer": "to",
+            "explanation": "Động từ 'return something to somewhere' đi với giới từ 'to' (trả thiết bị về đế sạc của nó)."
+          },
+          {
+            "id": "toeic-2024-01-q16",
+            "number": 16,
+            "type": "multiple_choice",
+            "prompt": "Which sentence best fits blank [16]?",
+            "options": [
+              "Unreturned scanners will delay inventory audits scheduled for the weekend.",
+              "The cafeteria menu will also change starting next Monday.",
+              "Shipping rates for international freight have recently decreased.",
+              "New forklifts will be painted blue to match the corporate logo."
+            ],
+            "correctAnswer": "Unreturned scanners will delay inventory audits scheduled for the weekend.",
+            "explanation": "Câu liền trước yêu cầu hoàn trả máy quét Gen-3 trước 5 giờ chiều thứ Sáu; câu chèn bổ sung hậu quả trực tiếp nếu không trả đúng hạn ('ảnh hưởng kiểm kê cuối tuần')."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2024-01-s5",
+        "skill": "reading",
+        "partLabel": "Part 7: Reading Comprehension",
+        "title": "SwiftCart Automated Locker Network",
+        "instructions": "Đọc thông báo dưới đây và trả lời các câu hỏi từ 17 đến 20.",
+        "passageTitle": "SwiftCart Expands Automated Parcel Lockers and Same-Day Dispatch",
+        "passageType": "Company Announcement",
+        "passage": "PORTLAND — SwiftCart Commerce announced today the installation of 120 solar-powered parcel lockers across transit stations and apartment complexes in the Portland metropolitan area. Designed to ease last-mile delivery bottlenecks, the lockers allow online shoppers to collect their orders around the clock by scanning a single-use QR code sent to their mobile phones.\n\nAlongside the locker rollout, SwiftCart has introduced an automated picking line at its Riverbend fulfillment center. Because robotic shuttles now retrieve boxed items directly from high-density shelving, orders placed before 2:00 P.M. qualify for same-day delivery at no extra charge for PrimePlus members. Non-members may still select same-day locker pickup for a flat fee of $3.95.\n\n\"Missed doorstep deliveries are one of the biggest frustrations for urban shoppers and carriers alike,\" said Elena Gomez, Vice President of Fulfillment. \"By pairing automated warehouse sorting with secure neighborhood lockers, we cut re-delivery trips by nearly forty percent.\"\n\nCustomers have up to 72 hours after receiving their pickup notification to retrieve a parcel. Any uncollected package is returned to Riverbend for a full refund, minus the optional same-day fee.",
+        "questions": [
+          {
+            "id": "toeic-2024-01-q17",
+            "number": 17,
+            "type": "multiple_choice",
+            "prompt": "What is the main purpose of the announcement?",
+            "options": [
+              "To report the closure of the Riverbend fulfillment center",
+              "To introduce new parcel lockers and faster warehouse dispatch",
+              "To recruit delivery drivers for the Portland region",
+              "To announce a price increase for PrimePlus memberships"
+            ],
+            "correctAnswer": "To introduce new parcel lockers and faster warehouse dispatch",
+            "explanation": "Thông báo giới thiệu 120 tủ nhận hàng tự động năng lượng mặt trời và dây chuyền lấy hàng tự động hỗ trợ giao trong ngày tại Riverbend."
+          },
+          {
+            "id": "toeic-2024-01-q18",
+            "number": 18,
+            "type": "multiple_choice",
+            "prompt": "How do shoppers open a SwiftCart parcel locker?",
+            "options": [
+              "By entering their credit card number at the kiosk",
+              "By calling the Riverbend customer service desk",
+              "By scanning a one-time QR code on their phone",
+              "By showing photo identification to a station attendant"
+            ],
+            "correctAnswer": "By scanning a one-time QR code on their phone",
+            "explanation": "Đoạn 1 nêu rõ: 'by scanning a single-use QR code sent to their mobile phones' (quét mã QR dùng một lần gửi tới điện thoại)."
+          },
+          {
+            "id": "toeic-2024-01-q19",
+            "number": 19,
+            "type": "multiple_choice",
+            "prompt": "According to the announcement, what is true about non-members?",
+            "options": [
+              "They cannot use the transit station parcel lockers.",
+              "They must place orders before noon to get next-day shipping.",
+              "They can choose same-day locker pickup for a small fee.",
+              "They receive an extra 24 hours to collect unpicked orders."
+            ],
+            "correctAnswer": "They can choose same-day locker pickup for a small fee.",
+            "explanation": "Đoạn 2 cho biết: 'Non-members may still select same-day locker pickup for a flat fee of $3.95' (không phải thành viên vẫn chọn nhận tại tủ trong ngày với phí $3.95)."
+          },
+          {
+            "id": "toeic-2024-01-q20",
+            "number": 20,
+            "type": "multiple_choice",
+            "prompt": "What happens if a parcel is not picked up within 72 hours?",
+            "options": [
+              "It is transferred to a local post office.",
+              "A daily storage surcharge is billed to the shopper.",
+              "It is sent back to the fulfillment center for a refund.",
+              "It is automatically re-delivered to the customer's home."
+            ],
+            "correctAnswer": "It is sent back to the fulfillment center for a refund.",
+            "explanation": "Đoạn cuối ghi: 'Any uncollected package is returned to Riverbend for a full refund, minus the optional same-day fee.'"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "toeic-2024-02",
+    "examType": "toeic",
+    "year": 2024,
+    "testNumber": 2,
+    "code": "ETS-2024-T02",
+    "title": "Đề luyện TOEIC 2024 — Test 02",
+    "subtitle": "Chiến dịch tiếp thị & Ra mắt sản phẩm",
+    "theme": "Marketing Campaigns & Product Launches",
+    "difficulty": "Cơ bản",
+    "targetScore": "500–700 TOEIC",
+    "durationMinutes": 25,
+    "totalQuestions": 20,
+    "listeningCount": 8,
+    "readingCount": 12,
+    "tags": ["Marketing", "Product Launch", "Advertising", "ETS 2024"],
+    "dataFile": "/data/exams/toeic-2024.json",
+    "sections": [
+      {
+        "id": "toeic-2024-02-s1",
+        "skill": "listening",
+        "partLabel": "Part 2: Question-Response",
+        "title": "Campaign Planning & Media Events",
+        "instructions": "Nghe từng câu hỏi ngắn và chọn câu trả lời tự nhiên, chính xác nhất.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Narrator",
+            "gender": "female",
+            "text": "Question 1: Where are we holding the product launch event next Friday?"
+          },
+          {
+            "speaker": "Narrator",
+            "gender": "male",
+            "text": "Question 2: Have the promotional brochures arrived from the print shop yet?"
+          },
+          {
+            "speaker": "Narrator",
+            "gender": "female",
+            "text": "Question 3: How many media guests confirmed their attendance?"
+          },
+          {
+            "speaker": "Narrator",
+            "gender": "male",
+            "text": "Question 4: Would you like me to post the teaser video this afternoon or tomorrow morning?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2024-02-q1",
+            "number": 1,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 1 and choose the best response.",
+            "options": [
+              "At the Grand Harbor Hotel ballroom.",
+              "Next Friday at ten o'clock.",
+              "Because the logo was redesigned."
+            ],
+            "correctAnswer": "At the Grand Harbor Hotel ballroom.",
+            "explanation": "Câu hỏi 'Where' yêu cầu thông tin về địa điểm tổ chức sự kiện ra mắt sản phẩm."
+          },
+          {
+            "id": "toeic-2024-02-q2",
+            "number": 2,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 2 and choose the best response.",
+            "options": [
+              "Yes, two boxes are waiting at the reception desk.",
+              "The print shop is near the subway.",
+              "I wrote the text last Tuesday."
+            ],
+            "correctAnswer": "Yes, two boxes are waiting at the reception desk.",
+            "explanation": "Câu hỏi Yes/No hỏi tờ rơi quảng cáo đã giao tới chưa. 'Yes, two boxes are waiting at the reception desk' xác nhận hàng đã đến."
+          },
+          {
+            "id": "toeic-2024-02-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 3 and choose the best response.",
+            "options": [
+              "In the main auditorium.",
+              "Almost forty journalists so far.",
+              "They enjoyed the free samples."
+            ],
+            "correctAnswer": "Almost forty journalists so far.",
+            "explanation": "Câu hỏi 'How many' hỏi số lượng khách mời báo chí đã xác nhận tham dự. 'Almost forty journalists so far' cung cấp con số rõ ràng."
+          },
+          {
+            "id": "toeic-2024-02-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 4 and choose the best response.",
+            "options": [
+              "Yes, I watched the whole clip.",
+              "Tomorrow morning gets better engagement.",
+              "On our official social media page."
+            ],
+            "correctAnswer": "Tomorrow morning gets better engagement.",
+            "explanation": "Câu hỏi lựa chọn ('this afternoon or tomorrow morning') cần chọn một trong hai phương án; đáp án chọn sáng mai kèm lý do tương tác cao hơn."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2024-02-s2",
+        "skill": "listening",
+        "partLabel": "Part 3–4: Conversations & Short Talks",
+        "title": "Preparing the EcoBrew Smart Kettle Launch",
+        "instructions": "Nghe đoạn hội thoại giữa Rachel và Kevin về chiến dịch ra mắt sản phẩm mới và chọn đáp án đúng cho câu 5–8.",
+        "accent": "en-US",
+        "audioScript": [
+          {
+            "speaker": "Rachel",
+            "gender": "female",
+            "text": "Hi Kevin, thanks for stopping by. I wanted to check on the display banners for the EcoBrew Smart Kettle launch."
+          },
+          {
+            "speaker": "Kevin",
+            "gender": "male",
+            "text": "The banners look great, Rachel. The vendor finished printing them yesterday, and they're already packed in the storage room."
+          },
+          {
+            "speaker": "Rachel",
+            "gender": "female",
+            "text": "Wonderful. What about the demonstration units? We'll need at least five working kettles on the showroom table."
+          },
+          {
+            "speaker": "Kevin",
+            "gender": "male",
+            "text": "Right now we only have three here. The product engineering team is delivering two more models this afternoon after finishing a quick firmware update."
+          },
+          {
+            "speaker": "Rachel",
+            "gender": "female",
+            "text": "Okay, that still gives us plenty of time before the press preview on Wednesday. Could you also email the discount voucher codes to our retail partners?"
+          },
+          {
+            "speaker": "Kevin",
+            "gender": "male",
+            "text": "Sure thing. I'll send those out right after lunch."
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2024-02-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "What product are the speakers preparing to launch?",
+            "options": [
+              "A coffee grinder",
+              "A smart electric kettle",
+              "A portable water filter",
+              "A kitchen blender"
+            ],
+            "correctAnswer": "A smart electric kettle",
+            "explanation": "Rachel nhắc trực tiếp tên sản phẩm: 'the EcoBrew Smart Kettle launch'."
+          },
+          {
+            "id": "toeic-2024-02-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "Where are the display banners right now?",
+            "options": [
+              "At the print vendor's office",
+              "On the showroom table",
+              "In the storage room",
+              "In Rachel's car"
+            ],
+            "correctAnswer": "In the storage room",
+            "explanation": "Kevin nói: 'they're already packed in the storage room' (chúng đã được đóng gói trong phòng kho)."
+          },
+          {
+            "id": "toeic-2024-02-q7",
+            "number": 7,
+            "type": "multiple_choice",
+            "prompt": "Why are two demonstration units arriving later today?",
+            "options": [
+              "They needed a software update.",
+              "They were sent to the wrong branch.",
+              "Their boxes were damaged.",
+              "They are still being painted."
+            ],
+            "correctAnswer": "They needed a software update.",
+            "explanation": "Kevin giải thích đội kỹ thuật đang hoàn tất bản cập nhật phần mềm ('finishing a quick firmware update') trước khi giao thêm hai máy."
+          },
+          {
+            "id": "toeic-2024-02-q8",
+            "number": 8,
+            "type": "multiple_choice",
+            "prompt": "What will Kevin do after lunch?",
+            "options": [
+              "Set up the showroom table",
+              "Invite reporters to Wednesday's preview",
+              "Email discount codes to retail partners",
+              "Pick up the kettles from engineering"
+            ],
+            "correctAnswer": "Email discount codes to retail partners",
+            "explanation": "Rachel nhờ gửi mã giảm giá ('discount voucher codes') cho đối tác bán lẻ và Kevin đồng ý sẽ gửi ngay sau bữa trưa."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2024-02-s3",
+        "skill": "reading",
+        "partLabel": "Part 5: Incomplete Sentences",
+        "title": "Grammar & Marketing Vocabulary",
+        "instructions": "Chọn đáp án đúng nhất để điền vào chỗ trống trong mỗi câu.",
+        "questions": [
+          {
+            "id": "toeic-2024-02-q9",
+            "number": 9,
+            "type": "multiple_choice",
+            "prompt": "All regional store managers must submit _______ promotional supply orders by Friday afternoon.",
+            "options": [
+              "they",
+              "them",
+              "their",
+              "theirs"
+            ],
+            "correctAnswer": "their",
+            "explanation": "Trước cụm danh từ 'promotional supply orders' cần tính từ sở hữu 'their' (của họ)."
+          },
+          {
+            "id": "toeic-2024-02-q10",
+            "number": 10,
+            "type": "multiple_choice",
+            "prompt": "The new packaging features an _______ design that stands out clearly on crowded supermarket shelves.",
+            "options": [
+              "attract",
+              "attractive",
+              "attractively",
+              "attraction"
+            ],
+            "correctAnswer": "attractive",
+            "explanation": "Giữa mạo từ 'an' và danh từ 'design' cần một tính từ. 'Attractive' (thu hút, bắt mắt) là đáp án đúng."
+          },
+          {
+            "id": "toeic-2024-02-q11",
+            "number": 11,
+            "type": "multiple_choice",
+            "prompt": "Our digital advertising campaign will run _______ the entire month of May across three social platforms.",
+            "options": [
+              "throughout",
+              "between",
+              "beside",
+              "against"
+            ],
+            "correctAnswer": "throughout",
+            "explanation": "'Throughout the entire month of May' có nghĩa là xuyên suốt cả tháng Năm, rất phù hợp với thời gian chạy chiến dịch."
+          },
+          {
+            "id": "toeic-2024-02-q12",
+            "number": 12,
+            "type": "multiple_choice",
+            "prompt": "Before the company _______ the summer catalog, the marketing director reviews every product description.",
+            "options": [
+              "published",
+              "publishes",
+              "will publish",
+              "publishing"
+            ],
+            "correctAnswer": "publishes",
+            "explanation": "Mệnh đề chính dùng thì hiện tại đơn ('reviews') diễn tả quy trình thường lệ, nên mệnh đề thời gian với 'Before' cũng dùng hiện tại đơn 'publishes'."
+          },
+          {
+            "id": "toeic-2024-02-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "Shoppers who subscribe to our weekly newsletter receive an exclusive 15 percent _______ on their first online purchase.",
+            "options": [
+              "discount",
+              "receipt",
+              "schedule",
+              "deposit"
+            ],
+            "correctAnswer": "discount",
+            "explanation": "'15 percent discount' (giảm giá 15%) là cụm từ chính xác về nghĩa trong ngữ cảnh khuyến mãi mua hàng."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2024-02-s4",
+        "skill": "reading",
+        "partLabel": "Part 6: Text Completion",
+        "title": "Spring Retail Display Kit Email",
+        "instructions": "Đọc email gửi đối tác bán lẻ dưới đây và chọn đáp án phù hợp cho các vị trí [14], [15], [16].",
+        "passageTitle": "Subject: Your Spring Promotional Display Kit Is on the Way",
+        "passageType": "Business Email",
+        "passage": "Dear Retail Partner,\n\nThank you for joining our upcoming SunGlow Skincare spring campaign. We are pleased to inform you that your complimentary store display kit was shipped [14] Express Courier earlier today. Inside the package, you will find countertop stands, window posters, and 200 travel-size sample tubes.\n\n[15] Setting up the display near your main entrance will help draw attention from walk-in shoppers. If any items arrive damaged or missing, please contact our partner support desk [16] three business days so we can send replacements immediately.\n\nWarm regards,\nDaniel Cho\nChannel Marketing Coordinator",
+        "questions": [
+          {
+            "id": "toeic-2024-02-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Choose the best word for blank [14].",
+            "options": [
+              "via",
+              "into",
+              "over",
+              "about"
+            ],
+            "correctAnswer": "via",
+            "explanation": "Giới từ 'via' (thông qua, bằng phương thức) thường dùng trước tên đơn vị vận chuyển ('via Express Courier')."
+          },
+          {
+            "id": "toeic-2024-02-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Which sentence best fits blank [15]?",
+            "options": [
+              "A step-by-step setup guide is also included inside the box.",
+              "Our factory recently moved to a new industrial park.",
+              "Winter coats will remain on sale until the end of March.",
+              "Please remember to turn off the office lights at night."
+            ],
+            "correctAnswer": "A step-by-step setup guide is also included inside the box.",
+            "explanation": "Đoạn trước liệt kê vật phẩm trong hộp và câu sau nói về việc lắp đặt quầy trưng bày ('Setting up the display...'), nên câu đề cập tài liệu hướng dẫn lắp đặt kết nối mạch văn tự nhiên nhất."
+          },
+          {
+            "id": "toeic-2024-02-q16",
+            "number": 16,
+            "type": "multiple_choice",
+            "prompt": "Choose the best word for blank [16].",
+            "options": [
+              "within",
+              "until",
+              "since",
+              "during"
+            ],
+            "correctAnswer": "within",
+            "explanation": "'Within three business days' (trong vòng ba ngày làm việc) diễn tả thời hạn liên hệ để được đổi mới."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2024-02-s5",
+        "skill": "reading",
+        "partLabel": "Part 7: Reading Comprehension",
+        "title": "Horizon Wireless Earbuds Press Release",
+        "instructions": "Đọc thông cáo báo chí dưới đây và trả lời các câu hỏi từ 17 đến 20.",
+        "passageTitle": "AudioNova Announces Launch of Horizon Air Wireless Earbuds",
+        "passageType": "Press Release",
+        "passage": "SEATTLE — Consumer electronics maker AudioNova officially unveiled its newest audio product today: the Horizon Air wireless earbuds. Engineered for commuters and remote workers, the Horizon Air features active noise cancellation, sweat resistance, and up to 30 hours of total battery life with its compact charging case.\n\nThe earbuds will go on sale on June 15 at a retail price of $129 in three colors: Midnight Black, Cloud White, and Ocean Blue. Customers who pre-order directly through AudioNova's website between June 1 and June 10 will receive a free protective silicone sleeve and complimentary two-day shipping.\n\n\"Listeners told us they wanted studio-quality sound without paying a luxury price,\" said Maya Lin, Head of Product Marketing. \"Horizon Air delivers clear voice calls and comfortable all-day wear at a price everyday customers can appreciate.\"\n\nTo celebrate the launch, AudioNova will host live listening booths at 18 electronics stores across Washington and Oregon during the weekend of June 15–16. Visitors who test the earbuds in-store can enter a drawing to win a pair of Horizon Air earbuds.",
+        "questions": [
+          {
+            "id": "toeic-2024-02-q17",
+            "number": 17,
+            "type": "multiple_choice",
+            "prompt": "What feature of the Horizon Air earbuds is mentioned in the press release?",
+            "options": [
+              "Built-in solar charging",
+              "Active noise cancellation",
+              "A removable memory card",
+              "Voice translation in ten languages"
+            ],
+            "correctAnswer": "Active noise cancellation",
+            "explanation": "Đoạn 1 nêu rõ các tính năng: 'active noise cancellation, sweat resistance, and up to 30 hours of total battery life'."
+          },
+          {
+            "id": "toeic-2024-02-q18",
+            "number": 18,
+            "type": "multiple_choice",
+            "prompt": "When can customers pre-order the earbuds to get free two-day shipping?",
+            "options": [
+              "From June 1 to June 10",
+              "On June 15 only",
+              "During the weekend of June 15–16",
+              "Throughout the entire month of June"
+            ],
+            "correctAnswer": "From June 1 to June 10",
+            "explanation": "Đoạn 2 ghi: 'Customers who pre-order directly through AudioNova's website between June 1 and June 10 will receive... complimentary two-day shipping.'"
+          },
+          {
+            "id": "toeic-2024-02-q19",
+            "number": 19,
+            "type": "multiple_choice",
+            "prompt": "According to Maya Lin, what was a key goal for the new earbuds?",
+            "options": [
+              "Offering high audio quality at an affordable price",
+              "Partnering exclusively with international airlines",
+              "Replacing wired studio headphones for musicians",
+              "Expanding AudioNova's repair centers in Oregon"
+            ],
+            "correctAnswer": "Offering high audio quality at an affordable price",
+            "explanation": "Maya Lin chia sẻ khách hàng muốn 'studio-quality sound without paying a luxury price' (âm thanh chất lượng cao với mức giá hợp lý)."
+          },
+          {
+            "id": "toeic-2024-02-q20",
+            "number": 20,
+            "type": "multiple_choice",
+            "prompt": "What can visitors do at the in-store listening booths on June 15–16?",
+            "options": [
+              "Purchase the earbuds at half price",
+              "Meet the AudioNova engineering team",
+              "Try out the earbuds and enter a prize drawing",
+              "Trade in old headphones for store credit"
+            ],
+            "correctAnswer": "Try out the earbuds and enter a prize drawing",
+            "explanation": "Đoạn cuối nêu: 'Visitors who test the earbuds in-store can enter a drawing to win a pair of Horizon Air earbuds.'"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "toeic-2024-03",
+    "examType": "toeic",
+    "year": 2024,
+    "testNumber": 3,
+    "code": "ETS-2024-T03",
+    "title": "Đề luyện TOEIC 2024 — Test 03",
+    "subtitle": "Quản trị y tế & Điều hành phòng khám",
+    "theme": "Healthcare Administration & Clinic Management",
+    "difficulty": "Nâng cao",
+    "targetScore": "750–950 TOEIC",
+    "durationMinutes": 25,
+    "totalQuestions": 20,
+    "listeningCount": 8,
+    "readingCount": 12,
+    "tags": ["Healthcare", "Clinic Management", "Compliance", "ETS 2024"],
+    "dataFile": "/data/exams/toeic-2024.json",
+    "sections": [
+      {
+        "id": "toeic-2024-03-s1",
+        "skill": "listening",
+        "partLabel": "Part 2: Question-Response",
+        "title": "Clinical Operations & Compliance",
+        "instructions": "Nghe từng câu hỏi hoặc nhận định ngắn (có thể có phản hồi gián tiếp) và chọn đáp án đúng nhất.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Narrator",
+            "gender": "male",
+            "text": "Question 1: Why has the accreditation audit been pushed back to November?"
+          },
+          {
+            "speaker": "Narrator",
+            "gender": "female",
+            "text": "Question 2: Could you verify that the vaccine refrigeration logs were archived?"
+          },
+          {
+            "speaker": "Narrator",
+            "gender": "male",
+            "text": "Question 3: We're still short two triage nurses for Saturday's walk-in clinic."
+          },
+          {
+            "speaker": "Narrator",
+            "gender": "female",
+            "text": "Question 4: How do outpatient specialists request access to the new electronic health records?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2024-03-q1",
+            "number": 1,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 1 and choose the best response.",
+            "options": [
+              "The regional inspector had a scheduling conflict.",
+              "Yes, we passed with no findings.",
+              "In the main radiology wing."
+            ],
+            "correctAnswer": "The regional inspector had a scheduling conflict.",
+            "explanation": "Câu hỏi 'Why' hỏi nguyên nhân cuộc đánh giá kiểm định bị dời sang tháng 11. Lý do thanh tra khu vực bị trùng lịch ('scheduling conflict') là phản hồi chính xác."
+          },
+          {
+            "id": "toeic-2024-03-q2",
+            "number": 2,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 2 and choose the best response.",
+            "options": [
+              "The clinic opens at seven-thirty.",
+              "Nurse Alvarez already signed off on them this morning.",
+              "About two degrees Celsius."
+            ],
+            "correctAnswer": "Nurse Alvarez already signed off on them this morning.",
+            "explanation": "Đây là phản hồi gián tiếp kiểu TOEIC nâng cao: thay vì nói 'Yes', người trả lời xác nhận Y tá Alvarez đã ký duyệt hồ sơ lưu trữ sáng nay."
+          },
+          {
+            "id": "toeic-2024-03-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 3 and choose the best response.",
+            "options": [
+              "I'll contact the float pool coordinator right away.",
+              "Saturday's weather looks quite mild.",
+              "The waiting room chairs were replaced."
+            ],
+            "correctAnswer": "I'll contact the float pool coordinator right away.",
+            "explanation": "Câu phát biểu nêu vấn đề thiếu 2 điều dưỡng phân loại bệnh nhân. Đáp án đưa ra giải pháp ngay lập tức (liên hệ điều phối nhân sự dự phòng 'float pool coordinator')."
+          },
+          {
+            "id": "toeic-2024-03-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 4 and choose the best response.",
+            "options": [
+              "They have to submit a credentialing form to Health IT.",
+              "Only for pediatric appointments.",
+              "It took six months to migrate."
+            ],
+            "correctAnswer": "They have to submit a credentialing form to Health IT.",
+            "explanation": "Câu hỏi 'How' hỏi quy trình xin cấp quyền truy cập hồ sơ bệnh án điện tử. Đáp án nêu rõ bước nộp biểu mẫu xác thực cho bộ phận Health IT."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2024-03-s2",
+        "skill": "listening",
+        "partLabel": "Part 3–4: Conversations & Short Talks",
+        "title": "Encrypted Patient Portal Rollout",
+        "instructions": "Nghe cuộc trao đổi giữa Giám đốc phòng khám và Trưởng nhóm CNTT Y tế, sau đó chọn đáp án cho câu 5–8.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Dr. Patel",
+            "gender": "male",
+            "text": "Claire, thanks for pulling together the beta feedback on our encrypted patient portal. How are the front-desk coordinators handling the new intake workflow?"
+          },
+          {
+            "speaker": "Claire",
+            "gender": "female",
+            "text": "Overall, check-in times have dropped by nearly four minutes per patient because insurance cards are verified online beforehand. Still, older patients have had trouble completing the two-factor authentication step."
+          },
+          {
+            "speaker": "Dr. Patel",
+            "gender": "male",
+            "text": "That's worth addressing before we expand the rollout to our satellite clinics. Could we add an automated voice-call verification option alongside text messaging?"
+          },
+          {
+            "speaker": "Claire",
+            "gender": "female",
+            "text": "Yes, our software vendor already supports landline voice codes, and activating it won't violate our patient-privacy standards."
+          },
+          {
+            "speaker": "Dr. Patel",
+            "gender": "male",
+            "text": "Excellent. Let's also place two tablet kiosks in the main lobby with a volunteer on hand to guide first-time users."
+          },
+          {
+            "speaker": "Claire",
+            "gender": "female",
+            "text": "Agreed. I'll authorize the voice-code patch this afternoon and send you a compliance memo before the board reviews the expansion budget on Friday."
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2024-03-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "What benefit of the new patient portal does Claire report?",
+            "options": [
+              "Prescription refill errors have been eliminated.",
+              "Check-in times have become noticeably shorter.",
+              "Satellite clinics no longer need front-desk staff.",
+              "Insurance companies process claims twice as fast."
+            ],
+            "correctAnswer": "Check-in times have become noticeably shorter.",
+            "explanation": "Claire cho biết thời gian làm thủ tục đã giảm gần 4 phút mỗi bệnh nhân ('check-in times have dropped by nearly four minutes per patient')."
+          },
+          {
+            "id": "toeic-2024-03-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "What difficulty have some patients experienced?",
+            "options": [
+              "Uploading scanned insurance cards",
+              "Completing the two-factor login verification",
+              "Downloading laboratory test results",
+              "Scheduling follow-up appointments online"
+            ],
+            "correctAnswer": "Completing the two-factor login verification",
+            "explanation": "Claire nêu khó khăn: 'older patients have had trouble completing the two-factor authentication step'."
+          },
+          {
+            "id": "toeic-2024-03-q7",
+            "number": 7,
+            "type": "multiple_choice",
+            "prompt": "What solution does Dr. Patel suggest for the main lobby?",
+            "options": [
+              "Printing paper registration packets",
+              "Hiring additional IT technicians",
+              "Providing tablet kiosks with volunteer assistance",
+              "Extending evening check-in hours"
+            ],
+            "correctAnswer": "Providing tablet kiosks with volunteer assistance",
+            "explanation": "Dr. Patel đề xuất đặt 2 ki-ốt máy tính bảng ở sảnh chính cùng tình nguyện viên hướng dẫn người dùng lần đầu."
+          },
+          {
+            "id": "toeic-2024-03-q8",
+            "number": 8,
+            "type": "multiple_choice",
+            "prompt": "What is scheduled to happen on Friday?",
+            "options": [
+              "The software vendor will visit the clinic.",
+              "The board will evaluate the expansion budget.",
+              "All satellite clinics will launch the portal.",
+              "Volunteers will finish their privacy training."
+            ],
+            "correctAnswer": "The board will evaluate the expansion budget.",
+            "explanation": "Câu cuối Claire nhắc: 'before the board reviews the expansion budget on Friday' (trước khi hội đồng xem xét ngân sách mở rộng vào thứ Sáu)."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2024-03-s3",
+        "skill": "reading",
+        "partLabel": "Part 5: Incomplete Sentences",
+        "title": "Advanced Grammar & Healthcare Administration Vocabulary",
+        "instructions": "Chọn phương án đúng nhất để hoàn thiện từng câu sau.",
+        "questions": [
+          {
+            "id": "toeic-2024-03-q9",
+            "number": 9,
+            "type": "multiple_choice",
+            "prompt": "_______ any discrepancy appear in the controlled-substance inventory, the shift pharmacist must file an incident report immediately.",
+            "options": [
+              "Should",
+              "Were",
+              "Had",
+              "Unless"
+            ],
+            "correctAnswer": "Should",
+            "explanation": "Đây là cấu trúc đảo ngữ câu điều kiện loại 1 ('Should + S + V nguyên mẫu...'): 'Should any discrepancy appear' = 'If any discrepancy should appear'."
+          },
+          {
+            "id": "toeic-2024-03-q10",
+            "number": 10,
+            "type": "multiple_choice",
+            "prompt": "Federal health regulators enforce _______ data-encryption protocols to safeguard confidential medical records.",
+            "options": [
+              "stringent",
+              "redundant",
+              "tentative",
+              "cordial"
+            ],
+            "correctAnswer": "stringent",
+            "explanation": "'Stringent protocols' (các quy chuẩn nghiêm ngặt) là cách kết hợp từ chuẩn trong lĩnh vực tuân thủ và y tế."
+          },
+          {
+            "id": "toeic-2024-03-q11",
+            "number": 11,
+            "type": "multiple_choice",
+            "prompt": "Reimbursement claims _______ without a physician's digital signature will be automatically returned to the billing office.",
+            "options": [
+              "submit",
+              "submitting",
+              "submitted",
+              "submission"
+            ],
+            "correctAnswer": "submitted",
+            "explanation": "Mệnh đề quan hệ rút gọn ở dạng bị động: 'claims [which are] submitted without...'. Vì 'claims' được nộp lên nên dùng quá khứ phân từ 'submitted'."
+          },
+          {
+            "id": "toeic-2024-03-q12",
+            "number": 12,
+            "type": "multiple_choice",
+            "prompt": "Approval for the outpatient surgical wing expansion remains _______ upon final review by the state health commission.",
+            "options": [
+              "contingent",
+              "adjacent",
+              "proficient",
+              "reluctant"
+            ],
+            "correctAnswer": "contingent",
+            "explanation": "Cụm tính từ 'contingent upon/on' có nghĩa là 'phụ thuộc vào' (sự phê duyệt vẫn phụ thuộc vào đánh giá cuối cùng)."
+          },
+          {
+            "id": "toeic-2024-03-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "The board postponed appointing a permanent chief medical officer _______ the completion of the external governance review.",
+            "options": [
+              "pending",
+              "whereby",
+              "nonetheless",
+              "whereas"
+            ],
+            "correctAnswer": "pending",
+            "explanation": "Giới từ 'pending' có nghĩa là 'trong khi chờ đợi' (trì hoãn bổ nhiệm trong khi chờ hoàn tất đánh giá quản trị)."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2024-03-s4",
+        "skill": "reading",
+        "partLabel": "Part 6: Text Completion",
+        "title": "Revised Medical Record Retention Policy",
+        "instructions": "Đọc thông báo cập nhật chính sách dưới đây và chọn phương án đúng cho vị trí [14], [15], [16].",
+        "passageTitle": "POLICY UPDATE: Electronic Record Archiving & Patient Consent",
+        "passageType": "Policy Update",
+        "passage": "Effective July 1, Crestview Medical Group will standardize medical record retention across all nine regional clinics. Under the updated directive, diagnostic imaging files and outpatient summaries must be retained in our encrypted cloud archive for a minimum of seven years, [14] state regulations mandate a longer period for pediatric cases.\n\nClinic administrators are required to audit legacy paper folders stored on-site and coordinate secure digitization with our approved vendor, MedVault Systems. Once scanned files have been verified for legibility, original paper documents may be shredded under dual-witness supervision. [15] Failure to document disposal [16] could result in regulatory penalties. Please review the attached compliance checklist prior to Tuesday's department briefing.",
+        "questions": [
+          {
+            "id": "toeic-2024-03-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Choose the best word for blank [14].",
+            "options": [
+              "unless",
+              "besides",
+              "despite",
+              "therefore"
+            ],
+            "correctAnswer": "unless",
+            "explanation": "'Unless' (trừ khi) nối hai mệnh đề mang nghĩa điều kiện ngoại lệ: lưu tối thiểu 7 năm, trừ khi quy định bang yêu cầu lâu hơn đối với hồ sơ nhi khoa."
+          },
+          {
+            "id": "toeic-2024-03-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Which sentence best fits blank [15]?",
+            "options": [
+              "A signed certificate of destruction must then be uploaded to the compliance portal.",
+              "Parking permits for visiting physicians will be issued at the east gate.",
+              "Flu vaccinations are strongly recommended for all administrative interns.",
+              "The hospital cafeteria will extend its dinner hours starting in July."
+            ],
+            "correctAnswer": "A signed certificate of destruction must then be uploaded to the compliance portal.",
+            "explanation": "Câu trước đề cập việc hủy tài liệu giấy gốc dưới sự giám sát hai nhân chứng; câu chèn tiếp nối đúng quy trình ('chứng nhận tiêu hủy có chữ ký phải được tải lên cổng tuân thủ')."
+          },
+          {
+            "id": "toeic-2024-03-q16",
+            "number": 16,
+            "type": "multiple_choice",
+            "prompt": "Choose the best word for blank [16].",
+            "options": [
+              "proper",
+              "properly",
+              "property",
+              "propriety"
+            ],
+            "correctAnswer": "properly",
+            "explanation": "Cần trạng từ 'properly' (một cách đúng đắn, chuẩn xác) để bổ nghĩa cho động từ 'document' (lập chứng từ/ghi nhận)."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2024-03-s5",
+        "skill": "reading",
+        "partLabel": "Part 7: Reading Comprehension",
+        "title": "Meridian Health Telehealth Triage Pilot",
+        "instructions": "Đọc báo cáo tóm tắt dưới đây và trả lời các câu hỏi từ 17 đến 20.",
+        "passageTitle": "Executive Summary: Six-Month Telehealth Triage Pilot",
+        "passageType": "Internal Report",
+        "passage": "Between January and June, Meridian Health Network piloted a nurse-led telehealth triage service across four urban urgent-care clinics. The initiative aimed to alleviate overcrowding in waiting rooms by directing non-emergency patients—such as those requesting prescription renewals, minor rash consultations, or post-visit symptom checks—to same-day video appointments.\n\nOver the six-month evaluation period, 6,420 patients opted for virtual triage, representing 28 percent of all non-acute inquiries. Average in-person waiting times at participating clinics declined from 52 minutes to 31 minutes, while patient satisfaction scores rose by 14 percentage points. Equally significant, fewer than 6 percent of video consultations required an unplanned in-person follow-up within 48 hours, indicating high diagnostic reliability for routine cases.\n\nHowever, operational challenges remain. Staffing shortages during peak evening hours (6:00 P.M. to 9:00 P.M.) occasionally caused virtual queue delays exceeding 25 minutes. In addition, third-party insurance reimbursement rates for audio-only consultations remain lower than those for full video visits.\n\nBased on these findings, Operations recommends expanding telehealth triage network-wide in Quarter 4, accompanied by staggered evening nurse shifts and an automated pre-call bandwidth check to minimize audio-only fallbacks.",
+        "questions": [
+          {
+            "id": "toeic-2024-03-q17",
+            "number": 17,
+            "type": "multiple_choice",
+            "prompt": "What was the primary objective of Meridian Health Network's pilot program?",
+            "options": [
+              "To replace in-person emergency room doctors with nurses",
+              "To reduce waiting-room congestion for non-emergency visits",
+              "To lower prescription drug prices for urban patients",
+              "To standardize insurance billing across state lines"
+            ],
+            "correctAnswer": "To reduce waiting-room congestion for non-emergency visits",
+            "explanation": "Đoạn 1 nêu rõ mục tiêu: 'alleviate overcrowding in waiting rooms by directing non-emergency patients... to same-day video appointments'."
+          },
+          {
+            "id": "toeic-2024-03-q18",
+            "number": 18,
+            "type": "multiple_choice",
+            "prompt": "What does the low rate of unplanned in-person follow-ups suggest?",
+            "options": [
+              "Most patients forgot to book secondary appointments.",
+              "Virtual consultations were generally effective for routine issues.",
+              "Clinics discouraged patients from returning within 48 hours.",
+              "Insurance providers refused to cover repeat visits."
+            ],
+            "correctAnswer": "Virtual consultations were generally effective for routine issues.",
+            "explanation": "Đoạn 2 chỉ rõ tỷ lệ tái khám trực tiếp ngoài dự kiến dưới 6% cho thấy độ tin cậy chẩn đoán cao đối với các ca thông thường ('indicating high diagnostic reliability for routine cases')."
+          },
+          {
+            "id": "toeic-2024-03-q19",
+            "number": 19,
+            "type": "multiple_choice",
+            "prompt": "Which challenge is NOT mentioned in the report?",
+            "options": [
+              "Longer virtual wait times during busy evening hours",
+              "Lower insurance payouts for audio-only visits",
+              "Difficulty finding enough nurses for evening peaks",
+              "Security breaches involving patient video recordings"
+            ],
+            "correctAnswer": "Security breaches involving patient video recordings",
+            "explanation": "Đoạn 3 đề cập thiếu nhân sự buổi tối, hàng chờ ảo lâu quá 25 phút, và mức hoàn trả bảo hiểm thấp cho cuộc gọi chỉ có âm thanh; không hề nhắc đến rò rỉ bảo mật video."
+          },
+          {
+            "id": "toeic-2024-03-q20",
+            "number": 20,
+            "type": "multiple_choice",
+            "prompt": "Why does Operations recommend an automated pre-call bandwidth check?",
+            "options": [
+              "To reduce the number of visits that drop to audio-only",
+              "To verify patients' insurance coverage automatically",
+              "To shorten the six-month evaluation timeline",
+              "To train nurses on new urgent-care equipment"
+            ],
+            "correctAnswer": "To reduce the number of visits that drop to audio-only",
+            "explanation": "Đoạn cuối nêu rõ mục đích kiểm tra băng thông trước cuộc gọi là để hạn chế tình trạng phải chuyển sang gọi thoại không hình ('minimize audio-only fallbacks')."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "toeic-2024-04",
+    "examType": "toeic",
+    "year": 2024,
+    "testNumber": 4,
+    "code": "ETS-2024-T04",
+    "title": "Đề luyện TOEIC 2024 — Test 04",
+    "subtitle": "Bất động sản thương mại & Nâng cấp cơ sở vật chất",
+    "theme": "Commercial Real Estate & Facility Upgrades",
+    "difficulty": "Trung bình",
+    "targetScore": "650–850+ TOEIC",
+    "durationMinutes": 25,
+    "totalQuestions": 20,
+    "listeningCount": 8,
+    "readingCount": 12,
+    "tags": ["Real Estate", "Facilities", "Leasing", "ETS 2024"],
+    "dataFile": "/data/exams/toeic-2024.json",
+    "sections": [
+      {
+        "id": "toeic-2024-04-s1",
+        "skill": "listening",
+        "partLabel": "Part 2: Question-Response",
+        "title": "Property Management & Renovations",
+        "instructions": "Nghe từng câu hỏi ngắn và chọn câu trả lời phù hợp nhất.",
+        "accent": "en-US",
+        "audioScript": [
+          {
+            "speaker": "Narrator",
+            "gender": "female",
+            "text": "Question 1: Has the commercial tenant on the sixth floor signed the lease renewal?"
+          },
+          {
+            "speaker": "Narrator",
+            "gender": "male",
+            "text": "Question 2: When are the contractors scheduled to replace the lobby tiling?"
+          },
+          {
+            "speaker": "Narrator",
+            "gender": "female",
+            "text": "Question 3: How can employees obtain access cards for the renovated underground garage?"
+          },
+          {
+            "speaker": "Narrator",
+            "gender": "male",
+            "text": "Question 4: Why was the north elevator bank closed earlier this morning?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2024-04-q1",
+            "number": 1,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 1 and choose the best response.",
+            "options": [
+              "Their legal team is still reviewing the maintenance clause.",
+              "On the sixth floor near the stairs.",
+              "Yes, it has three conference rooms."
+            ],
+            "correctAnswer": "Their legal team is still reviewing the maintenance clause.",
+            "explanation": "Phản hồi gián tiếp cho câu hỏi Yes/No: đội pháp lý của khách thuê vẫn đang rà soát điều khoản bảo trì (tức là chưa ký gia hạn)."
+          },
+          {
+            "id": "toeic-2024-04-q2",
+            "number": 2,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 2 and choose the best response.",
+            "options": [
+              "Over the Labor Day weekend so offices aren't disrupted.",
+              "Gray ceramic tiles from Italy.",
+              "Yes, the contractor sent an invoice."
+            ],
+            "correctAnswer": "Over the Labor Day weekend so offices aren't disrupted.",
+            "explanation": "Câu hỏi 'When' hỏi lịch thay gạch sảnh. Đáp án nêu thời gian cụ thể là dịp cuối tuần lễ Labor Day để tránh ảnh hưởng văn phòng."
+          },
+          {
+            "id": "toeic-2024-04-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 3 and choose the best response.",
+            "options": [
+              "There are forty electric-vehicle chargers.",
+              "By registering their license plate at the security office.",
+              "It reopened last Monday."
+            ],
+            "correctAnswer": "By registering their license plate at the security office.",
+            "explanation": "Câu hỏi 'How' hỏi cách nhận thẻ vào bãi đỗ xe ngầm. Đáp án bắt đầu bằng 'By + V-ing' nêu rõ thủ tục đăng ký biển số tại phòng bảo vệ."
+          },
+          {
+            "id": "toeic-2024-04-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Listen to Question 4 and choose the best response.",
+            "options": [
+              "Technicians were conducting an annual cable inspection.",
+              "Take the east staircase instead.",
+              "No, it stops on every floor."
+            ],
+            "correctAnswer": "Technicians were conducting an annual cable inspection.",
+            "explanation": "Câu hỏi 'Why' hỏi nguyên nhân cụm thang máy phía bắc tạm đóng sáng nay. Đáp án giải thích do kỹ thuật viên kiểm tra cáp định kỳ hàng năm."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2024-04-s2",
+        "skill": "listening",
+        "partLabel": "Part 3–4: Conversations & Short Talks",
+        "title": "Energy-Efficiency Upgrades at Harborview Plaza",
+        "instructions": "Nghe cuộc trao đổi giữa Quản lý tòa nhà Martin và đại diện khách thuê Sofia, sau đó trả lời các câu 5–8.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Sofia",
+            "gender": "female",
+            "text": "Morning, Martin. Thanks for meeting with me. Several of our staff mentioned noticing electricians measuring the ceiling fixtures on the ninth floor yesterday."
+          },
+          {
+            "speaker": "Martin",
+            "gender": "male",
+            "text": "Yes, Sofia—we're kicking off phase one of Harborview Plaza's energy-efficiency retrofit. We'll be installing motion-activated LED lighting and smart thermostats throughout the building."
+          },
+          {
+            "speaker": "Sofia",
+            "gender": "female",
+            "text": "That sounds great for our utility bills. Will the installation interfere with our client meetings next week?"
+          },
+          {
+            "speaker": "Martin",
+            "gender": "male",
+            "text": "Not at all. All drilling and wiring will be scheduled between 7:00 P.M. and 11:00 P.M. after business hours. We only ask that tenants clear items off desks directly beneath the light panels."
+          },
+          {
+            "speaker": "Sofia",
+            "gender": "female",
+            "text": "Understood. Could you send me a floor-by-floor timeline so I can alert our department heads in advance?"
+          },
+          {
+            "speaker": "Martin",
+            "gender": "male",
+            "text": "Certainly. I'll email the schedule this afternoon along with the building engineer's direct contact number."
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2024-04-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "Why did electricians visit the ninth floor yesterday?",
+            "options": [
+              "To repair a broken air-conditioning unit",
+              "To prepare for a lighting and thermostat upgrade",
+              "To inspect emergency exit signs",
+              "To install new fiber-optic internet cables"
+            ],
+            "correctAnswer": "To prepare for a lighting and thermostat upgrade",
+            "explanation": "Martin giải thích tòa nhà đang khởi động giai đoạn 1 dự án nâng cấp tiết kiệm năng lượng, lắp đèn LED cảm biến chuyển động và bộ điều nhiệt thông minh."
+          },
+          {
+            "id": "toeic-2024-04-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "How will building management avoid disrupting client meetings?",
+            "options": [
+              "By relocating tenants to empty conference rooms",
+              "By completing the work only on Sundays",
+              "By scheduling noisy work in the evening",
+              "By finishing each floor in under two hours"
+            ],
+            "correctAnswer": "By scheduling noisy work in the evening",
+            "explanation": "Martin cho biết mọi công việc khoan và đi dây diễn ra từ 7 giờ tối đến 11 giờ tối ngoài giờ làm việc ('between 7:00 P.M. and 11:00 P.M. after business hours')."
+          },
+          {
+            "id": "toeic-2024-04-q7",
+            "number": 7,
+            "type": "multiple_choice",
+            "prompt": "What are tenants asked to do before the electricians arrive?",
+            "options": [
+              "Lock their office doors before leaving",
+              "Turn off all desktop computers",
+              "Move items off desks beneath the light panels",
+              "Sign a property access waiver"
+            ],
+            "correctAnswer": "Move items off desks beneath the light panels",
+            "explanation": "Martin đề nghị: 'tenants clear items off desks directly beneath the light panels'."
+          },
+          {
+            "id": "toeic-2024-04-q8",
+            "number": 8,
+            "type": "multiple_choice",
+            "prompt": "What will Martin send Sofia this afternoon?",
+            "options": [
+              "An updated monthly utility estimate",
+              "A floor-by-floor schedule and an engineer's phone number",
+              "A catalog of smart thermostat models",
+              "A revised commercial lease agreement"
+            ],
+            "correctAnswer": "A floor-by-floor schedule and an engineer's phone number",
+            "explanation": "Martin hứa sẽ gửi email lịch trình theo từng tầng kèm số liên hệ trực tiếp của kỹ sư tòa nhà."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2024-04-s3",
+        "skill": "reading",
+        "partLabel": "Part 5: Incomplete Sentences",
+        "title": "Grammar & Commercial Property Vocabulary",
+        "instructions": "Chọn phương án chính xác nhất để hoàn thành các câu sau.",
+        "questions": [
+          {
+            "id": "toeic-2024-04-q9",
+            "number": 9,
+            "type": "multiple_choice",
+            "prompt": "Installing triple-glazed windows has _______ lowered heating and cooling expenses across the office complex.",
+            "options": [
+              "significant",
+              "significance",
+              "significantly",
+              "signify"
+            ],
+            "correctAnswer": "significantly",
+            "explanation": "Cần trạng từ 'significantly' (một cách đáng kể) để bổ nghĩa cho động từ 'lowered'."
+          },
+          {
+            "id": "toeic-2024-04-q10",
+            "number": 10,
+            "type": "multiple_choice",
+            "prompt": "Tenants may customize their suite partitions _______ all structural changes receive written approval from the landlord.",
+            "options": [
+              "provided that",
+              "in spite of",
+              "as a result",
+              "even so"
+            ],
+            "correctAnswer": "provided that",
+            "explanation": "Liên từ điều kiện 'provided that' (miễn là, với điều kiện là) nối hai mệnh đề hoàn chỉnh rất chính xác về ngữ pháp và nghĩa."
+          },
+          {
+            "id": "toeic-2024-04-q11",
+            "number": 11,
+            "type": "multiple_choice",
+            "prompt": "Prior to _______ the vacant retail space, the property group hired an independent firm to test indoor air quality.",
+            "options": [
+              "lease",
+              "leased",
+              "leasing",
+              "to lease"
+            ],
+            "correctAnswer": "leasing",
+            "explanation": "Cụm giới từ 'Prior to' (trước khi) theo sau bởi danh từ hoặc danh động từ (V-ing) -> 'leasing'."
+          },
+          {
+            "id": "toeic-2024-04-q12",
+            "number": 12,
+            "type": "multiple_choice",
+            "prompt": "Following the exterior plaza renovation, the building's commercial _______ rate climbed from 84 percent to 96 percent.",
+            "options": [
+              "occupancy",
+              "allowance",
+              "attendance",
+              "warranty"
+            ],
+            "correctAnswer": "occupancy",
+            "explanation": "'Occupancy rate' (tỷ lệ lấp đầy/cho thuê) là thuật ngữ chuyên ngành bất động sản thương mại."
+          },
+          {
+            "id": "toeic-2024-04-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "Every fire-suppression valve in the tower must _______ by a licensed municipal inspector before occupancy permits are renewed.",
+            "options": [
+              "inspect",
+              "be inspected",
+              "inspecting",
+              "have inspected"
+            ],
+            "correctAnswer": "be inspected",
+            "explanation": "Chủ ngữ 'Every fire-suppression valve' chịu tác động và có 'by a licensed municipal inspector' nên dùng bị động sau động từ khuyết thiếu 'must be inspected'."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2024-04-s4",
+        "skill": "reading",
+        "partLabel": "Part 6: Text Completion",
+        "title": "Rooftop Solar Installation Notice",
+        "instructions": "Đọc thông báo gửi khách thuê dưới đây và chọn đáp án đúng cho các vị trí [14], [15], [16].",
+        "passageTitle": "TENANT NOTICE: Rooftop Solar Array Installation",
+        "passageType": "Building Notice",
+        "passage": "Dear Oakridge Corporate Tower Tenants,\n\nAs part of our commitment to sustainable operations, Oakridge Properties will begin installing a high-capacity solar array on the tower roof on Saturday, April 20. Crane operations will require the temporary [14] of the West Loading Alley from 6:00 A.M. to 4:00 P.M. on Saturday and Sunday.\n\n[15] Standard weekday deliveries will not be affected, and building power will remain uninterrupted throughout the project. Once activated in early May, the solar system is projected to supply nearly 25 percent of the building's common-area electricity, helping stabilize annual [16] fees for all tenants. Thank you for your patience and cooperation.",
+        "questions": [
+          {
+            "id": "toeic-2024-04-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Choose the best word for blank [14].",
+            "options": [
+              "closure",
+              "close",
+              "closing",
+              "closed"
+            ],
+            "correctAnswer": "closure",
+            "explanation": "Sau 'the temporary' cần một danh từ chỉ sự đóng cửa tạm thời -> 'closure'."
+          },
+          {
+            "id": "toeic-2024-04-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Which sentence best fits blank [15]?",
+            "options": [
+              "Weekend couriers should use the East Service Entrance off Pine Street instead.",
+              "The rooftop garden is famous for its rare tropical flowers.",
+              "New tenants must submit a security deposit by the first of the month.",
+              "Office furniture can be donated to local community centers."
+            ],
+            "correctAnswer": "Weekend couriers should use the East Service Entrance off Pine Street instead.",
+            "explanation": "Câu trước thông báo đóng tạm làn giao hàng phía Tây vào thứ Bảy và Chủ Nhật; câu chèn hướng dẫn đơn vị giao hàng cuối tuần chuyển sang lối vào dịch vụ phía Đông."
+          },
+          {
+            "id": "toeic-2024-04-q16",
+            "number": 16,
+            "type": "multiple_choice",
+            "prompt": "Choose the best word for blank [16].",
+            "options": [
+              "maintenance",
+              "tuition",
+              "baggage",
+              "admission"
+            ],
+            "correctAnswer": "maintenance",
+            "explanation": "'Annual maintenance fees' (phí bảo trì/vận hành hàng năm) là khoản phí phổ biến đối với khách thuê văn phòng thương mại."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2024-04-s5",
+        "skill": "reading",
+        "partLabel": "Part 7: Reading Comprehension",
+        "title": "Westgate Business Park Renovation",
+        "instructions": "Đọc thông tin giới thiệu tòa nhà văn phòng dưới đây và trả lời các câu hỏi từ 17 đến 20.",
+        "passageTitle": "Now Leasing: Newly Modernized Suites at Westgate Business Park",
+        "passageType": "Leasing Announcement",
+        "passage": "After a $14 million modernization completed in March, Westgate Business Park is now accepting applications for flexible commercial suites ranging from 1,800 to 12,000 square feet. Conveniently situated ten minutes from Metro Airport and adjacent to the Cedar Line light-rail station, the three-building campus was redesigned to accommodate hybrid corporate teams.\n\nEach floor now offers soundproofed focus booths, shared boardrooms equipped with 4K video-conferencing displays, and high-efficiency air filtration systems. On the ground level, tenants enjoy a newly opened specialty coffee bar, a 24-hour fitness studio, and secure indoor bicycle lockers with shower facilities.\n\nTo attract growing technology and consulting firms, Westgate Management is offering two months of rent abatement on leases of three years or longer signed before August 31. In addition, an on-site design coordinator will work with incoming companies at no extra cost to configure modular workstations.\n\nPrivate tours are conducted Monday through Friday from 9:00 A.M. to 5:30 P.M. Prospective tenants should reserve a time slot at www.westgatebusinesspark.com or call Leasing Director Karen Morales at (555) 238-9410.",
+        "questions": [
+          {
+            "id": "toeic-2024-04-q17",
+            "number": 17,
+            "type": "multiple_choice",
+            "prompt": "Who is the primary audience for this announcement?",
+            "options": [
+              "Residential apartment hunters",
+              "Companies looking to rent modern office space",
+              "Construction contractors bidding on a renovation",
+              "Airport travelers seeking short-term parking"
+            ],
+            "correctAnswer": "Companies looking to rent modern office space",
+            "explanation": "Thông báo mời đăng ký thuê các văn phòng thương mại linh hoạt ('flexible commercial suites') vừa được nâng cấp tại Westgate Business Park."
+          },
+          {
+            "id": "toeic-2024-04-q18",
+            "number": 18,
+            "type": "multiple_choice",
+            "prompt": "Which amenity is located on the ground floor of the campus?",
+            "options": [
+              "Soundproofed focus booths",
+              "4K video-conferencing boardrooms",
+              "Indoor bicycle lockers with showers",
+              "A private shuttle terminal to Metro Airport"
+            ],
+            "correctAnswer": "Indoor bicycle lockers with showers",
+            "explanation": "Đoạn 2 nêu rõ ở tầng trệt ('On the ground level'): quán cà phê, phòng gym 24 giờ, và tủ khóa xe đạp trong nhà kèm phòng tắm."
+          },
+          {
+            "id": "toeic-2024-04-q19",
+            "number": 19,
+            "type": "multiple_choice",
+            "prompt": "What must a company do to qualify for two months of free rent?",
+            "options": [
+              "Rent at least 12,000 square feet",
+              "Sign a lease of three or more years before August 31",
+              "Pay for modular workstation configuration upfront",
+              "Schedule a private tour during March"
+            ],
+            "correctAnswer": "Sign a lease of three or more years before August 31",
+            "explanation": "Đoạn 3 nêu rõ ưu đãi miễn 2 tháng tiền thuê ('two months of rent abatement') áp dụng cho hợp đồng từ 3 năm trở lên ký trước ngày 31/8."
+          },
+          {
+            "id": "toeic-2024-04-q20",
+            "number": 20,
+            "type": "multiple_choice",
+            "prompt": "What service is provided free of charge to incoming tenants?",
+            "options": [
+              "Unlimited light-rail commuter passes",
+              "Moving truck rentals from their previous office",
+              "Assistance with arranging modular workstations",
+              "Daily catering from the specialty coffee bar"
+            ],
+            "correctAnswer": "Assistance with arranging modular workstations",
+            "explanation": "Đoạn 3 viết: 'an on-site design coordinator will work with incoming companies at no extra cost to configure modular workstations.'"
+          }
+        ]
+      }
+    ]
+  }
+]

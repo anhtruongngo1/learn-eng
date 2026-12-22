@@ -1,0 +1,1243 @@
+[
+  {
+    "id": "ielts-2020-01",
+    "examType": "ielts",
+    "track": "academic",
+    "year": 2020,
+    "testNumber": 1,
+    "code": "IELTS-2020-T01",
+    "title": "Đề luyện IELTS Academic 2020 — Test 01",
+    "subtitle": "Tẩy trắng san hô & Khu bảo tồn biển — Nghe hiểu thực địa & Đọc hiểu sinh học biển",
+    "theme": "Coral Reef Bleaching & Marine Reserves",
+    "difficulty": "Trung bình",
+    "targetScore": "Band 6.5–8.0",
+    "durationMinutes": 30,
+    "totalQuestions": 18,
+    "listeningCount": 8,
+    "readingCount": 10,
+    "hasWritingTask": true,
+    "tags": [
+      "Marine Biology",
+      "Conservation",
+      "Climate Change",
+      "Academic"
+    ],
+    "dataFile": "/data/exams/ielts-2020.json",
+    "sections": [
+      {
+        "id": "ielts-2020-01-s1",
+        "skill": "listening",
+        "partLabel": "Listening Part 1: Everyday Dialogue",
+        "title": "Registering for a Volunteer Coral Reef Survey",
+        "instructions": "Listen to a phone conversation between a student and a marine monitoring coordinator. Answer Questions 1–4. For fill-in-the-blank questions, write ONE WORD ONLY.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Hannah",
+            "gender": "female",
+            "text": "Good morning, Reef Watch Monitoring Centre in Cairns, Hannah speaking. How can I help you today?"
+          },
+          {
+            "speaker": "Liam",
+            "gender": "male",
+            "text": "Hi Hannah. I'm calling to sign up for the volunteer coral survey next month. Is there still space on the boat?"
+          },
+          {
+            "speaker": "Hannah",
+            "gender": "female",
+            "text": "Yes, we have three spots left for the fourteenth of October. Could I take your full name first, please?"
+          },
+          {
+            "speaker": "Liam",
+            "gender": "male",
+            "text": "Sure, it's Liam Patterson—that's P-A-T-T-E-R-S-O-N. Do volunteers need an advanced diving licence to join?"
+          },
+          {
+            "speaker": "Hannah",
+            "gender": "female",
+            "text": "No, an open-water certificate is fine, as we mostly snorkel along shallow reefs. However, you must bring your own wetsuit."
+          },
+          {
+            "speaker": "Liam",
+            "gender": "male",
+            "text": "I already own one. What about the registration fee, and where does the vessel depart from?"
+          },
+          {
+            "speaker": "Hannah",
+            "gender": "female",
+            "text": "The fee is eighty-five dollars, which covers lunch and underwater slates. Our boat leaves from Pier Four at seven thirty sharp."
+          },
+          {
+            "speaker": "Liam",
+            "gender": "male",
+            "text": "Great, I'll transfer the payment online tonight and arrive by seven fifteen."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2020-01-q1",
+            "number": 1,
+            "type": "fill_blank",
+            "prompt": "The volunteer coral survey is scheduled to take place on 14 ________.",
+            "correctAnswer": "October",
+            "acceptableAnswers": [
+              "October",
+              "october",
+              "Oct"
+            ],
+            "explanation": "Hannah nói rõ ngày khảo sát còn chỗ trống là 14 tháng 10: \"we have three spots left for the fourteenth of October.\"",
+            "hint": "Chú ý tháng diễn ra chuyến khảo sát mà Hannah đề cập."
+          },
+          {
+            "id": "ielts-2020-01-q2",
+            "number": 2,
+            "type": "fill_blank",
+            "prompt": "Volunteers are required to bring their own ________ for the shallow reef survey.",
+            "correctAnswer": "wetsuit",
+            "acceptableAnswers": [
+              "wetsuit",
+              "Wetsuit",
+              "wet suit"
+            ],
+            "explanation": "Hannah lưu ý tình nguyện viên bắt buộc phải tự mang đồ lặn giữ nhiệt: \"However, you must bring your own wetsuit.\"",
+            "hint": "Nghe trang bị cá nhân bắt buộc phải tự mang theo."
+          },
+          {
+            "id": "ielts-2020-01-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "What qualification is sufficient to join the survey?",
+            "options": [
+              "An advanced diving licence",
+              "An open-water certificate",
+              "A marine biology degree",
+              "A boat skipper permit"
+            ],
+            "correctAnswer": "An open-water certificate",
+            "explanation": "Khi Liam hỏi có cần bằng lặn nâng cao không, Hannah trả lời chỉ cần chứng chỉ lặn vùng nước mở: \"No, an open-water certificate is fine, as we mostly snorkel along shallow reefs.\"",
+            "hint": "Nghe phần Hannah phủ nhận yêu cầu bằng nâng cao và nêu chứng chỉ thay thế."
+          },
+          {
+            "id": "ielts-2020-01-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "What is included in the eighty-five-dollar registration fee?",
+            "options": [
+              "Wetsuit hire and transport from the city",
+              "Lunch and underwater slates",
+              "Overnight cabin accommodation and meals",
+              "Underwater cameras and snorkelling fins"
+            ],
+            "correctAnswer": "Lunch and underwater slates",
+            "explanation": "Hannah nêu rõ khoản phí 85 đô la bao gồm bữa trưa và bảng ghi chép dưới nước: \"The fee is eighty-five dollars, which covers lunch and underwater slates.\"",
+            "hint": "Chú ý cụm từ \"which covers...\" sau mức phí 85 đô la."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2020-01-s2",
+        "skill": "listening",
+        "partLabel": "Listening Part 4: Lecture / Briefing",
+        "title": "Thermal Stress, Coral Bleaching, and No-Take Reserves",
+        "instructions": "Listen to an academic lecture on coral bleaching and marine reserves. Answer Questions 5–8. For fill-in-the-blank questions, write ONE WORD AND/OR A NUMBER.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Dr. Elena Vance",
+            "gender": "female",
+            "text": "Today we will examine coral bleaching, a stress response triggered primarily when sea surface temperatures stay just one to two degrees Celsius above seasonal averages for several weeks."
+          },
+          {
+            "speaker": "Dr. Elena Vance",
+            "gender": "female",
+            "text": "Healthy reef-building corals depend on microscopic algae called zooxanthellae living inside their tissues. These algae supply up to ninety percent of the coral's energy through photosynthesis and give reefs their vivid colours."
+          },
+          {
+            "speaker": "Dr. Elena Vance",
+            "gender": "female",
+            "text": "When water becomes abnormally warm, the algae produce toxic oxygen molecules, forcing the coral polyps to expel them. Without these symbionts, the transparent tissue reveals the stark white calcium carbonate skeleton underneath."
+          },
+          {
+            "speaker": "Dr. Elena Vance",
+            "gender": "female",
+            "text": "Bleached corals are not immediately dead, yet prolonged starvation leaves them vulnerable to disease and macroalgae overgrowth. This is where strictly enforced no-take marine reserves prove remarkably valuable."
+          },
+          {
+            "speaker": "Dr. Elena Vance",
+            "gender": "female",
+            "text": "By prohibiting commercial fishing inside protected zones, reserves preserve herbivorous species such as parrotfish, which graze away smothering seaweed and clear clean limestone surfaces where new coral larvae can settle and rebuild."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2020-01-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "What is the primary trigger of coral bleaching mentioned at the start of the lecture?",
+            "options": [
+              "A sudden drop in ocean salinity after tropical storms",
+              "Sea surface temperatures staying slightly above seasonal averages for weeks",
+              "Excessive ultraviolet light during winter low tides",
+              "Chemical fertiliser runoff from coastal farms"
+            ],
+            "correctAnswer": "Sea surface temperatures staying slightly above seasonal averages for weeks",
+            "explanation": "Tiến sĩ Vance mở đầu bài giảng bằng nguyên nhân chính gây tẩy trắng san hô: \"triggered primarily when sea surface temperatures stay just one to two degrees Celsius above seasonal averages for several weeks.\"",
+            "hint": "Tập trung vào câu đầu tiên của bài giảng về nhiệt độ mặt biển."
+          },
+          {
+            "id": "ielts-2020-01-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "How do parrotfish help reefs recover inside no-take marine reserves?",
+            "options": [
+              "They cool the surrounding water through constant movement",
+              "They transport healthy algae directly onto bleached polyps",
+              "They graze away seaweed so coral larvae can settle",
+              "They hunt invasive starfish that destroy coral colonies"
+            ],
+            "correctAnswer": "They graze away seaweed so coral larvae can settle",
+            "explanation": "Cuối bài giảng, diễn giả giải thích vai trò của cá vẹt: \"parrotfish, which graze away smothering seaweed and clear clean limestone surfaces where new coral larvae can settle and rebuild.\"",
+            "hint": "Nghe phần mô tả loài cá ăn thực vật (herbivorous species) ở đoạn cuối."
+          },
+          {
+            "id": "ielts-2020-01-q7",
+            "number": 7,
+            "type": "fill_blank",
+            "prompt": "Microscopic algae living inside coral tissues supply up to ________ percent of the coral's energy.",
+            "correctAnswer": "90",
+            "acceptableAnswers": [
+              "90",
+              "ninety",
+              "Ninety"
+            ],
+            "explanation": "Bài giảng nêu rõ tỷ lệ năng lượng mà vi tảo cung cấp cho san hô: \"These algae supply up to ninety percent of the coral's energy through photosynthesis.\"",
+            "hint": "Nghe con số phần trăm đi sau cụm \"up to\"."
+          },
+          {
+            "id": "ielts-2020-01-q8",
+            "number": 8,
+            "type": "fill_blank",
+            "prompt": "Once the algae are expelled, the coral's white calcium carbonate ________ becomes visible.",
+            "correctAnswer": "skeleton",
+            "acceptableAnswers": [
+              "skeleton",
+              "Skeleton"
+            ],
+            "explanation": "Khi mất tảo cộng sinh, lớp mô trong suốt để lộ bộ xương trắng bên dưới: \"the transparent tissue reveals the stark white calcium carbonate skeleton underneath.\"",
+            "hint": "Danh từ đứng ngay sau \"calcium carbonate\"."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2020-01-s3",
+        "skill": "reading",
+        "partLabel": "Reading Passage",
+        "title": "Marine Reserves and Reef Resilience",
+        "instructions": "Read the passage below and answer Questions 9–18.",
+        "passageTitle": "Guardians of the Reef: Can Marine Reserves Outpace Ocean Warming?",
+        "passageType": "Academic Article",
+        "passage": "[A] Coral reefs cover less than one percent of the ocean floor, yet they sustain roughly a quarter of all known marine species. Over the past three decades, however, consecutive marine heatwaves have triggered mass bleaching events across tropical basins from the Caribbean to the South Pacific. While global reductions in greenhouse gas emissions remain indispensable for long-term survival, marine ecologists have increasingly focused on whether local management—particularly well-designed marine protected areas—can buy reefs crucial time to adapt.\n\n[B] Early conservation zones often failed because they existed only on paper, lacking patrol vessels, local community support, or clear legal boundaries. Recent comparative studies across forty-two Indo-Pacific sites reveal a sharper picture: fully protected \"no-take\" reserves, where all extractive activities are barred, consistently outperform partially restricted zones. Within ten years of strict enforcement, fish biomass inside these sanctuaries frequently doubles, restoring ecological balance even where fishing pressure outside the borders remains intense.\n\n[C] Critics rightly observe that invisible reserve boundaries cannot block warm ocean currents from washing over a reef. During the severe 2016 heatwave, protected and unprotected reefs experienced nearly identical initial rates of bleaching. Nevertheless, long-term follow-up surveys conducted three years later uncovered a decisive contrast. Protected reefs rebounded significantly faster because intact populations of grazing fish prevented fleshy algae from monopolising bare substrate, while healthier surviving colonies produced greater volumes of resilient larvae.\n\n[D] Scientists now advocate linking individual reserves into strategic networks rather than isolating single hotspots. By positioning sanctuaries along prevailing ocean currents, managers allow thermally tolerant coral larvae from warmer lagoons to drift downstream and reseed cooler, damaged reefs. Paired with selective restoration techniques such as heat-hardened coral nurseries, connected reserve networks offer a pragmatic bridge—preserving marine biodiversity while humanity works to stabilise the global climate.",
+        "questions": [
+          {
+            "id": "ielts-2020-01-q9",
+            "number": 9,
+            "type": "true_false_ng",
+            "prompt": "Coral reefs occupy more than five percent of the Earth's ocean floor.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [A] khẳng định rạn san hô chỉ chiếm chưa đến 1% đáy đại dương, trái ngược với thông tin hơn 5%: \"Coral reefs cover less than one percent of the ocean floor.\""
+          },
+          {
+            "id": "ielts-2020-01-q10",
+            "number": 10,
+            "type": "true_false_ng",
+            "prompt": "Some early marine conservation zones failed because they lacked enforcement resources and community backing.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ],
+            "correctAnswer": "TRUE",
+            "explanation": "Đoạn [B] nêu rõ các khu bảo tồn đời đầu thất bại vì thiếu tàu tuần tra, sự ủng hộ cộng đồng và ranh giới pháp lý: \"Early conservation zones often failed because they existed only on paper, lacking patrol vessels, local community support, or clear legal boundaries.\""
+          },
+          {
+            "id": "ielts-2020-01-q11",
+            "number": 11,
+            "type": "true_false_ng",
+            "prompt": "The 2016 marine heatwave caused the greatest tourism revenue losses in the Caribbean.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ],
+            "correctAnswer": "NOT GIVEN",
+            "explanation": "Bài đọc có nhắc đến vùng Caribe ở đoạn [A] và đợt sóng nhiệt năm 2016 ở đoạn [C], nhưng hoàn toàn không đề cập đến thiệt hại doanh thu du lịch."
+          },
+          {
+            "id": "ielts-2020-01-q12",
+            "number": 12,
+            "type": "true_false_ng",
+            "prompt": "Strict no-take marine reserves prevented warm ocean currents from causing initial bleaching in 2016.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [C] chỉ ra ranh giới bảo tồn không thể chặn dòng hải lưu ấm và tỷ lệ tẩy trắng ban đầu gần như giống nhau: \"invisible reserve boundaries cannot block warm ocean currents... protected and unprotected reefs experienced nearly identical initial rates of bleaching.\""
+          },
+          {
+            "id": "ielts-2020-01-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "According to Paragraph B, what frequently happens inside strictly enforced no-take reserves within ten years?",
+            "options": [
+              "Local sea temperatures fall by two degrees Celsius",
+              "Fish biomass inside the sanctuary increases twofold",
+              "Commercial fishing outside the reserve boundaries disappears",
+              "Fleshy algae replace slow-growing coral species"
+            ],
+            "correctAnswer": "Fish biomass inside the sanctuary increases twofold",
+            "explanation": "Đoạn [B] cho biết sinh khối cá trong khu bảo tồn thường tăng gấp đôi trong vòng 10 năm thực thi nghiêm ngặt: \"Within ten years of strict enforcement, fish biomass inside these sanctuaries frequently doubles.\""
+          },
+          {
+            "id": "ielts-2020-01-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Why did protected reefs recover faster than unprotected reefs after the 2016 heatwave?",
+            "options": [
+              "They were located in deeper and naturally cooler waters",
+              "Conservation staff manually scraped algae off the limestone",
+              "Grazing fish controlled algae and surviving colonies produced more larvae",
+              "Ocean currents delivered chemical nutrients exclusively to reserves"
+            ],
+            "correctAnswer": "Grazing fish controlled algae and surviving colonies produced more larvae",
+            "explanation": "Đoạn [C] giải thích lý do phục hồi nhanh hơn: \"intact populations of grazing fish prevented fleshy algae from monopolising bare substrate, while healthier surviving colonies produced greater volumes of resilient larvae.\""
+          },
+          {
+            "id": "ielts-2020-01-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "What is the main advantage of arranging marine reserves into networks along prevailing currents?",
+            "options": [
+              "Patrol boats can inspect multiple sanctuaries using less fuel",
+              "Heat-tolerant coral larvae can drift downstream to repopulate damaged reefs",
+              "Warm surface water is diverted away from shallow coastal lagoons",
+              "Managers no longer need to reduce global greenhouse gas emissions"
+            ],
+            "correctAnswer": "Heat-tolerant coral larvae can drift downstream to repopulate damaged reefs",
+            "explanation": "Đoạn [D] nêu rõ lợi ích của mạng lưới khu bảo tồn dọc hải lưu: \"allow thermally tolerant coral larvae from warmer lagoons to drift downstream and reseed cooler, damaged reefs.\""
+          },
+          {
+            "id": "ielts-2020-01-q16",
+            "number": 16,
+            "type": "fill_blank",
+            "prompt": "Despite covering a tiny area of the seabed, coral reefs support roughly a ________ of all known marine species.",
+            "correctAnswer": "quarter",
+            "acceptableAnswers": [
+              "quarter",
+              "Quarter",
+              "fourth"
+            ],
+            "explanation": "Đoạn [A] ghi nhận rạn san hô nuôi dưỡng khoảng một phần tư các loài sinh vật biển đã biết: \"they sustain roughly a quarter of all known marine species.\"",
+            "hint": "Tìm từ chỉ phân số ở câu đầu đoạn [A]."
+          },
+          {
+            "id": "ielts-2020-01-q17",
+            "number": 17,
+            "type": "fill_blank",
+            "prompt": "Connected reserve networks can be combined with heat-hardened coral ________ to strengthen restoration efforts.",
+            "correctAnswer": "nurseries",
+            "acceptableAnswers": [
+              "nurseries",
+              "Nurseries"
+            ],
+            "explanation": "Đoạn [D] đề cập đến việc kết hợp mạng lưới khu bảo tồn với vườn ươm san hô chịu nhiệt: \"Paired with selective restoration techniques such as heat-hardened coral nurseries.\"",
+            "hint": "Danh từ số nhiều ở câu cuối đoạn [D] đứng sau \"heat-hardened coral\"."
+          },
+          {
+            "id": "ielts-2020-01-q18",
+            "number": 18,
+            "type": "matching",
+            "prompt": "Which paragraph explains why protected reefs rebounded more rapidly than unprotected reefs following a severe heatwave?",
+            "options": [
+              "Paragraph A",
+              "Paragraph B",
+              "Paragraph C",
+              "Paragraph D"
+            ],
+            "correctAnswer": "Paragraph C",
+            "explanation": "Đoạn [C] so sánh kết quả khảo sát sau 3 năm kể từ đợt sóng nhiệt 2016 và lý giải nguyên nhân các rạn san hô được bảo vệ phục hồi nhanh hơn: \"Protected reefs rebounded significantly faster because intact populations of grazing fish...\""
+          }
+        ]
+      }
+    ],
+    "writingTask": {
+      "taskType": "Task 2",
+      "prompt": "Some people argue that protecting marine ecosystems such as coral reefs should be the responsibility of national governments through strict environmental laws, whereas others believe global cooperation and individual lifestyle changes are more effective. Discuss both views and give your own opinion.",
+      "minWords": 250,
+      "suggestedTimeMinutes": 40,
+      "band8Outline": [
+        "Mở bài: Diễn giải lại tranh luận về trách nhiệm bảo vệ hệ sinh thái biển (luật pháp quốc gia vs. hợp tác toàn cầu & thay đổi lối sống) và nêu quan điểm cá nhân rằng hai hướng tiếp cận phải bổ trợ cho nhau.",
+        "Thân bài 1 (Vai trò chính phủ): Chính phủ có quyền lập khu bảo tồn biển cấm đánh bắt (no-take reserves), xử phạt tàu cá vi phạm và kiểm soát ô nhiễm ven bờ hiệu quả ngay lập tức.",
+        "Thân bài 2 (Hợp tác toàn cầu & cá nhân): Biến đổi khí hậu và đại dương nóng lên không có biên giới; hiệp định cắt giảm khí thải quốc tế cùng tiêu dùng bền vững của cá nhân mới giải quyết gốc rễ tẩy trắng san hô.",
+        "Kết bài: Tóm tắt hai luận điểm và khẳng định chính sách quốc gia tạo lá chắn ngắn hạn, còn hợp tác toàn cầu bảo đảm sự sống còn dài hạn của rạn san hô."
+      ],
+      "keyVocabulary": [
+        {
+          "term": "marine biodiversity",
+          "meaning": "đa dạng sinh học biển"
+        },
+        {
+          "term": "strictly enforced legislation",
+          "meaning": "luật pháp được thực thi nghiêm ngặt"
+        },
+        {
+          "term": "transboundary threat",
+          "meaning": "mối đe dọa xuyên biên giới"
+        },
+        {
+          "term": "ecological resilience",
+          "meaning": "khả năng phục hồi sinh thái"
+        },
+        {
+          "term": "carbon footprint",
+          "meaning": "dấu chân carbon / lượng khí thải carbon"
+        }
+      ],
+      "sampleParagraph": "On the one hand, national governments possess unique legal and financial authority to safeguard vulnerable reef systems within their territorial waters. By designating strictly enforced no-take marine reserves and funding coastal patrols, state agencies can rapidly curb overfishing and halt destructive anchoring practices. Such domestic interventions yield measurable ecological gains, allowing herbivorous fish stocks to rebound and clear smothering algae from stressed reefs. Nevertheless, because warming ocean currents ignore political borders, domestic legislation alone cannot neutralise the underlying driver of mass bleaching unless it is reinforced by binding international emissions agreements."
+    }
+  },
+  {
+    "id": "ielts-2020-02",
+    "examType": "ielts",
+    "track": "academic",
+    "year": 2020,
+    "testNumber": 2,
+    "code": "IELTS-2020-T02",
+    "title": "Đề luyện IELTS Academic 2020 — Test 02",
+    "subtitle": "Cách mạng Công nghiệp & Chuẩn hóa thời gian — Lịch sử khoa học & Tư duy học thuật nâng cao",
+    "theme": "The Industrial Revolution & Timekeeping",
+    "difficulty": "Nâng cao",
+    "targetScore": "Band 7.0–8.5",
+    "durationMinutes": 30,
+    "totalQuestions": 18,
+    "listeningCount": 8,
+    "readingCount": 10,
+    "hasWritingTask": true,
+    "tags": [
+      "History",
+      "Industrialization",
+      "Horology",
+      "Academic"
+    ],
+    "dataFile": "/data/exams/ielts-2020.json",
+    "sections": [
+      {
+        "id": "ielts-2020-02-s1",
+        "skill": "listening",
+        "partLabel": "Listening Part 1: Everyday Dialogue",
+        "title": "Booking a Research Visit to the Horological Archive",
+        "instructions": "Listen to a phone conversation between a postgraduate researcher and an archive curator. Answer Questions 1–4. For fill-in-the-blank questions, write ONE WORD ONLY.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Arthur",
+            "gender": "male",
+            "text": "Good afternoon, Royal Horological Archive, Arthur speaking. How may I assist you?"
+          },
+          {
+            "speaker": "Clara",
+            "gender": "female",
+            "text": "Hello, I'm a postgraduate historian from Leeds. I'd like to reserve a desk to inspect your nineteenth-century railway timepieces."
+          },
+          {
+            "speaker": "Arthur",
+            "gender": "male",
+            "text": "Certainly. Our manuscript and artefact room is open Tuesday through Saturday. Which date did you have in mind?"
+          },
+          {
+            "speaker": "Clara",
+            "gender": "female",
+            "text": "Next Thursday, the twenty-second of November, if possible. I also want to examine the Lancashire textile mill ledgers."
+          },
+          {
+            "speaker": "Arthur",
+            "gender": "male",
+            "text": "Thursday morning is available from nine thirty. Please note that fragile ledgers must be requested forty-eight hours in advance."
+          },
+          {
+            "speaker": "Clara",
+            "gender": "female",
+            "text": "Thanks for warning me. Are visitors allowed to photograph the watch dials with a phone?"
+          },
+          {
+            "speaker": "Arthur",
+            "gender": "male",
+            "text": "Flash photography is strictly forbidden, though you may take non-flash photos after purchasing a twelve-pound permit at reception. Pens aren't permitted—only pencils."
+          },
+          {
+            "speaker": "Clara",
+            "gender": "female",
+            "text": "Understood. I'll email the catalogue numbers this afternoon and bring my student card and a notebook."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2020-02-q1",
+            "number": 1,
+            "type": "fill_blank",
+            "prompt": "Clara plans to visit the archive on Thursday, 22 ________.",
+            "correctAnswer": "November",
+            "acceptableAnswers": [
+              "November",
+              "november",
+              "Nov"
+            ],
+            "explanation": "Clara cho biết ngày cô muốn đặt chỗ là thứ Năm ngày 22 tháng 11: \"Next Thursday, the twenty-second of November, if possible.\"",
+            "hint": "Chú ý tên tháng mà Clara đề xuất."
+          },
+          {
+            "id": "ielts-2020-02-q2",
+            "number": 2,
+            "type": "fill_blank",
+            "prompt": "Visitors taking notes in the reading room are only permitted to use ________.",
+            "correctAnswer": "pencils",
+            "acceptableAnswers": [
+              "pencils",
+              "Pencils",
+              "pencil"
+            ],
+            "explanation": "Arthur nhắc quy định về dụng cụ viết trong phòng đọc: \"Pens aren't permitted—only pencils.\"",
+            "hint": "Nghe từ tương phản với \"Pens\" ở cuối lượt nói của Arthur."
+          },
+          {
+            "id": "ielts-2020-02-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "What condition applies to examining the Lancashire textile mill ledgers?",
+            "options": [
+              "They can only be viewed on Saturday mornings",
+              "They must be requested 48 hours ahead of time",
+              "A university supervisor must accompany the researcher",
+              "They are only accessible as digital microfilm copies"
+            ],
+            "correctAnswer": "They must be requested 48 hours ahead of time",
+            "explanation": "Arthur lưu ý các sổ cái dễ hư hỏng cần được đặt trước 48 giờ: \"Please note that fragile ledgers must be requested forty-eight hours in advance.\"",
+            "hint": "Chú ý thời hạn đặt trước đối với \"fragile ledgers\"."
+          },
+          {
+            "id": "ielts-2020-02-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "What is the archive's rule regarding photography?",
+            "options": [
+              "All cameras and mobile phones must be stored in lockers",
+              "Non-flash photography is allowed with a twelve-pound permit",
+              "Postgraduate researchers may photograph artefacts free of charge",
+              "Only metal watches, not paper ledgers, may be photographed"
+            ],
+            "correctAnswer": "Non-flash photography is allowed with a twelve-pound permit",
+            "explanation": "Arthur giải thích quy định chụp ảnh không đèn flash kèm giấy phép 12 bảng: \"Flash photography is strictly forbidden, though you may take non-flash photos after purchasing a twelve-pound permit at reception.\"",
+            "hint": "Nghe điều kiện đi kèm việc chụp ảnh không dùng flash."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2020-02-s2",
+        "skill": "listening",
+        "partLabel": "Listening Part 4: Lecture / Briefing",
+        "title": "Railways, Factories, and the Rise of Standard Time",
+        "instructions": "Listen to a history lecture about timekeeping during the British Industrial Revolution. Answer Questions 5–8. For fill-in-the-blank questions, write ONE WORD AND/OR A NUMBER.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Prof. Julian Mercer",
+            "gender": "male",
+            "text": "Before the nineteenth century, time across Britain was fundamentally local. Towns set their public clocks according to solar noon, meaning Bristol ran roughly ten minutes behind London, while Plymouth lagged nearly sixteen minutes behind."
+          },
+          {
+            "speaker": "Prof. Julian Mercer",
+            "gender": "male",
+            "text": "In an agrarian society guided by daylight and seasonal harvests, such regional discrepancies caused minimal inconvenience. Yet the rapid expansion of steam railways after 1830 turned local solar time into a logistical hazard."
+          },
+          {
+            "speaker": "Prof. Julian Mercer",
+            "gender": "male",
+            "text": "When express trains began crossing several counties within hours, conflicting municipal timetables created missed connections and raised the spectre of catastrophic head-on collisions along single-track lines."
+          },
+          {
+            "speaker": "Prof. Julian Mercer",
+            "gender": "male",
+            "text": "In November 1840, the Great Western Railway adopted Greenwich Mean Time across all its stations, distributing synchronised chronometers via train guards before electrical telegraphs enabled instant time signals nationwide."
+          },
+          {
+            "speaker": "Prof. Julian Mercer",
+            "gender": "male",
+            "text": "Simultaneously, mechanised cotton mills replaced task-oriented craft labour with strict hourly shifts measured by factory bells and early punch clocks, permanently reshaping workers' relationship with punctuality, leisure, and discipline."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2020-02-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "Why did regional differences in clock time cause little inconvenience before the 1830s?",
+            "options": [
+              "Most towns already synchronised clocks via electrical telegraphs",
+              "Agrarian life depended mainly on daylight and seasonal cycles",
+              "Early mechanical clocks lacked minute hands altogether",
+              "Commercial travel between counties was prohibited after dusk"
+            ],
+            "correctAnswer": "Agrarian life depended mainly on daylight and seasonal cycles",
+            "explanation": "Giáo sư Mercer giải thích trong xã hội nông nghiệp phụ thuộc ánh sáng ban ngày và mùa vụ, chênh lệch giờ địa phương ít gây bất tiện: \"In an agrarian society guided by daylight and seasonal harvests, such regional discrepancies caused minimal inconvenience.\"",
+            "hint": "Nghe phần nói về xã hội nông nghiệp (agrarian society) ở đoạn thứ hai."
+          },
+          {
+            "id": "ielts-2020-02-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "How did the Great Western Railway initially synchronise its stations in 1840?",
+            "options": [
+              "By ringing cathedral bells simultaneously at midday",
+              "By sending synchronised chronometers with train guards",
+              "By broadcasting wireless signals from Greenwich Observatory",
+              "By asking passengers to adjust station clocks on arrival"
+            ],
+            "correctAnswer": "By sending synchronised chronometers with train guards",
+            "explanation": "Trước khi có điện báo, công ty đường sắt phân phát đồng hồ chuẩn thông qua nhân viên áp tải tàu: \"distributing synchronised chronometers via train guards before electrical telegraphs enabled instant time signals nationwide.\"",
+            "hint": "Chú ý phương pháp được dùng trước khi có điện báo (electrical telegraphs)."
+          },
+          {
+            "id": "ielts-2020-02-q7",
+            "number": 7,
+            "type": "fill_blank",
+            "prompt": "Before standardisation, local solar time in Plymouth was nearly ________ minutes behind London.",
+            "correctAnswer": "16",
+            "acceptableAnswers": [
+              "16",
+              "sixteen",
+              "Sixteen"
+            ],
+            "explanation": "Đoạn mở đầu nêu rõ Plymouth chậm hơn London gần 16 phút: \"while Plymouth lagged nearly sixteen minutes behind.\"",
+            "hint": "Cẩn thận phân biệt giữa Bristol (10 phút) và Plymouth."
+          },
+          {
+            "id": "ielts-2020-02-q8",
+            "number": 8,
+            "type": "fill_blank",
+            "prompt": "Mechanised cotton mills enforced strict hourly shifts using factory bells and early ________ clocks.",
+            "correctAnswer": "punch",
+            "acceptableAnswers": [
+              "punch",
+              "Punch"
+            ],
+            "explanation": "Câu cuối bài giảng nhắc đến chuông nhà máy và đồng hồ bấm giờ sơ khai: \"measured by factory bells and early punch clocks.\"",
+            "hint": "Từ đứng ngay trước \"clocks\" trong câu cuối."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2020-02-s3",
+        "skill": "reading",
+        "partLabel": "Reading Passage",
+        "title": "Industrialisation and the Standardisation of Time",
+        "instructions": "Read the passage below and answer Questions 9–18.",
+        "passageTitle": "The Tyranny of the Clock: How Industrialisation Standardised Human Time",
+        "passageType": "Historical Essay",
+        "passage": "[A] For millennia, ordinary people measured their days through natural rhythms—sunrise, tides, church bells, and the irregular duration of agricultural chores. Historians refer to this fluid pattern as \"task orientation,\" in which intense bursts of labour during harvest alternated with slower periods of rest. The Industrial Revolution dismantled this ancient cadence. Because steam engines and power looms represented vast capital investments, mill owners demanded continuous operation, transforming time from a natural backdrop into a quantifiable commodity that could be bought, measured, and wasted.\n\n[B] Enforcing industrial punctuality required both technological innovation and social discipline. Early factory masters complained that rural migrants frequently observed \"Saint Monday,\" skipping work at the start of the week after Sunday festivities. To curb absenteeism, employers erected towering clock facades above mill gates, fined workers for arriving mere minutes late, and deployed \"knocker-uppers\"—hired attendants who tapped on bedroom windows with long bamboo poles before dawn. Yet workers were not passive victims; factory records reveal repeated disputes over managers secretly turning mill clocks backward to extend unpaid shifts.\n\n[C] While factories regimented labour indoors, railways standardised time across entire nations. In 1847, the Railway Clearing House recommended that all British rail operators adopt Greenwich Mean Time, informally dubbed \"railway time.\" Municipal resistance lingered for decades—Exeter's cathedral clock famously displayed two minute hands, one for local solar time and one for London time—until Parliament passed the Statutes (Definition of Time) Act in 1880, making Greenwich time legally binding throughout Great Britain.\n\n[D] The global culmination arrived at the 1884 International Meridian Conference in Washington, D.C., where delegates from twenty-five nations designated Greenwich as the Prime Meridian and laid the foundations for twenty-four global time zones. Although standardised time streamlined international commerce and navigation, cultural critics such as Lewis Mumford later argued that the mechanical clock—even more than the steam engine—served as the defining instrument of the modern industrial age.",
+        "questions": [
+          {
+            "id": "ielts-2020-02-q9",
+            "number": 9,
+            "type": "true_false_ng",
+            "prompt": "Under 'task orientation,' pre-industrial workers worked the exact same number of hours every day of the year.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [A] mô tả nhịp sống tiền công nghiệp rất linh hoạt và thay đổi theo mùa vụ, không hề cố định giờ mỗi ngày: \"fluid pattern as 'task orientation,' in which intense bursts of labour during harvest alternated with slower periods of rest.\""
+          },
+          {
+            "id": "ielts-2020-02-q10",
+            "number": 10,
+            "type": "true_false_ng",
+            "prompt": "Factory records show that workers sometimes disputed managers secretly altering mill clocks to lengthen unpaid shifts.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ],
+            "correctAnswer": "TRUE",
+            "explanation": "Cuối đoạn [B] xác nhận trực tiếp chi tiết này: \"factory records reveal repeated disputes over managers secretly turning mill clocks backward to extend unpaid shifts.\""
+          },
+          {
+            "id": "ielts-2020-02-q11",
+            "number": 11,
+            "type": "true_false_ng",
+            "prompt": "The 1880 Statutes (Definition of Time) Act also introduced seasonal daylight saving time across Britain.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ],
+            "correctAnswer": "NOT GIVEN",
+            "explanation": "Đoạn [C] chỉ nói Đạo luật năm 1880 hợp pháp hóa giờ Greenwich trên toàn Vương quốc Anh, hoàn toàn không đề cập đến giờ tiết kiệm ánh sáng ban ngày (daylight saving time)."
+          },
+          {
+            "id": "ielts-2020-02-q12",
+            "number": 12,
+            "type": "true_false_ng",
+            "prompt": "The 1884 Washington conference established the basis for dividing the world into twenty-four time zones.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ],
+            "correctAnswer": "TRUE",
+            "explanation": "Đoạn [D] nêu rõ kết quả của Hội nghị Kinh tuyến Quốc tế năm 1884: \"designated Greenwich as the Prime Meridian and laid the foundations for twenty-four global time zones.\""
+          },
+          {
+            "id": "ielts-2020-02-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "According to Paragraph A, why did mill owners insist on continuous, strictly timed operation?",
+            "options": [
+              "Rural labourers preferred working through the night",
+              "Steam engines and power looms required huge capital investment",
+              "Church bells were banned in newly built industrial towns",
+              "Government inspectors mandated round-the-clock textile output"
+            ],
+            "correctAnswer": "Steam engines and power looms required huge capital investment",
+            "explanation": "Đoạn [A] giải thích nguyên nhân kinh tế buộc các chủ xưởng phải vận hành máy móc liên tục: \"Because steam engines and power looms represented vast capital investments, mill owners demanded continuous operation.\""
+          },
+          {
+            "id": "ielts-2020-02-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "What role did 'knocker-uppers' perform in industrial towns?",
+            "options": [
+              "Maintaining the gears inside towering mill gate clocks",
+              "Collecting lateness fines from textile workers at dawn",
+              "Waking workers early by tapping on bedroom windows",
+              "Escorting rural migrants from farms into factory dormitories"
+            ],
+            "correctAnswer": "Waking workers early by tapping on bedroom windows",
+            "explanation": "Đoạn [B] định nghĩa rõ công việc của \"knocker-uppers\": \"hired attendants who tapped on bedroom windows with long bamboo poles before dawn.\""
+          },
+          {
+            "id": "ielts-2020-02-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "What argument did cultural critic Lewis Mumford make about the mechanical clock?",
+            "options": [
+              "It mattered less to modern society than the steam engine",
+              "It slowed down international maritime navigation",
+              "It was an even more defining tool of the industrial age than the steam engine",
+              "It prevented factory owners from hiring skilled artisans"
+            ],
+            "correctAnswer": "It was an even more defining tool of the industrial age than the steam engine",
+            "explanation": "Câu cuối đoạn [D] dẫn lại lập luận của Lewis Mumford: \"the mechanical clock—even more than the steam engine—served as the defining instrument of the modern industrial age.\""
+          },
+          {
+            "id": "ielts-2020-02-q16",
+            "number": 16,
+            "type": "fill_blank",
+            "prompt": "Rural migrants in early factories frequently skipped work at the start of the week, a custom called ________.",
+            "correctAnswer": "Saint Monday",
+            "acceptableAnswers": [
+              "Saint Monday",
+              "saint monday",
+              "St Monday",
+              "St. Monday"
+            ],
+            "explanation": "Đoạn [B] ghi nhận thói quen nghỉ làm đầu tuần của lao động từ nông thôn: \"rural migrants frequently observed 'Saint Monday,' skipping work at the start of the week.\"",
+            "hint": "Cụm danh từ nằm trong ngoặc kép ở câu thứ hai đoạn [B]."
+          },
+          {
+            "id": "ielts-2020-02-q17",
+            "number": 17,
+            "type": "fill_blank",
+            "prompt": "As a sign of municipal resistance, Exeter's cathedral clock featured two ________ hands.",
+            "correctAnswer": "minute",
+            "acceptableAnswers": [
+              "minute",
+              "Minute"
+            ],
+            "explanation": "Đoạn [C] minh họa sự kháng cự của địa phương qua đồng hồ nhà thờ Exeter: \"Exeter's cathedral clock famously displayed two minute hands, one for local solar time and one for London time.\"",
+            "hint": "Tìm từ đứng giữa \"two\" và \"hands\" trong đoạn [C]."
+          },
+          {
+            "id": "ielts-2020-02-q18",
+            "number": 18,
+            "type": "matching",
+            "prompt": "Which paragraph traces the shift from informal 'railway time' to legally enforced national time across Britain?",
+            "options": [
+              "Paragraph A",
+              "Paragraph B",
+              "Paragraph C",
+              "Paragraph D"
+            ],
+            "correctAnswer": "Paragraph C",
+            "explanation": "Đoạn [C] trình bày quá trình từ khuyến nghị của Railway Clearing House năm 1847 (\"railway time\") cho tới Đạo luật năm 1880 quy định giờ Greenwich mang tính pháp lý trên toàn nước Anh."
+          }
+        ]
+      }
+    ],
+    "writingTask": {
+      "taskType": "Task 2",
+      "prompt": "Modern workplaces increasingly monitor employees' time and productivity through digital software, continuing a trend that began during the Industrial Revolution. Do the advantages of strict time-tracking in the workplace outweigh the disadvantages?",
+      "minWords": 250,
+      "suggestedTimeMinutes": 40,
+      "band8Outline": [
+        "Mở bài: Dẫn dắt từ lịch sử chấm công công nghiệp đến phần mềm giám sát thời gian số hiện đại; nêu rõ quan điểm rằng bất lợi về sáng tạo và tâm lý lớn hơn lợi ích hành chính.",
+        "Thân bài 1 (Lợi ích): Giúp tính lương minh bạch, tối ưu phân bổ nhân lực trong các ngành dịch vụ theo ca hoặc làm việc từ xa, hạn chế gian lận giờ công.",
+        "Thân bài 2 (Bất lợi nổi trội): Gây căng thẳng tâm lý, xói mòn niềm tin nội bộ, khuyến khích nhân viên tập trung vào \"số giờ ngồi máy\" thay vì chất lượng đầu ra và tư duy sáng tạo.",
+        "Kết bài: Khẳng định doanh nghiệp hiện đại nên ưu tiên đánh giá theo kết quả công việc (outcome-based management) thay vì kiểm soát từng phút."
+      ],
+      "keyVocabulary": [
+        {
+          "term": "digital surveillance",
+          "meaning": "giám sát kỹ thuật số"
+        },
+        {
+          "term": "workplace autonomy",
+          "meaning": "quyền tự chủ trong công việc"
+        },
+        {
+          "term": "presenteeism",
+          "meaning": "tình trạng có mặt cho đủ giờ nhưng kém hiệu quả"
+        },
+        {
+          "term": "mutual trust",
+          "meaning": "sự tin tưởng lẫn nhau"
+        },
+        {
+          "term": "output-oriented evaluation",
+          "meaning": "đánh giá dựa trên kết quả đầu ra"
+        }
+      ],
+      "sampleParagraph": "While granular time-tracking software can streamline payroll accuracy and help managers balance workloads across remote teams, its psychological and creative costs are far more profound. Constant digital surveillance signals an underlying lack of institutional trust, often inducing anxiety and driving employees towards superficial presenteeism rather than meaningful problem-solving. In knowledge-based industries, where breakthroughs rarely unfold on a predictable hourly schedule, measuring keystrokes penalises deep reflection and undermines workplace autonomy. Consequently, organisations that evaluate staff by tangible outcomes rather than rigid minutes logged tend to cultivate higher morale and superior long-term innovation."
+    }
+  },
+  {
+    "id": "ielts-2020-03",
+    "examType": "ielts",
+    "track": "general",
+    "year": 2020,
+    "testNumber": 3,
+    "code": "IELTS-2020-T03",
+    "title": "Đề luyện IELTS General Training 2020 — Test 03",
+    "subtitle": "Chợ nông sản địa phương & Quỹ hỗ trợ doanh nghiệp nhỏ — Giao tiếp thực tiễn & Đọc hiểu hướng dẫn",
+    "theme": "Local Farmers' Markets & Small Business Grants",
+    "difficulty": "Cơ bản",
+    "targetScore": "Band 5.5–7.0",
+    "durationMinutes": 30,
+    "totalQuestions": 18,
+    "listeningCount": 8,
+    "readingCount": 10,
+    "hasWritingTask": true,
+    "tags": [
+      "Local Economy",
+      "Small Business",
+      "Agriculture",
+      "General"
+    ],
+    "dataFile": "/data/exams/ielts-2020.json",
+    "sections": [
+      {
+        "id": "ielts-2020-03-s1",
+        "skill": "listening",
+        "partLabel": "Listening Part 1: Everyday Dialogue",
+        "title": "Applying for a Saturday Farmers' Market Stall",
+        "instructions": "Listen to a phone call between an artisan baker and a town council market officer. Answer Questions 1–4. For fill-in-the-blank questions, write ONE WORD AND/OR A NUMBER.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "David",
+            "gender": "male",
+            "text": "Riverside Town Council, Farmers' Market Office, David speaking. How can I help?"
+          },
+          {
+            "speaker": "Maya",
+            "gender": "female",
+            "text": "Hi David. I run a small sourdough bakery called Grain and Hearth, and I'd love to book a Saturday stall."
+          },
+          {
+            "speaker": "David",
+            "gender": "male",
+            "text": "Lovely! We have two standard pitches opening up next month. Do you need access to an electrical hook-up?"
+          },
+          {
+            "speaker": "Maya",
+            "gender": "female",
+            "text": "No, everything is baked beforehand, so a regular three-by-three-metre pitch is fine. How much is the weekly rent?"
+          },
+          {
+            "speaker": "David",
+            "gender": "male",
+            "text": "A standard pitch costs forty-two pounds per Saturday, or thirty-five pounds if you commit to a twelve-week seasonal pass."
+          },
+          {
+            "speaker": "Maya",
+            "gender": "female",
+            "text": "The seasonal pass sounds sensible. What documents do I need to submit with my application?"
+          },
+          {
+            "speaker": "David",
+            "gender": "male",
+            "text": "You'll need your local food hygiene certificate and proof of public liability insurance. Also, stallholders must finish unloading vans by seven forty-five."
+          },
+          {
+            "speaker": "Maya",
+            "gender": "female",
+            "text": "No problem at all. Could you email the form to maya@grainhearth.co.uk? I'll return it by Friday."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2020-03-q1",
+            "number": 1,
+            "type": "fill_blank",
+            "prompt": "Maya runs a small ________ bakery called Grain and Hearth.",
+            "correctAnswer": "sourdough",
+            "acceptableAnswers": [
+              "sourdough",
+              "Sourdough"
+            ],
+            "explanation": "Maya giới thiệu loại tiệm bánh mình đang điều hành: \"I run a small sourdough bakery called Grain and Hearth.\"",
+            "hint": "Loại bánh mì đặc trưng mà Maya nhắc đến ngay câu đầu tiên."
+          },
+          {
+            "id": "ielts-2020-03-q2",
+            "number": 2,
+            "type": "fill_blank",
+            "prompt": "With a twelve-week seasonal pass, the weekly stall rent is reduced to ________ pounds.",
+            "correctAnswer": "35",
+            "acceptableAnswers": [
+              "35",
+              "thirty-five",
+              "Thirty-five",
+              "£35"
+            ],
+            "explanation": "David cho biết giá thuê giảm xuống 35 bảng mỗi thứ Bảy nếu mua gói theo mùa 12 tuần: \"or thirty-five pounds if you commit to a twelve-week seasonal pass.\"",
+            "hint": "Phân biệt mức giá lẻ (42 bảng) với mức giá gói theo mùa."
+          },
+          {
+            "id": "ielts-2020-03-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Why does Maya NOT need an electrical hook-up?",
+            "options": [
+              "She uses her own battery-powered generator",
+              "Her baked goods are prepared beforehand",
+              "She only sells cold drinks and fresh fruit",
+              "Electrical pitches are unavailable until winter"
+            ],
+            "correctAnswer": "Her baked goods are prepared beforehand",
+            "explanation": "Maya giải thích mọi sản phẩm đều đã được nướng sẵn từ trước: \"No, everything is baked beforehand, so a regular three-by-three-metre pitch is fine.\"",
+            "hint": "Nghe lý do ngay sau từ \"No\" khi David hỏi về nguồn điện."
+          },
+          {
+            "id": "ielts-2020-03-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "By what time must stallholders finish unloading their vans?",
+            "options": [
+              "7:15 a.m.",
+              "7:30 a.m.",
+              "7:45 a.m.",
+              "8:00 a.m."
+            ],
+            "correctAnswer": "7:45 a.m.",
+            "explanation": "David nêu quy định giờ dỡ hàng khỏi xe tải: \"Also, stallholders must finish unloading vans by seven forty-five.\"",
+            "hint": "Chú ý mốc giờ ở cuối lượt nói thứ bảy của David."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2020-03-s2",
+        "skill": "listening",
+        "partLabel": "Listening Part 4: Lecture / Briefing",
+        "title": "County Micro-Enterprise Grant Scheme Briefing",
+        "instructions": "Listen to a briefing by a small business advisor about local grant funding. Answer Questions 5–8. For fill-in-the-blank questions, write ONE WORD AND/OR A NUMBER.",
+        "accent": "en-US",
+        "audioScript": [
+          {
+            "speaker": "Rachel Kim",
+            "gender": "female",
+            "text": "Welcome everyone to tonight's briefing on the County Micro-Enterprise Grant Scheme, designed to help independent growers, bakers, and craft food makers expand beyond weekend markets."
+          },
+          {
+            "speaker": "Rachel Kim",
+            "gender": "female",
+            "text": "This year, the council has allocated three hundred thousand dollars in non-repayable grants. Eligible enterprises employing fewer than ten staff can apply for awards ranging from two thousand to fifteen thousand dollars."
+          },
+          {
+            "speaker": "Rachel Kim",
+            "gender": "female",
+            "text": "Funds may be spent on durable equipment such as commercial refrigeration, eco-friendly packaging machines, or insulated delivery vans. However, the grant cannot cover routine staff wages, monthly rent, or raw ingredients."
+          },
+          {
+            "speaker": "Rachel Kim",
+            "gender": "female",
+            "text": "Every applicant must demonstrate at least six months of trading history and submit a concise two-page business plan showing how the investment will boost local sourcing or create part-time jobs."
+          },
+          {
+            "speaker": "Rachel Kim",
+            "gender": "female",
+            "text": "Applications close on the thirtieth of June at five p.m. Before submitting, we strongly encourage booking a free thirty-minute review session with an advisor, as reviewed applications achieve twice the approval rate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2020-03-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "Which expense is eligible to be funded by the County Micro-Enterprise Grant?",
+            "options": [
+              "Monthly commercial shop rent",
+              "Routine wages for part-time staff",
+              "Commercial refrigeration equipment",
+              "Flour and other raw baking ingredients"
+            ],
+            "correctAnswer": "Commercial refrigeration equipment",
+            "explanation": "Rachel nêu rõ quỹ tài trợ cho phép mua thiết bị bền vững như tủ lạnh thương mại, còn tiền lương, tiền thuê mặt bằng và nguyên liệu thô bị loại trừ: \"Funds may be spent on durable equipment such as commercial refrigeration...\"",
+            "hint": "Phân biệt hạng mục được chi (may be spent on) và hạng mục không được chi (cannot cover)."
+          },
+          {
+            "id": "ielts-2020-03-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "Why does Rachel recommend booking a free advisor review session?",
+            "options": [
+              "It extends the submission deadline by two weeks",
+              "Reviewed applications achieve twice the approval rate",
+              "It waives the six-month trading history requirement",
+              "Advisors write the business plan on the applicant's behalf"
+            ],
+            "correctAnswer": "Reviewed applications achieve twice the approval rate",
+            "explanation": "Cuối buổi hướng dẫn, Rachel nhấn mạnh lợi ích của buổi rà soát miễn phí: \"as reviewed applications achieve twice the approval rate.\"",
+            "hint": "Nghe mệnh đề chỉ nguyên nhân bắt đầu bằng \"as\" ở câu cuối."
+          },
+          {
+            "id": "ielts-2020-03-q7",
+            "number": 7,
+            "type": "fill_blank",
+            "prompt": "To qualify for the grant, an enterprise must employ fewer than ________ staff members.",
+            "correctAnswer": "10",
+            "acceptableAnswers": [
+              "10",
+              "ten",
+              "Ten"
+            ],
+            "explanation": "Điều kiện quy mô nhân sự được nêu ở đoạn thứ hai: \"Eligible enterprises employing fewer than ten staff can apply...\"",
+            "hint": "Nghe con số đứng ngay sau cụm \"fewer than\"."
+          },
+          {
+            "id": "ielts-2020-03-q8",
+            "number": 8,
+            "type": "fill_blank",
+            "prompt": "All grant applications must be submitted by 5 p.m. on 30 ________.",
+            "correctAnswer": "June",
+            "acceptableAnswers": [
+              "June",
+              "june",
+              "Jun"
+            ],
+            "explanation": "Rachel thông báo hạn chót nộp hồ sơ là 17 giờ ngày 30 tháng 6: \"Applications close on the thirtieth of June at five p.m.\"",
+            "hint": "Chú ý tên tháng ở phần thông báo hạn nộp hồ sơ."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2020-03-s3",
+        "skill": "reading",
+        "partLabel": "Reading Passage",
+        "title": "Handbook for Farmers' Market Vendors & Grant Applicants",
+        "instructions": "Read the information guide below and answer Questions 9–18.",
+        "passageTitle": "Growing Together: Handbook for Riverside Farmers' Market Vendors & Grant Applicants",
+        "passageType": "Council Information Guide",
+        "passage": "[A] Founded in 2012 with just fourteen stalls, the Riverside Farmers' Market has grown into a thriving Saturday hub hosting over sixty independent producers each week. Recent council surveys indicate that every ten pounds spent at the market circulates nearly eighteen pounds within the local economy, as vendors purchase ingredients, printing, and repairs from neighbouring businesses. To preserve this community focus, all food and craft goods sold on site must be grown, raised, or produced within a fifty-mile radius of the town square.\n\n[B] Selling directly to shoppers offers clear advantages over supermarket supply chains, notably fairer profit margins and instant customer feedback. Even so, new stallholders often underestimate the physical demands and weather risks of outdoor trading. To ease the transition, the Market Committee runs a \"Starter Pitch\" programme offering first-time vendors half-price stall fees for their initial four Saturdays, along with complimentary loan gazebos and weighted sandbags so newcomers do not face steep upfront equipment costs.\n\n[C] Once a vendor builds steady demand, the council's Small Business Growth Fund can help scale operations safely. Grants cover up to seventy percent of approved capital upgrades—such as cold storage, website ordering tools, or compostable packaging—while businesses contribute the remaining thirty percent from savings or microloans. Priority is given to producers who reduce single-use plastics, collaborate with local schools, or hire apprentices from the district.\n\n[D] Prospective applicants should gather three essential records before applying online: six months of sales receipts, two written quotes from equipment suppliers, and a realistic twelve-month cash-flow forecast. An independent panel of accountants, chefs, and retired farmers evaluates submissions every quarter and announces decisions within twenty-eight days. Unsuccessful applicants receive detailed written feedback and may revise and resubmit their proposal during the following funding round without penalty.",
+        "questions": [
+          {
+            "id": "ielts-2020-03-q9",
+            "number": 9,
+            "type": "true_false_ng",
+            "prompt": "Goods sold at the Riverside Farmers' Market may be produced anywhere in the country as long as the seller lives in the town.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [A] quy định mọi sản phẩm thực phẩm và thủ công phải được trồng, chăn nuôi hoặc sản xuất trong bán kính 50 dặm quanh quảng trường thị trấn: \"all food and craft goods sold on site must be grown, raised, or produced within a fifty-mile radius of the town square.\""
+          },
+          {
+            "id": "ielts-2020-03-q10",
+            "number": 10,
+            "type": "true_false_ng",
+            "prompt": "New vendors enrolled in the 'Starter Pitch' programme can borrow gazebos and weighted sandbags free of charge.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ],
+            "correctAnswer": "TRUE",
+            "explanation": "Đoạn [B] khẳng định chương trình hỗ trợ cho mượn miễn phí lều bạt và bao cát giữ chân: \"along with complimentary loan gazebos and weighted sandbags.\""
+          },
+          {
+            "id": "ielts-2020-03-q11",
+            "number": 11,
+            "type": "true_false_ng",
+            "prompt": "Organic vegetable growers pay lower weekly stall fees than craft producers at the market.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ],
+            "correctAnswer": "NOT GIVEN",
+            "explanation": "Bài đọc không hề so sánh mức phí thuê gian hàng hàng tuần giữa người trồng rau hữu cơ và người bán hàng thủ công."
+          },
+          {
+            "id": "ielts-2020-03-q12",
+            "number": 12,
+            "type": "true_false_ng",
+            "prompt": "Applicants whose grant proposals are rejected are allowed to reapply in the next funding round without penalty.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ],
+            "correctAnswer": "TRUE",
+            "explanation": "Câu cuối đoạn [D] nêu rõ ứng viên chưa đạt sẽ nhận góp ý bằng văn bản và có thể nộp lại ở kỳ sau mà không bị phạt: \"Unsuccessful applicants receive detailed written feedback and may revise and resubmit their proposal during the following funding round without penalty.\""
+          },
+          {
+            "id": "ielts-2020-03-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "Why does money spent at the Riverside Farmers' Market circulate so strongly within the local economy?",
+            "options": [
+              "The town council matches every customer purchase with a cash bonus",
+              "Vendors buy supplies, printing, and repairs from nearby businesses",
+              "Supermarkets lower their prices on Saturdays to attract more shoppers",
+              "Visitors must pay an entrance fee that goes to local charities"
+            ],
+            "correctAnswer": "Vendors buy supplies, printing, and repairs from nearby businesses",
+            "explanation": "Đoạn [A] lý giải hiệu ứng lan tỏa kinh tế địa phương: \"as vendors purchase ingredients, printing, and repairs from neighbouring businesses.\""
+          },
+          {
+            "id": "ielts-2020-03-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Under the Small Business Growth Fund, what percentage of approved capital upgrades must the business pay itself?",
+            "options": [
+              "10 percent",
+              "30 percent",
+              "50 percent",
+              "70 percent"
+            ],
+            "correctAnswer": "30 percent",
+            "explanation": "Đoạn [C] nêu quỹ tài trợ tối đa 70%, còn doanh nghiệp tự đóng góp 30% còn lại: \"while businesses contribute the remaining thirty percent from savings or microloans.\""
+          },
+          {
+            "id": "ielts-2020-03-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Who reviews applications for the Small Business Growth Fund?",
+            "options": [
+              "Full-time town council clerks only",
+              "Shoppers who vote at the Saturday market",
+              "An independent panel of accountants, chefs, and retired farmers",
+              "Managers from regional supermarket chains"
+            ],
+            "correctAnswer": "An independent panel of accountants, chefs, and retired farmers",
+            "explanation": "Đoạn [D] nêu rõ thành phần hội đồng xét duyệt: \"An independent panel of accountants, chefs, and retired farmers evaluates submissions every quarter.\""
+          },
+          {
+            "id": "ielts-2020-03-q16",
+            "number": 16,
+            "type": "fill_blank",
+            "prompt": "First-time traders joining the 'Starter Pitch' programme receive half-price stall fees for their first ________ Saturdays.",
+            "correctAnswer": "four",
+            "acceptableAnswers": [
+              "four",
+              "4",
+              "Four"
+            ],
+            "explanation": "Đoạn [B] cho biết người bán mới được giảm một nửa phí trong bốn ngày thứ Bảy đầu tiên: \"offering first-time vendors half-price stall fees for their initial four Saturdays.\"",
+            "hint": "Tìm số lượng ngày thứ Bảy ưu đãi ở đoạn [B]."
+          },
+          {
+            "id": "ielts-2020-03-q17",
+            "number": 17,
+            "type": "fill_blank",
+            "prompt": "Before applying online for a grant, vendors must obtain two written ________ from equipment suppliers.",
+            "correctAnswer": "quotes",
+            "acceptableAnswers": [
+              "quotes",
+              "Quotes"
+            ],
+            "explanation": "Đoạn [D] liệt kê ba hồ sơ cần chuẩn bị, trong đó có hai bản báo giá từ nhà cung cấp thiết bị: \"two written quotes from equipment suppliers.\"",
+            "hint": "Danh từ số nhiều đứng sau \"two written\" ở câu đầu đoạn [D]."
+          },
+          {
+            "id": "ielts-2020-03-q18",
+            "number": 18,
+            "type": "matching",
+            "prompt": "Which paragraph lists the three documents applicants must prepare before submitting an online grant form?",
+            "options": [
+              "Paragraph A",
+              "Paragraph B",
+              "Paragraph C",
+              "Paragraph D"
+            ],
+            "correctAnswer": "Paragraph D",
+            "explanation": "Đoạn [D] liệt kê cụ thể ba loại giấy tờ cần chuẩn bị trước khi nộp đơn trực tuyến: \"gather three essential records before applying online: six months of sales receipts, two written quotes from equipment suppliers, and a realistic twelve-month cash-flow forecast.\""
+          }
+        ]
+      }
+    ],
+    "writingTask": {
+      "taskType": "Task 1",
+      "prompt": "You run a small family food business and would like to apply for a stall at your town's weekly farmers' market as well as a local small business grant. Write a letter to the Market Coordinator. In your letter: (1) introduce your business and the locally sourced products you make, (2) explain why you are applying for both a market stall and a small business grant, and (3) ask two specific questions about stall setup or grant eligibility.",
+      "minWords": 150,
+      "suggestedTimeMinutes": 20,
+      "band8Outline": [
+        "Lời chào & Mục đích thư: Chào trang trọng (Dear Market Coordinator) và nêu rõ mục đích đăng ký gian hàng chợ nông sản cuối tuần kèm tìm hiểu quỹ hỗ trợ doanh nghiệp nhỏ.",
+        "Giới thiệu doanh nghiệp: Trình bày ngắn gọn quy mô gia đình, sản phẩm thủ công sử dụng nguyên liệu địa phương trong bán kính 50 dặm và chứng nhận vệ sinh an toàn thực phẩm.",
+        "Lý do đăng ký gian hàng & quỹ hỗ trợ: Muốn tiếp cận trực tiếp khách hàng địa phương qua chương trình Starter Pitch, đồng thời cần quỹ hỗ trợ đầu tư tủ lạnh bảo quản và bao bì phân hủy sinh học.",
+        "Hai câu hỏi cụ thể & Kết thư: Hỏi rõ về thời gian mượn lều bạt/khung giờ dỡ hàng và điều kiện chứng minh doanh thu 6 tháng; kết thư lịch sự (Yours faithfully)."
+      ],
+      "keyVocabulary": [
+        {
+          "term": "locally sourced ingredients",
+          "meaning": "nguyên liệu có nguồn gốc địa phương"
+        },
+        {
+          "term": "direct-to-consumer sales",
+          "meaning": "bán hàng trực tiếp tới người tiêu dùng"
+        },
+        {
+          "term": "upfront capital costs",
+          "meaning": "chi phí đầu tư ban đầu"
+        },
+        {
+          "term": "compostable packaging",
+          "meaning": "bao bì phân hủy sinh học"
+        },
+        {
+          "term": "eligibility criteria",
+          "meaning": "tiêu chí đủ điều kiện xét duyệt"
+        }
+      ],
+      "sampleParagraph": "I am writing to apply for a Saturday stall at the Riverside Farmers' Market and to enquire about the Small Business Growth Fund. Together with my sister, I run Orchard Spoon, a family enterprise producing small-batch fruit preserves and honey using ingredients sourced exclusively from farms within twenty miles of town. Joining the market would allow us to connect directly with local shoppers and gather immediate feedback on new seasonal flavours. Simultaneously, securing a modest grant would help us purchase a commercial cold-storage unit and switch entirely to compostable packaging, enabling us to reduce waste while meeting growing weekend demand."
+    }
+  }
+]

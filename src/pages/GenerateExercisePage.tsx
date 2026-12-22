@@ -37,6 +37,8 @@ const QUICK_TOPICS = [
   'Mệnh đề quan hệ (Relative Clauses)',
   'Phát âm đuôi -s/-es và -ed',
   'Từ vựng giao tiếp công sở (Office English)',
+  'Luyện đề TOEIC Part 5 & 6 (Ngữ pháp & Từ vựng thương mại)',
+  'Luyện đề IELTS Academic (Từ vựng học thuật & Đọc hiểu)',
 ];
 
 const LEVELS: CefrLevel[] = ['A1', 'A2', 'B1', 'B2', 'C1'];

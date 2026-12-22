@@ -1,0 +1,1449 @@
+[
+  {
+    "id": "ielts-2025-01",
+    "examType": "ielts",
+    "track": "academic",
+    "year": 2025,
+    "testNumber": 1,
+    "code": "IELTS-2025-T01",
+    "title": "Đề luyện IELTS Academic 2025 — Test 01",
+    "subtitle": "Hệ sinh thái miệng phun thủy nhiệt đáy đại dương và khai khoáng biển sâu",
+    "theme": "Deep-Sea Hydrothermal Ecosystems",
+    "difficulty": "Trung bình",
+    "targetScore": "Band 6.5–8.0",
+    "durationMinutes": 30,
+    "totalQuestions": 18,
+    "listeningCount": 8,
+    "readingCount": 10,
+    "hasWritingTask": true,
+    "tags": ["IELTS 2025", "Academic", "Marine Biology", "Ecology"],
+    "dataFile": "/data/exams/ielts-2025.json",
+    "sections": [
+      {
+        "id": "ielts-2025-01-s1",
+        "skill": "listening",
+        "partLabel": "Listening Part 1: Everyday Dialogue",
+        "title": "Booking a Guided Tour at the National Marine Science Museum",
+        "instructions": "Listen to a university student calling the National Marine Science Museum to book a guided tour of the deep-sea hydrothermal vents exhibition. Answer Questions 1–4.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Receptionist",
+            "gender": "female",
+            "text": "National Marine Science Museum bookings desk, Hannah speaking. How can I help?"
+          },
+          {
+            "speaker": "Visitor",
+            "gender": "male",
+            "text": "Hi Hannah. I'd like to book one spot on the guided 'Abyssal Vents' tour this Saturday—ideally the eleven o'clock morning session."
+          },
+          {
+            "speaker": "Receptionist",
+            "gender": "female",
+            "text": "Let me check... I'm afraid the eleven o'clock group is completely sold out, but we still have six spaces on the afternoon tour at 2:15."
+          },
+          {
+            "speaker": "Visitor",
+            "gender": "male",
+            "text": "2:15 works fine for me. How much is a ticket? I have a valid student ID."
+          },
+          {
+            "speaker": "Receptionist",
+            "gender": "female",
+            "text": "Standard adult admission is eighteen pounds, so with your student card it comes down to 12 pounds, and that includes the wireless audio headset."
+          },
+          {
+            "speaker": "Visitor",
+            "gender": "male",
+            "text": "Great. Should I meet the guide at the Main Gate?"
+          },
+          {
+            "speaker": "Receptionist",
+            "gender": "female",
+            "text": "Actually, please head to the Harbour Entrance instead—school tour coaches clog up the Main Gate on Saturday afternoons, so guided groups gather on the waterfront side."
+          },
+          {
+            "speaker": "Visitor",
+            "gender": "male",
+            "text": "Good to know! And is the replica deep-sea submersible open to walk inside?"
+          },
+          {
+            "speaker": "Receptionist",
+            "gender": "female",
+            "text": "It's temporarily closed for hull repainting this week, so we've replaced that stop with a live video feed from a remotely operated research vehicle off the Azores."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2025-01-q1",
+            "number": 1,
+            "type": "fill_blank",
+            "prompt": "Complete the booking note. Write ONE WORD AND/OR A NUMBER.\nAvailable Saturday afternoon tour time: ______",
+            "correctAnswer": "2:15",
+            "acceptableAnswers": ["2:15", "2:15 pm", "2:15 p.m.", "14:15", "2.15", "quarter past two"],
+            "explanation": "Lễ tân báo suất 11:00 đã hết vé, còn chỗ vào suất chiều lúc 2:15: 'we still have six spaces on the afternoon tour at 2:15.'",
+            "hint": "Tránh bẫy 11:00 đã bán hết và ghi giờ suất chiều còn trống."
+          },
+          {
+            "id": "ielts-2025-01-q2",
+            "number": 2,
+            "type": "fill_blank",
+            "prompt": "Complete the booking note. Write ONE WORD AND/OR A NUMBER.\nDiscounted student ticket price: £______",
+            "correctAnswer": "12",
+            "acceptableAnswers": ["12", "£12", "12 pounds", "twelve", "Twelve"],
+            "explanation": "Giá vé người lớn là £18, nhưng có thẻ sinh viên giảm còn £12: 'with your student card it comes down to 12 pounds'.",
+            "hint": "Chú ý phân biệt giá vé tiêu chuẩn (£18) và giá ưu đãi sinh viên."
+          },
+          {
+            "id": "ielts-2025-01-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Why are guided tour visitors instructed to meet at the Harbour Entrance?",
+            "options": [
+              "The Main Gate is closed for roof repairs on weekends",
+              "School tour buses cause congestion at the Main Gate",
+              "Audio headsets are only distributed near the waterfront",
+              "The Abyssal Vents gallery is closer to the ferry pier"
+            ],
+            "correctAnswer": "School tour buses cause congestion at the Main Gate",
+            "explanation": "Hannah giải thích rõ: 'school tour coaches clog up the Main Gate on Saturday afternoons, so guided groups gather on the waterfront side.'",
+            "hint": "Nghe lý do ngay sau câu 'head to the Harbour Entrance instead'."
+          },
+          {
+            "id": "ielts-2025-01-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "What replaces the replica submersible stop while it is under maintenance?",
+            "options": [
+              "A 3D cinema documentary about marine geologists",
+              "A hands-on workshop examining volcanic rock samples",
+              "A live video stream from an underwater research vehicle",
+              "A guided walk through the coral reef conservation lab"
+            ],
+            "correctAnswer": "A live video stream from an underwater research vehicle",
+            "explanation": "Lượt thoại cuối nêu rõ: \"we've replaced that stop with a live video feed from a remotely operated research vehicle off the Azores.\"",
+            "hint": "Nghe phần thay thế ('replaced that stop with...') ở câu cuối."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2025-01-s2",
+        "skill": "listening",
+        "partLabel": "Listening Part 4: Lecture / Briefing",
+        "title": "Chemosynthesis at Deep-Sea Hydrothermal Vents",
+        "instructions": "Listen to part of a marine biology lecture about life around deep-ocean hydrothermal vents. Answer Questions 5–8.",
+        "accent": "en-US",
+        "audioScript": [
+          {
+            "speaker": "Lecturer",
+            "gender": "female",
+            "text": "When geologists aboard the submersible Alvin first photographed hydrothermal vents along the Galápagos Rift in 1977, they expected barren volcanic rock—instead, they discovered teeming ecosystems flourishing two and a half kilometres below sunlight."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "female",
+            "text": "Seawater percolating down through seafloor cracks is superheated by magma to nearly four hundred degrees Celsius before shooting upward through mineral chimneys. Remarkably, the fluid never boils into steam because crushing hydrostatic pressure at abyssal depths keeps it strictly liquid."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "female",
+            "text": "Without sunlight to power photosynthesis, specialized microbes anchor the food web through chemosynthesis, oxidizing toxic hydrogen sulfide dissolved in the vent plumes to manufacture organic nutrients."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "female",
+            "text": "Perhaps the strangest residents are giant tube worms. Adults possess neither a mouth nor a digestive tract; instead, their crimson plumes absorb sulfide and oxygen from the water to nourish billions of symbiotic bacteria housed inside their bodies."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "female",
+            "text": "These lightless oases have also galvanized astrobiologists, who view Earth's vents as promising analogs for warm, mineral-rich oceans thought to lie beneath the frozen crust of Jupiter's moon Europa."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2025-01-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "Why does 400°C fluid emerging from hydrothermal vents remain liquid instead of boiling?",
+            "options": [
+              "High concentrations of dissolved minerals raise its freezing point",
+              "Immense water pressure at the ocean floor prevents it from turning to steam",
+              "Cold polar currents instantly cool the fluid inside the chimney",
+              "Microbial mats insulate the outer surface of the vent walls"
+            ],
+            "correctAnswer": "Immense water pressure at the ocean floor prevents it from turning to steam",
+            "explanation": "Giảng viên giải thích: 'the fluid never boils into steam because crushing hydrostatic pressure at abyssal depths keeps it strictly liquid.'",
+            "hint": "Tìm nguyên nhân liên quan đến 'hydrostatic pressure' ở đoạn thứ hai."
+          },
+          {
+            "id": "ielts-2025-01-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "How do adult giant tube worms obtain nourishment?",
+            "options": [
+              "By filtering sinking plankton from upper ocean layers",
+              "By trapping small crustaceans with their crimson tentacles",
+              "Through symbiotic bacteria living inside their tissues",
+              "By scraping mineral deposits directly off vent chimneys"
+            ],
+            "correctAnswer": "Through symbiotic bacteria living inside their tissues",
+            "explanation": "Đoạn thứ tư nêu rõ giun ống không có miệng hay hệ tiêu hóa, mà dựa vào vi khuẩn cộng sinh: 'nourish billions of symbiotic bacteria housed inside their bodies.'",
+            "hint": "Nghe cách giun ống nuôi dưỡng vi khuẩn cộng sinh ('symbiotic bacteria')."
+          },
+          {
+            "id": "ielts-2025-01-q7",
+            "number": 7,
+            "type": "fill_blank",
+            "prompt": "Complete the lecture note. Write ONE WORD ONLY.\nSpecialized vent microbes produce organic nutrients without sunlight through ______.",
+            "correctAnswer": "chemosynthesis",
+            "acceptableAnswers": ["chemosynthesis", "Chemosynthesis"],
+            "explanation": "Bài giảng nêu thuật ngữ chính xác: 'specialized microbes anchor the food web through chemosynthesis'.",
+            "hint": "Thuật ngữ hóa tổng hợp đối lập với 'photosynthesis'."
+          },
+          {
+            "id": "ielts-2025-01-q8",
+            "number": 8,
+            "type": "fill_blank",
+            "prompt": "Complete the lecture note. Write ONE WORD ONLY.\nAstrobiologists compare deep-sea vents to hidden oceans beneath the icy shell of Jupiter's moon ______.",
+            "correctAnswer": "Europa",
+            "acceptableAnswers": ["Europa", "europa"],
+            "explanation": "Câu cuối bài giảng nhắc trực tiếp tên mặt trăng của sao Mộc: \"beneath the frozen crust of Jupiter's moon Europa.\"",
+            "hint": "Tên riêng của mặt trăng sao Mộc ở cuối bài giảng."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2025-01-s3",
+        "skill": "reading",
+        "partLabel": "Reading Passage",
+        "title": "Oases in Perpetual Darkness: The Science and Fragility of Hydrothermal Vents",
+        "instructions": "Read the passage carefully and answer Questions 9–18.",
+        "passageTitle": "Oases in Perpetual Darkness: The Science and Fragility of Hydrothermal Vents",
+        "passageType": "Academic Passage",
+        "passage": "[A] Until the late 1970s, marine biology rested on an unchallenged axiom: virtually all complex food chains ultimately drew energy from sunlight via photosynthesis. That assumption collapsed in 1977 when an expedition descending 2,500 metres along the Galápagos Rift encountered towering mineral chimneys billowing scalding, sulfurous plumes. Clustered around these black smokers thrived dense colonies of eyeless shrimp, translucent crabs, and metre-long crimson tube worms—life flourishing entirely independent of the sun.\n\n[B] At the base of these abyssal ecosystems sit chemosynthetic microbes that convert toxic hydrogen sulfide and methane into carbohydrates. Yet hydrothermal vents are surprisingly ephemeral habitats. Because they form along restless mid-ocean ridges where tectonic plates pull apart, a single chimney field may remain active for only a few decades before volcanic shifts seal its conduits. To persist across generations, vent species release microscopic larvae capable of drifting hundreds of kilometres on frigid deep currents until chemical cues guide them to newly erupted vents.\n\n[C] Beyond revolutionizing evolutionary science, hydrothermal zones now attract intense commercial interest. Where superheated vent fluids collide with near-freezing seawater, dissolved copper, cobalt, and zinc precipitate onto the seafloor as dense polymetallic sulfides. Deep-sea mining firms contend that harvesting these mineral-rich crusts could supply essential metals for electric-vehicle batteries while avoiding the deforestation and community displacement associated with open-pit terrestrial mining.\n\n[D] Ocean ecologists, however, warn that industrial seabed extraction carries irreversible hazards. Heavy robotic collectors operating on inactive and active vents alike kick up fine sediment plumes that can travel tens of kilometres, choking slow-growing corals and filter-feeding sponges. Because an estimated 80 percent of deep-vent invertebrates are endemic and remain poorly catalogued, over thirty countries have urged a precautionary pause on commercial seabed mining until rigorous environmental baselines and binding safeguards are established.",
+        "questions": [
+          {
+            "id": "ielts-2025-01-q9",
+            "number": 9,
+            "type": "true_false_ng",
+            "prompt": "Prior to 1977, biologists widely believed that nearly all complex ecosystems depended on solar energy.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Đoạn [A] mở đầu: 'Until the late 1970s, marine biology rested on an unchallenged axiom: virtually all complex food chains ultimately drew energy from sunlight via photosynthesis.'",
+            "hint": "Đọc câu đầu tiên của đoạn [A]."
+          },
+          {
+            "id": "ielts-2025-01-q10",
+            "number": 10,
+            "type": "true_false_ng",
+            "prompt": "Individual hydrothermal chimney fields typically remain volcanically active for several thousand years.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [B] khẳng định ngược lại: 'a single chimney field may remain active for only a few decades before volcanic shifts seal its conduits' (chỉ vài thập kỷ chứ không phải vài nghìn năm).",
+            "hint": "So sánh tuổi thọ của một cụm miệng phun ở đoạn [B]."
+          },
+          {
+            "id": "ielts-2025-01-q11",
+            "number": 11,
+            "type": "true_false_ng",
+            "prompt": "Terrestrial open-pit mines produce higher-purity cobalt than seafloor sulfide crusts.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "NOT GIVEN",
+            "explanation": "Đoạn [C] chỉ đề cập việc khai thác đáy biển có thể tránh nạn phá rừng và di dời cộng đồng như khai thác lộ thiên trên cạn, chứ không so sánh độ tinh khiết của cobalt giữa hai nguồn.",
+            "hint": "Kiểm tra xem đoạn [C] có so sánh độ tinh khiết ('purity') của khoáng sản hay không."
+          },
+          {
+            "id": "ielts-2025-01-q12",
+            "number": 12,
+            "type": "true_false_ng",
+            "prompt": "More than thirty nations have supported halting commercial seabed mining until stronger environmental rules are put in place.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Câu cuối đoạn [D]: 'over thirty countries have urged a precautionary pause on commercial seabed mining until rigorous environmental baselines and binding safeguards are established.'",
+            "hint": "Đọc câu cuối cùng của đoạn [D]."
+          },
+          {
+            "id": "ielts-2025-01-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "According to Paragraph B, how do vent organisms locate new habitats once an old vent shuts down?",
+            "options": [
+              "Adult crabs migrate along volcanic ridges following geothermal heat",
+              "Microscopic larvae drift on cold currents and detect chemical signals",
+              "Symbiotic bacteria float to the surface and sink into other oceans",
+              "Tube worms enter a dormant state until the original chimney reopens"
+            ],
+            "correctAnswer": "Microscopic larvae drift on cold currents and detect chemical signals",
+            "explanation": "Cuối đoạn [B] viết: 'release microscopic larvae capable of drifting hundreds of kilometres on frigid deep currents until chemical cues guide them to newly erupted vents.'",
+            "hint": "Tìm câu mô tả cách ấu trùng ('larvae') phát tán ở đoạn [B]."
+          },
+          {
+            "id": "ielts-2025-01-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "What argument do deep-sea mining companies advance in Paragraph C?",
+            "options": [
+              "Seafloor extraction is significantly cheaper than recycling old batteries",
+              "Mining crusts can supply battery metals without causing terrestrial deforestation",
+              "Volcanic heat at vents can be harnessed to power mining vessels",
+              "Commercial dredging stimulates faster growth of deep-sea corals"
+            ],
+            "correctAnswer": "Mining crusts can supply battery metals without causing terrestrial deforestation",
+            "explanation": "Đoạn [C]: 'Deep-sea mining firms contend that harvesting these mineral-rich crusts could supply essential metals for electric-vehicle batteries while avoiding the deforestation and community displacement associated with open-pit terrestrial mining.'",
+            "hint": "Xem lập luận của 'Deep-sea mining firms' ở cuối đoạn [C]."
+          },
+          {
+            "id": "ielts-2025-01-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Why are marine ecologists particularly alarmed by sediment plumes in Paragraph D?",
+            "options": [
+              "They can drift long distances and suffocate slow-growing seafloor organisms",
+              "They trigger underwater earthquakes along active tectonic plates",
+              "They block sunlight needed by surface phytoplankton blooms",
+              "They corrode robotic mining equipment within a few days"
+            ],
+            "correctAnswer": "They can drift long distances and suffocate slow-growing seafloor organisms",
+            "explanation": "Đoạn [D] nêu rõ: 'kick up fine sediment plumes that can travel tens of kilometres, choking slow-growing corals and filter-feeding sponges.'",
+            "hint": "Tìm tác hại của 'fine sediment plumes' trong đoạn [D]."
+          },
+          {
+            "id": "ielts-2025-01-q16",
+            "number": 16,
+            "type": "fill_blank",
+            "prompt": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage.\nWhen scalding vent water meets freezing ocean water, metals settle on the seabed as dense ______.",
+            "correctAnswer": "polymetallic sulfides",
+            "acceptableAnswers": ["polymetallic sulfides", "Polymetallic sulfides"],
+            "explanation": "Đoạn [C] viết: 'dissolved copper, cobalt, and zinc precipitate onto the seafloor as dense polymetallic sulfides.'",
+            "hint": "Tìm cụm 2 từ ngay sau 'as dense...' ở đoạn [C]."
+          },
+          {
+            "id": "ielts-2025-01-q17",
+            "number": 17,
+            "type": "fill_blank",
+            "prompt": "Complete the sentence below. Choose NO MORE THAN TWO WORDS from the passage.\nBecause most vent species are still poorly studied, over thirty countries have called for a ______ on commercial seabed mining.",
+            "correctAnswer": "precautionary pause",
+            "acceptableAnswers": ["precautionary pause", "Precautionary pause"],
+            "explanation": "Đoạn [D] nêu chính xác cụm từ: 'over thirty countries have urged a precautionary pause on commercial seabed mining'.",
+            "hint": "Tìm cụm 2 từ sau 'urged a...' ở câu cuối đoạn [D]."
+          },
+          {
+            "id": "ielts-2025-01-q18",
+            "number": 18,
+            "type": "matching",
+            "prompt": "Which paragraph explains the temporary lifespan of hydrothermal vents and how species survive vent extinction?",
+            "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"],
+            "correctAnswer": "Paragraph B",
+            "explanation": "Đoạn [B] mô tả miệng phun là môi trường sống ngắn hạn ('ephemeral habitats' chỉ kéo dài vài thập kỷ) và cách ấu trùng phát tán để tìm miệng phun mới.",
+            "hint": "Tìm đoạn giải thích tính chất tạm thời của miệng phun thủy nhiệt."
+          }
+        ]
+      }
+    ],
+    "writingTask": {
+      "taskType": "Task 2",
+      "prompt": "Some industries argue that mining minerals from the deep seabed is necessary to support green energy technologies, whereas marine scientists warn it could permanently damage fragile ecosystems. Discuss both views and give your own opinion.",
+      "minWords": 250,
+      "suggestedTimeMinutes": 40,
+      "band8Outline": [
+        "Introduction: Frame the dilemma between rising metal demand for clean energy and the fragility of deep-ocean habitats; state your thesis (oppose commercial seabed mining until circular recycling and scientific safeguards are exhausted).",
+        "Body Paragraph 1 (Pro-mining view): Explain industry claims that polymetallic crusts provide high-grade cobalt and copper for EV batteries while sparing tropical forests and human settlements from open-pit mines.",
+        "Body Paragraph 2 (Scientific warning & writer's opinion): Detail irreversible sediment plumes, uncatalogued endemic species, and better alternatives such as urban battery recycling and cobalt-free LFP chemistries.",
+        "Conclusion: Summarize both sides and reiterate that supporting a precautionary pause protects irreplaceable ocean biodiversity without derailing the green transition."
+      ],
+      "keyVocabulary": [
+        { "term": "precautionary principle", "meaning": "nguyên tắc phòng ngừa (tránh rủi ro khi khoa học chưa chắc chắn)" },
+        { "term": "endemic biodiversity", "meaning": "đa dạng sinh học đặc hữu (chỉ tồn tại ở một vùng nhất định)" },
+        { "term": "irreversible ecological harm", "meaning": "tổn hại sinh thái không thể đảo ngược" },
+        { "term": "critical battery metals", "meaning": "kim loại thiết yếu cho sản xuất pin" },
+        { "term": "closed-loop battery recycling", "meaning": "tái chế pin theo vòng tuần hoàn khép kín" }
+      ],
+      "sampleParagraph": "Although proponents of seabed mining rightly highlight the urgent demand for cobalt and copper in renewable energy grids, opening the abyssal ocean to industrial dredging is a short-sighted gamble. Unlike terrestrial forests that can be partially reforested, deep-sea hydrothermal ecosystems harbor slow-growing endemic species—most still uncatalogued—that may take millennia to recover from smothering sediment plumes. More importantly, treating seabed extraction as inevitable overlooks viable alternatives: rapid advances in cobalt-free lithium-iron-phosphate batteries and closed-loop recycling of discarded electronics can satisfy clean-energy targets without risking irreversible ecological harm in humanity's last untouched frontier."
+    }
+  },
+  {
+    "id": "ielts-2025-02",
+    "examType": "ielts",
+    "track": "academic",
+    "year": 2025,
+    "testNumber": 2,
+    "code": "IELTS-2025-T02",
+    "title": "Đề luyện IELTS Academic 2025 — Test 02",
+    "subtitle": "Kinh tế học thời trang tuần hoàn, tái chế sợi và chính sách nhà sản xuất",
+    "theme": "The Economics of Circular Fashion",
+    "difficulty": "Trung bình",
+    "targetScore": "Band 6.5–8.0",
+    "durationMinutes": 30,
+    "totalQuestions": 18,
+    "listeningCount": 8,
+    "readingCount": 10,
+    "hasWritingTask": true,
+    "tags": ["IELTS 2025", "Academic", "Economics", "Sustainability"],
+    "dataFile": "/data/exams/ielts-2025.json",
+    "sections": [
+      {
+        "id": "ielts-2025-02-s1",
+        "skill": "listening",
+        "partLabel": "Listening Part 1: Everyday Dialogue",
+        "title": "Enquiring at ReThread Garment Repair & Rental Studio",
+        "instructions": "Listen to a customer phoning a sustainable fashion studio about altering a winter coat and signing up for a clothing rental membership. Answer Questions 1–4.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Assistant",
+            "gender": "female",
+            "text": "Good afternoon, ReThread Repair and Rental Studio, Priya speaking. How can I help?"
+          },
+          {
+            "speaker": "Customer",
+            "gender": "male",
+            "text": "Hi Priya. I've got a wool coat that needs a new lining, and I'm also curious about your monthly clothing rental membership."
+          },
+          {
+            "speaker": "Assistant",
+            "gender": "female",
+            "text": "Lovely! Let's start with the membership. We offer two tiers: the Pro Wardrobe at sixty-five pounds a month, and our most popular Everyday Capsule plan at 39 pounds a month, which lets you borrow up to four garments at a time."
+          },
+          {
+            "speaker": "Customer",
+            "gender": "male",
+            "text": "39 pounds sounds reasonable. Do I have to pay extra for dry-cleaning between swaps?"
+          },
+          {
+            "speaker": "Assistant",
+            "gender": "female",
+            "text": "Not at all—eco dry-cleaning and minor repairs like replacing loose buttons are completely covered in the monthly fee."
+          },
+          {
+            "speaker": "Customer",
+            "gender": "male",
+            "text": "Brilliant. And how long would the wool coat relining take?"
+          },
+          {
+            "speaker": "Assistant",
+            "gender": "female",
+            "text": "Our standard tailoring turnaround is 5 working days, though we also offer a 48-hour express service for an additional ten pounds."
+          },
+          {
+            "speaker": "Customer",
+            "gender": "male",
+            "text": "Standard is fine. Can I pick up my first rental parcel from the lockers in Alder Arcade?"
+          },
+          {
+            "speaker": "Assistant",
+            "gender": "female",
+            "text": "Yes, just remember to bring photo ID for the desk attendant on your very first pickup—after that, you can unlock the lockers directly with our app."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2025-02-q1",
+            "number": 1,
+            "type": "fill_blank",
+            "prompt": "Complete the service note. Write ONE WORD AND/OR A NUMBER.\nMonthly price of the Everyday Capsule rental plan: £______",
+            "correctAnswer": "39",
+            "acceptableAnswers": ["39", "£39", "39 pounds", "thirty-nine", "thirty nine"],
+            "explanation": "Nhân viên báo giá gói Everyday Capsule là £39/tháng: 'our most popular Everyday Capsule plan at 39 pounds a month'. (Tránh nhầm với gói Pro Wardrobe £65).",
+            "hint": "Phân biệt gói Pro Wardrobe (£65) và gói Everyday Capsule."
+          },
+          {
+            "id": "ielts-2025-02-q2",
+            "number": 2,
+            "type": "fill_blank",
+            "prompt": "Complete the service note. Write ONE WORD AND/OR A NUMBER.\nStandard turnaround time for coat alterations: ______ working days",
+            "correctAnswer": "5",
+            "acceptableAnswers": ["5", "five", "Five"],
+            "explanation": "Nhân viên cho biết thời gian sửa tiêu chuẩn là 5 ngày làm việc: 'Our standard tailoring turnaround is 5 working days'.",
+            "hint": "Chú ý phân biệt dịch vụ tiêu chuẩn với dịch vụ nhanh 48 giờ."
+          },
+          {
+            "id": "ielts-2025-02-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Which service is included at no extra cost in the monthly rental fee?",
+            "options": [
+              "Express 48-hour coat relining",
+              "Eco dry-cleaning and minor button repairs",
+              "Unlimited home courier deliveries",
+              "Custom tailoring on newly purchased coats"
+            ],
+            "correctAnswer": "Eco dry-cleaning and minor button repairs",
+            "explanation": "Priya xác nhận: 'eco dry-cleaning and minor repairs like replacing loose buttons are completely covered in the monthly fee.'",
+            "hint": "Nghe phần trả lời cho câu hỏi về phí giặt khô."
+          },
+          {
+            "id": "ielts-2025-02-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "What must new members show when collecting their first rental parcel at Alder Arcade?",
+            "options": [
+              "A printed membership receipt",
+              "A recent bank statement",
+              "A form of photo identification",
+              "A refundable security deposit in cash"
+            ],
+            "correctAnswer": "A form of photo identification",
+            "explanation": "Lượt thoại cuối dặn rõ: 'just remember to bring photo ID for the desk attendant on your very first pickup'.",
+            "hint": "Nghe yêu cầu cho lần lấy đồ đầu tiên ('very first pickup')."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2025-02-s2",
+        "skill": "listening",
+        "partLabel": "Listening Part 4: Lecture / Briefing",
+        "title": "The Unit Economics of Circular Fashion",
+        "instructions": "Listen to an economics lecture examining the financial and technical hurdles facing circular clothing businesses. Answer Questions 5–8.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "Circular fashion aims to keep garments in circulation through resale, rental, and recycling—yet scaling these models profitably remains surprisingly difficult in an industry built on cheap virgin polyester."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "Consider textile recycling first. Industry audits indicate that less than 1% of discarded clothing worldwide is currently recycled into new garments of equivalent quality; most collected clothes are downcycled into industrial rags or mattress insulation."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "The biggest technical bottleneck is blended fabrics—such as cotton woven with stretchy elastane—whose tightly intertwined fibers cannot be separated cheaply through mechanical shredding."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "Meanwhile, online resale platforms wrestle with stubborn reverse-logistics costs. Unlike traditional retailers shipping ten thousand identical T-shirts, a second-hand platform must inspect, steam, measure, and photograph every single used item individually, which eats heavily into profit margins."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "That is why economists increasingly point to Extended Producer Responsibility schemes in Europe, which charge fashion brands higher disposal fees when garments are flimsy or hard to recycle, directly rewarding durable design."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2025-02-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "Why do second-hand clothing platforms struggle to achieve high profit margins?",
+            "options": [
+              "Consumers refuse to purchase pre-owned designer items online",
+              "Each unique returned garment requires labor-intensive individual processing",
+              "Shipping couriers charge double rates for recycled packaging",
+              "European laws ban online resale of synthetic polyester clothing"
+            ],
+            "correctAnswer": "Each unique returned garment requires labor-intensive individual processing",
+            "explanation": "Giảng viên giải thích: 'a second-hand platform must inspect, steam, measure, and photograph every single used item individually, which eats heavily into profit margins.'",
+            "hint": "Nghe phần giải thích về 'reverse-logistics costs' ở đoạn thứ tư."
+          },
+          {
+            "id": "ielts-2025-02-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "How do Extended Producer Responsibility schemes incentivize better clothing design?",
+            "options": [
+              "By banning the import of cotton from outside Europe",
+              "By subsidizing consumer subscriptions to rental apps",
+              "By charging brands higher fees for fragile, unrecyclable garments",
+              "By requiring retailers to repair competitor brands for free"
+            ],
+            "correctAnswer": "By charging brands higher fees for fragile, unrecyclable garments",
+            "explanation": "Cuối bài giảng nêu rõ: 'charge fashion brands higher disposal fees when garments are flimsy or hard to recycle, directly rewarding durable design.'",
+            "hint": "Nghe cách chính sách EPR áp phí lên các thương hiệu ở lượt cuối."
+          },
+          {
+            "id": "ielts-2025-02-q7",
+            "number": 7,
+            "type": "fill_blank",
+            "prompt": "Complete the lecture note. Write ONE WORD AND/OR A NUMBER.\nWorldwide, less than ______ of discarded clothing is recycled back into garments of equivalent quality.",
+            "correctAnswer": "1%",
+            "acceptableAnswers": ["1%", "1 percent", "1 per cent", "one percent", "one per cent", "1"],
+            "explanation": "Bài giảng trích số liệu kiểm toán ngành: 'less than 1% of discarded clothing worldwide is currently recycled into new garments of equivalent quality'.",
+            "hint": "Nghe con số phần trăm cực nhỏ ở đoạn thứ hai."
+          },
+          {
+            "id": "ielts-2025-02-q8",
+            "number": 8,
+            "type": "fill_blank",
+            "prompt": "Complete the lecture note. Write ONE WORD ONLY.\nMechanical recyclers struggle most with ______ fabrics such as cotton mixed with elastane.",
+            "correctAnswer": "blended",
+            "acceptableAnswers": ["blended", "Blended"],
+            "explanation": "Đoạn thứ ba chỉ rõ nút thắt kỹ thuật: 'The biggest technical bottleneck is blended fabrics—such as cotton woven with stretchy elastane'.",
+            "hint": "Tìm tính từ đứng ngay trước từ 'fabrics' chỉ vải sợi pha trộn."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2025-02-s3",
+        "skill": "reading",
+        "partLabel": "Reading Passage",
+        "title": "Beyond Fast Fashion: Can Circular Business Models Balance Profit and Sustainability?",
+        "instructions": "Read the passage carefully and answer Questions 9–18.",
+        "passageTitle": "Beyond Fast Fashion: Can Circular Business Models Balance Profit and Sustainability?",
+        "passageType": "Academic Passage",
+        "passage": "[A] Over the past two decades, ultra-fast fashion doubled global garment output while halving the average number of times an item is worn before being discarded. Anchored in low-cost petroleum-based polyester and weekly micro-trends, this linear 'take-make-dispose' system now generates an estimated 92 million tonnes of textile waste annually, the overwhelming majority of which is landfilled or incinerated rather than converted back into wearable cloth.\n\n[B] Circular fashion initiatives—spanning peer-to-peer resale, subscription rental, and brand-backed mending—seek to break the link between corporate revenue and virgin resource extraction. In practice, however, financial viability has lagged behind environmental enthusiasm. While conventional retailers achieve economies of scale by dispatching thousands of identical shirts from automated warehouses, circular operators face steep reverse-logistics outlays: every returned coat or dress must be authenticated, sanitized, repaired, photographed, and re-catalogued as a single stock-keeping unit.\n\n[C] Emerging sorting and chemical technologies are gradually narrowing these operational deficits. Near-infrared optical scanners can now identify fiber compositions on moving conveyor belts in milliseconds, while enzymatic recycling selectively dissolves cotton-polyester blends into virgin-grade monomers without shortening fiber strength. Nevertheless, commercial-scale plants struggle to operate at full capacity because fragmented municipal collection bins still deliver contaminated, inconsistent textile feedstock.\n\n[D] Consequently, many industrial economists argue that voluntary corporate pledges cannot scale circularity while newly minted synthetic yarn remains artificially cheap. Mandatory eco-modulated fees—levying higher end-of-life charges on short-lived, mixed-fiber garments—paired with digital product passports that disclose exact fabric chemistry could realign market prices. Once durability lowers regulatory costs, designing clothes for longevity and easy disassembly shifts from a niche marketing slogan into sound economic strategy.",
+        "questions": [
+          {
+            "id": "ielts-2025-02-q9",
+            "number": 9,
+            "type": "true_false_ng",
+            "prompt": "Global clothing production has doubled over the last twenty years even though garments are worn half as often on average.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Câu đầu đoạn [A] nêu đúng cả hai dữ kiện: 'ultra-fast fashion doubled global garment output while halving the average number of times an item is worn before being discarded.'",
+            "hint": "Đọc câu mở đầu của đoạn [A]."
+          },
+          {
+            "id": "ielts-2025-02-q10",
+            "number": 10,
+            "type": "true_false_ng",
+            "prompt": "Most circular fashion operators currently enjoy lower warehouse handling costs than conventional retailers.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [B] chỉ ra ngược lại: nhà bán lẻ truyền thống đạt lợi thế quy mô nhờ kho tự động cho hàng giống hệt nhau, còn mô hình tuần hoàn tốn 'steep reverse-logistics outlays' vì phải xử lý từng món riêng lẻ.",
+            "hint": "So sánh chi phí vận hành kho của hai mô hình trong đoạn [B]."
+          },
+          {
+            "id": "ielts-2025-02-q11",
+            "number": 11,
+            "type": "true_false_ng",
+            "prompt": "Enzymatic recycling plants are currently more widespread in Asia than in Europe.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "NOT GIVEN",
+            "explanation": "Đoạn [C] mô tả cơ chế hoạt động và hạn chế nguồn nguyên liệu đầu vào của 'enzymatic recycling', nhưng không hề so sánh mức độ phổ biến giữa châu Á và châu Âu.",
+            "hint": "Kiểm tra xem đoạn [C] có nhắc tới châu Á hay châu Âu không."
+          },
+          {
+            "id": "ielts-2025-02-q12",
+            "number": 12,
+            "type": "true_false_ng",
+            "prompt": "Economists believe voluntary brand sustainability promises alone are insufficient while virgin synthetics remain cheap.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Câu đầu đoạn [D]: 'many industrial economists argue that voluntary corporate pledges cannot scale circularity while newly minted synthetic yarn remains artificially cheap.'",
+            "hint": "Đọc câu đầu của đoạn [D]."
+          },
+          {
+            "id": "ielts-2025-02-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "Why does Paragraph B describe circular fashion logistics as expensive?",
+            "options": [
+              "Returned clothes must be shipped overseas for authentication",
+              "Every used item must be inspected, cleaned, and listed individually",
+              "Rental subscribers frequently fail to return winter coats on time",
+              "Automated warehouses cannot store natural wool or cotton garments"
+            ],
+            "correctAnswer": "Every used item must be inspected, cleaned, and listed individually",
+            "explanation": "Đoạn [B] giải thích: 'every returned coat or dress must be authenticated, sanitized, repaired, photographed, and re-catalogued as a single stock-keeping unit.'",
+            "hint": "Tìm cụm giải thích ngay sau 'steep reverse-logistics outlays' ở đoạn [B]."
+          },
+          {
+            "id": "ielts-2025-02-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "What prevents commercial-scale textile recycling plants from running at full capacity in Paragraph C?",
+            "options": [
+              "Optical scanners cannot detect synthetic polyester fibers",
+              "Enzymatic processes shorten yarn length too severely",
+              "Municipal collection systems supply dirty, inconsistent textile volumes",
+              "Clothing brands refuse to purchase recycled monomers"
+            ],
+            "correctAnswer": "Municipal collection systems supply dirty, inconsistent textile volumes",
+            "explanation": "Cuối đoạn [C]: 'struggle to operate at full capacity because fragmented municipal collection bins still deliver contaminated, inconsistent textile feedstock.'",
+            "hint": "Đọc câu bắt đầu bằng 'Nevertheless' ở cuối đoạn [C]."
+          },
+          {
+            "id": "ielts-2025-02-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "According to Paragraph D, what role would digital product passports serve?",
+            "options": [
+              "Tracking how many times shoppers wear a rented garment",
+              "Recording exact fiber composition to support sorting and regulation",
+              "Verifying that retail staff receive fair hourly wages",
+              "Offering automatic loyalty discounts on new synthetic clothing"
+            ],
+            "correctAnswer": "Recording exact fiber composition to support sorting and regulation",
+            "explanation": "Đoạn [D] nêu rõ: 'digital product passports that disclose exact fabric chemistry could realign market prices.'",
+            "hint": "Tìm mệnh đề quan hệ mô tả chức năng của 'digital product passports' ở đoạn [D]."
+          },
+          {
+            "id": "ielts-2025-02-q16",
+            "number": 16,
+            "type": "fill_blank",
+            "prompt": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage.\nUnlike mechanical shredding, ______ breaks down cotton-polyester blends into virgin-grade monomers without weakening fiber strength.",
+            "correctAnswer": "enzymatic recycling",
+            "acceptableAnswers": ["enzymatic recycling", "Enzymatic recycling"],
+            "explanation": "Đoạn [C] ghi rõ: 'while enzymatic recycling selectively dissolves cotton-polyester blends into virgin-grade monomers without shortening fiber strength.'",
+            "hint": "Tìm cụm 2 từ chỉ phương pháp tái chế bằng enzyme trong đoạn [C]."
+          },
+          {
+            "id": "ielts-2025-02-q17",
+            "number": 17,
+            "type": "fill_blank",
+            "prompt": "Complete the sentence below. Choose NO MORE THAN TWO WORDS from the passage.\nAlongside eco-modulated fees, economists propose introducing digital ______ that reveal a garment's exact fabric chemistry.",
+            "correctAnswer": "product passports",
+            "acceptableAnswers": ["product passports", "Product passports"],
+            "explanation": "Đoạn [D] viết: 'paired with digital product passports that disclose exact fabric chemistry'.",
+            "hint": "Tìm 2 từ đứng ngay sau 'digital' ở đoạn [D]."
+          },
+          {
+            "id": "ielts-2025-02-q18",
+            "number": 18,
+            "type": "matching",
+            "prompt": "Which paragraph discusses new optical sorting and chemical recycling breakthroughs alongside their feedstock challenges?",
+            "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"],
+            "correctAnswer": "Paragraph C",
+            "explanation": "Đoạn [C] phân tích máy quét quang học cận hồng ngoại, tái chế bằng enzyme và vấn đề nguồn nguyên liệu đầu vào ('textile feedstock') không đồng nhất.",
+            "hint": "Tìm đoạn tập trung vào công nghệ phân loại và tái chế hóa học."
+          }
+        ]
+      }
+    ],
+    "writingTask": {
+      "taskType": "Task 2",
+      "prompt": "Fast fashion makes trendy clothing affordable for millions of consumers, yet it generates enormous textile waste. Should governments impose strict environmental taxes on disposable clothing brands, or is educating consumers to buy less a more effective solution?",
+      "minWords": 250,
+      "suggestedTimeMinutes": 40,
+      "band8Outline": [
+        "Introduction: Contrast the accessibility of fast fashion with its environmental toll; present a clear thesis (regulatory eco-taxes are essential to shift industry economics, while consumer education plays a vital supporting role).",
+        "Body Paragraph 1 (Why regulation and eco-taxes must lead): Explain how cheap virgin synthetics distort market prices; eco-modulated taxes force brands to internalize waste costs, invest in durability, and fund recycling infrastructure.",
+        "Body Paragraph 2 (Value and limits of consumer education): Acknowledge that awareness campaigns foster resale and repair habits, but argue that price-sensitive shoppers cannot shoulder the entire burden without fairer retail pricing.",
+        "Conclusion: Conclude that pairing mandatory producer levies with public education tackles both supply-side incentives and demand-side habits."
+      ],
+      "keyVocabulary": [
+        { "term": "linear take-make-dispose model", "meaning": "mô hình kinh tế tuyến tính khai thác – sản xuất – vứt bỏ" },
+        { "term": "eco-modulated levies", "meaning": "thuế/phí môi trường điều chỉnh theo mức độ thân thiện sinh thái" },
+        { "term": "internalize environmental costs", "meaning": "tính đủ chi phí môi trường vào giá thành sản phẩm" },
+        { "term": "planned obsolescence", "meaning": "sự lỗi thời có chủ đích (thiết kế nhanh hỏng để mua mới)" },
+        { "term": "conscious consumption", "meaning": "tiêu dùng có ý thức, bền vững" }
+      ],
+      "sampleParagraph": "While public awareness campaigns can encourage more conscious consumption, environmental taxes on fast-fashion producers are far more decisive in curbing textile waste. As long as petroleum-based polyester remains artificially inexpensive and brands face no penalty for unrecyclable blends, even well-informed shoppers on tight budgets will struggle to justify pricier sustainable garments. By introducing eco-modulated levies—charging higher fees on flimsy, short-lived items while rewarding durable, mono-material designs—governments force corporations to internalize environmental costs at the design stage. Revenue from these taxes can simultaneously subsidize automated sorting plants and local repair networks, transforming circular fashion from an elite preference into the mainstream default."
+    }
+  },
+  {
+    "id": "ielts-2025-03",
+    "examType": "ielts",
+    "track": "academic",
+    "year": 2025,
+    "testNumber": 3,
+    "code": "IELTS-2025-T03",
+    "title": "Đề luyện IELTS Academic 2025 — Test 03",
+    "subtitle": "Ngôn ngữ có nguy cơ tuyệt chủng, tri thức bản địa và truyền thống truyền miệng",
+    "theme": "Endangered Languages & Oral Traditions",
+    "difficulty": "Nâng cao",
+    "targetScore": "Band 7.0–8.5",
+    "durationMinutes": 30,
+    "totalQuestions": 18,
+    "listeningCount": 8,
+    "readingCount": 10,
+    "hasWritingTask": true,
+    "tags": ["IELTS 2025", "Academic", "Linguistics", "Culture"],
+    "dataFile": "/data/exams/ielts-2025.json",
+    "sections": [
+      {
+        "id": "ielts-2025-03-s1",
+        "skill": "listening",
+        "partLabel": "Listening Part 1: Everyday Dialogue",
+        "title": "Arranging Access to a Regional Oral History Archive",
+        "instructions": "Listen to a linguistics researcher calling a regional sound archive to book listening time for historical oral-tradition recordings. Answer Questions 1–4.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Archivist",
+            "gender": "male",
+            "text": "Northern Regional Oral History Archive, Marcus speaking. How can I assist you?"
+          },
+          {
+            "speaker": "Researcher",
+            "gender": "female",
+            "text": "Hello Marcus, I'm Dr. Mei Lin from the linguistics department. I'd like to reserve a listening booth this Thursday morning to review your coastal storytelling collection."
+          },
+          {
+            "speaker": "Archivist",
+            "gender": "male",
+            "text": "Certainly, Dr. Lin. Just note our reading room opens at 9:30 on weekdays—earlier than the ten o'clock weekend schedule. Which specific recordings are you hoping to consult?"
+          },
+          {
+            "speaker": "Researcher",
+            "gender": "female",
+            "text": "I'm tracing seasonal fishing songs recorded during the 1968 field survey. Would I be able to inspect the original reel-to-reel magnetic tapes?"
+          },
+          {
+            "speaker": "Archivist",
+            "gender": "male",
+            "text": "Because magnetic tape from that era degrades rapidly when replayed, originals are kept in cold storage. However, we have high-resolution digitized audio files ready in Listening Booth B."
+          },
+          {
+            "speaker": "Researcher",
+            "gender": "female",
+            "text": "Digitized copies are actually even easier to annotate. Can I quote short passages from the transcripts in an upcoming journal article?"
+          },
+          {
+            "speaker": "Archivist",
+            "gender": "male",
+            "text": "You're welcome to listen for private study, but publishing verbatim excerpts requires written permission from the community elders' council—I can email you their consent form right away."
+          },
+          {
+            "speaker": "Researcher",
+            "gender": "female",
+            "text": "Please do, Marcus. Thank you so much for your help."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2025-03-q1",
+            "number": 1,
+            "type": "fill_blank",
+            "prompt": "Complete the archive booking note. Write ONE WORD AND/OR A NUMBER.\nReading room opening time on weekdays: ______",
+            "correctAnswer": "9:30",
+            "acceptableAnswers": ["9:30", "9:30 am", "9:30 a.m.", "9.30", "nine thirty", "half past nine"],
+            "explanation": "Nhân viên lưu trữ thông báo giờ mở cửa ngày thường là 9:30 (tránh nhầm với 10:00 cuối tuần): 'our reading room opens at 9:30 on weekdays'.",
+            "hint": "Phân biệt giờ mở cửa ngày thường ('weekdays') và cuối tuần ('weekend')."
+          },
+          {
+            "id": "ielts-2025-03-q2",
+            "number": 2,
+            "type": "fill_blank",
+            "prompt": "Complete the archive booking note. Write ONE NUMBER ONLY.\nYear of the field survey recordings requested: ______",
+            "correctAnswer": "1968",
+            "acceptableAnswers": ["1968"],
+            "explanation": "Nhà nghiên cứu nêu rõ năm thực hiện khảo sát thực địa: 'seasonal fishing songs recorded during the 1968 field survey.'",
+            "hint": "Nghe năm gồm 4 chữ số của bộ băng ghi âm khảo sát thực địa."
+          },
+          {
+            "id": "ielts-2025-03-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Why will Dr. Lin listen to digitized files rather than the original magnetic tapes?",
+            "options": [
+              "The original tapes were lent to another university",
+              "Replaying aging magnetic tape causes rapid physical deterioration",
+              "Listening Booth B lacks functioning reel-to-reel playback decks",
+              "The digitized files already include English translations"
+            ],
+            "correctAnswer": "Replaying aging magnetic tape causes rapid physical deterioration",
+            "explanation": "Marcus giải thích: 'Because magnetic tape from that era degrades rapidly when replayed, originals are kept in cold storage.'",
+            "hint": "Nghe lý do băng gốc phải giữ trong kho lạnh ('degrades rapidly')."
+          },
+          {
+            "id": "ielts-2025-03-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "What must Dr. Lin obtain before quoting verbatim transcript excerpts in a published article?",
+            "options": [
+              "A commercial copyright license from the archive director",
+              "Written approval from the community elders' council",
+              "Proof of institutional funding from her university",
+              "Signed clearance from the original 1968 field researcher"
+            ],
+            "correctAnswer": "Written approval from the community elders' council",
+            "explanation": "Marcus nhấn mạnh: \"publishing verbatim excerpts requires written permission from the community elders' council\".",
+            "hint": "Nghe yêu cầu pháp lý/đạo đức khi trích dẫn xuất bản ở lượt gần cuối."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2025-03-s2",
+        "skill": "listening",
+        "partLabel": "Listening Part 4: Lecture / Briefing",
+        "title": "Why Oral Traditions Matter in Language Revitalization",
+        "instructions": "Listen to a sociolinguistics lecture on endangered languages and community-led revitalization strategies. Answer Questions 5–8.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "Of the roughly seven thousand languages spoken worldwide today, linguists classify nearly forty percent as endangered—meaning fewer and fewer children are acquiring them naturally at home."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "When an unwritten minority language falls silent, humanity loses more than distinctive verb tenses. Oral traditions—proverbs, navigation chants, and seasonal stories—encode centuries of localized ecological knowledge, from tide patterns to medicinal plant preparation."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "During the twentieth century, outside scholars practiced 'salvage linguistics', racing to compile printed dictionaries before the last fluent elders passed away. Yet books sitting on library shelves almost never turned silent languages back into living conversation."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "Modern revitalization therefore shifts focus toward intergenerational transmission. A landmark model is New Zealand's Māori Kōhanga Reo—literally 'language nests'—early-childhood centres where fluent grandparents speak exclusively in the heritage tongue with toddlers throughout daily play and meals."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "Combined with bilingual primary schools and community radio, such immersion spaces restore both fluency and pride, demonstrating that revitalization succeeds best when led from within the community."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2025-03-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "What limitation of twentieth-century 'salvage linguistics' does the lecturer highlight?",
+            "options": [
+              "Scholars refused to work with older community speakers",
+              "Printed dictionaries alone rarely restored active everyday fluency",
+              "Early audio recorders failed to capture tonal pronunciation",
+              "Governments banned universities from storing minority word lists"
+            ],
+            "correctAnswer": "Printed dictionaries alone rarely restored active everyday fluency",
+            "explanation": "Giảng viên nhận xét: 'books sitting on library shelves almost never turned silent languages back into living conversation.'",
+            "hint": "Nghe câu nhận xét bắt đầu bằng 'Yet' sau khi nhắc đến 'salvage linguistics'."
+          },
+          {
+            "id": "ielts-2025-03-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "How do Māori Kōhanga Reo centres promote language survival?",
+            "options": [
+              "By translating classic European novels into indigenous dialects",
+              "By training university linguists to document adult grammar rules",
+              "By immersing toddlers in daily heritage-language interaction with fluent elders",
+              "By replacing spoken storytelling with automated smartphone apps"
+            ],
+            "correctAnswer": "By immersing toddlers in daily heritage-language interaction with fluent elders",
+            "explanation": "Đoạn thứ tư mô tả: 'early-childhood centres where fluent grandparents speak exclusively in the heritage tongue with toddlers throughout daily play and meals.'",
+            "hint": "Nghe cách hoạt động của 'language nests' ở đoạn thứ tư."
+          },
+          {
+            "id": "ielts-2025-03-q7",
+            "number": 7,
+            "type": "fill_blank",
+            "prompt": "Complete the lecture note. Write ONE WORD ONLY.\nMinority proverbs and seasonal stories often preserve centuries of localized ______ knowledge.",
+            "correctAnswer": "ecological",
+            "acceptableAnswers": ["ecological", "Ecological"],
+            "explanation": "Đoạn thứ hai nêu chính xác: 'encode centuries of localized ecological knowledge, from tide patterns to medicinal plant preparation.'",
+            "hint": "Tìm tính từ đứng giữa 'localized' và 'knowledge'."
+          },
+          {
+            "id": "ielts-2025-03-q8",
+            "number": 8,
+            "type": "fill_blank",
+            "prompt": "Complete the lecture note. Write ONE WORD ONLY.\nEarly-childhood heritage immersion centres modeled on New Zealand's Māori programme are known as language ______.",
+            "correctAnswer": "nests",
+            "acceptableAnswers": ["nests", "Nests"],
+            "explanation": "Giảng viên dịch nghĩa thuật ngữ: \"New Zealand's Māori Kōhanga Reo—literally 'language nests'\".",
+            "hint": "Từ đứng ngay sau 'language' trong nghĩa tiếng Anh của Kōhanga Reo."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2025-03-s3",
+        "skill": "reading",
+        "partLabel": "Reading Passage",
+        "title": "Voices on the Brink: Oral Traditions and the Science of Language Survival",
+        "instructions": "Read the passage carefully and answer Questions 9–18.",
+        "passageTitle": "Voices on the Brink: Oral Traditions and the Science of Language Survival",
+        "passageType": "Academic Passage",
+        "passage": "[A] Linguists estimate that humanity currently speaks around 7,000 distinct languages, yet nearly half could stop being passed on to children before the end of this century. Rural-to-urban migration, standardized national curricula, and the ubiquity of global digital media steadily pressure minority parents to prioritize dominant commercial tongues. Once intergenerational transmission breaks in the home, millennia of unique linguistic evolution can vanish within just two generations.\n\n[B] What disappears alongside an endangered tongue reaches far beyond grammar and phonology. Ethnobotanists working across Amazonian and Pacific islands found that over 75 percent of documented indigenous medicinal plant uses exist exclusively in minority languages, often encoded within rhythmic chants and seasonal stories. Unlike static written reference books, oral traditions weave ecological calendars, star-based navigation, and community ethics into adaptive performances anchored to specific landscapes.\n\n[C] For much of the past century, outside academics responded to language decline through 'documentary preservation'—compiling phonetic dictionaries and archival recordings before last speakers died. Although indispensable for historical scholarship, static archives seldom resurrect spoken vitality on their own. By contrast, community-led immersion projects—exemplified by New Zealand's Māori Kōhanga Reo and Wales's nationwide bilingual schooling—prove that elevating social prestige and everyday utility, rather than archiving alone, sustains living languages.\n\n[D] Digital technologies now exert an ambivalent influence on revitalization. Short-form social media videos and speech-recognition tutors enable dispersed urban youths to practice pronunciation and coin playful modern slang in ancestral tongues, dispelling the stereotype that heritage speech belongs solely to the past. Yet indigenous scholars caution that training commercial AI voice models without strict community data sovereignty risks appropriating sacred oral narratives; durable survival therefore hinges on leaving governance firmly in speakers' hands.",
+        "questions": [
+          {
+            "id": "ielts-2025-03-q9",
+            "number": 9,
+            "type": "true_false_ng",
+            "prompt": "When parents stop speaking an ancestral language to their children at home, the language can disappear within two generations.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Câu cuối đoạn [A] xác nhận: 'Once intergenerational transmission breaks in the home, millennia of unique linguistic evolution can vanish within just two generations.'",
+            "hint": "Đọc câu cuối cùng của đoạn [A]."
+          },
+          {
+            "id": "ielts-2025-03-q10",
+            "number": 10,
+            "type": "true_false_ng",
+            "prompt": "Most indigenous medicinal plant knowledge documented by ethnobotanists has already been preserved in dominant global languages.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [B] nêu ngược lại: 'over 75 percent of documented indigenous medicinal plant uses exist exclusively in minority languages'.",
+            "hint": "Kiểm tra tỷ lệ phần trăm trong đoạn [B]."
+          },
+          {
+            "id": "ielts-2025-03-q11",
+            "number": 11,
+            "type": "true_false_ng",
+            "prompt": "Wales invested a larger share of its national education budget in bilingual schooling than New Zealand did.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "NOT GIVEN",
+            "explanation": "Đoạn [C] dẫn cả New Zealand và Wales làm ví dụ thành công cho giáo dục nhúng/song ngữ nhưng không hề so sánh tỷ lệ ngân sách giáo dục giữa hai nơi.",
+            "hint": "Tìm xem bài có nhắc đến ngân sách giáo dục của Wales và New Zealand không."
+          },
+          {
+            "id": "ielts-2025-03-q12",
+            "number": 12,
+            "type": "true_false_ng",
+            "prompt": "Social media can help young people living away from ancestral homelands keep heritage languages relevant to modern life.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Đoạn [D] nêu rõ: 'Short-form social media videos and speech-recognition tutors enable dispersed urban youths to practice pronunciation and coin playful modern slang in ancestral tongues, dispelling the stereotype that heritage speech belongs solely to the past.'",
+            "hint": "Đọc câu thứ hai của đoạn [D]."
+          },
+          {
+            "id": "ielts-2025-03-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "How do oral traditions differ from static written encyclopedias according to Paragraph B?",
+            "options": [
+              "They record only grammatical rules rather than botanical facts",
+              "They integrate ecological, navigational, and ethical knowledge into adaptive performances",
+              "They can be translated effortlessly into global trade languages",
+              "They require formal classroom training to memorize accurately"
+            ],
+            "correctAnswer": "They integrate ecological, navigational, and ethical knowledge into adaptive performances",
+            "explanation": "Cuối đoạn [B]: 'Unlike static written reference books, oral traditions weave ecological calendars, star-based navigation, and community ethics into adaptive performances anchored to specific landscapes.'",
+            "hint": "Đọc câu so sánh bắt đầu bằng 'Unlike static written reference books...' ở đoạn [B]."
+          },
+          {
+            "id": "ielts-2025-03-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "What conclusion does the writer draw from the Māori and Welsh examples in Paragraph C?",
+            "options": [
+              "Academic dictionaries are unnecessary for linguistic research",
+              "Raising a language's prestige and daily usefulness is essential to keep it alive",
+              "Bilingual education works only in small island nations",
+              "Language revival depends primarily on banning foreign media"
+            ],
+            "correctAnswer": "Raising a language's prestige and daily usefulness is essential to keep it alive",
+            "explanation": "Cuối đoạn [C] khẳng định: 'prove that elevating social prestige and everyday utility, rather than archiving alone, sustains living languages.'",
+            "hint": "Tìm động từ 'prove that...' ở câu cuối đoạn [C]."
+          },
+          {
+            "id": "ielts-2025-03-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "What ethical concern about AI speech tools is raised in Paragraph D?",
+            "options": [
+              "Voice apps are too expensive for rural schools to license",
+              "Commercial AI models may exploit sacred stories without community control",
+              "Automated pronunciation tools encourage outdated formal vocabulary",
+              "Urban teenagers prefer typing to speaking minority languages"
+            ],
+            "correctAnswer": "Commercial AI models may exploit sacred stories without community control",
+            "explanation": "Câu cuối đoạn [D]: 'training commercial AI voice models without strict community data sovereignty risks appropriating sacred oral narratives'.",
+            "hint": "Đọc câu bắt đầu bằng 'Yet indigenous scholars caution...' ở đoạn [D]."
+          },
+          {
+            "id": "ielts-2025-03-q16",
+            "number": 16,
+            "type": "fill_blank",
+            "prompt": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage.\nTraditional academic efforts to record word lists and audio files for university archives are referred to as ______.",
+            "correctAnswer": "documentary preservation",
+            "acceptableAnswers": ["documentary preservation", "Documentary preservation"],
+            "explanation": "Câu đầu đoạn [C]: \"outside academics responded to language decline through 'documentary preservation'—compiling phonetic dictionaries and archival recordings\".",
+            "hint": "Tìm cụm 2 từ trong dấu nháy đơn ở câu đầu đoạn [C]."
+          },
+          {
+            "id": "ielts-2025-03-q17",
+            "number": 17,
+            "type": "fill_blank",
+            "prompt": "Complete the sentence below. Choose NO MORE THAN TWO WORDS from the passage.\nIndigenous scholars warn that building commercial voice AI without community ______ could lead to the misuse of sacred oral narratives.",
+            "correctAnswer": "data sovereignty",
+            "acceptableAnswers": ["data sovereignty", "Data sovereignty"],
+            "explanation": "Đoạn [D] viết: 'training commercial AI voice models without strict community data sovereignty risks appropriating sacred oral narratives'.",
+            "hint": "Tìm cụm 2 từ đứng ngay sau 'strict community...' ở đoạn [D]."
+          },
+          {
+            "id": "ielts-2025-03-q18",
+            "number": 18,
+            "type": "matching",
+            "prompt": "Which paragraph weighs both the creative benefits and governance risks of modern digital tools for heritage languages?",
+            "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"],
+            "correctAnswer": "Paragraph D",
+            "explanation": "Đoạn [D] bàn về tác động hai mặt ('ambivalent influence') của công nghệ số: vừa giúp giới trẻ thực hành qua mạng xã hội, vừa đặt ra rủi ro về chủ quyền dữ liệu với AI thương mại.",
+            "hint": "Tìm đoạn phân tích cả lợi ích lẫn rủi ro đạo đức của công nghệ số và AI."
+          }
+        ]
+      }
+    ],
+    "writingTask": {
+      "taskType": "Task 2",
+      "prompt": "Many minority languages are disappearing every year as global languages dominate education and media. Some people believe governments should spend public money to protect endangered languages, while others argue that having fewer languages makes international communication easier. Discuss both views and give your own opinion.",
+      "minWords": 250,
+      "suggestedTimeMinutes": 40,
+      "band8Outline": [
+        "Introduction: Acknowledge the tension between global linguistic efficiency and cultural/scientific preservation; state a clear opinion (public funding is justified because multilingualism allows citizens to master global tongues without sacrificing heritage languages).",
+        "Body Paragraph 1 (Efficiency argument): Explain why critics favor fewer languages—lower translation costs in commerce, seamless scientific collaboration, and broader job mobility for rural youth.",
+        "Body Paragraph 2 (Preservation argument & writer's stance): Argue that losing minority languages erases irreplaceable botanical/ecological knowledge and community identity; show that bilingual schooling achieves both global access and cultural continuity.",
+        "Conclusion: Conclude that linguistic diversity and global communication are not mutually exclusive, making targeted state support for community-led bilingual programs a wise investment."
+      ],
+      "keyVocabulary": [
+        { "term": "intergenerational transmission", "meaning": "sự truyền thụ giữa các thế hệ" },
+        { "term": "linguistic homogenization", "meaning": "sự đồng nhất hóa ngôn ngữ" },
+        { "term": "irreplaceable ecological knowledge", "meaning": "tri thức sinh thái không thể thay thế" },
+        { "term": "false dichotomy", "meaning": "sự phân đôi sai lầm (ép chọn 1 trong 2 dù có thể song hành)" },
+        { "term": "community-led immersion", "meaning": "chương trình nhúng ngôn ngữ do cộng đồng dẫn dắt" }
+      ],
+      "sampleParagraph": "Framing global communication and minority language survival as mutually exclusive goals rests on a false dichotomy. While sharing major international tongues undeniably streamlines trade, aviation, and scientific collaboration, humans are neurologically well equipped to grow up bilingual or multilingual. Allowing an ancestral language to vanish for the sake of administrative convenience carries a steep hidden cost: ethnobotanical studies demonstrate that vast reservoirs of medicinal plant lore and localized ecological calendars exist solely within minority oral traditions. Investing public funds in community-led bilingual schools therefore enables young citizens to thrive in global economies without severing irreplaceable links to their heritage and environment."
+    }
+  },
+  {
+    "id": "ielts-2025-04",
+    "examType": "ielts",
+    "track": "general",
+    "year": 2025,
+    "testNumber": 4,
+    "code": "IELTS-2025-T04",
+    "title": "Đề luyện IELTS General 2025 — Test 04",
+    "subtitle": "Dịch vụ thư viện công cộng và chương trình giáo dục người lớn",
+    "theme": "Public Library Services & Adult Education",
+    "difficulty": "Cơ bản",
+    "targetScore": "Band 5.5–7.0",
+    "durationMinutes": 30,
+    "totalQuestions": 18,
+    "listeningCount": 8,
+    "readingCount": 10,
+    "hasWritingTask": true,
+    "tags": ["IELTS 2025", "General", "Education", "Public Services"],
+    "dataFile": "/data/exams/ielts-2025.json",
+    "sections": [
+      {
+        "id": "ielts-2025-04-s1",
+        "skill": "listening",
+        "partLabel": "Listening Part 1: Everyday Dialogue",
+        "title": "Enquiring about Evening Digital Skills Workshops at the Library",
+        "instructions": "Listen to a local resident calling Central Borough Library about getting a library card and enrolling in an evening spreadsheet class. Answer Questions 1–4.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Librarian",
+            "gender": "female",
+            "text": "Good morning, Central Borough Library, Sarah speaking. How can I help you today?"
+          },
+          {
+            "speaker": "Resident",
+            "gender": "male",
+            "text": "Hi Sarah. I recently moved into the borough and I'd like to join the library and sign up for your free 'Everyday Spreadsheets' evening workshop."
+          },
+          {
+            "speaker": "Librarian",
+            "gender": "female",
+            "text": "You're very welcome! Let me check your street is inside our catchment area—what's your address?"
+          },
+          {
+            "speaker": "Resident",
+            "gender": "male",
+            "text": "It's 42 Oakwood Road—that's O-A-K-W-O-O-D."
+          },
+          {
+            "speaker": "Librarian",
+            "gender": "female",
+            "text": "Yes, that's right in our borough. Membership is completely free; just bring a recent utility bill or council tax letter on your first visit."
+          },
+          {
+            "speaker": "Resident",
+            "gender": "male",
+            "text": "Great. When does the spreadsheet class run, and can I just drop in?"
+          },
+          {
+            "speaker": "Librarian",
+            "gender": "female",
+            "text": "It runs on Thursdays from 6:30 to 8:00 p.m. You do need to book in advance because we cap each workshop at fourteen participants so everyone gets a laptop."
+          },
+          {
+            "speaker": "Resident",
+            "gender": "male",
+            "text": "Understood—I'll reserve my seat right now. By the way, is the library creche open in the evening if I bring my toddler?"
+          },
+          {
+            "speaker": "Librarian",
+            "gender": "female",
+            "text": "I'm afraid the children's creche closes at five o'clock, though our ground-floor café stays open until 7:30 if you'd like to grab a sandwich before class."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2025-04-q1",
+            "number": 1,
+            "type": "fill_blank",
+            "prompt": "Complete the registration note. Write ONE WORD ONLY.\nCaller's street address: 42 ______ Road",
+            "correctAnswer": "Oakwood",
+            "acceptableAnswers": ["Oakwood", "oakwood"],
+            "explanation": "Người gọi đánh vần rõ tên đường: '42 Oakwood Road—that's O-A-K-W-O-O-D.'",
+            "hint": "Nghe phần đánh vần từng chữ cái của tên con đường."
+          },
+          {
+            "id": "ielts-2025-04-q2",
+            "number": 2,
+            "type": "fill_blank",
+            "prompt": "Complete the registration note. Write ONE WORD ONLY.\nDay of the evening spreadsheet workshop: ______",
+            "correctAnswer": "Thursday",
+            "acceptableAnswers": ["Thursday", "thursday", "Thursdays", "thursdays"],
+            "explanation": "Thủ thư cho biết lịch học vào các tối thứ Năm: 'It runs on Thursdays from 6:30 to 8:00 p.m.'",
+            "hint": "Nghe thứ trong tuần khi thủ thư trả lời giờ học."
+          },
+          {
+            "id": "ielts-2025-04-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Why must learners reserve a seat in advance for the spreadsheet workshop?",
+            "options": [
+              "Learners must pass a basic typing test beforehand",
+              "Class size is limited to fourteen people to ensure laptop access",
+              "Workbooks have to be ordered from an external publisher",
+              "Non-members are given priority on weekday evenings"
+            ],
+            "correctAnswer": "Class size is limited to fourteen people to ensure laptop access",
+            "explanation": "Sarah giải thích rõ: 'we cap each workshop at fourteen participants so everyone gets a laptop.'",
+            "hint": "Nghe lý do ngay sau 'You do need to book in advance because...'."
+          },
+          {
+            "id": "ielts-2025-04-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Which library facility is unavailable during the evening workshop?",
+            "options": [
+              "Loaner laptop computers",
+              "The ground-floor café",
+              "The children's creche service",
+              "New membership registration"
+            ],
+            "correctAnswer": "The children's creche service",
+            "explanation": "Lượt thoại cuối nêu rõ: \"I'm afraid the children's creche closes at five o'clock\", trong khi lớp học bắt đầu lúc 6:30 tối.",
+            "hint": "Nghe câu trả lời cho câu hỏi về việc gửi trẻ nhỏ buổi tối."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2025-04-s2",
+        "skill": "listening",
+        "partLabel": "Listening Part 4: Lecture / Briefing",
+        "title": "Member Induction: Westgate Library Adult Learning Hub",
+        "instructions": "Listen to a library director welcoming new adult-learning members during an orientation briefing. Answer Questions 5–8.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Director",
+            "gender": "male",
+            "text": "Welcome to Westgate Library's Adult Learning Hub! Before we tour the second floor, I'd like to walk you through a few key membership privileges."
+          },
+          {
+            "speaker": "Director",
+            "gender": "male",
+            "text": "Your standard card lets you borrow up to 12 physical books, audiobooks, or magazines at a time for a three-week loan period. If you haven't finished reading, loans automatically renew for an additional two weeks unless another patron has placed a reservation on that title."
+          },
+          {
+            "speaker": "Director",
+            "gender": "male",
+            "text": "I'm also pleased to remind you that we abolished daily overdue fines two years ago to make borrowing stress-free—though we do charge a standard replacement fee if an item is lost or severely damaged."
+          },
+          {
+            "speaker": "Director",
+            "gender": "male",
+            "text": "For adult learners preparing for exams or remote interviews, we've installed six soundproof study pods on Level Two. Members can reserve a pod online using their card PIN for up to 2 hours per day."
+          },
+          {
+            "speaker": "Director",
+            "gender": "male",
+            "text": "Finally, if you ever need personal guidance with job portals or tablet settings, drop into our free one-to-one digital help clinics every Tuesday morning between ten and noon."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2025-04-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "What happens when a three-week loan expires and no other member has reserved the book?",
+            "options": [
+              "The borrower must visit the front desk to extend it",
+              "The loan automatically renews for two more weeks",
+              "A small daily reminder charge is added to the account",
+              "The member's digital portal access is temporarily paused"
+            ],
+            "correctAnswer": "The loan automatically renews for two more weeks",
+            "explanation": "Giám đốc thư viện giải thích: 'loans automatically renew for an additional two weeks unless another patron has placed a reservation on that title.'",
+            "hint": "Nghe cơ chế gia hạn tự động ('automatically renew') ở đoạn thứ hai."
+          },
+          {
+            "id": "ielts-2025-04-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "What is the library's current rule regarding overdue or missing books?",
+            "options": [
+              "Daily late fines apply only to magazines and audiobooks",
+              "Late returns are free, but lost or badly damaged items incur a replacement fee",
+              "All damaged books are replaced free of charge by the council",
+              "Members who return items late lose borrowing rights for one month"
+            ],
+            "correctAnswer": "Late returns are free, but lost or badly damaged items incur a replacement fee",
+            "explanation": "Đoạn thứ ba nói rõ: 'we abolished daily overdue fines two years ago... though we do charge a standard replacement fee if an item is lost or severely damaged.'",
+            "hint": "Nghe phần phân biệt giữa phạt trễ hạn ('overdue fines') và phí đền sách mất/hỏng."
+          },
+          {
+            "id": "ielts-2025-04-q7",
+            "number": 7,
+            "type": "fill_blank",
+            "prompt": "Complete the induction note. Write ONE WORD AND/OR A NUMBER.\nMaximum number of physical items a member may borrow at once: ______",
+            "correctAnswer": "12",
+            "acceptableAnswers": ["12", "twelve", "Twelve"],
+            "explanation": "Đoạn thứ hai nêu rõ hạn mức mượn: 'borrow up to 12 physical books, audiobooks, or magazines at a time'.",
+            "hint": "Nghe con số tối đa tài liệu bản cứng được mượn cùng lúc."
+          },
+          {
+            "id": "ielts-2025-04-q8",
+            "number": 8,
+            "type": "fill_blank",
+            "prompt": "Complete the induction note. Write ONE WORD AND/OR A NUMBER.\nMaximum daily booking length for a Level Two soundproof study pod: ______ hours",
+            "correctAnswer": "2",
+            "acceptableAnswers": ["2", "two", "Two"],
+            "explanation": "Đoạn thứ tư nêu rõ: 'Members can reserve a pod online using their card PIN for up to 2 hours per day.'",
+            "hint": "Nghe số giờ tối đa được đặt phòng học cách âm mỗi ngày."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2025-04-s3",
+        "skill": "reading",
+        "partLabel": "Reading Passage",
+        "title": "More Than Books: Your Guide to Westgate Public Library's Adult Learning Services",
+        "instructions": "Read the public information leaflet carefully and answer Questions 9–18.",
+        "passageTitle": "More Than Books: Your Guide to Westgate Public Library's Adult Learning Services",
+        "passageType": "General Reading Text",
+        "passage": "[A] Modern public libraries have evolved far beyond silent halls lined with paperbacks. At Westgate Public Library, local residents aged eighteen and over can access free adult education workshops, high-speed Wi-Fi, quiet co-working desks, and one-to-one career coaching—all funded by the borough council to support lifelong learning across every stage of adulthood.\n\n[B] Our Adult Learning Hub runs six-week practical courses every quarter covering conversational English, household budgeting, introductory coding, and job-interview confidence. Groups are kept intentionally small—no more than twelve learners per tutor—so instructors can adapt exercises to individual goals. All printed workbooks and loaner tablets are supplied free of charge, though enrolled participants are expected to attend at least five of the six sessions so limited places are not wasted.\n\n[C] For adults whose work shifts or caring duties prevent attending fixed weekly classes, the library's Digital Portal provides round-the-clock access to over 400 self-paced video tutorials, practice citizenship tests, and downloadable audiobooks. Members simply sign in from home using their ten-digit library card number and personal PIN; staff at the Information Desk can reset forgotten PINs either in person or by telephone during regular opening hours.\n\n[D] In addition, Westgate hosts lively 'Skill-Swap Saturdays' in the Community Room, where neighbourhood volunteers teach hands-on skills such as sewing repairs, bicycle maintenance, and sourdough baking. Anyone interested in leading a ninety-minute demonstration should submit a short proposal form at least three weeks in advance; while volunteer presenters are unpaid, the library reimburses basic ingredient or material costs up to fifty pounds per session.",
+        "questions": [
+          {
+            "id": "ielts-2025-04-q9",
+            "number": 9,
+            "type": "true_false_ng",
+            "prompt": "Residents must pay a small council fee to use Westgate Library's career coaching and co-working desks.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [A] khẳng định tất cả các dịch vụ này đều miễn phí cho cư dân từ 18 tuổi trở lên và do hội đồng quận tài trợ: 'access free adult education workshops, high-speed Wi-Fi, quiet co-working desks, and one-to-one career coaching—all funded by the borough council'.",
+            "hint": "Kiểm tra xem các dịch vụ ở đoạn [A] có thu phí người dân hay không."
+          },
+          {
+            "id": "ielts-2025-04-q10",
+            "number": 10,
+            "type": "true_false_ng",
+            "prompt": "Participants in six-week Adult Learning Hub courses are expected to attend a minimum of five sessions.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Cuối đoạn [B] ghi rõ: 'enrolled participants are expected to attend at least five of the six sessions so limited places are not wasted.'",
+            "hint": "Đọc câu cuối cùng của đoạn [B]."
+          },
+          {
+            "id": "ielts-2025-04-q11",
+            "number": 11,
+            "type": "true_false_ng",
+            "prompt": "Introductory coding is the most heavily oversubscribed course at the Adult Learning Hub.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "NOT GIVEN",
+            "explanation": "Đoạn [B] chỉ liệt kê 'introductory coding' là một trong bốn khóa học hàng quý chứ không hề nêu khóa nào có lượng đăng ký vượt chỉ tiêu nhiều nhất.",
+            "hint": "Kiểm tra xem đoạn [B] có so sánh số lượng người đăng ký giữa các khóa học không."
+          },
+          {
+            "id": "ielts-2025-04-q12",
+            "number": 12,
+            "type": "true_false_ng",
+            "prompt": "Members who forget their Digital Portal PIN must visit the library building in person to have it reset.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Cuối đoạn [C] nói rõ nhân viên có thể đặt lại mã PIN trực tiếp HOẶC qua điện thoại: 'staff at the Information Desk can reset forgotten PINs either in person or by telephone during regular opening hours.'",
+            "hint": "Chú ý hai cách đặt lại PIN ở câu cuối đoạn [C]."
+          },
+          {
+            "id": "ielts-2025-04-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "Why are Adult Learning Hub classes limited to twelve learners per tutor in Paragraph B?",
+            "options": [
+              "The Community Room only has twelve power sockets",
+              "Instructors can tailor activities to each learner's personal objectives",
+              "The library owns only twelve loaner tablets in total",
+              "Council funding requires a minimum attendance of twelve adults"
+            ],
+            "correctAnswer": "Instructors can tailor activities to each learner's personal objectives",
+            "explanation": "Đoạn [B] nêu lý do: 'no more than twelve learners per tutor—so instructors can adapt exercises to individual goals.'",
+            "hint": "Tìm mệnh đề chỉ mục đích bắt đầu bằng 'so instructors can...' ở đoạn [B]."
+          },
+          {
+            "id": "ielts-2025-04-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Who is the library's Digital Portal particularly designed to help in Paragraph C?",
+            "options": [
+              "Teenagers preparing for secondary-school art exams",
+              "Adults whose work schedules or caregiving duties prevent weekly class attendance",
+              "Retired teachers who wish to upload their own video lectures",
+              "Tourists visiting Westgate who do not hold a local library card"
+            ],
+            "correctAnswer": "Adults whose work schedules or caregiving duties prevent weekly class attendance",
+            "explanation": "Câu đầu đoạn [C]: 'For adults whose work shifts or caring duties prevent attending fixed weekly classes, the library's Digital Portal provides round-the-clock access'.",
+            "hint": "Đọc mệnh đề đầu tiên của đoạn [C]."
+          },
+          {
+            "id": "ielts-2025-04-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "What financial support does Westgate Library offer to 'Skill-Swap Saturdays' volunteers?",
+            "options": [
+              "A fixed teaching stipend of fifty pounds per hour",
+              "Reimbursement of basic materials or ingredients up to £50 per workshop",
+              "Free annual subscriptions to commercial craft magazines",
+              "Travel vouchers covering bus fares across the borough"
+            ],
+            "correctAnswer": "Reimbursement of basic materials or ingredients up to £50 per workshop",
+            "explanation": "Cuối đoạn [D]: 'while volunteer presenters are unpaid, the library reimburses basic ingredient or material costs up to fifty pounds per session.'",
+            "hint": "Phân biệt giữa thù lao giảng dạy (không có) và hỗ trợ chi phí vật liệu ở cuối đoạn [D]."
+          },
+          {
+            "id": "ielts-2025-04-q16",
+            "number": 16,
+            "type": "fill_blank",
+            "prompt": "Complete the sentence below. Choose NO MORE THAN TWO WORDS from the passage.\nDuring six-week courses, the library provides both printed workbooks and ______ at no cost.",
+            "correctAnswer": "loaner tablets",
+            "acceptableAnswers": ["loaner tablets", "Loaner tablets"],
+            "explanation": "Đoạn [B] viết: 'All printed workbooks and loaner tablets are supplied free of charge'.",
+            "hint": "Tìm cụm 2 từ đi cùng 'printed workbooks and...' ở đoạn [B]."
+          },
+          {
+            "id": "ielts-2025-04-q17",
+            "number": 17,
+            "type": "fill_blank",
+            "prompt": "Complete the sentence below. Choose NO MORE THAN TWO WORDS from the passage.\nVolunteers wishing to run a ninety-minute Saturday workshop must hand in a short ______ at least three weeks beforehand.",
+            "correctAnswer": "proposal form",
+            "acceptableAnswers": ["proposal form", "Proposal form"],
+            "explanation": "Đoạn [D] viết: 'should submit a short proposal form at least three weeks in advance'.",
+            "hint": "Tìm cụm 2 từ ngay sau 'submit a short...' ở đoạn [D]."
+          },
+          {
+            "id": "ielts-2025-04-q18",
+            "number": 18,
+            "type": "matching",
+            "prompt": "Which paragraph explains how local residents can apply to teach a practical weekend demonstration?",
+            "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"],
+            "correctAnswer": "Paragraph D",
+            "explanation": "Đoạn [D] giới thiệu chương trình 'Skill-Swap Saturdays' và hướng dẫn cách nộp biểu mẫu đề xuất ('proposal form') trước 3 tuần để tình nguyện hướng dẫn.",
+            "hint": "Tìm đoạn nói về hoạt động chia sẻ kỹ năng cuối tuần của tình nguyện viên."
+          }
+        ]
+      }
+    ],
+    "writingTask": {
+      "taskType": "Task 1",
+      "prompt": "Your local public library is planning to expand its evening adult education programme and has invited residents to submit suggestions. Write a letter to the head librarian. In your letter:\n- explain how you currently use the library's services\n- suggest a new evening workshop that would benefit local adults\n- explain why this course would be popular and offer any assistance you could provide.",
+      "minWords": 150,
+      "suggestedTimeMinutes": 20,
+      "band8Outline": [
+        "Salutation & Purpose (Semi-formal/Formal): Open with 'Dear Head Librarian,' and welcome the council's plan to expand evening adult classes.",
+        "Bullet 1 (Current library use): Mention how you regularly borrow audiobooks, use the quiet study pods after work, and attended a recent budgeting session.",
+        "Bullet 2 (New workshop suggestion): Propose a practical six-week 'Everyday Digital Security & Online Banking Safety' or 'Practical Home Energy Saving' evening course.",
+        "Bullet 3 & Closing (Popularity & offer of help): Explain high demand among working adults and older residents, offer to assist as a volunteer demonstrator on Thursday evenings, and sign off ('Yours faithfully,')."
+      ],
+      "keyVocabulary": [
+        { "term": "lifelong learning", "meaning": "học tập suốt đời" },
+        { "term": "cater to working adults", "meaning": "đáp ứng nhu cầu của người lớn đi làm" },
+        { "term": "hands-on workshop", "meaning": "buổi hội thảo thực hành trực tiếp" },
+        { "term": "digital literacy", "meaning": "năng lực sử dụng công nghệ số" },
+        { "term": "volunteer my time", "meaning": "tình nguyện đóng góp thời gian" }
+      ],
+      "sampleParagraph": "I would like to propose adding a practical six-week evening workshop on 'Online Safety and Everyday Cybersecurity' to cater to working adults and older residents alike. With banking, medical appointments, and utility accounts moving almost entirely online, many local residents feel anxious about phishing messages, weak passwords, and fake shopping sites yet lack an approachable place to ask questions. Because I work as an IT support specialist nearby, I would be delighted to volunteer my time on Thursday evenings to help design plain-language handouts or assist learners one-to-one during the hands-on troubleshooting exercises."
+    }
+  }
+]

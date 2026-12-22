@@ -10,6 +10,11 @@ import { GenerateExercisePage } from './pages/GenerateExercisePage';
 import { CreateExercisePage } from './pages/CreateExercisePage';
 import { ExercisesPage } from './pages/ExercisesPage';
 import { PracticePage } from './pages/PracticePage';
+import { ExamsPage } from './pages/ExamsPage';
+import { ExamTakePage } from './pages/ExamTakePage';
+import { ListeningPage } from './pages/ListeningPage';
+import { SpeakingPage } from './pages/SpeakingPage';
+import { ProgressPage } from './pages/ProgressPage';
 import { SettingsPage } from './pages/SettingsPage';
 
 export function App() {
@@ -23,6 +28,11 @@ export function App() {
             <Route path="/knowledge/tense/:tenseId" element={<TenseDetailPage />} />
             <Route path="/vocabulary" element={<VocabularyPage />} />
             <Route path="/vocabulary/:topicId" element={<VocabularyPage />} />
+            <Route path="/listening" element={<ListeningPage />} />
+            <Route path="/speaking" element={<SpeakingPage />} />
+            <Route path="/progress" element={<ProgressPage />} />
+            <Route path="/exams" element={<ExamsPage />} />
+            <Route path="/exams/:examId" element={<ExamTakePage />} />
             <Route path="/generate" element={<GenerateExercisePage />} />
             <Route path="/create" element={<CreateExercisePage />} />
             <Route path="/exercises" element={<ExercisesPage />} />

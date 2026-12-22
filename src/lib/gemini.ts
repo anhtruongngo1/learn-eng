@@ -1,5 +1,11 @@
 import { CefrLevel, Question, QuestionType } from '../types';
 import { VocabWord } from '../data/vocabTopics';
+import {
+  ConversationMessage,
+  ConversationScenario,
+  SpeakingFeedbackResult,
+  SpeechDeliveryMetrics,
+} from '../types/dailyLS';
 
 export const GEMINI_MODELS = [
   {
@@ -834,4 +840,329 @@ QUY TẮC BẮT BUỘC:
   }
 
   return results;
+}
+
+export async function evaluateIeltsWritingWithGemini(params: {
+  apiKey: string;
+  model: string;
+  taskType: string;
+  prompt: string;
+  essay: string;
+}): Promise<string> {
+  const aiPrompt = `Bạn là giám khảo IELTS Writing giàu kinh nghiệm. Hãy chấm bài viết dưới đây theo đúng 4 tiêu chí IELTS chính thức và phản hồi bằng TIẾNG VIỆT rõ ràng, dễ học:
+
+Đề bài (${params.taskType}):
+${params.prompt}
+
+Bài viết của học viên:
+${params.essay}
+
+Hãy trình bày ngắn gọn, có cấu trúc:
+1. **Ước lượng Band điểm**: Tổng Band (VD: 6.5) kèm điểm 4 tiêu chí (Task Response, Coherence & Cohesion, Lexical Resource, Grammatical Range & Accuracy).
+2. **Điểm mạnh** (2–3 gạch đầu dòng).
+3. **Lỗi cần sửa & cách nâng cấp Band 7.5–8.0** (trích trực tiếp câu yếu trong bài và viết lại câu nâng cấp kèm giải thích).
+4. **Từ vựng / cấu trúc ăn điểm gợi ý** (4–5 cụm từ sát đề).`;
+
+  const data = (await callGeminiGenerate(params.apiKey, params.model, {
+    contents: [{ role: 'user', parts: [{ text: aiPrompt }] }],
+    generationConfig: {
+      temperature: 0.4,
+      maxOutputTokens: 2048,
+    },
+  })) as { candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }> };
+
+  const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+  if (!text) throw new Error('Gemini không trả về nhận xét bài viết.');
+  return text.trim();
+}
+
+/**
+ * Local zero-cost speaking evaluator (used offline or without API key,
+ * and as a complement separating delivery metrics from AI linguistic grading).
+ */
+export function buildOfflineSpeakingFeedback(params: {
+  transcript: string;
+  metrics: SpeechDeliveryMetrics;
+  modelAnswer?: string;
+}): SpeakingFeedbackResult {
+  const words = params.transcript.trim().split(/\s+/).filter(Boolean);
+  const wordCount = words.length;
+  const wpm = params.metrics.wordsPerMinute || 0;
+
+  const fluency =
+    wordCount >= 35 && wpm >= 95 && wpm <= 165
+      ? 84
+      : wordCount >= 20 && wpm >= 70
+        ? 72
+        : wordCount >= 10
+          ? 60
+          : 45;
+
+  const pronEst =
+    params.metrics.avgConfidence !== null
+      ? Math.round(Math.max(45, Math.min(95, params.metrics.avgConfidence * 100)))
+      : wordCount >= 15
+        ? 72
+        : 60;
+
+  const uniqueRatio = wordCount > 0 ? new Set(words.map((w) => w.toLowerCase())).size / wordCount : 0;
+  const vocabulary = Math.round(Math.min(88, Math.max(50, uniqueRatio * 95 + (wordCount >= 25 ? 10 : 0))));
+  const grammar = wordCount >= 18 ? 72 : 62;
+  const sentenceStructure = wordCount >= 25 ? 75 : wordCount >= 12 ? 64 : 52;
+  const relevance = wordCount >= 10 ? 78 : 55;
+  const overallScore = Math.round(
+    (pronEst + fluency + grammar + vocabulary + sentenceStructure + relevance) / 6
+  );
+
+  return {
+    source: 'offline_heuristic',
+    overallScore,
+    deliveryClarityNote:
+      'Đánh giá chế độ ngoại tuyến dựa trên tốc độ nói (WPM), độ dài câu trả lời và độ nhận diện giọng nói của trình duyệt. Hãy nhập Gemini API Key để nhận phân tích ngữ pháp và cách diễn đạt tự nhiên chuyên sâu.',
+    scores: {
+      pronunciationEstimate: pronEst,
+      fluency,
+      grammar,
+      vocabulary,
+      sentenceStructure,
+      relevance,
+    },
+    strengthsVi: [
+      wordCount >= 20
+        ? `Bạn đã nói được câu trả lời đầy đủ (${wordCount} từ, tốc độ ~${wpm} từ/phút).`
+        : `Bạn đã chủ động phản hồi bằng tiếng Anh (${wordCount} từ).`,
+      'Tiếp tục luyện nói thành câu hoàn chỉnh thay vì trả lời từng từ đơn lẻ.',
+    ],
+    improvementsVi: [
+      wordCount < 25
+        ? 'Hãy mở rộng ý thêm 1–2 câu giải thích lý do hoặc ví dụ cụ thể.'
+        : 'Chú ý ngắt nghỉ tự nhiên giữa các mệnh đề và nhấn trọng âm từ khóa.',
+      wpm < 85
+        ? 'Tốc độ nói hơi chậm — thử nghe lại câu mẫu và đọc nối âm nhẹ nhàng hơn.'
+        : 'Giữ nhịp độ ổn định và tránh ngập ngừng kéo dài.',
+    ],
+    grammarMistakes: [],
+    naturalExpressions: [],
+    suggestedAnswer:
+      params.modelAnswer ||
+      'Try expanding your answer with a clear reason (because...) and a short real-life example.',
+  };
+}
+
+export async function evaluateSpeakingWithGemini(params: {
+  apiKey: string;
+  model: string;
+  level: string;
+  topic: string;
+  questions: string[];
+  transcript: string;
+  metrics: SpeechDeliveryMetrics;
+}): Promise<SpeakingFeedbackResult> {
+  const prompt = `Bạn là huấn luyện viên giao tiếp tiếng Anh Mỹ (American English).
+Hãy đánh giá câu trả lời nói dưới đây của học viên trình độ ${params.level}.
+
+CHỦ ĐỀ: ${params.topic}
+CÁC CÂU HỎI GỢI Ý:
+${params.questions.map((q, i) => `${i + 1}. ${q}`).join('\n')}
+
+BẢN GHI LỜI NÓI (Speech-to-Text):
+"${params.transcript}"
+
+CHỈ SỐ ĐO TỪ MICROPHONE (tách biệt với đánh giá ngôn ngữ):
+- Thời lượng nói: ${params.metrics.durationSeconds} giây
+- Số từ: ${params.metrics.wordCount} từ (~${params.metrics.wordsPerMinute} từ/phút)
+- Độ tin cậy nhận diện STT: ${params.metrics.avgConfidence !== null ? `${Math.round(params.metrics.avgConfidence * 100)}%` : 'không có'}
+
+LƯU Ý QUAN TRỌNG:
+- Speech-to-Text KHÔNG thể chấm chính xác hoàn toàn âm vị phát âm, nên hãy ước lượng "pronunciationEstimate" thận trọng dựa trên độ rõ STT + cấu trúc từ khó, và nêu rõ lời khuyên phát âm tiếng Anh Mỹ thực tế trong "deliveryClarityNote".
+- Tất cả nhận xét viết bằng TIẾNG VIỆT đơn giản, dễ hiểu, khích lệ.
+- Câu gợi ý "suggestedAnswer" phải là tiếng Anh Mỹ giao tiếp ĐỜI THƯỜNG, tự nhiên, phù hợp trình độ ${params.level} (KHÔNG dùng tiếng Anh học thuật hàn lâm).
+
+Trả về DUY NHẤT 1 JSON hợp lệ:
+{
+  "overallScore": 78,
+  "deliveryClarityNote": "Nhận xét ngắn tiếng Việt về tốc độ nói, độ rõ và lưu ý phát âm tiếng Anh Mỹ.",
+  "scores": {
+    "pronunciationEstimate": 75,
+    "fluency": 78,
+    "grammar": 74,
+    "vocabulary": 76,
+    "sentenceStructure": 75,
+    "relevance": 85
+  },
+  "strengthsVi": ["Điểm làm tốt 1", "Điểm làm tốt 2"],
+  "improvementsVi": ["Điểm cần cải thiện 1", "Điểm cần cải thiện 2"],
+  "grammarMistakes": [
+    {
+      "original": "cụm sai trong bài nói",
+      "corrected": "cụm đã sửa đúng",
+      "explanationVi": "giải thích ngắn gọn bằng tiếng Việt"
+    }
+  ],
+  "naturalExpressions": [
+    {
+      "expression": "cụm từ giao tiếp tiếng Anh Mỹ tự nhiên",
+      "meaningVi": "nghĩa tiếng Việt dễ hiểu"
+    }
+  ],
+  "suggestedAnswer": "Đoạn trả lời tiếng Anh Mỹ tự nhiên nâng cấp từ ý của học viên."
+}`;
+
+  const data = (await callGeminiGenerate(params.apiKey, params.model, {
+    contents: [{ role: 'user', parts: [{ text: prompt }] }],
+    generationConfig: {
+      temperature: 0.35,
+      maxOutputTokens: 2048,
+      responseMimeType: 'application/json',
+    },
+  })) as { candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }> };
+
+  const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+  if (!rawText) throw new Error('Gemini không trả về phản hồi luyện nói.');
+
+  const parsed = JSON.parse(extractJsonObject(rawText)) as Partial<SpeakingFeedbackResult>;
+  const scores = parsed.scores || {
+    pronunciationEstimate: 72,
+    fluency: 72,
+    grammar: 72,
+    vocabulary: 72,
+    sentenceStructure: 72,
+    relevance: 75,
+  };
+
+  return {
+    source: 'gemini',
+    overallScore: Number(parsed.overallScore) || 74,
+    deliveryClarityNote:
+      parsed.deliveryClarityNote ||
+      'Nhận diện giọng nói chỉ mang tính ước lượng phát âm; hãy chú ý nối âm và trọng âm tiếng Anh Mỹ.',
+    scores: {
+      pronunciationEstimate: Number(scores.pronunciationEstimate) || 72,
+      fluency: Number(scores.fluency) || 72,
+      grammar: Number(scores.grammar) || 72,
+      vocabulary: Number(scores.vocabulary) || 72,
+      sentenceStructure: Number(scores.sentenceStructure) || 72,
+      relevance: Number(scores.relevance) || 75,
+    },
+    strengthsVi: Array.isArray(parsed.strengthsVi) ? parsed.strengthsVi : [],
+    improvementsVi: Array.isArray(parsed.improvementsVi) ? parsed.improvementsVi : [],
+    grammarMistakes: Array.isArray(parsed.grammarMistakes) ? parsed.grammarMistakes : [],
+    naturalExpressions: Array.isArray(parsed.naturalExpressions) ? parsed.naturalExpressions : [],
+    suggestedAnswer: parsed.suggestedAnswer || '',
+  };
+}
+
+export async function continueAiConversationWithGemini(params: {
+  apiKey: string;
+  model: string;
+  scenario: ConversationScenario;
+  learnerLevel: string;
+  history: ConversationMessage[];
+}): Promise<string> {
+  const transcriptLines = params.history
+    .slice(-10)
+    .map((m) => `${m.role === 'ai' ? params.scenario.partnerName : 'Learner'}: ${m.text}`)
+    .join('\n');
+
+  const prompt = `You are ${params.scenario.partnerName}, a friendly American English speaker (${params.scenario.partnerRole}).
+Scenario: ${params.scenario.title} — ${params.scenario.descriptionVi}
+Learner level: ${params.learnerLevel}
+
+RULES:
+1. Reply naturally in casual, everyday American English appropriate for ${params.learnerLevel} level.
+2. Keep your reply concise (2–3 natural sentences max).
+3. Ask ONLY ONE natural follow-up question at the end to keep the conversation flowing.
+4. Do NOT interrupt or lecture about grammar mistakes during the conversation.
+5. Output ONLY your spoken reply in English (no quotes, no speaker label, no markdown).
+
+Conversation so far:
+${transcriptLines}
+
+${params.scenario.partnerName}:`;
+
+  const data = (await callGeminiGenerate(params.apiKey, params.model, {
+    contents: [{ role: 'user', parts: [{ text: prompt }] }],
+    generationConfig: {
+      temperature: 0.7,
+      maxOutputTokens: 256,
+    },
+  })) as { candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }> };
+
+  const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+  if (!text) throw new Error('Không nhận được phản hồi từ AI Conversation Partner.');
+  return text.trim().replace(/^["']|["']$/g, '');
+}
+
+export async function translateLineToVietnameseWithGemini(params: {
+  apiKey: string;
+  model: string;
+  englishText: string;
+}): Promise<string> {
+  const prompt = `Dịch câu tiếng Anh Mỹ giao tiếp sau sang tiếng Việt thật tự nhiên, ngắn gọn, kèm giải thích 1 cụm từ hay nếu có (tối đa 2–3 dòng):
+"${params.englishText}"`;
+
+  const data = (await callGeminiGenerate(params.apiKey, params.model, {
+    contents: [{ role: 'user', parts: [{ text: prompt }] }],
+    generationConfig: { temperature: 0.2, maxOutputTokens: 256 },
+  })) as { candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }> };
+
+  const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+  if (!text) throw new Error('Không thể dịch câu này.');
+  return text.trim();
+}
+
+export async function reviewConversationWithGemini(params: {
+  apiKey: string;
+  model: string;
+  scenario: ConversationScenario;
+  learnerLevel: string;
+  history: ConversationMessage[];
+}): Promise<{
+  summaryVi: string;
+  grammarMistakes: Array<{ original: string; corrected: string; explanationVi: string }>;
+  naturalUpgrades: Array<{ expression: string; meaningVi: string }>;
+}> {
+  const transcript = params.history
+    .map((m) => `${m.role === 'ai' ? params.scenario.partnerName : 'Learner'}: ${m.text}`)
+    .join('\n');
+
+  const prompt = `Bạn là giáo viên giao tiếp tiếng Anh Mỹ. Hãy tổng kết và sửa lỗi nhẹ nhàng bằng TIẾNG VIỆT cho phần nói của học viên (Learner, trình độ ${params.learnerLevel}) trong tình huống "${params.scenario.title}":
+
+HỘI THOẠI:
+${transcript}
+
+Trả về DUY NHẤT 1 JSON hợp lệ:
+{
+  "summaryVi": "Nhận xét tổng quan ngắn gọn về phản xạ, độ tự nhiên và điểm mạnh của học viên (3–4 câu tiếng Việt).",
+  "grammarMistakes": [
+    { "original": "câu/cụm học viên nói chưa chuẩn", "corrected": "cách nói chuẩn tự nhiên hơn", "explanationVi": "giải thích dễ hiểu" }
+  ],
+  "naturalUpgrades": [
+    { "expression": "cụm giao tiếp Mỹ tự nhiên liên quan hội thoại", "meaningVi": "nghĩa tiếng Việt" }
+  ]
+}`;
+
+  const data = (await callGeminiGenerate(params.apiKey, params.model, {
+    contents: [{ role: 'user', parts: [{ text: prompt }] }],
+    generationConfig: {
+      temperature: 0.3,
+      maxOutputTokens: 1536,
+      responseMimeType: 'application/json',
+    },
+  })) as { candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }> };
+
+  const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+  if (!rawText) throw new Error('Không nhận được tổng kết hội thoại từ Gemini.');
+
+  const parsed = JSON.parse(extractJsonObject(rawText)) as {
+    summaryVi?: string;
+    grammarMistakes?: Array<{ original: string; corrected: string; explanationVi: string }>;
+    naturalUpgrades?: Array<{ expression: string; meaningVi: string }>;
+  };
+
+  return {
+    summaryVi: parsed.summaryVi || 'Bạn đã hoàn thành tốt đoạn hội thoại!',
+    grammarMistakes: Array.isArray(parsed.grammarMistakes) ? parsed.grammarMistakes : [],
+    naturalUpgrades: Array.isArray(parsed.naturalUpgrades) ? parsed.naturalUpgrades : [],
+  };
 }

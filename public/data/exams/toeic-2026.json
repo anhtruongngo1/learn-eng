@@ -1,0 +1,1231 @@
+[
+  {
+    "id": "toeic-2026-01",
+    "examType": "toeic",
+    "year": 2026,
+    "testNumber": 1,
+    "code": "ETS-2026-T01",
+    "title": "Đề luyện TOEIC 2026 — Test 01",
+    "subtitle": "Chuỗi cung ứng số & Logistics thông minh",
+    "theme": "Digital Supply Chain & Smart Logistics",
+    "difficulty": "Trung bình",
+    "targetScore": "650–850+ TOEIC",
+    "durationMinutes": 25,
+    "totalQuestions": 20,
+    "listeningCount": 8,
+    "readingCount": 12,
+    "tags": [
+      "TOEIC 2026",
+      "Listening & Reading",
+      "Logistics",
+      "Supply Chain"
+    ],
+    "dataFile": "/data/exams/toeic-2026.json",
+    "sections": [
+      {
+        "id": "toeic-2026-01-s1",
+        "skill": "listening",
+        "partLabel": "Part 2: Question-Response",
+        "title": "Hỏi đáp ngắn — Vận hành kho & Điều phối giao nhận",
+        "instructions": "Nghe từng câu hỏi hoặc câu phát biểu và chọn câu phản hồi tự nhiên, phù hợp nhất trong 3 phương án.",
+        "accent": "en-US",
+        "audioScript": [
+          {
+            "speaker": "Speaker 1",
+            "gender": "male",
+            "text": "Question 1: When will the automated barcode scanners be installed in Warehouse B?"
+          },
+          {
+            "speaker": "Speaker 1",
+            "gender": "female",
+            "text": "Question 2: Who approved the overtime hours for the night dispatch crew?"
+          },
+          {
+            "speaker": "Speaker 1",
+            "gender": "male",
+            "text": "Question 3: Didn't we already update the shipment tracking dashboard this morning?"
+          },
+          {
+            "speaker": "Speaker 1",
+            "gender": "female",
+            "text": "Question 4: Should we route the cold-chain pallets through the Tacoma port or wait for the rail slot?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2026-01-q1",
+            "number": 1,
+            "type": "multiple_choice",
+            "prompt": "Nghe Question 1 và chọn câu phản hồi phù hợp nhất.",
+            "options": [
+              "Right after the morning inventory audit finishes.",
+              "Next to the main loading dock.",
+              "About forty handheld units in total."
+            ],
+            "correctAnswer": "Right after the morning inventory audit finishes.",
+            "explanation": "Câu hỏi bắt đầu bằng 'When' (khi nào lắp đặt máy quét mã vạch tự động). Đáp án đúng chỉ thời điểm ('Ngay sau khi buổi kiểm kê buổi sáng kết thúc'). Hai phương án còn lại trả lời cho 'Where' (địa điểm) và 'How many' (số lượng)."
+          },
+          {
+            "id": "toeic-2026-01-q2",
+            "number": 2,
+            "type": "multiple_choice",
+            "prompt": "Nghe Question 2 và chọn câu phản hồi phù hợp nhất.",
+            "options": [
+              "Until eleven o'clock tonight.",
+              "The regional operations director signed off on it.",
+              "Yes, the delivery arrived right on schedule."
+            ],
+            "correctAnswer": "The regional operations director signed off on it.",
+            "explanation": "Câu hỏi 'Who approved...' yêu cầu xác định người phê duyệt. Cụm 'signed off on it' đồng nghĩa với 'approved' (giám đốc vận hành khu vực đã ký duyệt). Phương án đầu chỉ thời lượng, phương án cuối trả lời dạng Yes/No không phù hợp với câu hỏi Wh-."
+          },
+          {
+            "id": "toeic-2026-01-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Nghe Question 3 và chọn câu phản hồi phù hợp nhất.",
+            "options": [
+              "A new warehouse near the airport.",
+              "Only the domestic routes were synced so far.",
+              "He usually checks the board at noon."
+            ],
+            "correctAnswer": "Only the domestic routes were synced so far.",
+            "explanation": "Đây là câu hỏi phủ định xác nhận ('Chẳng phải sáng nay chúng ta đã cập nhật bảng theo dõi lô hàng rồi sao?'). Đáp án đúng phản hồi gián tiếp rất đặc trưng của TOEIC: 'Đến giờ mới chỉ có các tuyến nội địa được đồng bộ' (tức là vẫn chưa cập nhật hết)."
+          },
+          {
+            "id": "toeic-2026-01-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Nghe Question 4 và chọn câu phản hồi phù hợp nhất.",
+            "options": [
+              "Let's use the port so the produce stays chilled.",
+              "Yes, the pallet weighs nearly two tons.",
+              "Because the driver forgot the customs form."
+            ],
+            "correctAnswer": "Let's use the port so the produce stays chilled.",
+            "explanation": "Câu hỏi lựa chọn 'A or B' (đi qua cảng Tacoma hay chờ tuyến đường sắt). Đáp án đúng chọn một trong hai phương án kèm lý do hợp lý ('Hãy đi qua cảng để nông sản giữ được độ lạnh'). Câu hỏi lựa chọn không trả lời bằng 'Yes/No'."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2026-01-s2",
+        "skill": "listening",
+        "partLabel": "Part 3–4: Conversations & Short Talks",
+        "title": "Hội thoại — Xử lý sự cố cảm biến kho thông minh",
+        "instructions": "Nghe đoạn hội thoại giữa hai đồng nghiệp tại trung tâm phân phối và trả lời các câu hỏi từ 5 đến 8.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Woman",
+            "gender": "female",
+            "text": "Liam, have you seen the alert from Zone Four? Two of our temperature sensors stopped transmitting data about twenty minutes ago."
+          },
+          {
+            "speaker": "Man",
+            "gender": "male",
+            "text": "I just pulled up the diagnostics log. It looks like a gateway router fault rather than a cooling unit failure, because the manual gauge still reads four degrees."
+          },
+          {
+            "speaker": "Woman",
+            "gender": "female",
+            "text": "That's a relief. We have three pharmaceutical shipments staged there for the six o'clock courier pickup, and the client requires uninterrupted telemetry records."
+          },
+          {
+            "speaker": "Man",
+            "gender": "male",
+            "text": "I've already logged an urgent ticket with IT maintenance. Their technician is replacing a switch in the east wing, so she can swing by Zone Four in fifteen minutes."
+          },
+          {
+            "speaker": "Woman",
+            "gender": "female",
+            "text": "Good. While we wait, I'll assign a floor clerk to record manual readings every ten minutes and attach the backup log to the dispatch manifest."
+          },
+          {
+            "speaker": "Man",
+            "gender": "male",
+            "text": "Smart idea. I'll also email the client's logistics coordinator so they know the cold chain was never compromised."
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2026-01-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "What problem are the speakers discussing?",
+            "options": [
+              "A refrigeration compressor has broken down.",
+              "Some monitoring sensors have gone offline.",
+              "A courier missed the six o'clock pickup.",
+              "Several pharmaceutical boxes were mislabeled."
+            ],
+            "correctAnswer": "Some monitoring sensors have gone offline.",
+            "explanation": "Người phụ nữ nói: 'Two of our temperature sensors stopped transmitting data' (hai cảm biến nhiệt độ đã ngừng truyền dữ liệu). Liam cũng xác nhận hệ thống làm lạnh không hỏng ('rather than a cooling unit failure')."
+          },
+          {
+            "id": "toeic-2026-01-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "Why is the woman particularly concerned about Zone Four?",
+            "options": [
+              "The manual temperature gauge is missing.",
+              "The east wing is closed for renovations.",
+              "A customer demands continuous sensor data for medical goods.",
+              "The night shift does not have enough clerks."
+            ],
+            "correctAnswer": "A customer demands continuous sensor data for medical goods.",
+            "explanation": "Cô ấy đề cập đến 'three pharmaceutical shipments' (lô hàng dược phẩm) và 'the client requires uninterrupted telemetry records' (khách hàng yêu cầu dữ liệu đo từ xa không gián đoạn)."
+          },
+          {
+            "id": "toeic-2026-01-q7",
+            "number": 7,
+            "type": "multiple_choice",
+            "prompt": "Why will the IT technician take fifteen minutes to arrive?",
+            "options": [
+              "She is currently completing a repair in another section.",
+              "She is stuck in traffic outside the distribution hub.",
+              "She needs to order a replacement router from a vendor.",
+              "She is attending a mandatory safety briefing."
+            ],
+            "correctAnswer": "She is currently completing a repair in another section.",
+            "explanation": "Liam giải thích: 'Their technician is replacing a switch in the east wing, so she can swing by Zone Four in fifteen minutes' (kỹ thuật viên đang thay thiết bị chuyển mạch ở khu đông nên 15 phút nữa mới ghé qua được)."
+          },
+          {
+            "id": "toeic-2026-01-q8",
+            "number": 8,
+            "type": "multiple_choice",
+            "prompt": "What does the man say he will do next?",
+            "options": [
+              "Record manual temperature checks every ten minutes",
+              "Reschedule the six o'clock courier pickup",
+              "Restart the main cooling unit in Zone Four",
+              "Notify the client's coordinator about the situation"
+            ],
+            "correctAnswer": "Notify the client's coordinator about the situation",
+            "explanation": "Ở câu cuối, Liam nói: 'I'll also email the client's logistics coordinator so they know the cold chain was never compromised' (thông báo cho điều phối viên của khách hàng biết chuỗi lạnh không hề bị ảnh hưởng)."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2026-01-s3",
+        "skill": "reading",
+        "partLabel": "Part 5: Incomplete Sentences",
+        "title": "Hoàn thành câu — Ngữ pháp & Từ vựng Logistics",
+        "instructions": "Chọn từ hoặc cụm từ thích hợp nhất để hoàn thành mỗi câu sau (Câu 9–13).",
+        "questions": [
+          {
+            "id": "toeic-2026-01-q9",
+            "number": 9,
+            "type": "multiple_choice",
+            "prompt": "All incoming freight containers must be inspected _______ before being cleared for regional distribution.",
+            "options": [
+              "thorough",
+              "thoroughness",
+              "thoroughly",
+              "more thorough"
+            ],
+            "correctAnswer": "thoroughly",
+            "explanation": "Cần một trạng từ ('thoroughly' — một cách kỹ lưỡng) để bổ nghĩa cho động từ bị động 'be inspected'. 'thorough' là tính từ, 'thoroughness' là danh từ."
+          },
+          {
+            "id": "toeic-2026-01-q10",
+            "number": 10,
+            "type": "multiple_choice",
+            "prompt": "_______ severe fog delayed vessel arrivals at Rotterdam, the inland trucking schedule remained largely intact.",
+            "options": [
+              "Despite",
+              "Although",
+              "Because of",
+              "However"
+            ],
+            "correctAnswer": "Although",
+            "explanation": "Sau chỗ trống là một mệnh đề hoàn chỉnh ('severe fog delayed vessel arrivals...') và hai vế mang nghĩa tương phản (sương mù làm chậm tàu nhưng lịch xe tải nội địa vẫn giữ nguyên), nên chọn liên từ 'Although'. 'Despite' và 'Because of' đi với danh từ/cụm danh từ."
+          },
+          {
+            "id": "toeic-2026-01-q11",
+            "number": 11,
+            "type": "multiple_choice",
+            "prompt": "By adopting predictive routing software, Crestline Logistics managed to _______ fuel consumption across its fleet by 14 percent.",
+            "options": [
+              "curb",
+              "enroll",
+              "comply",
+              "preside"
+            ],
+            "correctAnswer": "curb",
+            "explanation": "Động từ 'curb' có nghĩa là kiềm chế, cắt giảm (fuel consumption — mức tiêu thụ nhiên liệu). Các từ khác không hợp ngữ cảnh: 'enroll' (đăng ký), 'comply' (tuân thủ), 'preside' (chủ trì)."
+          },
+          {
+            "id": "toeic-2026-01-q12",
+            "number": 12,
+            "type": "multiple_choice",
+            "prompt": "The new sorting conveyor will become fully operational once the electrical safety certification _______.",
+            "options": [
+              "was issued",
+              "will be issued",
+              "is issued",
+              "issuing"
+            ],
+            "correctAnswer": "is issued",
+            "explanation": "Trong mệnh đề trạng ngữ chỉ thời gian bắt đầu bằng 'once' (một khi), dùng thì hiện tại đơn ('is issued') để diễn tả hành động trong tương lai thay vì 'will be issued'. Chủ ngữ 'certification' mang nghĩa bị động (được cấp)."
+          },
+          {
+            "id": "toeic-2026-01-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "Drivers are reminded to keep their digital customs declarations readily _______ during cross-border checkpoints.",
+            "options": [
+              "accessible",
+              "accessibly",
+              "access",
+              "accessing"
+            ],
+            "correctAnswer": "accessible",
+            "explanation": "Cấu trúc 'keep + O + Adj' (giữ cho cái gì luôn ở trạng thái sẵn sàng truy cập). Trạng từ 'readily' đứng trước bổ nghĩa cho tính từ 'accessible' (readily accessible = dễ dàng xuất trình/truy cập)."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2026-01-s4",
+        "skill": "reading",
+        "partLabel": "Part 6: Text Completion",
+        "title": "Hoàn thành đoạn văn — Thông báo nâng cấp hệ thống quản lý kho",
+        "instructions": "Đọc thông báo nội bộ dưới đây và chọn phương án thích hợp nhất cho mỗi chỗ trống [14]–[16].",
+        "passageTitle": "Warehouse Management System (WMS) Rollout",
+        "passageType": "Memo",
+        "passage": "To: All Fulfillment Center Supervisors\nFrom: Maya Chen, VP of Supply Chain Technology\nDate: April 14\nSubject: Mandatory WMS Version 4.2 Transition\n\nStarting Monday, May 4, all six North American fulfillment hubs will transition to Warehouse Management System Version 4.2. This release introduces automated replenishment alerts and live dock-door scheduling to [14] turnaround times during peak shipping cycles.\n\nBefore the cutover date, every shift supervisor must complete a two-hour sandbox simulation on the training portal. [15].\n\nDuring the first forty-eight hours after launch, IT specialists will remain on-site at each depot to resolve scanner pairing issues immediately. Please submit your shift roster to the operations desk [16] Friday, April 24, so login credentials can be provisioned in advance.",
+        "questions": [
+          {
+            "id": "toeic-2026-01-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Chọn từ phù hợp nhất cho chỗ trống [14].",
+            "options": [
+              "accelerate",
+              "postpone",
+              "inflate",
+              "withhold"
+            ],
+            "correctAnswer": "accelerate",
+            "explanation": "Bản nâng cấp WMS giới thiệu cảnh báo bổ sung hàng tự động và lên lịch cửa bốc dỡ trực tiếp nhằm 'accelerate' (đẩy nhanh, rút ngắn) thời gian xử lý quay vòng ('turnaround times'). Các động từ còn lại mang nghĩa tiêu cực/ngược ngữ cảnh."
+          },
+          {
+            "id": "toeic-2026-01-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu phù hợp nhất để điền vào chỗ trống [15].",
+            "options": [
+              "However, the café in the west lobby will close early for remodeling.",
+              "Certification badges will be generated automatically once the module is passed.",
+              "Last year's holiday shipments exceeded our original volume projections.",
+              "Drivers should park delivery vans only in the designated south lot."
+            ],
+            "correctAnswer": "Certification badges will be generated automatically once the module is passed.",
+            "explanation": "Câu trước yêu cầu mỗi giám sát viên ca phải hoàn thành bài mô phỏng 2 giờ trên cổng đào tạo ('complete a two-hour sandbox simulation on the training portal'). Câu chèn liên kết trực tiếp về chủ đề đào tạo: 'Huy hiệu chứng nhận sẽ được tạo tự động sau khi hoàn thành học phần'."
+          },
+          {
+            "id": "toeic-2026-01-q16",
+            "number": 16,
+            "type": "multiple_choice",
+            "prompt": "Chọn giới từ phù hợp nhất cho chỗ trống [16].",
+            "options": [
+              "among",
+              "until",
+              "by",
+              "since"
+            ],
+            "correctAnswer": "by",
+            "explanation": "Giới từ 'by + mốc thời gian' dùng để diễn tả hạn chót hoàn thành một hành động một lần ('submit your shift roster ... by Friday, April 24' = nộp danh sách ca chậm nhất vào thứ Sáu 24/4). 'until' dùng cho trạng thái kéo dài liên tục."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2026-01-s5",
+        "skill": "reading",
+        "partLabel": "Part 7: Reading Comprehension",
+        "title": "Đọc hiểu — Thông cáo báo chí về trung tâm phân loại tự động",
+        "instructions": "Đọc bài thông cáo báo chí dưới đây và trả lời các câu hỏi từ 17 đến 20.",
+        "passageTitle": "Vanguard Parcel Opens Autonomous Sorting Hub in Columbus",
+        "passageType": "Press Release",
+        "passage": "COLUMBUS, OHIO — Vanguard Parcel Group officially inaugurated its 320,000-square-foot Midwest Autonomous Sorting Hub on Tuesday, marking a $48 million investment in next-generation freight automation. Equipped with 180 optical parcel sorters and AI-guided floor robots, the facility can process up to 95,000 packages per hour—nearly triple the output of the company's legacy depot in Cincinnati, which will remain open solely for oversized industrial cargo.\n\nAccording to Chief Operating Officer David Morales, the new hub was built specifically to cut next-day delivery transit times across twelve central states. \"E-commerce merchants now expect late-evening order cutoffs without sacrificing next-morning arrival,\" Morales noted. \"By pairing automated sorting with direct highway access, we can extend our merchant drop-off window by ninety minutes.\"\n\nIn addition to boosting throughput, the Columbus site features rooftop solar panels supplying 40 percent of its daytime electricity and rainwater harvesting tanks for fleet washing. Vanguard plans to hire 240 full-time robotics technicians, dispatch analysts, and maintenance engineers over the next six months, with paid certification programs offered through a partnership with Ohio State Technical College.",
+        "questions": [
+          {
+            "id": "toeic-2026-01-q17",
+            "number": 17,
+            "type": "multiple_choice",
+            "prompt": "What is the main purpose of the press release?",
+            "options": [
+              "To announce the closure of Vanguard's Cincinnati depot",
+              "To report the opening of a high-capacity automated logistics facility",
+              "To advertise discounted parcel rates for retail shoppers",
+              "To introduce a new Chief Operating Officer at Vanguard Parcel Group"
+            ],
+            "correctAnswer": "To report the opening of a high-capacity automated logistics facility",
+            "explanation": "Ngay câu mở đầu nêu mục đích chính: Vanguard Parcel Group chính thức khánh thành trung tâm phân loại tự động quy mô lớn tại Columbus với công suất lên tới 95.000 kiện/giờ. Kho ở Cincinnati không bị đóng cửa mà vẫn hoạt động cho hàng công nghiệp quá khổ."
+          },
+          {
+            "id": "toeic-2026-01-q18",
+            "number": 18,
+            "type": "multiple_choice",
+            "prompt": "What will happen to the existing facility in Cincinnati?",
+            "options": [
+              "It will be converted into a technical training campus.",
+              "It will be sold to an e-commerce retailer next quarter.",
+              "It will continue handling large industrial shipments.",
+              "It will receive 180 optical parcel sorters next year."
+            ],
+            "correctAnswer": "It will continue handling large industrial shipments.",
+            "explanation": "Đoạn 1 ghi rõ: 'the company's legacy depot in Cincinnati, which will remain open solely for oversized industrial cargo' ('large industrial shipments' diễn đạt lại 'oversized industrial cargo')."
+          },
+          {
+            "id": "toeic-2026-01-q19",
+            "number": 19,
+            "type": "multiple_choice",
+            "prompt": "How does the Columbus hub benefit e-commerce merchants?",
+            "options": [
+              "They receive free solar-powered delivery vans.",
+              "They have an extra ninety minutes to hand off orders.",
+              "They are exempt from weekend shipping surcharges.",
+              "They can store inventory rent-free for six months."
+            ],
+            "correctAnswer": "They have an extra ninety minutes to hand off orders.",
+            "explanation": "Ông David Morales cho biết: 'we can extend our merchant drop-off window by ninety minutes' (kéo dài khung giờ bàn giao hàng cho nhà bán lẻ thương mại điện tử thêm 90 phút)."
+          },
+          {
+            "id": "toeic-2026-01-q20",
+            "number": 20,
+            "type": "multiple_choice",
+            "prompt": "What is indicated about Vanguard's upcoming hiring initiative?",
+            "options": [
+              "Applicants must already hold a degree from Ohio State Technical College.",
+              "Only part-time seasonal drivers are being recruited.",
+              "New hires can access company-funded credential training.",
+              "All 240 positions will be filled by transferring Cincinnati staff."
+            ],
+            "correctAnswer": "New hires can access company-funded credential training.",
+            "explanation": "Câu cuối cùng đề cập: 'with paid certification programs offered through a partnership with Ohio State Technical College' — chương trình đào tạo chứng chỉ có trả lương/tài trợ, tương ứng với 'company-funded credential training'."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "toeic-2026-02",
+    "examType": "toeic",
+    "year": 2026,
+    "testNumber": 2,
+    "code": "ETS-2026-T02",
+    "title": "Đề luyện TOEIC 2026 — Test 02",
+    "subtitle": "Phát triển bền vững doanh nghiệp & Văn phòng xanh",
+    "theme": "Corporate Sustainability & Green Offices",
+    "difficulty": "Nâng cao",
+    "targetScore": "750–950 TOEIC",
+    "durationMinutes": 25,
+    "totalQuestions": 20,
+    "listeningCount": 8,
+    "readingCount": 12,
+    "tags": [
+      "TOEIC 2026",
+      "Listening & Reading",
+      "Sustainability",
+      "ESG"
+    ],
+    "dataFile": "/data/exams/toeic-2026.json",
+    "sections": [
+      {
+        "id": "toeic-2026-02-s1",
+        "skill": "listening",
+        "partLabel": "Part 2: Question-Response",
+        "title": "Hỏi đáp ngắn — Dự án ESG & Tiết kiệm năng lượng",
+        "instructions": "Nghe từng câu hỏi hoặc câu phát biểu và chọn câu phản hồi phù hợp nhất trong 3 phương án.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Speaker 1",
+            "gender": "female",
+            "text": "Question 1: Have the external auditors verified our Scope 2 emissions figures yet?"
+          },
+          {
+            "speaker": "Speaker 1",
+            "gender": "male",
+            "text": "Question 2: Why was the rooftop solar array proposal deferred until next quarter?"
+          },
+          {
+            "speaker": "Speaker 1",
+            "gender": "female",
+            "text": "Question 3: The motion-activated lighting in the atrium keeps dimming during client presentations."
+          },
+          {
+            "speaker": "Speaker 1",
+            "gender": "male",
+            "text": "Question 4: You did include the recycling vendor's updated fee schedule in the board packet, didn't you?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2026-02-q1",
+            "number": 1,
+            "type": "multiple_choice",
+            "prompt": "Nghe Question 1 và chọn câu phản hồi phù hợp nhất.",
+            "options": [
+              "They're still reconciling the utility invoices from two branch offices.",
+              "At the environmental summit in Edinburgh.",
+              "Yes, the auditorium seats three hundred guests."
+            ],
+            "correctAnswer": "They're still reconciling the utility invoices from two branch offices.",
+            "explanation": "Câu hỏi 'Have the external auditors verified... yet?' (Kiểm toán độc lập đã xác minh số liệu phát thải Phạm vi 2 chưa?). Đáp án đúng trả lời gián tiếp là 'Chưa' bằng cách nêu lý do: họ vẫn đang đối chiếu hóa đơn điện nước từ hai văn phòng chi nhánh. Phương án C bẫy đồng âm 'auditors / auditorium'."
+          },
+          {
+            "id": "toeic-2026-02-q2",
+            "number": 2,
+            "type": "multiple_choice",
+            "prompt": "Nghe Question 2 và chọn câu phản hồi phù hợp nhất.",
+            "options": [
+              "On the south wing of the headquarters.",
+              "The municipal heritage committee requested a structural review.",
+              "Roughly twelve kilowatt-hours per panel."
+            ],
+            "correctAnswer": "The municipal heritage committee requested a structural review.",
+            "explanation": "Câu hỏi 'Why was ... deferred' (Tại sao đề xuất lắp đặt pin mặt trời trên mái lại bị hoãn sang quý sau?). Đáp án đúng đưa ra nguyên nhân hợp lý mà không cần dùng từ 'Because': Ủy ban di sản thành phố yêu cầu thẩm định kết cấu."
+          },
+          {
+            "id": "toeic-2026-02-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Nghe Question 3 và chọn câu phản hồi phù hợp nhất.",
+            "options": [
+              "I'll ask facilities to override the timer whenever events are booked.",
+              "No, the presentation slides were emailed yesterday.",
+              "It's a very bright shade of green."
+            ],
+            "correctAnswer": "I'll ask facilities to override the timer whenever events are booked.",
+            "explanation": "Đây là câu phát biểu nêu vấn đề (đèn cảm biến ở sảnh cứ tự giảm sáng giữa buổi thuyết trình cho khách). Phản hồi phù hợp nhất là đề xuất giải pháp thực tế: yêu cầu bộ phận cơ sở vật chất tắt bộ hẹn giờ tạm thời mỗi khi có lịch sự kiện."
+          },
+          {
+            "id": "toeic-2026-02-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Nghe Question 4 và chọn câu phản hồi phù hợp nhất.",
+            "options": [
+              "The recycling bins are behind the elevator.",
+              "Next Tuesday at nine-thirty sharp.",
+              "Actually, their account rep promised to send the revised version by noon."
+            ],
+            "correctAnswer": "Actually, their account rep promised to send the revised version by noon.",
+            "explanation": "Câu hỏi đuôi xác nhận ('Bạn đã đính kèm biểu phí mới của nhà cung cấp tái chế vào tài liệu họp hội đồng quản trị rồi phải không?'). Đáp án đúng dùng 'Actually' để đính chính khéo léo: thực ra đại diện của họ hẹn gửi bản sửa đổi trước buổi trưa."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2026-02-s2",
+        "skill": "listening",
+        "partLabel": "Part 3–4: Conversations & Short Talks",
+        "title": "Thông báo nội bộ — Sáng kiến văn phòng không rác thải nhựa",
+        "instructions": "Nghe bài phát biểu ngắn tại cuộc họp toàn công ty và trả lời các câu hỏi từ 5 đến 8.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Speaker",
+            "gender": "female",
+            "text": "Good morning, everyone. Thank you for joining this quarterly sustainability briefing at our Melbourne headquarters."
+          },
+          {
+            "speaker": "Speaker",
+            "gender": "female",
+            "text": "I'm pleased to report that since we replaced desktop printers with centralized follow-me print stations last September, our paper usage has dropped by thirty-eight percent."
+          },
+          {
+            "speaker": "Speaker",
+            "gender": "female",
+            "text": "Building on that momentum, next month we're launching our Zero Single-Use Plastics initiative across all kitchenettes and conference catering."
+          },
+          {
+            "speaker": "Speaker",
+            "gender": "female",
+            "text": "Starting June first, disposable coffee cups and plastic cutlery will no longer be stocked. Instead, every employee will receive an insulated ceramic tumbler and a bamboo utensil pouch—you can collect yours at the ground-floor concierge desk starting this Thursday."
+          },
+          {
+            "speaker": "Speaker",
+            "gender": "female",
+            "text": "For external client luncheons, our approved caterers have agreed to supply washable glassware and compostable serving trays at no additional charge."
+          },
+          {
+            "speaker": "Speaker",
+            "gender": "female",
+            "text": "Finally, if your department would like to nominate a green ambassador to help audit floor waste sorting, please fill out the nomination form on the intranet by five o'clock Friday."
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2026-02-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "What achievement does the speaker mention first?",
+            "options": [
+              "Lower electricity bills across Melbourne offices",
+              "A substantial reduction in office paper consumption",
+              "Higher staff attendance at sustainability briefings",
+              "Complete elimination of external catering costs"
+            ],
+            "correctAnswer": "A substantial reduction in office paper consumption",
+            "explanation": "Người nói mở đầu bằng kết quả: 'our paper usage has dropped by thirty-eight percent' (lượng giấy tiêu thụ giảm 38%) nhờ thay máy in cá nhân bằng trạm in tập trung."
+          },
+          {
+            "id": "toeic-2026-02-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "Where can employees pick up their reusable items?",
+            "options": [
+              "In their floor kitchenettes",
+              "At the centralized print stations",
+              "At the ground-floor concierge desk",
+              "From their department's green ambassador"
+            ],
+            "correctAnswer": "At the ground-floor concierge desk",
+            "explanation": "Bài nói nêu rõ: 'you can collect yours at the ground-floor concierge desk starting this Thursday' (nhận ly sứ cách nhiệt và túi bộ đồ ăn bằng tre tại quầy lễ tân tầng trệt từ thứ Năm tuần này)."
+          },
+          {
+            "id": "toeic-2026-02-q7",
+            "number": 7,
+            "type": "multiple_choice",
+            "prompt": "What is mentioned about external client luncheons?",
+            "options": [
+              "They will be moved to off-site eco-certified restaurants.",
+              "Caterers will provide eco-friendly tableware without raising fees.",
+              "Clients will be asked to bring their own ceramic tumblers.",
+              "Departments must pay a small deposit for washable glassware."
+            ],
+            "correctAnswer": "Caterers will provide eco-friendly tableware without raising fees.",
+            "explanation": "Người nói cho biết: 'our approved caterers have agreed to supply washable glassware and compostable serving trays at no additional charge' ('without raising fees' đồng nghĩa với 'at no additional charge')."
+          },
+          {
+            "id": "toeic-2026-02-q8",
+            "number": 8,
+            "type": "multiple_choice",
+            "prompt": "What are listeners invited to do by Friday afternoon?",
+            "options": [
+              "Submit a volunteer nomination online",
+              "Return unused desktop printers to IT",
+              "Sign up for a waste-sorting workshop",
+              "Vote on new menu options for catering"
+            ],
+            "correctAnswer": "Submit a volunteer nomination online",
+            "explanation": "Câu cuối cùng: 'please fill out the nomination form on the intranet by five o'clock Friday' (điền mẫu đề cử đại sứ xanh trên mạng nội bộ trước 5 giờ chiều thứ Sáu)."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2026-02-s3",
+        "skill": "reading",
+        "partLabel": "Part 5: Incomplete Sentences",
+        "title": "Hoàn thành câu — Ngữ pháp nâng cao & Từ vựng ESG",
+        "instructions": "Chọn phương án chính xác nhất để hoàn thành mỗi câu sau (Câu 9–13).",
+        "questions": [
+          {
+            "id": "toeic-2026-02-q9",
+            "number": 9,
+            "type": "multiple_choice",
+            "prompt": "_______ the substantial upfront expense of geothermal retrofitting, the company projects full cost recovery within five years.",
+            "options": [
+              "Notwithstanding",
+              "Whereas",
+              "Provided that",
+              "Inasmuch as"
+            ],
+            "correctAnswer": "Notwithstanding",
+            "explanation": "Sau chỗ trống là cụm danh từ ('the substantial upfront expense...') và hai vế mang nghĩa nhượng bộ/tương phản (bất chấp chi phí đầu tư ban đầu lớn, công ty dự kiến thu hồi vốn trong 5 năm). Giới từ 'Notwithstanding' (= Despite/In spite of) là đáp án duy nhất đúng cấu trúc và ngữ nghĩa."
+          },
+          {
+            "id": "toeic-2026-02-q10",
+            "number": 10,
+            "type": "multiple_choice",
+            "prompt": "The sustainability committee recommended that every regional supplier _______ an independent water-usage audit annually.",
+            "options": [
+              "undergoes",
+              "undergo",
+              "underwent",
+              "undergoing"
+            ],
+            "correctAnswer": "undergo",
+            "explanation": "Cấu trúc giả định (subjunctive mood) sau động từ 'recommend that + S + (should) + V-infinitive'. Do đó động từ phải ở dạng nguyên thể không 'to': 'undergo' (kể cả khi chủ ngữ 'every regional supplier' là số ít)."
+          },
+          {
+            "id": "toeic-2026-02-q11",
+            "number": 11,
+            "type": "multiple_choice",
+            "prompt": "Investors increasingly scrutinize annual ESG disclosures to ensure that carbon-neutral claims are _______ by verifiable data.",
+            "options": [
+              "substantiated",
+              "reimbursed",
+              "dispatched",
+              "accumulated"
+            ],
+            "correctAnswer": "substantiated",
+            "explanation": "Động từ 'substantiate' (chứng minh, củng cố bằng bằng chứng xác thực) tạo thành cụm từ tự nhiên 'substantiated by verifiable data'. Các lựa chọn khác sai nghĩa: 'reimbursed' (hoàn tiền), 'dispatched' (điều đi), 'accumulated' (tích lũy)."
+          },
+          {
+            "id": "toeic-2026-02-q12",
+            "number": 12,
+            "type": "multiple_choice",
+            "prompt": "_______ with smart occupancy sensors, the newly renovated annex consumes 32 percent less electricity than the main tower.",
+            "options": [
+              "Outfitting",
+              "Outfitted",
+              "To outfit",
+              "Having outfitted"
+            ],
+            "correctAnswer": "Outfitted",
+            "explanation": "Mệnh đề phân từ rút gọn mang nghĩa bị động: chủ ngữ của mệnh đề chính là 'the newly renovated annex' (tòa nhà phụ được trang bị cảm biến hiện diện), do đó phải dùng quá khứ phân từ 'Outfitted' (rút gọn từ 'Because it is outfitted with...')."
+          },
+          {
+            "id": "toeic-2026-02-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "Only after the municipal grid transitions to renewable sources _______ its net-zero manufacturing target ahead of schedule.",
+            "options": [
+              "the plant will achieve",
+              "will the plant achieve",
+              "achieves the plant",
+              "the plant achieved"
+            ],
+            "correctAnswer": "will the plant achieve",
+            "explanation": "Khi cụm từ mang nghĩa giới hạn 'Only after + mệnh đề' đứng ở đầu câu, mệnh đề chính bắt buộc phải đảo ngữ (Trợ động từ + S + V): 'will the plant achieve'."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2026-02-s4",
+        "skill": "reading",
+        "partLabel": "Part 6: Text Completion",
+        "title": "Hoàn thành đoạn văn — Thư trao đổi với nhà cung cấp bao bì bền vững",
+        "instructions": "Đọc thư điện tử dưới đây và chọn phương án thích hợp nhất cho mỗi chỗ trống [14]–[16].",
+        "passageTitle": "Transition to Certified Compostable Mailers",
+        "passageType": "Email",
+        "passage": "To: Elena Rostova <erostova@nordicpack.eu>\nFrom: Marcus Vance <mvance@vervehome.com>\nSubject: Phase-Two Packaging Trial Results\n\nDear Ms. Rostova,\n\nOur quality assurance team has concluded its six-week durability test on NordicPack's plant-based courier mailers. We are pleased to report that the pouches performed [14] across humid coastal routes, with tear rates falling below 0.3 percent.\n\nAccordingly, Verve Home intends to replace all polyethylene shipping bags with your compostable line starting in Q3. [15].\n\nBefore we execute the master supply agreement, please confirm whether your Bremen plant can maintain a standing safety stock of 150,000 units per month. In addition, kindly forward your updated ISO 14001 certificate so our compliance officer can [16] your vendor profile.\n\nBest regards,\nMarcus Vance\nDirector of Sustainable Procurement",
+        "questions": [
+          {
+            "id": "toeic-2026-02-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Chọn từ phù hợp nhất cho chỗ trống [14].",
+            "options": [
+              "exceptionally",
+              "exception",
+              "exceptional",
+              "excepting"
+            ],
+            "correctAnswer": "exceptionally",
+            "explanation": "Cần trạng từ bổ nghĩa cho nội động từ 'performed' ('performed exceptionally' = thể hiện xuất sắc vượt trội). 'exceptional' là tính từ, 'exception' là danh từ."
+          },
+          {
+            "id": "toeic-2026-02-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu phù hợp nhất để điền vào chỗ trống [15].",
+            "options": [
+              "This shift alone will eliminate approximately 28 metric tons of virgin plastic annually.",
+              "Unfortunately, our coastal warehouse experienced a brief power outage in March.",
+              "Please remember to return any unused office badges to building security.",
+              "We have decided to postpone the durability trial until later this autumn."
+            ],
+            "correctAnswer": "This shift alone will eliminate approximately 28 metric tons of virgin plastic annually.",
+            "explanation": "Câu trước thông báo Verve Home sẽ chuyển toàn bộ túi nhựa polyethylene sang dòng túi phân hủy sinh học từ quý 3. Câu chèn hợp lý nhất giải thích tác động tích cực của sự chuyển đổi đó ('This shift alone' liên kết trực tiếp với hành động thay thế ở câu trước)."
+          },
+          {
+            "id": "toeic-2026-02-q16",
+            "number": 16,
+            "type": "multiple_choice",
+            "prompt": "Chọn động từ phù hợp nhất cho chỗ trống [16].",
+            "options": [
+              "finalize",
+              "revoke",
+              "defer",
+              "dispute"
+            ],
+            "correctAnswer": "finalize",
+            "explanation": "Ngữ cảnh tích cực chuẩn bị ký hợp đồng cung ứng chính thức: gửi chứng chỉ ISO 14001 cập nhật để cán bộ tuân thủ hoàn tất ('finalize') hồ sơ nhà cung cấp. Các từ còn lại ('revoke' — thu hồi, 'defer' — trì hoãn, 'dispute' — tranh chấp) đều sai nghĩa."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2026-02-s5",
+        "skill": "reading",
+        "partLabel": "Part 7: Reading Comprehension",
+        "title": "Đọc hiểu — Chính sách di chuyển xanh & Trợ cấp phương tiện công cộng",
+        "instructions": "Đọc văn bản chính sách doanh nghiệp dưới đây và trả lời các câu hỏi từ 17 đến 20.",
+        "passageTitle": "Green Commute & Low-Emission Travel Policy (Revised 2026)",
+        "passageType": "Policy",
+        "passage": "Effective July 1, 2026, Meridian Advisory Group is expanding its Green Commute Program to reduce Scope 3 employee travel emissions by 25 percent over the next two fiscal years. All permanent employees working at least two days per week on-site are eligible for the updated benefits outlined below.\n\n1. Public Transit & Micromobility Stipend: Eligible staff may claim up to $140 per month toward rail passes, municipal bus fares, or verified e-bike subscription plans. Receipts must be uploaded through the HR Expense Hub no later than the fifth business day of the following month. Unused monthly balances do not roll over.\n\n2. Electric Vehicle (EV) Charging: Twenty-four Level 2 charging bays on Basement Level 2 are reserved exclusively for registered battery-electric and plug-in hybrid vehicles. Charging is complimentary for the first four hours; thereafter, an idle fee of $3 per hour applies to encourage turnover.\n\n3. Short-Haul Business Travel: For domestic client engagements located within 350 kilometers of an employee's home office, high-speed rail is now the mandatory default mode of transport. Air travel on these corridors requires written pre-approval from a Managing Partner and will be granted only when rail connections cannot meet a critical client deadline.",
+        "questions": [
+          {
+            "id": "toeic-2026-02-q17",
+            "number": 17,
+            "type": "multiple_choice",
+            "prompt": "Who qualifies for the expanded Green Commute benefits?",
+            "options": [
+              "All full-time and temporary contractors across the firm",
+              "Permanent staff who report to the office at least twice weekly",
+              "Employees who commute exclusively by battery-electric car",
+              "Senior partners who travel domestically for client meetings"
+            ],
+            "correctAnswer": "Permanent staff who report to the office at least twice weekly",
+            "explanation": "Đoạn 1 nêu điều kiện hưởng chế độ: 'All permanent employees working at least two days per week on-site are eligible' (nhân viên chính thức làm việc trực tiếp tại văn phòng ít nhất 2 ngày/tuần)."
+          },
+          {
+            "id": "toeic-2026-02-q18",
+            "number": 18,
+            "type": "multiple_choice",
+            "prompt": "What is NOT true about the Public Transit & Micromobility Stipend?",
+            "options": [
+              "It covers eligible e-bike subscriptions.",
+              "Staff must submit receipts via the HR Expense Hub.",
+              "Unspent funds automatically carry forward to the next month.",
+              "Monthly reimbursements are capped at $140."
+            ],
+            "correctAnswer": "Unspent funds automatically carry forward to the next month.",
+            "explanation": "Câu hỏi dạng NOT true. Mục 1 ghi rõ: 'Unused monthly balances do not roll over' (số dư không sử dụng trong tháng không được cộng dồn sang tháng sau), trái ngược với phương án C ('carry forward')."
+          },
+          {
+            "id": "toeic-2026-02-q19",
+            "number": 19,
+            "type": "multiple_choice",
+            "prompt": "Why does the company charge an idle fee at its EV bays after four hours?",
+            "options": [
+              "To offset rising commercial electricity tariffs",
+              "To ensure more employees have access to charging spots",
+              "To fund the installation of additional basement bays",
+              "To discourage visitors from using staff parking"
+            ],
+            "correctAnswer": "To ensure more employees have access to charging spots",
+            "explanation": "Mục 2 viết: 'thereafter, an idle fee of $3 per hour applies to encourage turnover' ('encourage turnover' = khuyến khích xe sạc xong nhường chỗ cho người khác, giúp nhiều nhân viên được sử dụng trạm sạc hơn)."
+          },
+          {
+            "id": "toeic-2026-02-q20",
+            "number": 20,
+            "type": "multiple_choice",
+            "prompt": "Under what condition may an employee fly to a client site 280 kilometers away?",
+            "options": [
+              "If economy airfare costs less than a high-speed train ticket",
+              "If the trip lasts longer than two consecutive business days",
+              "If a Managing Partner approves it due to urgent scheduling needs",
+              "If the employee offsets the flight's emissions using personal funds"
+            ],
+            "correctAnswer": "If a Managing Partner approves it due to urgent scheduling needs",
+            "explanation": "Khoảng cách 280 km nằm trong ngưỡng 350 km nên mặc định phải đi tàu cao tốc. Mục 3 quy định ngoại lệ duy nhất: 'requires written pre-approval from a Managing Partner and will be granted only when rail connections cannot meet a critical client deadline'."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "toeic-2026-03",
+    "examType": "toeic",
+    "year": 2026,
+    "testNumber": 3,
+    "code": "ETS-2026-T03",
+    "title": "Đề luyện TOEIC 2026 — Test 03",
+    "subtitle": "Chăm sóc khách hàng & Triển khai phần mềm SaaS",
+    "theme": "Client Relations & SaaS Onboarding",
+    "difficulty": "Cơ bản",
+    "targetScore": "500–700 TOEIC",
+    "durationMinutes": 25,
+    "totalQuestions": 20,
+    "listeningCount": 8,
+    "readingCount": 12,
+    "tags": [
+      "TOEIC 2026",
+      "Listening & Reading",
+      "SaaS",
+      "Client Success"
+    ],
+    "dataFile": "/data/exams/toeic-2026.json",
+    "sections": [
+      {
+        "id": "toeic-2026-03-s1",
+        "skill": "listening",
+        "partLabel": "Part 2: Question-Response",
+        "title": "Hỏi đáp ngắn — Hỗ trợ khách hàng & Cài đặt tài khoản",
+        "instructions": "Nghe từng câu hỏi và chọn câu trả lời ngắn gọn, tự nhiên nhất trong 3 phương án.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Speaker 1",
+            "gender": "male",
+            "text": "Question 1: Where is the live onboarding webinar being hosted?"
+          },
+          {
+            "speaker": "Speaker 1",
+            "gender": "female",
+            "text": "Question 2: How long does it take to import a customer contact list into the platform?"
+          },
+          {
+            "speaker": "Speaker 1",
+            "gender": "male",
+            "text": "Question 3: Would you like me to walk your team through the billing settings now?"
+          },
+          {
+            "speaker": "Speaker 1",
+            "gender": "female",
+            "text": "Question 4: Can I add three extra user seats to our annual subscription?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2026-03-q1",
+            "number": 1,
+            "type": "multiple_choice",
+            "prompt": "Nghe Question 1 và chọn câu phản hồi phù hợp nhất.",
+            "options": [
+              "On our training portal—I'll send you the link.",
+              "At two o'clock this afternoon.",
+              "About fifty new subscribers attended."
+            ],
+            "correctAnswer": "On our training portal—I'll send you the link.",
+            "explanation": "Câu hỏi 'Where' hỏi địa điểm/nền tảng tổ chức buổi hội thảo trực tuyến. Đáp án đúng chỉ nơi chốn ('Trên cổng đào tạo của chúng tôi — tôi sẽ gửi đường dẫn cho bạn'). Hai đáp án kia trả lời cho 'When' và 'How many'."
+          },
+          {
+            "id": "toeic-2026-03-q2",
+            "number": 2,
+            "type": "multiple_choice",
+            "prompt": "Nghe Question 2 và chọn câu phản hồi phù hợp nhất.",
+            "options": [
+              "In a standard spreadsheet format.",
+              "Usually less than ten minutes.",
+              "Yes, we contacted them yesterday."
+            ],
+            "correctAnswer": "Usually less than ten minutes.",
+            "explanation": "Câu hỏi 'How long' hỏi về khoảng thời gian cần thiết để nhập danh sách liên hệ khách hàng. Đáp án đúng nêu thời lượng: 'Thường chưa đầy mười phút'."
+          },
+          {
+            "id": "toeic-2026-03-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Nghe Question 3 và chọn câu phản hồi phù hợp nhất.",
+            "options": [
+              "That would be very helpful, thank you.",
+              "We walked to the café downstairs.",
+              "The invoice was paid last week."
+            ],
+            "correctAnswer": "That would be very helpful, thank you.",
+            "explanation": "Câu hỏi 'Would you like me to...' là lời đề nghị giúp đỡ (hướng dẫn nhóm của bạn phần cài đặt thanh toán ngay bây giờ). Đáp án lịch sự chấp nhận lời đề nghị là 'That would be very helpful, thank you.' Phương án B bẫy lặp từ 'walk/walked'."
+          },
+          {
+            "id": "toeic-2026-03-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Nghe Question 4 và chọn câu phản hồi phù hợp nhất.",
+            "options": [
+              "Please sit in the front row.",
+              "Sure, you can upgrade right from the admin panel.",
+              "They subscribed to the newsletter last month."
+            ],
+            "correctAnswer": "Sure, you can upgrade right from the admin panel.",
+            "explanation": "Câu hỏi 'Can I add three extra user seats...' hỏi về khả năng nâng cấp thêm 3 tài khoản người dùng. Đáp án đúng xác nhận và hướng dẫn cách làm ('Chắc chắn rồi, bạn có thể nâng cấp ngay từ bảng quản trị'). Phương án A bẫy từ 'seats/sit'."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2026-03-s2",
+        "skill": "listening",
+        "partLabel": "Part 3–4: Conversations & Short Talks",
+        "title": "Hội thoại — Khắc phục lỗi đăng nhập cho khách hàng mới",
+        "instructions": "Nghe đoạn hội thoại giữa chuyên viên hỗ trợ phần mềm và khách hàng rồi trả lời câu hỏi từ 5 đến 8.",
+        "accent": "en-US",
+        "audioScript": [
+          {
+            "speaker": "Woman",
+            "gender": "female",
+            "text": "Hello, CloudDesk Onboarding Support, this is Hannah speaking. How can I help you today?"
+          },
+          {
+            "speaker": "Man",
+            "gender": "male",
+            "text": "Hi Hannah, I'm Carlos Diaz from BrightLeaf Dental. We signed up for the Business Plan on Monday, and we're trying to set up accounts for our twelve receptionists."
+          },
+          {
+            "speaker": "Woman",
+            "gender": "female",
+            "text": "Welcome to CloudDesk, Mr. Diaz! Are you running into an issue with the invitations?"
+          },
+          {
+            "speaker": "Man",
+            "gender": "male",
+            "text": "Yes. Nine staff members activated their accounts fine, but the last three keep getting an error message saying their email domain isn't authorized."
+          },
+          {
+            "speaker": "Woman",
+            "gender": "female",
+            "text": "Let me check your workspace settings. Ah, I see what happened—those three employees use your clinic's secondary web domain, which hasn't been added to the approved list yet."
+          },
+          {
+            "speaker": "Man",
+            "gender": "male",
+            "text": "That makes sense! Those three work at our new Lakewood branch. Can you add that domain for me?"
+          },
+          {
+            "speaker": "Woman",
+            "gender": "female",
+            "text": "I just added it on my end, and I'm resending their welcome emails now. Also, I'll schedule a quick fifteen-minute check-in call for Friday morning to make sure everyone is settled in."
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2026-03-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "Why is the man calling CloudDesk?",
+            "options": [
+              "To cancel his clinic's Business Plan",
+              "To request a refund for three unused seats",
+              "To fix an account activation problem for some staff",
+              "To ask about pricing for a new branch office"
+            ],
+            "correctAnswer": "To fix an account activation problem for some staff",
+            "explanation": "Carlos gọi đến vì 3 nhân viên lễ tân cuối cùng không kích hoạt được tài khoản và liên tục gặp thông báo lỗi ('keep getting an error message')."
+          },
+          {
+            "id": "toeic-2026-03-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "What caused the error message?",
+            "options": [
+              "The clinic exceeded its twelve-user limit.",
+              "The employees entered the wrong password.",
+              "A second email domain was missing from the approved settings.",
+              "The activation links had already expired."
+            ],
+            "correctAnswer": "A second email domain was missing from the approved settings.",
+            "explanation": "Hannah giải thích: 'those three employees use your clinic's secondary web domain, which hasn't been added to the approved list yet' (tên miền phụ của phòng khám chưa được thêm vào danh sách cho phép)."
+          },
+          {
+            "id": "toeic-2026-03-q7",
+            "number": 7,
+            "type": "multiple_choice",
+            "prompt": "What is true about the three affected employees?",
+            "options": [
+              "They work at a recently opened clinic location.",
+              "They joined BrightLeaf Dental on Monday.",
+              "They manage the clinic's billing department.",
+              "They have already completed the onboarding webinar."
+            ],
+            "correctAnswer": "They work at a recently opened clinic location.",
+            "explanation": "Carlos nói: 'Those three work at our new Lakewood branch' ('a recently opened clinic location' diễn đạt lại 'our new Lakewood branch')."
+          },
+          {
+            "id": "toeic-2026-03-q8",
+            "number": 8,
+            "type": "multiple_choice",
+            "prompt": "What does Hannah offer to arrange for Friday morning?",
+            "options": [
+              "An on-site visit to the Lakewood branch",
+              "A brief follow-up call with the client",
+              "A live demonstration of the billing dashboard",
+              "A written invoice for the Business Plan"
+            ],
+            "correctAnswer": "A brief follow-up call with the client",
+            "explanation": "Ở câu cuối, Hannah nói: 'I'll schedule a quick fifteen-minute check-in call for Friday morning' ('a brief follow-up call' đồng nghĩa với 'a quick fifteen-minute check-in call')."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2026-03-s3",
+        "skill": "reading",
+        "partLabel": "Part 5: Incomplete Sentences",
+        "title": "Hoàn thành câu — Ngữ pháp & Từ vựng chăm sóc khách hàng",
+        "instructions": "Chọn phương án phù hợp nhất để điền vào chỗ trống trong mỗi câu sau (Câu 9–13).",
+        "questions": [
+          {
+            "id": "toeic-2026-03-q9",
+            "number": 9,
+            "type": "multiple_choice",
+            "prompt": "Our customer success team responds to priority support tickets _______ two business hours.",
+            "options": [
+              "within",
+              "between",
+              "among",
+              "along"
+            ],
+            "correctAnswer": "within",
+            "explanation": "Giới từ 'within + khoảng thời gian' có nghĩa là 'trong vòng' (trong vòng hai giờ làm việc). 'between' cần hai mốc nối bằng 'and'."
+          },
+          {
+            "id": "toeic-2026-03-q10",
+            "number": 10,
+            "type": "multiple_choice",
+            "prompt": "Ms. Patel prepared a _______ setup checklist so new clients can launch their workspace without delay.",
+            "options": [
+              "clear",
+              "clearly",
+              "clarity",
+              "clearing"
+            ],
+            "correctAnswer": "clear",
+            "explanation": "Trước cụm danh từ 'setup checklist' cần một tính từ bổ nghĩa: 'a clear setup checklist' (một danh sách hướng dẫn cài đặt rõ ràng)."
+          },
+          {
+            "id": "toeic-2026-03-q11",
+            "number": 11,
+            "type": "multiple_choice",
+            "prompt": "If you _______ any trouble connecting your calendar app, please click the live chat icon at the bottom of the screen.",
+            "options": [
+              "experienced",
+              "experience",
+              "experiencing",
+              "will experience"
+            ],
+            "correctAnswer": "experience",
+            "explanation": "Câu điều kiện loại 1 kết hợp câu mệnh lệnh: 'If + S + V (hiện tại đơn), please + V-infinitive'. Chủ ngữ 'you' đi với 'experience'."
+          },
+          {
+            "id": "toeic-2026-03-q12",
+            "number": 12,
+            "type": "multiple_choice",
+            "prompt": "Every enterprise account is assigned a _______ onboarding specialist for the first sixty days.",
+            "options": [
+              "dedicated",
+              "crowded",
+              "fragile",
+              "remote"
+            ],
+            "correctAnswer": "dedicated",
+            "explanation": "Tính từ 'dedicated' trong bối cảnh dịch vụ khách hàng có nghĩa là 'chuyên trách / riêng biệt' ('a dedicated onboarding specialist' = chuyên viên triển khai phụ trách riêng)."
+          },
+          {
+            "id": "toeic-2026-03-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "The updated mobile app allows account managers to review client feedback _______ they are traveling.",
+            "options": [
+              "during",
+              "while",
+              "because of",
+              "instead of"
+            ],
+            "correctAnswer": "while",
+            "explanation": "Sau chỗ trống là một mệnh đề ('they are traveling'), vì vậy phải chọn liên từ 'while' (trong khi). 'during', 'because of', 'instead of' đều là giới từ nên không đứng trước mệnh đề."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2026-03-s4",
+        "skill": "reading",
+        "partLabel": "Part 6: Text Completion",
+        "title": "Hoàn thành đoạn văn — Email chào mừng khách hàng SaaS",
+        "instructions": "Đọc email chào mừng khách hàng dưới đây và chọn phương án thích hợp nhất cho các chỗ trống [14]–[16].",
+        "passageTitle": "Welcome to FlowSync Workspace",
+        "passageType": "Email",
+        "passage": "Subject: Welcome to FlowSync — Your Onboarding Roadmap\n\nDear Mr. Tan,\n\nThank you for choosing FlowSync to streamline project tracking for Harbor Architects. Your company workspace is now active, and your administrator login details have been sent in a separate security message.\n\nTo help your team get started smoothly, we have [14] a 30-minute kickoff session for Tuesday, August 11, at 10:00 A.M. During the call, we will import your active project templates and configure user permissions. [15].\n\nIn the meantime, feel free to explore our step-by-step video tutorials in the Help Center. If you need to [16] the kickoff call to a different time, simply reply to this email or use the calendar link below.\n\nWarm regards,\nChloe Park\nClient Onboarding Specialist",
+        "questions": [
+          {
+            "id": "toeic-2026-03-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Chọn động từ phù hợp nhất cho chỗ trống [14].",
+            "options": [
+              "scheduled",
+              "schedule",
+              "scheduling",
+              "schedules"
+            ],
+            "correctAnswer": "scheduled",
+            "explanation": "Sau trợ động từ 'have' cần quá khứ phân từ (V3/ed) để tạo thì hiện tại hoàn thành: 'we have scheduled a 30-minute kickoff session' (chúng tôi đã lên lịch một buổi khởi động dài 30 phút)."
+          },
+          {
+            "id": "toeic-2026-03-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu phù hợp nhất để điền vào chỗ trống [15].",
+            "options": [
+              "Please invite any department leads who will manage daily project boards.",
+              "Our office parking garage will be repainted next Saturday.",
+              "Thank you for submitting your job application to our engineering team.",
+              "The annual subscription was canceled at your request yesterday."
+            ],
+            "correctAnswer": "Please invite any department leads who will manage daily project boards.",
+            "explanation": "Câu trước mô tả nội dung cuộc gọi khởi động (nhập mẫu dự án và phân quyền người dùng). Câu chèn bổ sung lời nhắc hợp lý về thành phần nên tham gia cuộc gọi này ('Vui lòng mời các trưởng bộ phận phụ trách bảng dự án hằng ngày')."
+          },
+          {
+            "id": "toeic-2026-03-q16",
+            "number": 16,
+            "type": "multiple_choice",
+            "prompt": "Chọn động từ phù hợp nhất cho chỗ trống [16].",
+            "options": [
+              "publish",
+              "reschedule",
+              "manufacture",
+              "deliver"
+            ],
+            "correctAnswer": "reschedule",
+            "explanation": "Cụm 'to a different time' (sang một khung giờ khác) cho biết động từ cần điền là 'reschedule' (đổi lịch/sắp xếp lại lịch hẹn)."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2026-03-s5",
+        "skill": "reading",
+        "partLabel": "Part 7: Reading Comprehension",
+        "title": "Đọc hiểu — Lịch đào tạo trực tuyến dành cho khách hàng mới",
+        "instructions": "Đọc lịch hội thảo trực tuyến dưới đây và trả lời các câu hỏi từ 17 đến 20.",
+        "passageTitle": "FlowSync Live Client Training Schedule — September",
+        "passageType": "Schedule",
+        "passage": "All FlowSync customers on Standard, Business, and Enterprise plans receive complimentary access to our live interactive training webinars. Each session includes a 35-minute guided demonstration followed by a 15-minute live Q&A with a certified product trainer.\n\n• Session 1: Workspace Basics & Team Setup — Tuesday, Sept. 8, 10:00 A.M. EST\n  Ideal for first-time administrators. Covers creating team channels, assigning roles, and setting up automated notifications.\n\n• Session 2: Importing Data & CRM Integrations — Thursday, Sept. 10, 2:00 P.M. EST\n  Recommended for operations managers. Explains how to migrate CSV spreadsheets cleanly and connect FlowSync with major email and CRM tools.\n\n• Session 3: Custom Reporting & Client Dashboards — Tuesday, Sept. 15, 11:00 A.M. EST\n  Designed for team leads and analysts. Demonstrates how to build weekly performance charts and schedule automated PDF exports.\n\nRegistration closes two hours before each webinar begins. Registrants who cannot attend live will automatically receive a recording link and downloadable slide deck within 24 hours. Enterprise plan clients may also request a private, customized training session for groups of ten or more employees by contacting training@flowsync.io.",
+        "questions": [
+          {
+            "id": "toeic-2026-03-q17",
+            "number": 17,
+            "type": "multiple_choice",
+            "prompt": "How long does each live training webinar last in total?",
+            "options": [
+              "15 minutes",
+              "35 minutes",
+              "50 minutes",
+              "2 hours"
+            ],
+            "correctAnswer": "50 minutes",
+            "explanation": "Đoạn đầu ghi: 'Each session includes a 35-minute guided demonstration followed by a 15-minute live Q&A' (35 phút hướng dẫn + 15 phút hỏi đáp = tổng cộng 50 phút)."
+          },
+          {
+            "id": "toeic-2026-03-q18",
+            "number": 18,
+            "type": "multiple_choice",
+            "prompt": "Which session would be most useful for a manager transferring existing spreadsheet files?",
+            "options": [
+              "Session 1 on September 8",
+              "Session 2 on September 10",
+              "Session 3 on September 15",
+              "A private Enterprise training session"
+            ],
+            "correctAnswer": "Session 2 on September 10",
+            "explanation": "Session 2 (Thứ Năm, ngày 10/9) có nội dung: 'Explains how to migrate CSV spreadsheets cleanly' (hướng dẫn chuyển dữ liệu từ bảng tính CSV sang hệ thống)."
+          },
+          {
+            "id": "toeic-2026-03-q19",
+            "number": 19,
+            "type": "multiple_choice",
+            "prompt": "What happens if a registered participant misses a live webinar?",
+            "options": [
+              "They must pay a small fee to re-register.",
+              "They are sent a video recording and slides the next day.",
+              "They are automatically enrolled in the next month's session.",
+              "They need to email training@flowsync.io for a transcript."
+            ],
+            "correctAnswer": "They are sent a video recording and slides the next day.",
+            "explanation": "Đoạn cuối ghi rõ: 'Registrants who cannot attend live will automatically receive a recording link and downloadable slide deck within 24 hours' (tự động nhận link video ghi hình và tài liệu slide trong vòng 24 giờ)."
+          },
+          {
+            "id": "toeic-2026-03-q20",
+            "number": 20,
+            "type": "multiple_choice",
+            "prompt": "Who is eligible to request a private customized training session?",
+            "options": [
+              "Any customer on the Standard plan",
+              "First-time administrators with fewer than five users",
+              "Enterprise customers with at least ten participating staff",
+              "Operations managers who attend all three September webinars"
+            ],
+            "correctAnswer": "Enterprise customers with at least ten participating staff",
+            "explanation": "Câu cuối nêu điều kiện: 'Enterprise plan clients may also request a private, customized training session for groups of ten or more employees' (khách hàng gói Enterprise có nhóm từ 10 nhân viên trở lên)."
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,1388 @@
+[
+  {
+    "id": "ielts-2022-01",
+    "examType": "ielts",
+    "track": "academic",
+    "year": 2022,
+    "testNumber": 1,
+    "code": "IELTS-2022-T01",
+    "title": "Đề luyện IELTS Academic 2022 — Test 01",
+    "subtitle": "Tái hoang dã và phục hồi hệ sinh thái tự nhiên",
+    "theme": "Rewilding & Ecosystem Restoration",
+    "difficulty": "Trung bình",
+    "targetScore": "Band 6.5–8.0",
+    "durationMinutes": 30,
+    "totalQuestions": 18,
+    "listeningCount": 8,
+    "readingCount": 10,
+    "hasWritingTask": true,
+    "tags": ["Academic", "Ecology", "Rewilding", "Conservation"],
+    "dataFile": "/data/exams/ielts-2022.json",
+    "sections": [
+      {
+        "id": "ielts-2022-01-s1",
+        "skill": "listening",
+        "partLabel": "Listening Part 1: Everyday Dialogue",
+        "title": "Registering for a Wetland Conservation Weekend",
+        "instructions": "Listen to a conversation between a volunteer coordinator and a caller enquiring about a woodland and wetland rewilding weekend. Answer questions 1–4. For fill-in-the-blank questions, write NO MORE THAN TWO WORDS AND/OR A NUMBER.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Coordinator",
+            "gender": "female",
+            "text": "Good morning, Cairngorm Wild Trust, Hannah speaking. How can I help?"
+          },
+          {
+            "speaker": "Caller",
+            "gender": "male",
+            "text": "Hi Hannah. I saw your poster about the weekend rewilding programme and I'd like to book a place."
+          },
+          {
+            "speaker": "Coordinator",
+            "gender": "female",
+            "text": "Lovely! Our next group goes out on Saturday the fourteenth of October. Is that date suitable?"
+          },
+          {
+            "speaker": "Caller",
+            "gender": "male",
+            "text": "Yes, that works well. Could you tell me where we meet? Is it still outside the visitor centre?"
+          },
+          {
+            "speaker": "Coordinator",
+            "gender": "female",
+            "text": "We moved the pickup point last month because the car park is being resurfaced. Everyone now boards the minibus at the North Gate beside the train station."
+          },
+          {
+            "speaker": "Caller",
+            "gender": "male",
+            "text": "Got it, North Gate. And what kind of tasks will we be doing? Mostly planting saplings?"
+          },
+          {
+            "speaker": "Coordinator",
+            "gender": "female",
+            "text": "Actually, sapling planting happens in November. On this trip, volunteers will build wooden leaky dams to slow rainwater runoff across the peatland."
+          },
+          {
+            "speaker": "Caller",
+            "gender": "male",
+            "text": "Sounds great. Do I need to pay a deposit for accommodation?"
+          },
+          {
+            "speaker": "Coordinator",
+            "gender": "female",
+            "text": "The bunkhouse and meals are free, though we ask for a refundable equipment fee of twenty-five pounds. Just bring waterproof boots; we supply gloves and tools."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2022-01-q1",
+            "number": 1,
+            "type": "fill_blank",
+            "prompt": "The next volunteer rewilding group departs on Saturday, __________.",
+            "correctAnswer": "14 October",
+            "acceptableAnswers": ["14 October", "14th October", "October 14", "October 14th", "fourteenth of October"],
+            "explanation": "Điều phối viên nói rõ: \"Our next group goes out on Saturday the fourteenth of October.\"",
+            "hint": "Ghi ngày và tháng (không quá hai từ và/hoặc một số)."
+          },
+          {
+            "id": "ielts-2022-01-q2",
+            "number": 2,
+            "type": "fill_blank",
+            "prompt": "Volunteers must pay a refundable equipment fee of £__________.",
+            "correctAnswer": "25",
+            "acceptableAnswers": ["25", "twenty-five", "twenty five", "25 pounds"],
+            "explanation": "Hannah cho biết: \"we ask for a refundable equipment fee of twenty-five pounds.\"",
+            "hint": "Chỉ cần điền con số."
+          },
+          {
+            "id": "ielts-2022-01-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Where should volunteers meet the minibus?",
+            "options": [
+              "Outside the visitor centre",
+              "At the North Gate near the station",
+              "Inside the resurfaced car park",
+              "Beside the bunkhouse entrance"
+            ],
+            "correctAnswer": "At the North Gate near the station",
+            "explanation": "Điều phối viên giải thích điểm đón cũ đã dời vì bãi đỗ xe đang sửa: \"Everyone now boards the minibus at the North Gate beside the train station.\""
+          },
+          {
+            "id": "ielts-2022-01-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "What main activity will volunteers complete during this trip?",
+            "options": [
+              "Planting native pine saplings",
+              "Repairing the visitor car park",
+              "Constructing wooden leaky dams",
+              "Clearing footpaths in the woodland"
+            ],
+            "correctAnswer": "Constructing wooden leaky dams",
+            "explanation": "Hannah đính chính việc trồng cây con diễn ra vào tháng 11, còn chuyến này tình nguyện viên sẽ \"build wooden leaky dams to slow rainwater runoff across the peatland.\""
+          }
+        ]
+      },
+      {
+        "id": "ielts-2022-01-s2",
+        "skill": "listening",
+        "partLabel": "Listening Part 4: Lecture / Briefing",
+        "title": "Beavers as Ecosystem Engineers in Upland Rivers",
+        "instructions": "Listen to part of an ecology lecture on reintroducing Eurasian beavers to British river catchments. Answer questions 5–8. For fill-in-the-blank questions, write ONE WORD ONLY.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "Today we turn to trophic rewilding, focusing on how a single keystone species—the Eurasian beaver—can reshape degraded river valleys without heavy machinery."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "Hunted to extinction in Britain roughly four centuries ago, beavers were trialled in enclosed sites in Devon from 2011. Hydrologists initially feared that beaver dams might worsen local flooding by blocking narrow channels."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "Yet five years of flow-gauge measurements revealed the exact opposite. By impounding water in terraced ponds, the dams delayed peak storm surges by up to an hour and reduced downstream flood crests by nearly thirty percent."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "Equally striking were the chemical changes. Agricultural silt and excess nitrates settled behind the brushwood barriers, turning turbid streams into clear pools that soon supported dragonflies, frogs, and juvenile trout."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "The main remaining challenge is social rather than ecological: landowners on flat farmland still worry about waterlogged fields, so conservation agencies now fund simple drainage pipes called beaver deceivers to cap pond heights."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2022-01-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "What did hydrologists initially expect beaver dams to cause?",
+            "options": [
+              "Severe droughts during dry summers",
+              "More intense flooding in narrow channels",
+              "Higher levels of agricultural silt downstream",
+              "A rapid decline in native trout populations"
+            ],
+            "correctAnswer": "More intense flooding in narrow channels",
+            "explanation": "Giảng viên nêu: \"Hydrologists initially feared that beaver dams might worsen local flooding by blocking narrow channels.\""
+          },
+          {
+            "id": "ielts-2022-01-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "How do conservation agencies currently address farmers' concerns about flooded fields?",
+            "options": [
+              "By relocating beavers away from lowland rivers",
+              "By compensating farmers for every lost harvest",
+              "By installing pipes that limit water levels in ponds",
+              "By removing all brushwood barriers each autumn"
+            ],
+            "correctAnswer": "By installing pipes that limit water levels in ponds",
+            "explanation": "Đoạn cuối bài giảng nêu: \"conservation agencies now fund simple drainage pipes called beaver deceivers to cap pond heights.\""
+          },
+          {
+            "id": "ielts-2022-01-q7",
+            "number": 7,
+            "type": "fill_blank",
+            "prompt": "In the Devon trial, beaver ponds lowered downstream flood peaks by almost __________ percent.",
+            "correctAnswer": "thirty",
+            "acceptableAnswers": ["thirty", "30"],
+            "explanation": "Giảng viên cho biết các con đập \"reduced downstream flood crests by nearly thirty percent.\"",
+            "hint": "Điền một từ hoặc số."
+          },
+          {
+            "id": "ielts-2022-01-q8",
+            "number": 8,
+            "type": "fill_blank",
+            "prompt": "Behind the dams, agricultural silt and excess __________ settled out of the water.",
+            "correctAnswer": "nitrates",
+            "acceptableAnswers": ["nitrates", "nitrate"],
+            "explanation": "Bài giảng nêu: \"Agricultural silt and excess nitrates settled behind the brushwood barriers, turning turbid streams into clear pools.\"",
+            "hint": "Một danh từ chỉ hợp chất hóa học từ nông nghiệp."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2022-01-s3",
+        "skill": "reading",
+        "partLabel": "Reading Passage",
+        "title": "Letting Nature Take the Wheel: The Science of Rewilding",
+        "instructions": "Read the passage below and answer questions 9–18.",
+        "passageTitle": "Letting Nature Take the Wheel: The Science of Rewilding",
+        "passageType": "Academic Article",
+        "passage": "[A] Traditional conservation often resembles meticulous gardening: wardens mow meadows on fixed schedules, fence off rare orchids, and manage reserves to preserve a snapshot of a past landscape. Rewilding adopts a contrasting philosophy. Rather than dictating which species should thrive in a given plot, rewilding restores natural processes—such as seasonal grazing, wildfire cycles, and river meandering—and then steps back so ecosystems can reorganize themselves.\n\n[B] One of the most closely studied European demonstrations is the Knepp Estate in West Sussex, England. Facing declining profits from intensive arable farming on heavy clay soil, the estate's owners ceased ploughing 1,400 hectares in 2001 and introduced free-roaming herds of old-breed cattle, ponies, and pigs. Unlike uniform sheep grazing, these animals trample brambles, root through soil, and create a mosaic of open grassland, thorny scrub, and regenerating woodland. Within two decades, Knepp became a stronghold for critically endangered nightingales and turtle doves, even though neither species had been deliberately reintroduced.\n\n[C] Critics nevertheless caution that hands-off management is no universal remedy. In small, fragmented reserves surrounded by motorways and intensive farms, absent apex predators can allow deer populations to surge, stripping young saplings before forests can mature. Moreover, neighbouring communities sometimes resent the unkempt appearance of scrubland or fear that abandoning productive acreage threatens national food security. Ecologists increasingly argue that rewilding works best on marginal, low-yield land rather than prime agricultural valleys.\n\n[D] Recent satellite telemetry and soil-carbon surveys have strengthened the economic case for process-led restoration. Unploughed grasslands and naturally regenerating scrub at several British pilot sites stored substantially more carbon per hectare than adjacent conventional pastures while requiring a fraction of the annual maintenance budget. As governments redesign farm subsidies around public goods such as flood mitigation and biodiversity, rewilding is shifting from a fringe experiment into a pragmatic tool for climate-resilient land use.",
+        "questions": [
+          {
+            "id": "ielts-2022-01-q9",
+            "number": 9,
+            "type": "true_false_ng",
+            "prompt": "Traditional conservation typically aims to maintain ecosystems in a predetermined state.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Đoạn [A] nêu: \"Traditional conservation often resembles meticulous gardening: wardens mow meadows on fixed schedules... and manage reserves to preserve a snapshot of a past landscape.\""
+          },
+          {
+            "id": "ielts-2022-01-q10",
+            "number": 10,
+            "type": "true_false_ng",
+            "prompt": "The owners of Knepp Estate abandoned arable farming primarily because government subsidies were withdrawn.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "NOT GIVEN",
+            "explanation": "Đoạn [B] chỉ nói họ đối mặt với lợi nhuận suy giảm trên đất sét nặng (\"Facing declining profits from intensive arable farming on heavy clay soil\"), hoàn toàn không đề cập việc cắt trợ cấp chính phủ."
+          },
+          {
+            "id": "ielts-2022-01-q11",
+            "number": 11,
+            "type": "true_false_ng",
+            "prompt": "Nightingales and turtle doves were brought to Knepp Estate through a targeted release programme.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [B] khẳng định ngược lại: \"even though neither species had been deliberately reintroduced.\""
+          },
+          {
+            "id": "ielts-2022-01-q12",
+            "number": 12,
+            "type": "true_false_ng",
+            "prompt": "British pilot rewilding sites generally cost less each year to maintain than neighbouring conventional pastures.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Đoạn [D] cho biết các khu vực phục hồi tự nhiên tích trữ nhiều carbon hơn \"while requiring a fraction of the annual maintenance budget.\""
+          },
+          {
+            "id": "ielts-2022-01-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "Why were cattle, ponies, and pigs more effective than uniform sheep grazing at Knepp?",
+            "options": [
+              "They prevented all woody shrubs from growing",
+              "They produced varied micro-habitats across the estate",
+              "They eliminated the need for perimeter fencing",
+              "They generated higher meat yields on clay soil"
+            ],
+            "correctAnswer": "They produced varied micro-habitats across the estate",
+            "explanation": "Đoạn [B] giải thích: \"Unlike uniform sheep grazing, these animals trample brambles, root through soil, and create a mosaic of open grassland, thorny scrub, and regenerating woodland.\""
+          },
+          {
+            "id": "ielts-2022-01-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "What ecological problem can arise in small rewilded reserves that lack apex predators?",
+            "options": [
+              "Soil carbon evaporates rapidly into the atmosphere",
+              "Motorway noise drives away migratory songbirds",
+              "Growing deer numbers prevent young trees from establishing",
+              "Invasive brambles completely choke open meadows"
+            ],
+            "correctAnswer": "Growing deer numbers prevent young trees from establishing",
+            "explanation": "Đoạn [C] nêu rõ: \"absent apex predators can allow deer populations to surge, stripping young saplings before forests can mature.\""
+          },
+          {
+            "id": "ielts-2022-01-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "According to ecologists mentioned in paragraph C, where should rewilding projects be prioritised?",
+            "options": [
+              "In fertile river valleys with high crop output",
+              "On less productive, marginal agricultural land",
+              "Inside urban parks with heavy public footfall",
+              "Exclusively in regions that still have wild wolves"
+            ],
+            "correctAnswer": "On less productive, marginal agricultural land",
+            "explanation": "Cuối đoạn [C] viết: \"Ecologists increasingly argue that rewilding works best on marginal, low-yield land rather than prime agricultural valleys.\""
+          },
+          {
+            "id": "ielts-2022-01-q16",
+            "number": 16,
+            "type": "fill_blank",
+            "prompt": "At Knepp Estate, the owners stopped ploughing 1,400 hectares of heavy __________ soil in 2001.",
+            "correctAnswer": "clay",
+            "acceptableAnswers": ["clay", "Clay"],
+            "explanation": "Đoạn [B] ghi: \"Facing declining profits from intensive arable farming on heavy clay soil, the estate's owners ceased ploughing 1,400 hectares in 2001.\"",
+            "hint": "Một từ chỉ loại đất."
+          },
+          {
+            "id": "ielts-2022-01-q17",
+            "number": 17,
+            "type": "fill_blank",
+            "prompt": "Governments are restructuring farm subsidies to reward public benefits including biodiversity and flood __________.",
+            "correctAnswer": "mitigation",
+            "acceptableAnswers": ["mitigation", "Mitigation"],
+            "explanation": "Đoạn [D] nêu: \"As governments redesign farm subsidies around public goods such as flood mitigation and biodiversity...\"",
+            "hint": "Một danh từ xuất hiện ở đoạn D."
+          },
+          {
+            "id": "ielts-2022-01-q18",
+            "number": 18,
+            "type": "matching",
+            "prompt": "Which paragraph mentions evidence from remote sensing that supports the financial viability of rewilding?",
+            "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"],
+            "correctAnswer": "Paragraph D",
+            "explanation": "Đoạn [D] đề cập \"Recent satellite telemetry and soil-carbon surveys have strengthened the economic case for process-led restoration.\""
+          }
+        ]
+      }
+    ],
+    "writingTask": {
+      "taskType": "Task 2",
+      "prompt": "Some environmentalists argue that large areas of farmland should be returned to wild nature to combat biodiversity loss, while others believe that all arable land must remain in food production to feed a growing population. Discuss both views and give your own opinion.",
+      "minWords": 250,
+      "suggestedTimeMinutes": 40,
+      "band8Outline": [
+        "Introduction: Paraphrase the debate between rewilding farmland and prioritising food security; state a balanced thesis favouring targeted rewilding on marginal land.",
+        "Body 1 (Rewilding view): Explain how restoring natural habitats revives pollinators, sequesters carbon, and mitigates downstream flooding, supporting long-term ecological stability.",
+        "Body 2 (Food production view): Acknowledge population pressures, food price inflation, and the risk of outsourcing deforestation to other countries if domestic output drops.",
+        "Conclusion: Reaffirm that selective rewilding of low-yield soils alongside sustainable high-efficiency farming on fertile plains reconciles both imperatives."
+      ],
+      "keyVocabulary": [
+        { "term": "biodiversity loss", "meaning": "sự suy giảm đa dạng sinh học" },
+        { "term": "marginal farmland", "meaning": "đất nông nghiệp kém màu mỡ, năng suất thấp" },
+        { "term": "ecosystem services", "meaning": "các dịch vụ hệ sinh thái (như lọc nước, chống lũ)" },
+        { "term": "food sovereignty", "meaning": "chủ quyền lương thực" },
+        { "term": "carbon sequestration", "meaning": "quá trình hấp thụ và lưu trữ carbon" }
+      ],
+      "sampleParagraph": "Proponents of rewilding maintain that devoting portions of the countryside to self-regulating habitats is essential for halting ecological collapse. Decades of intensive monoculture have depleted soil organic matter and decimated insect populations, undermining the very pollination and natural pest-control systems upon which agriculture relies. By allowing low-yielding clay slopes and flood-prone riverbanks to regenerate into scrub and wetland, nations can simultaneously capture atmospheric carbon and buffer rural towns against extreme rainfall. Viewed from this perspective, strategic land restoration does not compete with food security; rather, it safeguards the hydrological and biological foundations of future harvests."
+    }
+  },
+  {
+    "id": "ielts-2022-02",
+    "examType": "ielts",
+    "track": "academic",
+    "year": 2022,
+    "testNumber": 2,
+    "code": "IELTS-2022-T02",
+    "title": "Đề luyện IELTS Academic 2022 — Test 02",
+    "subtitle": "Lịch sử ngành bản đồ học và nghệ thuật hàng hải",
+    "theme": "The History of Cartography & Navigation",
+    "difficulty": "Nâng cao",
+    "targetScore": "Band 7.0–8.5",
+    "durationMinutes": 30,
+    "totalQuestions": 18,
+    "listeningCount": 8,
+    "readingCount": 10,
+    "hasWritingTask": true,
+    "tags": ["Academic", "History", "Cartography", "Navigation"],
+    "dataFile": "/data/exams/ielts-2022.json",
+    "sections": [
+      {
+        "id": "ielts-2022-02-s1",
+        "skill": "listening",
+        "partLabel": "Listening Part 1: Everyday Dialogue",
+        "title": "Enquiring About a Rare Maps Exhibition",
+        "instructions": "Listen to a conversation between a museum receptionist and a university student enquiring about an exhibition on historical sea charts. Answer questions 1–4. For fill-in-the-blank questions, write NO MORE THAN TWO WORDS AND/OR A NUMBER.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Receptionist",
+            "gender": "male",
+            "text": "Maritime Heritage Museum, Liam speaking. How can I assist you?"
+          },
+          {
+            "speaker": "Student",
+            "gender": "female",
+            "text": "Hello, I'm calling about the Charting the Southern Seas exhibition. Does it close at the end of this month?"
+          },
+          {
+            "speaker": "Receptionist",
+            "gender": "male",
+            "text": "It was scheduled to close on the thirtieth of May, but because of high demand we've extended it until the eighteenth of June."
+          },
+          {
+            "speaker": "Student",
+            "gender": "female",
+            "text": "Oh, brilliant! I'd like to bring my seminar group—six students altogether—for a guided tour next Thursday afternoon."
+          },
+          {
+            "speaker": "Receptionist",
+            "gender": "male",
+            "text": "Standard guided tours are only available for groups of ten or more, I'm afraid. However, you can borrow our multilingual audio headsets at no extra charge with student tickets."
+          },
+          {
+            "speaker": "Student",
+            "gender": "female",
+            "text": "That's fine. How much is the concession entry fee?"
+          },
+          {
+            "speaker": "Receptionist",
+            "gender": "male",
+            "text": "It's twelve dollars per student with a valid ID card. Also, if you'd like to inspect the fragile seventeenth-century atlases in the reading room, you'll need to register online beforehand."
+          },
+          {
+            "speaker": "Student",
+            "gender": "female",
+            "text": "Understood. Can we take photographs of the display cases for our research?"
+          },
+          {
+            "speaker": "Receptionist",
+            "gender": "male",
+            "text": "Non-flash photography is permitted in the main gallery, though cameras are strictly prohibited inside the archive room."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2022-02-q1",
+            "number": 1,
+            "type": "fill_blank",
+            "prompt": "The exhibition has been extended and will now run until __________.",
+            "correctAnswer": "18 June",
+            "acceptableAnswers": ["18 June", "18th June", "June 18", "June 18th", "eighteenth of June"],
+            "explanation": "Lễ tân thông báo lịch đóng cửa mới: \"we've extended it until the eighteenth of June\" (30/5 chỉ là lịch cũ)."
+          },
+          {
+            "id": "ielts-2022-02-q2",
+            "number": 2,
+            "type": "fill_blank",
+            "prompt": "A student concession ticket costs __________ dollars with a valid ID card.",
+            "correctAnswer": "12",
+            "acceptableAnswers": ["12", "twelve", "$12"],
+            "explanation": "Liam trả lời: \"It's twelve dollars per student with a valid ID card.\""
+          },
+          {
+            "id": "ielts-2022-02-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Why can the student's seminar group NOT book a standard guided tour?",
+            "options": [
+              "All Thursday afternoon slots are fully booked",
+              "Guided tours are suspended during the extension",
+              "Their group has fewer than the minimum number of people",
+              "Guided tours require a faculty supervisor to attend"
+            ],
+            "correctAnswer": "Their group has fewer than the minimum number of people",
+            "explanation": "Nhóm có 6 sinh viên, trong khi lễ tân nói: \"Standard guided tours are only available for groups of ten or more.\""
+          },
+          {
+            "id": "ielts-2022-02-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "What is the museum's policy on photography?",
+            "options": [
+              "Photography is banned throughout the entire building",
+              "Flash photography is allowed only in the main gallery",
+              "Cameras without flash may be used in the main gallery",
+              "Researchers may photograph atlases in the archive room"
+            ],
+            "correctAnswer": "Cameras without flash may be used in the main gallery",
+            "explanation": "Liam giải thích: \"Non-flash photography is permitted in the main gallery, though cameras are strictly prohibited inside the archive room.\""
+          }
+        ]
+      },
+      {
+        "id": "ielts-2022-02-s2",
+        "skill": "listening",
+        "partLabel": "Listening Part 4: Lecture / Briefing",
+        "title": "Solving the Longitude Problem at Sea",
+        "instructions": "Listen to part of a history of science lecture on marine navigation in the eighteenth century. Answer questions 5–8. For fill-in-the-blank questions, write ONE WORD ONLY.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Lecturer",
+            "gender": "female",
+            "text": "By 1700, European mariners could calculate latitude fairly accurately by measuring the altitude of the sun at noon or the North Star at night. Determining east–west position—longitude—proved far more perilous."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "female",
+            "text": "After a catastrophic naval shipwreck off the Scilly Isles in 1707, the British Parliament passed the Longitude Act of 1714, offering twenty thousand pounds for any method able to fix longitude within half a degree."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "female",
+            "text": "Astronomers favoured lunar-distance tables, yet these demanded clear skies and hours of tedious arithmetic. A self-taught Yorkshire carpenter, John Harrison, pursued a mechanical alternative: a sea clock immune to pitching decks, humidity, and temperature swings."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "female",
+            "text": "His fourth timepiece, known as H4, resembled an oversized pocket watch rather than a pendulum cabinet. On its 1761 Atlantic voyage to Jamaica, it lost barely five seconds—equivalent to roughly one nautical mile."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "female",
+            "text": "Even then, the Board of Longitude withheld full payment for years, insisting that a single hand-built watch could not be replicated cheaply until later watchmakers simplified Harrison's escapement for mass production."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2022-02-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "What drawback of the astronomical lunar-distance method does the lecturer mention?",
+            "options": [
+              "It only functioned south of the equator",
+              "It required cloudless skies and lengthy calculations",
+              "It relied on magnetic compasses distorted by iron hulls",
+              "It was too expensive for royal naval vessels"
+            ],
+            "correctAnswer": "It required cloudless skies and lengthy calculations",
+            "explanation": "Giảng viên nêu: \"Astronomers favoured lunar-distance tables, yet these demanded clear skies and hours of tedious arithmetic.\""
+          },
+          {
+            "id": "ielts-2022-02-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "Why did the Board of Longitude initially delay awarding Harrison the full prize?",
+            "options": [
+              "H4 stopped running before reaching Jamaica",
+              "They doubted the design could be reproduced affordably",
+              "Harrison refused to share his blueprints with Parliament",
+              "A rival astronomer claimed priority for the mechanism"
+            ],
+            "correctAnswer": "They doubted the design could be reproduced affordably",
+            "explanation": "Đoạn cuối nói: \"the Board of Longitude withheld full payment for years, insisting that a single hand-built watch could not be replicated cheaply...\""
+          },
+          {
+            "id": "ielts-2022-02-q7",
+            "number": 7,
+            "type": "fill_blank",
+            "prompt": "Before turning to horology, John Harrison was a self-taught __________ from Yorkshire.",
+            "correctAnswer": "carpenter",
+            "acceptableAnswers": ["carpenter", "Carpenter"],
+            "explanation": "Bài giảng nhắc rõ: \"A self-taught Yorkshire carpenter, John Harrison, pursued a mechanical alternative.\""
+          },
+          {
+            "id": "ielts-2022-02-q8",
+            "number": 8,
+            "type": "fill_blank",
+            "prompt": "During its 1761 test voyage to __________, H4 lost only about five seconds.",
+            "correctAnswer": "Jamaica",
+            "acceptableAnswers": ["Jamaica", "jamaica"],
+            "explanation": "Giảng viên nói: \"On its 1761 Atlantic voyage to Jamaica, it lost barely five seconds.\""
+          }
+        ]
+      },
+      {
+        "id": "ielts-2022-02-s3",
+        "skill": "reading",
+        "partLabel": "Reading Passage",
+        "title": "Projecting a Sphere onto Paper: Power and Distortion in Cartography",
+        "instructions": "Read the passage below and answer questions 9–18.",
+        "passageTitle": "Projecting a Sphere onto Paper: Power and Distortion in Cartography",
+        "passageType": "Historical Feature",
+        "passage": "[A] Every flat map of the Earth is, mathematically speaking, a compromise. Because a spherical surface cannot be flattened without stretching, tearing, or compressing, cartographers must decide which geometric property to preserve—area, shape, distance, or compass direction—at the expense of the others. Nowhere is this trade-off more famous than in the cylindrical projection unveiled by Flemish geographer Gerardus Mercator in 1569.\n\n[B] Mercator designed his chart specifically for oceanic navigators rather than classroom walls. By progressively spacing parallels of latitude further apart toward the poles, he ensured that any line of constant compass bearing—known as a rhumb line—appeared straight. A captain could lay a ruler across the chart, read off a single heading, and steer without constant trigonometric recalculation. The unavoidable side effect was severe areal inflation at high latitudes: Greenland appears comparable in size to Africa, even though Africa is actually fourteen times larger.\n\n[C] Long before European copperplate atlases, Pacific wayfinders developed an altogether different cartographic tradition. In the Marshall Islands, master navigators constructed stick charts—lattices of coconut-frond ribs lashed together with sennit fibre, with cowrie shells marking atolls. Rather than depicting coastlines to scale, curved sticks represented ocean swells refracted and deflected by unseen islands. Crucially, stick charts were memorised ashore and rarely carried aboard canoes, serving as mnemonic diagrams of wave dynamics rather than literal portraits of geography.\n\n[D] Modern geographic information systems (GIS) have not eliminated cartographic bias; they have merely automated it. When web-mapping platforms adopted a simplified variant called Web Mercator for seamless tile zooming, they inadvertently re-entrenched sixteenth-century polar distortions in billions of smartphones. Cartographic historians point out that every map reflects its maker's priorities—from colonial borderlines to which neighbourhood amenities appear at default zoom levels—making map literacy as vital in the digital age as it was in the era of sail.",
+        "questions": [
+          {
+            "id": "ielts-2022-02-q9",
+            "number": 9,
+            "type": "true_false_ng",
+            "prompt": "It is mathematically possible to create a flat world map that simultaneously preserves exact area, shape, and direction.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [A] khẳng định: \"Because a spherical surface cannot be flattened without stretching, tearing, or compressing, cartographers must decide which geometric property to preserve... at the expense of the others.\""
+          },
+          {
+            "id": "ielts-2022-02-q10",
+            "number": 10,
+            "type": "true_false_ng",
+            "prompt": "Mercator originally produced his 1569 projection to be hung in European schoolrooms.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [B] nêu rõ: \"Mercator designed his chart specifically for oceanic navigators rather than classroom walls.\""
+          },
+          {
+            "id": "ielts-2022-02-q11",
+            "number": 11,
+            "type": "true_false_ng",
+            "prompt": "Marshallese navigators usually consulted stick charts on deck while steering between atolls.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [C] chỉ ra điều ngược lại: \"Crucially, stick charts were memorised ashore and rarely carried aboard canoes.\""
+          },
+          {
+            "id": "ielts-2022-02-q12",
+            "number": 12,
+            "type": "true_false_ng",
+            "prompt": "Most smartphone users are aware that Web Mercator exaggerates the size of high-latitude regions.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "NOT GIVEN",
+            "explanation": "Đoạn [D] chỉ nói Web Mercator củng cố lại sự biến dạng vùng cực trên hàng tỷ điện thoại, không hề nhắc tới mức độ nhận thức của người dùng."
+          },
+          {
+            "id": "ielts-2022-02-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "What practical advantage did Mercator's projection offer sixteenth-century sailors?",
+            "options": [
+              "It accurately measured the shortest distance across polar oceans",
+              "It allowed them to plot a constant compass course as a straight line",
+              "It displayed the relative landmass of every continent proportionally",
+              "It predicted seasonal changes in Atlantic trade winds"
+            ],
+            "correctAnswer": "It allowed them to plot a constant compass course as a straight line",
+            "explanation": "Đoạn [B] giải thích: \"any line of constant compass bearing—known as a rhumb line—appeared straight. A captain could lay a ruler across the chart, read off a single heading, and steer without constant trigonometric recalculation.\""
+          },
+          {
+            "id": "ielts-2022-02-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "In Marshallese stick charts, what did the curved coconut-frond ribs represent?",
+            "options": [
+              "The exact scale outlines of coral lagoons",
+              "Migration routes of pelagic seabirds",
+              "Ocean wave patterns bent by nearby islands",
+              "Seasonal rainfall variations across the Pacific"
+            ],
+            "correctAnswer": "Ocean wave patterns bent by nearby islands",
+            "explanation": "Đoạn [C] nêu: \"curved sticks represented ocean swells refracted and deflected by unseen islands.\""
+          },
+          {
+            "id": "ielts-2022-02-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Why did digital web-mapping services adopt the Web Mercator projection?",
+            "options": [
+              "To correct colonial boundary disputes",
+              "To support smooth, seamless zooming across map tiles",
+              "To reduce the battery usage of GPS receivers",
+              "To display polar shipping lanes with minimal distortion"
+            ],
+            "correctAnswer": "To support smooth, seamless zooming across map tiles",
+            "explanation": "Đoạn [D] cho biết các nền tảng bản đồ web chọn Web Mercator \"for seamless tile zooming\"."
+          },
+          {
+            "id": "ielts-2022-02-q16",
+            "number": 16,
+            "type": "fill_blank",
+            "prompt": "On a Mercator chart, a line of constant compass bearing is called a __________ line.",
+            "correctAnswer": "rhumb",
+            "acceptableAnswers": ["rhumb", "Rhumb"],
+            "explanation": "Đoạn [B] định nghĩa: \"any line of constant compass bearing—known as a rhumb line—appeared straight.\""
+          },
+          {
+            "id": "ielts-2022-02-q17",
+            "number": 17,
+            "type": "fill_blank",
+            "prompt": "On Marshallese stick charts, individual atolls were indicated using __________ shells.",
+            "correctAnswer": "cowrie",
+            "acceptableAnswers": ["cowrie", "Cowrie"],
+            "explanation": "Đoạn [C] miêu tả: \"with cowrie shells marking atolls.\""
+          },
+          {
+            "id": "ielts-2022-02-q18",
+            "number": 18,
+            "type": "matching",
+            "prompt": "Which paragraph argues that modern digital maps still embed subjective choices made by their designers?",
+            "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"],
+            "correctAnswer": "Paragraph D",
+            "explanation": "Đoạn [D] khẳng định: \"Modern geographic information systems (GIS) have not eliminated cartographic bias... every map reflects its maker's priorities.\""
+          }
+        ]
+      }
+    ],
+    "writingTask": {
+      "taskType": "Task 2",
+      "prompt": "As smartphone GPS apps have largely replaced paper maps and traditional orientation skills, some people worry that humans are losing their natural sense of spatial awareness. To what extent do you agree or disagree?",
+      "minWords": 250,
+      "suggestedTimeMinutes": 40,
+      "band8Outline": [
+        "Introduction: Contrast ubiquitous turn-by-turn digital navigation with traditional map reading; clearly state strong agreement that over-reliance erodes spatial cognition, with a minor caveat for specialised fields.",
+        "Body 1 (Cognitive decline): Explain how passive compliance with voice prompts reduces mental mapping, landmark memory, and hippocampal engagement compared with self-guided navigation.",
+        "Body 2 (Nuance and practical benefits): Acknowledge that digital maps broaden travel accessibility and safety, yet note that users often feel disoriented when signals drop or batteries die.",
+        "Conclusion: Conclude that while GPS is indispensable for efficiency, deliberate habits such as previewing routes mentally are necessary to preserve human spatial fluency."
+      ],
+      "keyVocabulary": [
+        { "term": "spatial awareness", "meaning": "nhận thức không gian" },
+        { "term": "cognitive offloading", "meaning": "sự giao phó tác vụ ghi nhớ/tư duy cho công nghệ" },
+        { "term": "turn-by-turn prompts", "meaning": "chỉ dẫn từng ngã rẽ một" },
+        { "term": "mental map", "meaning": "bản đồ nhận thức trong tâm trí" },
+        { "term": "over-reliance", "meaning": "sự phụ thuộc quá mức" }
+      ],
+      "sampleParagraph": "There is compelling neuroscientific evidence that habitual dependence on turn-by-turn navigation dulls the brain's internal compass. When commuters read a paper street atlas or scan city skylines for landmarks, they actively construct a relational mental map, engaging the hippocampus to link intersections into a coherent whole. By contrast, following an arrow on a smartphone screen encourages cognitive offloading: drivers respond to isolated instructions without ever grasping how one district connects to another. Consequently, many modern travellers who have driven the same route dozens of times remain unable to retrace it independently once their mobile signal disappears."
+    }
+  },
+  {
+    "id": "ielts-2022-03",
+    "examType": "ielts",
+    "track": "academic",
+    "year": 2022,
+    "testNumber": 3,
+    "code": "IELTS-2022-T03",
+    "title": "Đề luyện IELTS Academic 2022 — Test 03",
+    "subtitle": "Liệu pháp âm nhạc và phục hồi chức năng thần kinh",
+    "theme": "Music Therapy & Neurological Recovery",
+    "difficulty": "Trung bình",
+    "targetScore": "Band 6.5–8.0",
+    "durationMinutes": 30,
+    "totalQuestions": 18,
+    "listeningCount": 8,
+    "readingCount": 10,
+    "hasWritingTask": true,
+    "tags": ["Academic", "Neuroscience", "Healthcare", "Music Therapy"],
+    "dataFile": "/data/exams/ielts-2022.json",
+    "sections": [
+      {
+        "id": "ielts-2022-03-s1",
+        "skill": "listening",
+        "partLabel": "Listening Part 1: Everyday Dialogue",
+        "title": "Booking a Community Music Therapy Assessment",
+        "instructions": "Listen to a phone call between a clinic administrator and a woman enquiring about music therapy sessions for her father following a stroke. Answer questions 1–4. For fill-in-the-blank questions, write NO MORE THAN TWO WORDS AND/OR A NUMBER.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Administrator",
+            "gender": "female",
+            "text": "St Jude Rehabilitation Centre, Priya speaking. How can I help today?"
+          },
+          {
+            "speaker": "Caller",
+            "gender": "female",
+            "text": "Hi Priya. My father had a mild stroke in January, and his speech therapist recommended your neurologic music therapy clinic."
+          },
+          {
+            "speaker": "Administrator",
+            "gender": "female",
+            "text": "Certainly. Before joining a group choir, every new patient attends a one-to-one initial assessment lasting forty-five minutes."
+          },
+          {
+            "speaker": "Caller",
+            "gender": "female",
+            "text": "Does he need any musical training? He has never played an instrument in his life."
+          },
+          {
+            "speaker": "Administrator",
+            "gender": "female",
+            "text": "Not at all. Our therapists focus on rhythm and familiar songs rather than technical performance. Let's check availability—we have an opening on Wednesday morning at ten-thirty with Dr Patel."
+          },
+          {
+            "speaker": "Caller",
+            "gender": "female",
+            "text": "Wednesday morning is difficult because of his physiotherapy. Do you have anything on Friday afternoon?"
+          },
+          {
+            "speaker": "Administrator",
+            "gender": "female",
+            "text": "Yes, two-fifteen on Friday is free, and it's held in the Oak Wing on the ground floor, which has step-free access."
+          },
+          {
+            "speaker": "Caller",
+            "gender": "female",
+            "text": "Perfect, please book Friday. Should we bring his hospital discharge summary?"
+          },
+          {
+            "speaker": "Administrator",
+            "gender": "female",
+            "text": "Yes, please bring that along with a short list of three or four songs your father particularly enjoys."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2022-03-q1",
+            "number": 1,
+            "type": "fill_blank",
+            "prompt": "Each new patient begins with an individual assessment lasting __________ minutes.",
+            "correctAnswer": "45",
+            "acceptableAnswers": ["45", "forty-five", "forty five"],
+            "explanation": "Nhân viên phòng khám cho biết: \"every new patient attends a one-to-one initial assessment lasting forty-five minutes.\""
+          },
+          {
+            "id": "ielts-2022-03-q2",
+            "number": 2,
+            "type": "fill_blank",
+            "prompt": "The Friday afternoon session takes place in the __________ Wing.",
+            "correctAnswer": "Oak",
+            "acceptableAnswers": ["Oak", "oak"],
+            "explanation": "Priya thông báo địa điểm: \"it's held in the Oak Wing on the ground floor, which has step-free access.\""
+          },
+          {
+            "id": "ielts-2022-03-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Why does the caller decline the Wednesday morning appointment?",
+            "options": [
+              "Her father has another rehabilitation session then",
+              "She prefers not to see Dr Patel",
+              "The Oak Wing is closed on Wednesdays",
+              "Her father feels too tired in the mornings"
+            ],
+            "correctAnswer": "Her father has another rehabilitation session then",
+            "explanation": "Người gọi giải thích: \"Wednesday morning is difficult because of his physiotherapy.\""
+          },
+          {
+            "id": "ielts-2022-03-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "In addition to the hospital discharge summary, what should the family bring to the assessment?",
+            "options": [
+              "A recording of the father's previous speech sessions",
+              "A small percussion instrument from home",
+              "The titles of several songs the father likes",
+              "A referral letter signed by a general practitioner"
+            ],
+            "correctAnswer": "The titles of several songs the father likes",
+            "explanation": "Priya dặn: \"please bring that along with a short list of three or four songs your father particularly enjoys.\""
+          }
+        ]
+      },
+      {
+        "id": "ielts-2022-03-s2",
+        "skill": "listening",
+        "partLabel": "Listening Part 4: Lecture / Briefing",
+        "title": "Rhythmic Auditory Stimulation in Parkinson's Rehabilitation",
+        "instructions": "Listen to part of a neuroscience seminar on how musical rhythm assists motor recovery in patients with Parkinson's disease. Answer questions 5–8. For fill-in-the-blank questions, write ONE WORD ONLY.",
+        "accent": "en-US",
+        "audioScript": [
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "One of the most distressing symptoms of Parkinson's disease is freezing of gait—the sudden sensation that one's feet are glued to the floor despite the conscious intention to step forward."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "This occurs because dopamine depletion disrupts the basal ganglia, the deep-brain circuit responsible for generating smooth internal timing cues for automatic movement."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "Remarkably, when patients listen to steady rhythmic beats—a technique called Rhythmic Auditory Stimulation—their stride length and walking speed often improve within minutes. Brain imaging indicates that external acoustic rhythms recruit an intact cerebellar pathway, effectively bypassing the damaged internal pacemaker."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "Crucially, tempo must be personalised. Clinicians first measure a patient's baseline cadence and then set the metronome or march music roughly five to ten percent faster; overly rapid beats actually destabilise balance."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "Several hospitals are now testing wearable insoles that automatically play a gentle pulse through earphones whenever sensors detect hesitant shuffling."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2022-03-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "According to the lecturer, why does external rhythm help Parkinson's patients walk more smoothly?",
+            "options": [
+              "It immediately restores normal dopamine production",
+              "It activates an alternative neural pathway in the cerebellum",
+              "It strengthens leg muscles faster than conventional stretching",
+              "It eliminates the need for prescription medication"
+            ],
+            "correctAnswer": "It activates an alternative neural pathway in the cerebellum",
+            "explanation": "Giảng viên giải thích: \"external acoustic rhythms recruit an intact cerebellar pathway, effectively bypassing the damaged internal pacemaker.\""
+          },
+          {
+            "id": "ielts-2022-03-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "What happens if clinicians choose a musical tempo that is too fast?",
+            "options": [
+              "Patients lose interest in the therapy programme",
+              "Patients' balance becomes less stable",
+              "Auditory pathways stop responding to beats",
+              "Wearable insole sensors fail to trigger"
+            ],
+            "correctAnswer": "Patients' balance becomes less stable",
+            "explanation": "Bài giảng lưu ý: \"overly rapid beats actually destabilise balance.\""
+          },
+          {
+            "id": "ielts-2022-03-q7",
+            "number": 7,
+            "type": "fill_blank",
+            "prompt": "Freezing of gait is linked to a shortage of __________ affecting the basal ganglia.",
+            "correctAnswer": "dopamine",
+            "acceptableAnswers": ["dopamine", "Dopamine"],
+            "explanation": "Đoạn 2 nêu rõ: \"This occurs because dopamine depletion disrupts the basal ganglia.\""
+          },
+          {
+            "id": "ielts-2022-03-q8",
+            "number": 8,
+            "type": "fill_blank",
+            "prompt": "New experimental devices placed inside shoes—called wearable __________—trigger audio beats when shuffling is detected.",
+            "correctAnswer": "insoles",
+            "acceptableAnswers": ["insoles", "insole"],
+            "explanation": "Đoạn cuối đề cập: \"Several hospitals are now testing wearable insoles that automatically play a gentle pulse through earphones.\""
+          }
+        ]
+      },
+      {
+        "id": "ielts-2022-03-s3",
+        "skill": "reading",
+        "partLabel": "Reading Passage",
+        "title": "Rewiring the Brain Through Melody",
+        "instructions": "Read the passage below and answer questions 9–18.",
+        "passageTitle": "Rewiring the Brain Through Melody",
+        "passageType": "Research Review",
+        "passage": "[A] For much of the twentieth century, hospital music programmes were regarded largely as emotional comfort—a pleasant distraction from clinical routine. Over the past two decades, however, functional neuroimaging has transformed that view. Listening to, singing, or playing music engages a distributed bilateral network spanning auditory, motor, memory, and emotional regions simultaneously, making it an unusually potent stimulus for neuroplasticity after brain injury.\n\n[B] A striking clinical illustration is Melodic Intonation Therapy (MIT), developed for stroke survivors with non-fluent aphasia. Although damage to the left hemisphere's Broca's area leaves these patients struggling to speak even simple phrases, many can still sing familiar lyrics effortlessly. MIT exploits this asymmetry by training patients to intone everyday expressions—such as \"I am thirsty\"—on two alternating pitches while tapping the rhythm with their left hand. Gradually, the exaggerated melody is faded back into natural speech prosody, allowing undamaged right-hemisphere circuits to assume vocal duties.\n\n[C] Equally compelling results have emerged in dementia care. Autobiographical memories tied to music learned in late adolescence often survive well into advanced Alzheimer's disease, long after recent recollections have faded. Brain scans suggest that cortical regions encoding musical memory experience comparatively less amyloid plaque accumulation and metabolic decline than surrounding areas. Individualised playlists can therefore lower agitation and reduce reliance on sedative drugs, though clinicians stress that generic background radio rarely produces the same calming effect.\n\n[D] Despite promising trials, researchers warn against portraying music therapy as a standalone cure. Many published studies involve small cohorts without standardised dosage—how many weekly sessions are required, or whether active singing outperforms passive listening. Large multi-centre trials currently under way in Europe aim to establish rigorous clinical guidelines so health insurers can reimburse evidence-based musical interventions alongside speech and occupational therapy.",
+        "questions": [
+          {
+            "id": "ielts-2022-03-q9",
+            "number": 9,
+            "type": "true_false_ng",
+            "prompt": "Throughout most of the twentieth century, hospitals mainly viewed music as a form of emotional comfort.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Đoạn [A] mở đầu: \"For much of the twentieth century, hospital music programmes were regarded largely as emotional comfort.\""
+          },
+          {
+            "id": "ielts-2022-03-q10",
+            "number": 10,
+            "type": "true_false_ng",
+            "prompt": "Patients undergoing Melodic Intonation Therapy tap rhythms with their right hand to stimulate Broca's area.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [B] nêu họ gõ nhịp bằng tay trái (\"tapping the rhythm with their left hand\") để huy động bán cầu não phải còn nguyên vẹn."
+          },
+          {
+            "id": "ielts-2022-03-q11",
+            "number": 11,
+            "type": "true_false_ng",
+            "prompt": "Playing any general radio station in the background calms dementia patients just as effectively as personalised playlists.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Cuối đoạn [C] khẳng định: \"clinicians stress that generic background radio rarely produces the same calming effect.\""
+          },
+          {
+            "id": "ielts-2022-03-q12",
+            "number": 12,
+            "type": "true_false_ng",
+            "prompt": "European health insurers already cover music therapy at the same reimbursement rate as occupational therapy.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "NOT GIVEN",
+            "explanation": "Đoạn [D] chỉ nói các thử nghiệm lớn đang diễn ra nhằm thiết lập hướng dẫn chuẩn để các hãng bảo hiểm có thể chi trả (\"so health insurers can reimburse\"), không nói họ đã chi trả ngang mức trị liệu nghề nghiệp."
+          },
+          {
+            "id": "ielts-2022-03-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "How does Melodic Intonation Therapy help stroke patients regain everyday speech?",
+            "options": [
+              "By repairing damaged tissue inside the left hemisphere",
+              "By recruiting intact right-hemisphere pathways through pitch and rhythm",
+              "By teaching patients to communicate solely by singing",
+              "By replacing spoken phrases with written musical notation"
+            ],
+            "correctAnswer": "By recruiting intact right-hemisphere pathways through pitch and rhythm",
+            "explanation": "Đoạn [B] nêu: \"Gradually, the exaggerated melody is faded back into natural speech prosody, allowing undamaged right-hemisphere circuits to assume vocal duties.\""
+          },
+          {
+            "id": "ielts-2022-03-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Why do musical memories often persist in people with advanced Alzheimer's disease?",
+            "options": [
+              "Musical memories are stored exclusively in the spinal cord",
+              "Brain regions linked to musical memory suffer relatively less degeneration",
+              "Sedative medications selectively protect auditory neurons",
+              "Adolescent songs are replayed daily in most care homes"
+            ],
+            "correctAnswer": "Brain regions linked to musical memory suffer relatively less degeneration",
+            "explanation": "Đoạn [C] giải thích: \"cortical regions encoding musical memory experience comparatively less amyloid plaque accumulation and metabolic decline than surrounding areas.\""
+          },
+          {
+            "id": "ielts-2022-03-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "What limitation of existing music therapy research is highlighted in paragraph D?",
+            "options": [
+              "Patients frequently refuse to participate in brain scans",
+              "Small sample sizes and inconsistent treatment protocols",
+              "High licensing costs for copyrighted popular songs",
+              "Shortages of trained neurologists across European hospitals"
+            ],
+            "correctAnswer": "Small sample sizes and inconsistent treatment protocols",
+            "explanation": "Đoạn [D] viết: \"Many published studies involve small cohorts without standardised dosage—how many weekly sessions are required, or whether active singing outperforms passive listening.\""
+          },
+          {
+            "id": "ielts-2022-03-q16",
+            "number": 16,
+            "type": "fill_blank",
+            "prompt": "Because music activates multiple brain networks at once, it is a powerful driver of __________ after neurological injury.",
+            "correctAnswer": "neuroplasticity",
+            "acceptableAnswers": ["neuroplasticity", "Neuroplasticity"],
+            "explanation": "Đoạn [A] nêu rõ: \"making it an unusually potent stimulus for neuroplasticity after brain injury.\""
+          },
+          {
+            "id": "ielts-2022-03-q17",
+            "number": 17,
+            "type": "fill_blank",
+            "prompt": "In dementia care, personalised music playlists can help lower agitation and cut the need for __________ drugs.",
+            "correctAnswer": "sedative",
+            "acceptableAnswers": ["sedative", "Sedative"],
+            "explanation": "Đoạn [C] ghi: \"Individualised playlists can therefore lower agitation and reduce reliance on sedative drugs.\""
+          },
+          {
+            "id": "ielts-2022-03-q18",
+            "number": 18,
+            "type": "matching",
+            "prompt": "Which paragraph explains a specific clinical method that uses two alternating pitches to restore speech?",
+            "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"],
+            "correctAnswer": "Paragraph B",
+            "explanation": "Đoạn [B] mô tả chi tiết Melodic Intonation Therapy (MIT) với kỹ thuật hát cụm từ thường ngày trên \"two alternating pitches\"."
+          }
+        ]
+      }
+    ],
+    "writingTask": {
+      "taskType": "Task 2",
+      "prompt": "Public healthcare budgets are increasingly strained. Some argue that governments should only fund conventional medical treatments, while others believe evidence-based creative therapies—such as music and art therapy—deserve public funding. Discuss both views and give your own opinion.",
+      "minWords": 250,
+      "suggestedTimeMinutes": 40,
+      "band8Outline": [
+        "Introduction: Introduce the fiscal pressure facing public health systems and the debate over funding creative therapies; state a clear opinion supporting selective funding for evidence-backed interventions.",
+        "Body 1 (Conventional-only view): Detail why acute surgical care, life-saving pharmaceuticals, and emergency wards demand priority when tax revenue is finite.",
+        "Body 2 (Creative therapy view): Show how rigorously tested approaches like neurologic music therapy accelerate stroke recovery and lower costly reliance on sedatives in elder care.",
+        "Conclusion: Conclude that funding should be determined by clinical cost-effectiveness rather than labels, integrating proven creative therapies into rehabilitation pathways."
+      ],
+      "keyVocabulary": [
+        { "term": "evidence-based intervention", "meaning": "can thiệp dựa trên bằng chứng khoa học" },
+        { "term": "clinical cost-effectiveness", "meaning": "hiệu quả chi phí trong điều trị lâm sàng" },
+        { "term": "acute care", "meaning": "chăm sóc y tế cấp tính" },
+        { "term": "rehabilitation pathway", "meaning": "lộ trình phục hồi chức năng" },
+        { "term": "allocate finite resources", "meaning": "phân bổ nguồn lực hữu hạn" }
+      ],
+      "sampleParagraph": "Advocates for funding creative therapies contend that judging healthcare solely by pharmaceutical standards overlooks highly economical routes to recovery. In stroke rehabilitation and dementia wards, structured music therapy has been shown to shorten hospital stays, restore functional speech, and curtail the prescription of expensive sedatives that carry severe side effects. Rather than diverting money from emergency medicine, integrating validated non-pharmacological therapies into long-term care can actually relieve pressure on overstretched clinical staff. Public funding criteria should therefore rest on rigorous trial outcomes and cost-benefit ratios, regardless of whether an intervention involves a tablet or a melody."
+    }
+  },
+  {
+    "id": "ielts-2022-04",
+    "examType": "ielts",
+    "track": "general",
+    "year": 2022,
+    "testNumber": 4,
+    "code": "IELTS-2022-T04",
+    "title": "Đề luyện IELTS General Training 2022 — Test 04",
+    "subtitle": "Học nghề tại doanh nghiệp và chứng chỉ kỹ năng nghề nghiệp",
+    "theme": "Workplace Apprenticeships & Skill Certifications",
+    "difficulty": "Cơ bản",
+    "targetScore": "Band 5.5–7.0",
+    "durationMinutes": 30,
+    "totalQuestions": 18,
+    "listeningCount": 8,
+    "readingCount": 10,
+    "hasWritingTask": true,
+    "tags": ["General Training", "Careers", "Apprenticeships", "Workplace"],
+    "dataFile": "/data/exams/ielts-2022.json",
+    "sections": [
+      {
+        "id": "ielts-2022-04-s1",
+        "skill": "listening",
+        "partLabel": "Listening Part 1: Everyday Dialogue",
+        "title": "Applying for an Electrical Apprenticeship",
+        "instructions": "Listen to a conversation between a college admissions advisor and an applicant asking about a workplace electrical apprenticeship. Answer questions 1–4. For fill-in-the-blank questions, write NO MORE THAN TWO WORDS AND/OR A NUMBER.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Advisor",
+            "gender": "male",
+            "text": "Metro Skills Institute, Darren speaking. How can I help you?"
+          },
+          {
+            "speaker": "Applicant",
+            "gender": "male",
+            "text": "Hi Darren, my name is Sam. I'm interested in your Level 3 Electrical Apprenticeship starting this September."
+          },
+          {
+            "speaker": "Advisor",
+            "gender": "male",
+            "text": "Great choice, Sam. Just to confirm, the programme runs for thirty-six months: four days a week on site with an employer and one day in our workshops."
+          },
+          {
+            "speaker": "Applicant",
+            "gender": "male",
+            "text": "Do I need to find my own employer before submitting the application form?"
+          },
+          {
+            "speaker": "Advisor",
+            "gender": "male",
+            "text": "No, you can apply directly to us first. We host a matching fair with twenty local contractors on the fifth of July so candidates can interview face to face."
+          },
+          {
+            "speaker": "Applicant",
+            "gender": "male",
+            "text": "That's a huge relief. What about safety gear and textbooks—do apprentices buy those?"
+          },
+          {
+            "speaker": "Advisor",
+            "gender": "male",
+            "text": "Your sponsoring employer provides safety boots and protective eyewear, while our college gives you free digital manuals. You only need to bring a basic scientific calculator for the theory classes."
+          },
+          {
+            "speaker": "Applicant",
+            "gender": "male",
+            "text": "Brilliant. And what is the closing date for online applications?"
+          },
+          {
+            "speaker": "Advisor",
+            "gender": "male",
+            "text": "Applications close at five o'clock on the twenty-second of June, so be sure to upload your maths certificate before then."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2022-04-q1",
+            "number": 1,
+            "type": "fill_blank",
+            "prompt": "The Level 3 Electrical Apprenticeship takes __________ months to complete.",
+            "correctAnswer": "36",
+            "acceptableAnswers": ["36", "thirty-six", "thirty six"],
+            "explanation": "Cố vấn tuyển sinh nói rõ: \"the programme runs for thirty-six months.\""
+          },
+          {
+            "id": "ielts-2022-04-q2",
+            "number": 2,
+            "type": "fill_blank",
+            "prompt": "Online applications must be submitted by 5 p.m. on __________.",
+            "correctAnswer": "22 June",
+            "acceptableAnswers": ["22 June", "22nd June", "June 22", "June 22nd", "twenty-second of June"],
+            "explanation": "Darren thông báo hạn chót: \"Applications close at five o'clock on the twenty-second of June.\""
+          },
+          {
+            "id": "ielts-2022-04-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "How does the institute help applicants find an employer?",
+            "options": [
+              "By emailing candidates' CVs to national utilities",
+              "By organising an in-person matching fair with local contractors",
+              "By guaranteeing placement inside the college workshops",
+              "By requiring applicants to complete an unpaid internship first"
+            ],
+            "correctAnswer": "By organising an in-person matching fair with local contractors",
+            "explanation": "Darren cho biết: \"We host a matching fair with twenty local contractors on the fifth of July so candidates can interview face to face.\""
+          },
+          {
+            "id": "ielts-2022-04-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Which item must apprentices provide for themselves?",
+            "options": [
+              "Safety boots",
+              "Protective eyewear",
+              "Digital theory manuals",
+              "A scientific calculator"
+            ],
+            "correctAnswer": "A scientific calculator",
+            "explanation": "Darren nói doanh nghiệp cấp giày và kính bảo hộ, trường cấp tài liệu số: \"You only need to bring a basic scientific calculator for the theory classes.\""
+          }
+        ]
+      },
+      {
+        "id": "ielts-2022-04-s2",
+        "skill": "listening",
+        "partLabel": "Listening Part 4: Lecture / Briefing",
+        "title": "Orientation Briefing for New Workplace Apprentices",
+        "instructions": "Listen to a training manager briefing newly hired apprentices at a regional engineering firm. Answer questions 5–8. For fill-in-the-blank questions, write ONE WORD ONLY.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Manager",
+            "gender": "female",
+            "text": "Welcome to Northbridge Engineering. Over the next year, every apprentice will rotate across three departments—assembly, quality testing, and customer maintenance—spending four months in each before choosing a speciality."
+          },
+          {
+            "speaker": "Manager",
+            "gender": "female",
+            "text": "Each of you has been paired with an experienced mentor on the shop floor. Your mentor is not your line manager; their role is to coach you on practical techniques and review your weekly digital logbook every Friday afternoon."
+          },
+          {
+            "speaker": "Manager",
+            "gender": "female",
+            "text": "Keeping that logbook up to date is essential because external assessors inspect it twice a year to verify that you are meeting national competency standards."
+          },
+          {
+            "speaker": "Manager",
+            "gender": "female",
+            "text": "One rule we take extremely seriously is off-the-job training time. Twenty percent of your paid working week is legally protected for classroom study, shadowing, or exam preparation, so never let busy production schedules push it aside."
+          },
+          {
+            "speaker": "Manager",
+            "gender": "female",
+            "text": "Finally, if you pass your end-point practical test on the first attempt, the company awards a five-hundred-pound tool allowance as you transition into a permanent technician contract."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2022-04-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "How is an apprentice's first year structured at Northbridge Engineering?",
+            "options": [
+              "Twelve full months inside the assembly department",
+              "Four-month rotations through three different departments",
+              "Six months of classroom theory followed by six months on site",
+              "Weekly switches between maintenance and sales teams"
+            ],
+            "correctAnswer": "Four-month rotations through three different departments",
+            "explanation": "Quản lý đào tạo nêu: \"every apprentice will rotate across three departments—assembly, quality testing, and customer maintenance—spending four months in each.\""
+          },
+          {
+            "id": "ielts-2022-04-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "What does the manager emphasise about off-the-job training time?",
+            "options": [
+              "Apprentices must complete it during unpaid weekend hours",
+              "It can be skipped whenever workshop orders are urgent",
+              "One-fifth of paid working hours is protected for study and coaching",
+              "Only second-year apprentices are eligible to claim it"
+            ],
+            "correctAnswer": "One-fifth of paid working hours is protected for study and coaching",
+            "explanation": "Bài hướng dẫn nhấn mạnh: \"Twenty percent of your paid working week is legally protected for classroom study, shadowing, or exam preparation.\""
+          },
+          {
+            "id": "ielts-2022-04-q7",
+            "number": 7,
+            "type": "fill_blank",
+            "prompt": "Every Friday afternoon, each apprentice's mentor checks their weekly digital __________.",
+            "correctAnswer": "logbook",
+            "acceptableAnswers": ["logbook", "Logbook", "log book"],
+            "explanation": "Quản lý cho biết vai trò của mentor là \"review your weekly digital logbook every Friday afternoon.\""
+          },
+          {
+            "id": "ielts-2022-04-q8",
+            "number": 8,
+            "type": "fill_blank",
+            "prompt": "Apprentices who pass their final practical assessment on the first try receive a £500 __________ allowance.",
+            "correctAnswer": "tool",
+            "acceptableAnswers": ["tool", "Tool", "tools"],
+            "explanation": "Đoạn cuối nêu: \"if you pass your end-point practical test on the first attempt, the company awards a five-hundred-pound tool allowance.\""
+          }
+        ]
+      },
+      {
+        "id": "ielts-2022-04-s3",
+        "skill": "reading",
+        "partLabel": "Reading Passage",
+        "title": "Navigating Modern Apprenticeships and Micro-Credentials",
+        "instructions": "Read the workplace guide below and answer questions 9–18.",
+        "passageTitle": "Navigating Modern Apprenticeships and Micro-Credentials",
+        "passageType": "Workplace Guide",
+        "passage": "[A] Apprenticeships are no longer restricted to carpentry, plumbing, or automotive repair. Across healthcare, software development, green-energy installation, and digital marketing, employers are expanding structured earn-as-you-learn pathways. For school leavers and mid-career switchers alike, an apprenticeship combines a regular salary with accredited technical training, eliminating the tuition debt commonly associated with full-time university degrees.\n\n[B] Alongside traditional multi-year apprenticeships, many industries now recognise short, stackable certificates known as micro-credentials. Typically completed in six to twelve weeks, a micro-credential verifies mastery of a discrete workplace skill—such as cloud-network security, heat-pump diagnostics, or payroll compliance. Because each badge is assessed through a practical project rather than a multiple-choice quiz alone, hiring managers gain clearer proof of what a candidate can actually deliver on day one.\n\n[C] Before enrolling in any paid certification, workers should verify two details: industry portability and renewal rules. A certificate tied to a single software vendor may open doors immediately, yet lose value if employers migrate to a rival platform. Similarly, safety-critical credentials in electrical work or food hygiene often expire every three years, requiring brief refresher courses to remain valid. Consulting trade association directories or recent job postings helps applicants distinguish respected qualifications from unaccredited commercial badges.\n\n[D] Employers benefit significantly when they sponsor staff through formal upskilling rather than recruiting exclusively from outside. Internal trainees already understand company culture and client workflows, which cuts onboarding costs and boosts retention. In a 2022 national survey of medium-sized businesses, more than seventy percent of firms that offered funded skill certifications reported lower annual staff turnover than competitors without training budgets.",
+        "questions": [
+          {
+            "id": "ielts-2022-04-q9",
+            "number": 9,
+            "type": "true_false_ng",
+            "prompt": "Modern apprenticeships are now available to experienced workers changing careers as well as school leavers.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Đoạn [A] ghi rõ: \"For school leavers and mid-career switchers alike, an apprenticeship combines a regular salary with accredited technical training.\""
+          },
+          {
+            "id": "ielts-2022-04-q10",
+            "number": 10,
+            "type": "true_false_ng",
+            "prompt": "Micro-credentials usually take between six and twelve months to finish.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [B] nêu micro-credentials chỉ mất 6 đến 12 tuần (\"Typically completed in six to twelve weeks\"), không phải tháng."
+          },
+          {
+            "id": "ielts-2022-04-q11",
+            "number": 11,
+            "type": "true_false_ng",
+            "prompt": "Safety-critical certificates in food hygiene remain valid permanently once earned.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [C] nêu ngược lại: \"safety-critical credentials in electrical work or food hygiene often expire every three years, requiring brief refresher courses to remain valid.\""
+          },
+          {
+            "id": "ielts-2022-04-q12",
+            "number": 12,
+            "type": "true_false_ng",
+            "prompt": "Most medium-sized businesses in the 2022 survey received government tax rebates for training staff.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "NOT GIVEN",
+            "explanation": "Đoạn [D] chỉ đề cập tỷ lệ nghỉ việc thấp hơn ở các công ty có ngân sách đào tạo, hoàn toàn không nhắc đến ưu đãi hoàn thuế từ chính phủ."
+          },
+          {
+            "id": "ielts-2022-04-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "Why do hiring managers value micro-credentials according to paragraph B?",
+            "options": [
+              "They are issued exclusively by prestigious universities",
+              "They test hands-on ability through practical project assessments",
+              "They replace the need for workplace reference checks",
+              "They guarantee that an applicant will accept a lower starting wage"
+            ],
+            "correctAnswer": "They test hands-on ability through practical project assessments",
+            "explanation": "Đoạn [B] giải thích: \"Because each badge is assessed through a practical project rather than a multiple-choice quiz alone, hiring managers gain clearer proof of what a candidate can actually deliver on day one.\""
+          },
+          {
+            "id": "ielts-2022-04-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "What risk is associated with choosing a certificate linked to only one software vendor?",
+            "options": [
+              "It takes longer to finish than a university degree",
+              "Its usefulness may decline if employers switch to another system",
+              "It cannot be listed on professional networking profiles",
+              "It requires annual in-person examinations abroad"
+            ],
+            "correctAnswer": "Its usefulness may decline if employers switch to another system",
+            "explanation": "Đoạn [C] cảnh báo: \"A certificate tied to a single software vendor may open doors immediately, yet lose value if employers migrate to a rival platform.\""
+          },
+          {
+            "id": "ielts-2022-04-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "How can applicants check whether a training badge is genuinely respected by employers?",
+            "options": [
+              "By checking trade association directories and live job advertisements",
+              "By choosing whichever course charges the highest enrolment fee",
+              "By asking classmates on social media forums",
+              "By selecting courses that require no practical projects"
+            ],
+            "correctAnswer": "By checking trade association directories and live job advertisements",
+            "explanation": "Cuối đoạn [C] hướng dẫn: \"Consulting trade association directories or recent job postings helps applicants distinguish respected qualifications from unaccredited commercial badges.\""
+          },
+          {
+            "id": "ielts-2022-04-q16",
+            "number": 16,
+            "type": "fill_blank",
+            "prompt": "Apprenticeships allow learners to earn a wage while avoiding the __________ debt typical of full-time university study.",
+            "correctAnswer": "tuition",
+            "acceptableAnswers": ["tuition", "Tuition"],
+            "explanation": "Đoạn [A] viết: \"eliminating the tuition debt commonly associated with full-time university degrees.\""
+          },
+          {
+            "id": "ielts-2022-04-q17",
+            "number": 17,
+            "type": "fill_blank",
+            "prompt": "Training existing staff lowers onboarding expenses and reduces annual staff __________.",
+            "correctAnswer": "turnover",
+            "acceptableAnswers": ["turnover", "Turnover"],
+            "explanation": "Đoạn [D] nêu: \"more than seventy percent of firms that offered funded skill certifications reported lower annual staff turnover.\""
+          },
+          {
+            "id": "ielts-2022-04-q18",
+            "number": 18,
+            "type": "matching",
+            "prompt": "Which paragraph presents survey data showing how funded certifications help companies retain employees?",
+            "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"],
+            "correctAnswer": "Paragraph D",
+            "explanation": "Đoạn [D] dẫn khảo sát năm 2022 cho thấy hơn 70% doanh nghiệp tài trợ chứng chỉ kỹ năng có tỷ lệ nghỉ việc hàng năm thấp hơn."
+          }
+        ]
+      }
+    ],
+    "writingTask": {
+      "taskType": "Task 1",
+      "prompt": "You have worked at your current company for two years and would like to enrol in a part-time professional certification course that requires half a day off work each week. Write a formal letter to your manager. In your letter: explain what the certification involves, describe how the new skills will benefit the team, and propose a practical plan to cover your weekly workload.",
+      "minWords": 150,
+      "suggestedTimeMinutes": 20,
+      "band8Outline": [
+        "Salutation & Purpose: Address the manager formally and state your request for half a day of weekly study leave to complete a specific certification.",
+        "Course Details & Team Benefits: Outline the course duration and practical modules, linking them directly to current team bottlenecks or client projects.",
+        "Workload Coverage Plan: Propose concrete adjustments—such as extending working hours on two other days or cross-training a colleague—so deadlines remain unaffected.",
+        "Polite Closing: Offer to discuss the proposal in a brief meeting and close formally with 'Yours sincerely'."
+      ],
+      "keyVocabulary": [
+        { "term": "accredited certification", "meaning": "chứng chỉ được công nhận chính thức" },
+        { "term": "study leave", "meaning": "thời gian nghỉ phép để học tập" },
+        { "term": "cross-train", "meaning": "đào tạo chéo để hỗ trợ công việc cho nhau" },
+        { "term": "operational disruption", "meaning": "sự gián đoạn vận hành" },
+        { "term": "return on investment", "meaning": "hiệu quả thu lại so với chi phí đầu tư" }
+      ],
+      "sampleParagraph": "I am writing to request your approval to enrol in an accredited twelve-week Data Analytics certification starting next month, which requires Thursday afternoons away from the office. The syllabus focuses on automated dashboard reporting and inventory forecasting—two areas where our department currently spends several hours each week compiling figures manually. To ensure zero operational disruption, I propose working an extra ninety minutes on Tuesdays and Wednesdays and handing over urgent client queries to Maya on Thursday afternoons, as she has kindly agreed to provide cover. I would welcome the chance to discuss this arrangement at your convenience."
+    }
+  }
+]

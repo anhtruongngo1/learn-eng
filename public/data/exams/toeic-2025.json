@@ -1,0 +1,1634 @@
+[
+  {
+    "id": "toeic-2025-01",
+    "examType": "toeic",
+    "year": 2025,
+    "testNumber": 1,
+    "code": "ETS-2025-T01",
+    "title": "Đề luyện TOEIC 2025 — Test 01",
+    "subtitle": "Thương mại quốc tế & Vận tải hàng hóa",
+    "theme": "International Trade & Freight Operations",
+    "difficulty": "Trung bình",
+    "targetScore": "650–850+ TOEIC",
+    "durationMinutes": 25,
+    "totalQuestions": 20,
+    "listeningCount": 8,
+    "readingCount": 12,
+    "tags": [
+      "TOEIC 2025",
+      "Listening & Reading",
+      "Trade",
+      "Freight"
+    ],
+    "dataFile": "/data/exams/toeic-2025.json",
+    "sections": [
+      {
+        "id": "toeic-2025-01-s1",
+        "skill": "listening",
+        "partLabel": "Part 2: Question-Response",
+        "title": "Hỏi đáp ngắn — Xuất nhập khẩu & Thủ tục hải quan",
+        "instructions": "Nghe từng câu hỏi và chọn câu phản hồi phù hợp nhất trong 3 phương án.",
+        "accent": "en-US",
+        "audioScript": [
+          {
+            "speaker": "Speaker 1",
+            "gender": "female",
+            "text": "Question 1: Which customs broker is handling our textile shipment from Osaka?"
+          },
+          {
+            "speaker": "Speaker 1",
+            "gender": "male",
+            "text": "Question 2: How much did the air-freight surcharge increase this month?"
+          },
+          {
+            "speaker": "Speaker 1",
+            "gender": "female",
+            "text": "Question 3: Could you double-check the harmonized tariff codes on the commercial invoice?"
+          },
+          {
+            "speaker": "Speaker 1",
+            "gender": "male",
+            "text": "Question 4: Why hasn't the bill of lading been countersigned by the exporter yet?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2025-01-q1",
+            "number": 1,
+            "type": "multiple_choice",
+            "prompt": "Nghe Question 1 và chọn câu phản hồi phù hợp nhất.",
+            "options": [
+              "Pacific Rim Brokerage took over that account.",
+              "By cargo ship next Wednesday.",
+              "Yes, the fabric samples look durable."
+            ],
+            "correctAnswer": "Pacific Rim Brokerage took over that account.",
+            "explanation": "Câu hỏi 'Which customs broker...' hỏi công ty môi giới hải quan nào đang xử lý lô hàng dệt may. Đáp án đúng nêu đích danh đơn vị phụ trách ('Pacific Rim Brokerage đã tiếp nhận hợp đồng đó')."
+          },
+          {
+            "id": "toeic-2025-01-q2",
+            "number": 2,
+            "type": "multiple_choice",
+            "prompt": "Nghe Question 2 và chọn câu phản hồi phù hợp nhất.",
+            "options": [
+              "To the main terminal in Frankfurt.",
+              "It went up by six percent due to jet fuel prices.",
+              "Every second Monday of the month."
+            ],
+            "correctAnswer": "It went up by six percent due to jet fuel prices.",
+            "explanation": "Câu hỏi 'How much did ... increase' hỏi mức tăng của phụ phí vận tải hàng không. Đáp án đúng nêu tỷ lệ tăng cụ thể ('Tăng 6% do giá nhiên liệu máy bay')."
+          },
+          {
+            "id": "toeic-2025-01-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Nghe Question 3 và chọn câu phản hồi phù hợp nhất.",
+            "options": [
+              "No, the television commercial airs tonight.",
+              "Sure, I'll review them right after my call.",
+              "Three pallets of cotton yarn."
+            ],
+            "correctAnswer": "Sure, I'll review them right after my call.",
+            "explanation": "Câu hỏi 'Could you double-check...' là lời yêu cầu kiểm tra lại mã thuế trên hóa đơn thương mại. Đáp án phù hợp nhất là nhận lời thực hiện ('Chắc chắn rồi, tôi sẽ rà soát ngay sau cuộc gọi'). Phương án A bẫy lặp từ 'commercial'."
+          },
+          {
+            "id": "toeic-2025-01-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Nghe Question 4 và chọn câu phản hồi phù hợp nhất.",
+            "options": [
+              "They're waiting for the bank's letter of credit confirmation.",
+              "In the third filing cabinet on the left.",
+              "Because the vessel already departed yesterday."
+            ],
+            "correctAnswer": "They're waiting for the bank's letter of credit confirmation.",
+            "explanation": "Câu hỏi 'Why hasn't the bill of lading been countersigned...' hỏi lý do vận đơn chưa được nhà xuất khẩu ký xác nhận. Đáp án đúng nêu nguyên nhân hợp lý trong nghiệp vụ ngoại thương: họ đang chờ xác nhận thư tín dụng (L/C) từ ngân hàng."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2025-01-s2",
+        "skill": "listening",
+        "partLabel": "Part 3–4: Conversations & Short Talks",
+        "title": "Thư thoại — Cập nhật thông quan lô hàng linh kiện",
+        "instructions": "Nghe tin nhắn thoại từ đại diện công ty giao nhận vận tải và trả lời các câu hỏi từ 5 đến 8.",
+        "accent": "en-US",
+        "audioScript": [
+          {
+            "speaker": "Speaker",
+            "gender": "male",
+            "text": "Hello, Ms. Lindholm. This is Derek Cho calling from HarborLink Freight Forwarding regarding shipment reference HL-4092."
+          },
+          {
+            "speaker": "Speaker",
+            "gender": "male",
+            "text": "Your container of precision optical lenses arrived at the Port of Long Beach early this morning, ahead of the original Thursday estimate."
+          },
+          {
+            "speaker": "Speaker",
+            "gender": "male",
+            "text": "However, customs officers selected the container for a routine X-ray inspection, which will hold up final release by approximately twenty-four hours."
+          },
+          {
+            "speaker": "Speaker",
+            "gender": "male",
+            "text": "There is no paperwork discrepancy—your certificate of origin and packing list are completely in order—so you won't incur any penalty fees."
+          },
+          {
+            "speaker": "Speaker",
+            "gender": "male",
+            "text": "Once clearance is granted tomorrow afternoon, our bonded carrier can deliver directly to your San Diego assembly plant by Friday at nine A.M."
+          },
+          {
+            "speaker": "Speaker",
+            "gender": "male",
+            "text": "Please call my direct line at 555-0194 before four o'clock today to confirm that your receiving bay can accommodate a Friday morning drop-off."
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2025-01-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "What is the main reason for Derek Cho's voicemail?",
+            "options": [
+              "To request a missing certificate of origin",
+              "To provide a status update on an incoming cargo container",
+              "To notify the client of an overdue freight invoice",
+              "To apologize for sending lenses to the wrong port"
+            ],
+            "correctAnswer": "To provide a status update on an incoming cargo container",
+            "explanation": "Derek gọi để thông báo tình trạng lô hàng HL-4092: container thấu kính quang học đã cập cảng sớm nhưng bị giữ lại kiểm tra X-quang khoảng 24 giờ và dự kiến giao sáng thứ Sáu."
+          },
+          {
+            "id": "toeic-2025-01-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "Why will the shipment's release be delayed?",
+            "options": [
+              "The vessel arrived behind schedule due to rough seas.",
+              "The packing list contained an incorrect item count.",
+              "Port authorities scheduled a standard security scan.",
+              "No bonded trucks are available until next week."
+            ],
+            "correctAnswer": "Port authorities scheduled a standard security scan.",
+            "explanation": "Người nói giải thích: 'customs officers selected the container for a routine X-ray inspection' ('a standard security scan' diễn đạt lại 'a routine X-ray inspection'). Hồ sơ hoàn toàn đầy đủ ('no paperwork discrepancy')."
+          },
+          {
+            "id": "toeic-2025-01-q7",
+            "number": 7,
+            "type": "multiple_choice",
+            "prompt": "What does Derek assure Ms. Lindholm about?",
+            "options": [
+              "The optical lenses are covered by full marine insurance.",
+              "No extra fine will be charged for the delay.",
+              "Her shipment will be unloaded at San Diego port.",
+              "The inspection will finish before four o'clock today."
+            ],
+            "correctAnswer": "No extra fine will be charged for the delay.",
+            "explanation": "Derek khẳng định: 'so you won't incur any penalty fees' (bạn sẽ không bị tính bất kỳ khoản phí phạt nào)."
+          },
+          {
+            "id": "toeic-2025-01-q8",
+            "number": 8,
+            "type": "multiple_choice",
+            "prompt": "What does Derek ask Ms. Lindholm to do by 4:00 P.M.?",
+            "options": [
+              "Email a signed customs declaration",
+              "Confirm Friday morning delivery availability",
+              "Arrange her own truck to pick up the container",
+              "Verify the shipment reference number HL-4092"
+            ],
+            "correctAnswer": "Confirm Friday morning delivery availability",
+            "explanation": "Câu cuối cùng: 'Please call my direct line ... before four o'clock today to confirm that your receiving bay can accommodate a Friday morning drop-off' (xác nhận kho nhận hàng có thể tiếp nhận giao hàng sáng thứ Sáu)."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2025-01-s3",
+        "skill": "reading",
+        "partLabel": "Part 5: Incomplete Sentences",
+        "title": "Hoàn thành câu — Ngữ pháp & Từ vựng Ngoại thương",
+        "instructions": "Chọn phương án phù hợp nhất để hoàn thành mỗi câu sau (Câu 9–13).",
+        "questions": [
+          {
+            "id": "toeic-2025-01-q9",
+            "number": 9,
+            "type": "multiple_choice",
+            "prompt": "Exporters must declare the exact weight and origin of every consignment in _______ with bilateral trade regulations.",
+            "options": [
+              "accordance",
+              "accord",
+              "according",
+              "accorded"
+            ],
+            "correctAnswer": "accordance",
+            "explanation": "Cụm giới từ cố định trong văn bản pháp quy/thương mại: 'in accordance with + N' (tuân thủ theo / phù hợp với quy định thương mại song phương)."
+          },
+          {
+            "id": "toeic-2025-01-q10",
+            "number": 10,
+            "type": "multiple_choice",
+            "prompt": "Because ocean freight rates fluctuated sharply last year, Meridian Imports _______ long-term contracts with two regional carriers.",
+            "options": [
+              "negotiates",
+              "has been negotiating",
+              "negotiated",
+              "will negotiate"
+            ],
+            "correctAnswer": "negotiated",
+            "explanation": "Mệnh đề nguyên nhân có dấu hiệu quá khứ rõ ràng ('fluctuated sharply last year'), do đó động từ chính chia ở thì quá khứ đơn: 'negotiated' (đã đàm phán)."
+          },
+          {
+            "id": "toeic-2025-01-q11",
+            "number": 11,
+            "type": "multiple_choice",
+            "prompt": "Any container _______ hazardous chemicals requires specialized labeling on all four exterior panels.",
+            "options": [
+              "contained",
+              "contains",
+              "containing",
+              "contain"
+            ],
+            "correctAnswer": "containing",
+            "explanation": "Rút gọn mệnh đề quan hệ ở dạng chủ động: 'Any container [which contains] hazardous chemicals' rút gọn thành 'Any container containing hazardous chemicals' (bất kỳ container nào chứa hóa chất nguy hiểm)."
+          },
+          {
+            "id": "toeic-2025-01-q12",
+            "number": 12,
+            "type": "multiple_choice",
+            "prompt": "The maritime insurer refused to process the claim until a certified surveyor verified the _______ of the water damage.",
+            "options": [
+              "extent",
+              "extend",
+              "extensive",
+              "extensively"
+            ],
+            "correctAnswer": "extent",
+            "explanation": "Sau mạo từ 'the' và trước 'of' cần một danh từ: 'the extent of the water damage' (mức độ thiệt hại do nước). 'extend' là động từ, 'extensive' là tính từ."
+          },
+          {
+            "id": "toeic-2025-01-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "Neither the port authority _______ the shipping syndicate anticipated such a rapid rebound in autumn cargo volume.",
+            "options": [
+              "or",
+              "nor",
+              "and",
+              "but"
+            ],
+            "correctAnswer": "nor",
+            "explanation": "Cặp liên từ tương quan cố định: 'Neither A nor B' (cả chính quyền cảng lẫn nghiệp đoàn vận tải biển đều không lường trước được)."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2025-01-s4",
+        "skill": "reading",
+        "partLabel": "Part 6: Text Completion",
+        "title": "Hoàn thành đoạn văn — Thông báo áp dụng chứng từ hải quan điện tử",
+        "instructions": "Đọc thông báo dưới đây và chọn phương án thích hợp nhất cho mỗi chỗ trống [14]–[16].",
+        "passageTitle": "Notice: Digital Customs Pre-Clearance Requirement",
+        "passageType": "Notice",
+        "passage": "Effective October 1, 2025, all commercial shipments entering through Terminal 4 must be accompanied by an electronic pre-clearance dossier uploaded at least 24 hours prior to vessel berthing. Paper-only manifests will no longer be accepted at the gate.\n\nThis modernization effort is designed to reduce port congestion and prevent costly demurrage charges for [14] importers and exporters. [15].\n\nFreight forwarders who have not yet registered for the Digital Trade Portal should complete their company verification immediately. Technical guides and sample XML templates are available on our website, and support agents are [16] Monday through Saturday to assist with initial account setup.",
+        "questions": [
+          {
+            "id": "toeic-2025-01-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Chọn từ phù hợp nhất cho chỗ trống [14].",
+            "options": [
+              "both",
+              "either",
+              "each",
+              "every"
+            ],
+            "correctAnswer": "both",
+            "explanation": "Cấu trúc liên từ tương quan 'both A and B' ('for both importers and exporters' = cho cả nhà nhập khẩu lẫn nhà xuất khẩu). 'either' đi với 'or'."
+          },
+          {
+            "id": "toeic-2025-01-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu phù hợp nhất để điền vào chỗ trống [15].",
+            "options": [
+              "Pilot tests conducted in July cut average container dwell times by nearly half.",
+              "Visitors must wear reflective vests when touring the passenger ferry terminal.",
+              "The annual Maritime Logistics Expo will move to Singapore next spring.",
+              "As a result, paper manifests remain the fastest clearance method available."
+            ],
+            "correctAnswer": "Pilot tests conducted in July cut average container dwell times by nearly half.",
+            "explanation": "Câu trước nói về mục tiêu của việc hiện đại hóa hồ sơ điện tử (giảm ùn tắc cảng và tránh phí lưu bãi). Câu chèn cung cấp bằng chứng thuyết phục từ giai đoạn thử nghiệm ('Thử nghiệm vào tháng 7 đã cắt giảm gần một nửa thời gian lưu container trung bình')."
+          },
+          {
+            "id": "toeic-2025-01-q16",
+            "number": 16,
+            "type": "multiple_choice",
+            "prompt": "Chọn tính từ phù hợp nhất cho chỗ trống [16].",
+            "options": [
+              "reachable",
+              "profitable",
+              "portable",
+              "perishable"
+            ],
+            "correctAnswer": "reachable",
+            "explanation": "Tính từ 'reachable' (có thể liên hệ được) hợp nghĩa nhất với chủ ngữ 'support agents' (nhân viên hỗ trợ luôn có thể liên hệ từ thứ Hai đến thứ Bảy để trợ giúp cài đặt tài khoản)."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2025-01-s5",
+        "skill": "reading",
+        "partLabel": "Part 7: Reading Comprehension",
+        "title": "Đọc hiểu — Bài báo về tuyến đường sắt liên vận mới",
+        "instructions": "Đọc bài báo kinh doanh dưới đây và trả lời các câu hỏi từ 17 đến 20.",
+        "passageTitle": "NordFreight Launches Direct Rail-Sea Corridor to Baltic Ports",
+        "passageType": "Article",
+        "passage": "HAMBURG — In response to persistent congestion along major European highways, NordFreight Logistics unveiled a dedicated intermodal rail-sea corridor yesterday linking manufacturing clusters in southern Germany directly to deepwater terminals in Gdansk and Gothenburg. The service will run four fixed departures per week, carrying up to 84 standard forty-foot containers per train.\n\nIndustry analysts point out that overland trucking between Bavaria and northern ports has become increasingly unpredictable due to driver shortages and stricter cross-border emissions tolls. By shifting bulk industrial components onto electrified rail lines for the inland leg, NordFreight estimates exporters can lower transport carbon footprints by 55 percent while stabilizing transit times at under 36 hours.\n\n\"Reliability matters more to automotive and machinery suppliers than shaving off two hours on paper,\" said Henrik Lindqvist, NordFreight's Head of Intermodal Operations. \"When factories run lean assembly lines, a predictable arrival window prevents expensive shutdowns.\"\n\nInitial bookings have already filled 75 percent of autumn capacity. To accommodate growing demand from medical-device makers, NordFreight plans to introduce temperature-controlled railcars on the route starting in January, pending final safety approval from regional rail authorities.",
+        "questions": [
+          {
+            "id": "toeic-2025-01-q17",
+            "number": 17,
+            "type": "multiple_choice",
+            "prompt": "What prompted NordFreight to launch the new intermodal corridor?",
+            "options": [
+              "A government ban on diesel cargo ships in Baltic ports",
+              "Ongoing traffic bottlenecks and rising challenges in road trucking",
+              "A merger between German and Swedish railway operators",
+              "Declining demand for automotive parts across Europe"
+            ],
+            "correctAnswer": "Ongoing traffic bottlenecks and rising challenges in road trucking",
+            "explanation": "Đoạn 1 và 2 nêu rõ nguyên nhân: 'In response to persistent congestion along major European highways' (tắc nghẽn kéo dài trên cao tốc) cùng với tình trạng thiếu tài xế và phí phát thải qua biên giới ngày càng khắt khe."
+          },
+          {
+            "id": "toeic-2025-01-q18",
+            "number": 18,
+            "type": "multiple_choice",
+            "prompt": "According to Henrik Lindqvist, what do automotive and machinery suppliers value most?",
+            "options": [
+              "The lowest possible freight tariff",
+              "Consistent and dependable delivery schedules",
+              "Door-to-door delivery using electric vans",
+              "Flexible last-minute route cancellations"
+            ],
+            "correctAnswer": "Consistent and dependable delivery schedules",
+            "explanation": "Henrik Lindqvist nhấn mạnh: 'Reliability matters more ... a predictable arrival window prevents expensive shutdowns' (tính tin cậy và khung giờ đến dự đoán được quan trọng hơn là nhanh hơn vài tiếng trên giấy)."
+          },
+          {
+            "id": "toeic-2025-01-q19",
+            "number": 19,
+            "type": "multiple_choice",
+            "prompt": "What is indicated about current customer interest in the service?",
+            "options": [
+              "Booking volume has been slower than expected.",
+              "Three-quarters of autumn space has already been reserved.",
+              "Only medical-device manufacturers are using the trains.",
+              "The company has doubled departures to eight per week."
+            ],
+            "correctAnswer": "Three-quarters of autumn space has already been reserved.",
+            "explanation": "Đoạn 4 viết: 'Initial bookings have already filled 75 percent of autumn capacity' (75% = three-quarters công suất mùa thu đã được đặt trước)."
+          },
+          {
+            "id": "toeic-2025-01-q20",
+            "number": 20,
+            "type": "multiple_choice",
+            "prompt": "What must happen before NordFreight adds temperature-controlled railcars in January?",
+            "options": [
+              "Regional rail regulators must grant safety clearance.",
+              "Gdansk port must build a new cold-storage warehouse.",
+              "Automotive clients must renew their annual contracts.",
+              "The train capacity must expand beyond 84 containers."
+            ],
+            "correctAnswer": "Regional rail regulators must grant safety clearance.",
+            "explanation": "Câu cuối cùng nêu điều kiện: 'pending final safety approval from regional rail authorities' (chờ sự phê duyệt an toàn cuối cùng từ cơ quan quản lý đường sắt khu vực)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "toeic-2025-02",
+    "examType": "toeic",
+    "year": 2025,
+    "testNumber": 2,
+    "code": "ETS-2025-T02",
+    "title": "Đề luyện TOEIC 2025 — Test 02",
+    "subtitle": "Quản trị nhân sự & Chính sách làm việc kết hợp",
+    "theme": "Human Resources & Hybrid Work Policies",
+    "difficulty": "Cơ bản",
+    "targetScore": "500–700 TOEIC",
+    "durationMinutes": 25,
+    "totalQuestions": 20,
+    "listeningCount": 8,
+    "readingCount": 12,
+    "tags": [
+      "TOEIC 2025",
+      "Listening & Reading",
+      "HR",
+      "Hybrid Work"
+    ],
+    "dataFile": "/data/exams/toeic-2025.json",
+    "sections": [
+      {
+        "id": "toeic-2025-02-s1",
+        "skill": "listening",
+        "partLabel": "Part 2: Question-Response",
+        "title": "Hỏi đáp ngắn — Lịch làm việc linh hoạt & Tuyển dụng",
+        "instructions": "Nghe từng câu hỏi và chọn câu trả lời phù hợp nhất trong 3 phương án.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Speaker 1",
+            "gender": "male",
+            "text": "Question 1: Which days of the week do you usually work from the office?"
+          },
+          {
+            "speaker": "Speaker 1",
+            "gender": "female",
+            "text": "Question 2: Where should new hires submit their signed benefit enrollment forms?"
+          },
+          {
+            "speaker": "Speaker 1",
+            "gender": "male",
+            "text": "Question 3: Are we interviewing candidates for the marketing coordinator role tomorrow?"
+          },
+          {
+            "speaker": "Speaker 1",
+            "gender": "female",
+            "text": "Question 4: How do I reserve a shared workstation on the fourth floor?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2025-02-q1",
+            "number": 1,
+            "type": "multiple_choice",
+            "prompt": "Nghe Question 1 và chọn câu phản hồi phù hợp nhất.",
+            "options": [
+              "Tuesdays, Wednesdays, and Thursdays.",
+              "Near the central train station.",
+              "For nearly three years now."
+            ],
+            "correctAnswer": "Tuesdays, Wednesdays, and Thursdays.",
+            "explanation": "Câu hỏi 'Which days of the week...' hỏi các ngày trong tuần làm việc tại văn phòng. Đáp án đúng liệt kê cụ thể các thứ: 'Thứ Ba, Thứ Tư và Thứ Năm'."
+          },
+          {
+            "id": "toeic-2025-02-q2",
+            "number": 2,
+            "type": "multiple_choice",
+            "prompt": "Nghe Question 2 và chọn câu phản hồi phù hợp nhất.",
+            "options": [
+              "By the end of their first week.",
+              "Directly through the employee HR portal.",
+              "Health and dental coverage are included."
+            ],
+            "correctAnswer": "Directly through the employee HR portal.",
+            "explanation": "Câu hỏi 'Where should new hires submit...' hỏi địa điểm/nơi nộp biểu mẫu đăng ký phúc lợi. Đáp án đúng chỉ rõ nơi nộp: 'Trực tiếp qua cổng nhân sự của nhân viên'."
+          },
+          {
+            "id": "toeic-2025-02-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Nghe Question 3 và chọn câu phản hồi phù hợp nhất.",
+            "options": [
+              "Yes, we have four interviews scheduled in the morning.",
+              "The market closes at six o'clock.",
+              "She was promoted last December."
+            ],
+            "correctAnswer": "Yes, we have four interviews scheduled in the morning.",
+            "explanation": "Câu hỏi Yes/No về lịch phỏng vấn ứng viên ngày mai. Đáp án đúng xác nhận 'Yes' và cung cấp thêm chi tiết phù hợp ('Có, chúng ta có 4 buổi phỏng vấn vào buổi sáng')."
+          },
+          {
+            "id": "toeic-2025-02-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Nghe Question 4 và chọn câu phản hồi phù hợp nhất.",
+            "options": [
+              "The fourth floor was remodeled in May.",
+              "Just open the DeskBook app and pick an available seat.",
+              "No, I haven't worked with him before."
+            ],
+            "correctAnswer": "Just open the DeskBook app and pick an available seat.",
+            "explanation": "Câu hỏi 'How do I reserve...' hỏi cách thức đặt bàn làm việc chung. Đáp án đúng hướng dẫn quy trình cụ thể ('Chỉ cần mở ứng dụng DeskBook và chọn một chỗ còn trống')."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2025-02-s2",
+        "skill": "listening",
+        "partLabel": "Part 3–4: Conversations & Short Talks",
+        "title": "Hội thoại — Chuẩn bị tuần hội nhập cho nhân viên mới",
+        "instructions": "Nghe đoạn hội thoại giữa trưởng nhóm thiết kế và chuyên viên nhân sự rồi trả lời câu hỏi từ 5 đến 8.",
+        "accent": "en-US",
+        "audioScript": [
+          {
+            "speaker": "Man",
+            "gender": "male",
+            "text": "Hi Priya, do you have a minute? Two new graphic designers are joining my team next Monday, and I want to double-check their onboarding schedule."
+          },
+          {
+            "speaker": "Woman",
+            "gender": "female",
+            "text": "Of course, Kevin. Since our department follows the hybrid model, we scheduled their company orientation in person on Monday morning in Conference Room C."
+          },
+          {
+            "speaker": "Man",
+            "gender": "male",
+            "text": "Great. Will IT have their laptops and security badges ready by nine o'clock?"
+          },
+          {
+            "speaker": "Woman",
+            "gender": "female",
+            "text": "The badges are already printed at reception, and IT confirmed the laptops will be configured by Friday afternoon. We also shipped ergonomic monitors to their home addresses for their remote days."
+          },
+          {
+            "speaker": "Man",
+            "gender": "male",
+            "text": "That's fantastic—they'll really appreciate that. What about lunch on their first day? I'd like to take them to the bistro across the street with the rest of the design team."
+          },
+          {
+            "speaker": "Woman",
+            "gender": "female",
+            "text": "Sounds wonderful! Remember that HR covers up to twenty-five dollars per person for welcome lunches—just upload the itemized receipt to the expense system afterward."
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2025-02-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "Who are joining Kevin's team next Monday?",
+            "options": [
+              "Two IT support specialists",
+              "Two graphic designers",
+              "Two HR coordinators",
+              "Two freelance writers"
+            ],
+            "correctAnswer": "Two graphic designers",
+            "explanation": "Kevin nói ngay ở câu mở đầu: 'Two new graphic designers are joining my team next Monday' (hai nhà thiết kế đồ họa mới sẽ gia nhập nhóm của anh ấy)."
+          },
+          {
+            "id": "toeic-2025-02-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "What has already been sent to the new employees' homes?",
+            "options": [
+              "Company laptops",
+              "Security access badges",
+              "Ergonomic monitors",
+              "Printed employee handbooks"
+            ],
+            "correctAnswer": "Ergonomic monitors",
+            "explanation": "Priya cho biết: 'We also shipped ergonomic monitors to their home addresses for their remote days' (màn hình công thái học đã được gửi tới nhà để phục vụ các ngày làm việc từ xa). Thẻ an ninh đang ở lễ tân và laptop sẽ cài xong chiều thứ Sáu."
+          },
+          {
+            "id": "toeic-2025-02-q7",
+            "number": 7,
+            "type": "multiple_choice",
+            "prompt": "What does Kevin plan to do on Monday at lunchtime?",
+            "options": [
+              "Host a virtual coffee chat with remote staff",
+              "Order sandwiches to Conference Room C",
+              "Take the new hires and his team to a nearby restaurant",
+              "Attend a managers' training session with Priya"
+            ],
+            "correctAnswer": "Take the new hires and his team to a nearby restaurant",
+            "explanation": "Kevin nói: 'I'd like to take them to the bistro across the street with the rest of the design team' ('a nearby restaurant' đồng nghĩa với 'the bistro across the street')."
+          },
+          {
+            "id": "toeic-2025-02-q8",
+            "number": 8,
+            "type": "multiple_choice",
+            "prompt": "What does Priya remind Kevin to do to get reimbursed?",
+            "options": [
+              "Submit an itemized receipt through the expense platform",
+              "Get written approval from the finance director first",
+              "Pay for the meal using his personal debit card only",
+              "Limit the team lunch to fewer than five employees"
+            ],
+            "correctAnswer": "Submit an itemized receipt through the expense platform",
+            "explanation": "Priya dặn: 'just upload the itemized receipt to the expense system afterward' (tải hóa đơn chi tiết lên hệ thống thanh toán chi phí sau đó)."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2025-02-s3",
+        "skill": "reading",
+        "partLabel": "Part 5: Incomplete Sentences",
+        "title": "Hoàn thành câu — Ngữ pháp & Từ vựng Nhân sự",
+        "instructions": "Chọn phương án phù hợp nhất để điền vào chỗ trống trong mỗi câu sau (Câu 9–13).",
+        "questions": [
+          {
+            "id": "toeic-2025-02-q9",
+            "number": 9,
+            "type": "multiple_choice",
+            "prompt": "Employees wishing to adjust their remote-work schedule must obtain _______ from their direct supervisor.",
+            "options": [
+              "approve",
+              "approved",
+              "approval",
+              "approving"
+            ],
+            "correctAnswer": "approval",
+            "explanation": "Sau ngoại động từ 'obtain' (nhận được, xin được) cần một danh từ làm tân ngữ: 'obtain approval' (nhận được sự phê duyệt)."
+          },
+          {
+            "id": "toeic-2025-02-q10",
+            "number": 10,
+            "type": "multiple_choice",
+            "prompt": "The Human Resources department _______ an anonymous survey next week to gather feedback on flexible hours.",
+            "options": [
+              "conducted",
+              "will conduct",
+              "was conducting",
+              "has conducted"
+            ],
+            "correctAnswer": "will conduct",
+            "explanation": "Cụm thời gian 'next week' (tuần tới) yêu cầu chia động từ ở thì tương lai đơn: 'will conduct' (sẽ tiến hành một cuộc khảo sát ẩn danh)."
+          },
+          {
+            "id": "toeic-2025-02-q11",
+            "number": 11,
+            "type": "multiple_choice",
+            "prompt": "All staff members are encouraged to take _______ annual wellness days before the calendar year ends.",
+            "options": [
+              "they",
+              "them",
+              "their",
+              "theirs"
+            ],
+            "correctAnswer": "their",
+            "explanation": "Trước cụm danh từ 'annual wellness days' cần tính từ sở hữu 'their' tương ứng với chủ ngữ số nhiều 'All staff members'."
+          },
+          {
+            "id": "toeic-2025-02-q12",
+            "number": 12,
+            "type": "multiple_choice",
+            "prompt": "Candidates with prior experience in payroll software will be given _______ during the screening process.",
+            "options": [
+              "priority",
+              "luggage",
+              "discount",
+              "weather"
+            ],
+            "correctAnswer": "priority",
+            "explanation": "Cụm từ cố định 'be given priority' có nghĩa là 'được ưu tiên' trong quá trình sàng lọc hồ sơ tuyển dụng."
+          },
+          {
+            "id": "toeic-2025-02-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "Our revised mentorship program pairs junior analysts _______ senior consultants for monthly career coaching.",
+            "options": [
+              "at",
+              "with",
+              "into",
+              "from"
+            ],
+            "correctAnswer": "with",
+            "explanation": "Cấu trúc động từ 'pair A with B' có nghĩa là 'ghép cặp A với B' (ghép chuyên viên phân tích trẻ với chuyên gia tư vấn cao cấp)."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2025-02-s4",
+        "skill": "reading",
+        "partLabel": "Part 6: Text Completion",
+        "title": "Hoàn thành đoạn văn — Thông báo trợ cấp thiết lập góc làm việc tại nhà",
+        "instructions": "Đọc bản ghi nhớ nội bộ dưới đây và chọn phương án thích hợp nhất cho mỗi chỗ trống [14]–[16].",
+        "passageTitle": "Home Office Equipment Stipend Update",
+        "passageType": "Memo",
+        "passage": "To: All Full-Time Staff\nFrom: Human Resources Department\nDate: March 3\nSubject: Annual Home Office Allowance\n\nTo support a comfortable and productive hybrid work environment, Northstar Media is increasing its annual home office stipend from $300 to $450, effective April 1. Eligible purchases include ergonomic chairs, adjustable desk lamps, external keyboards, and noise-canceling headsets.\n\n[14]. Employees who joined the company after January 1 are eligible for the full amount as soon as they complete their 60-day introductory period.\n\nTo claim reimbursement, please submit digital copies of your store receipts through the Benefits Portal [15] 30 days of purchase. Approved amounts will appear on your next regular [16]. If you have questions about whether a specific item qualifies, please contact hr-support@northstarmedia.com.",
+        "questions": [
+          {
+            "id": "toeic-2025-02-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu phù hợp nhất để điền vào chỗ trống [14].",
+            "options": [
+              "High-speed home internet bills may also be reimbursed under this updated allowance.",
+              "The office cafeteria will begin serving seasonal salads every Tuesday.",
+              "Please lock all bicycles at the outdoor rack near the main entrance.",
+              "Unfortunately, hybrid work schedules have been discontinued until further notice."
+            ],
+            "correctAnswer": "High-speed home internet bills may also be reimbursed under this updated allowance.",
+            "explanation": "Đoạn trước liệt kê các hạng mục hợp lệ cho gói trợ cấp văn phòng tại nhà (ghế công thái học, đèn bàn, bàn phím, tai nghe). Câu chèn bổ sung thêm hạng mục được hoàn trả ('Hóa đơn internet tốc độ cao tại nhà cũng có thể được hoàn trả theo mức trợ cấp mới này')."
+          },
+          {
+            "id": "toeic-2025-02-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Chọn giới từ phù hợp nhất cho chỗ trống [15].",
+            "options": [
+              "within",
+              "between",
+              "above",
+              "behind"
+            ],
+            "correctAnswer": "within",
+            "explanation": "Giới từ 'within 30 days of purchase' có nghĩa là 'trong vòng 30 ngày kể từ ngày mua hàng'."
+          },
+          {
+            "id": "toeic-2025-02-q16",
+            "number": 16,
+            "type": "multiple_choice",
+            "prompt": "Chọn danh từ phù hợp nhất cho chỗ trống [16].",
+            "options": [
+              "paycheck",
+              "brochure",
+              "ticket",
+              "meeting"
+            ],
+            "correctAnswer": "paycheck",
+            "explanation": "Khoản hoàn tiền được duyệt ('Approved amounts') sẽ được chi trả kèm vào kỳ lương thường lệ tiếp theo ('appear on your next regular paycheck')."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2025-02-s5",
+        "skill": "reading",
+        "partLabel": "Part 7: Reading Comprehension",
+        "title": "Đọc hiểu — Hướng dẫn chính sách làm việc kết hợp (Hybrid Work)",
+        "instructions": "Đọc văn bản hướng dẫn nhân sự dưới đây và trả lời các câu hỏi từ 17 đến 20.",
+        "passageTitle": "Clearview Financial — Hybrid Work Guidelines",
+        "passageType": "Policy",
+        "passage": "At Clearview Financial, we believe a structured hybrid model gives employees the best balance between focused independent work and in-person team collaboration. Beginning May 1, the following guidelines apply to all corporate office departments.\n\nCore In-Office Days: Most teams are expected to work on-site three days per week—specifically Tuesdays, Wednesdays, and Thursdays. Mondays and Fridays are designated remote days, though offices remain open for anyone who prefers to come in. During in-office days, core collaboration hours run from 10:00 A.M. to 3:00 P.M., allowing employees to adjust their morning arrival and evening departure times to avoid peak commuter traffic.\n\nTemporary Remote Weeks: Twice per calendar year, full-time staff with at least six months of service may request a \"Work-From-Anywhere Week,\" allowing them to work fully remotely for five consecutive business days. Requests must be submitted to department managers at least two weeks in advance and must stay within a three-hour time-zone difference from headquarters.\n\nDesk Reservations: Because Floors 5 and 6 now operate as shared workspaces, staff must reserve a desk using the ClearSpace app before 8:30 A.M. on the day they plan to visit. Quiet focus pods do not require advance booking and are available on a first-come, first-served basis.",
+        "questions": [
+          {
+            "id": "toeic-2025-02-q17",
+            "number": 17,
+            "type": "multiple_choice",
+            "prompt": "Why does the company set core collaboration hours from 10:00 A.M. to 3:00 P.M.?",
+            "options": [
+              "To shorten the standard workday to five hours",
+              "To help staff travel outside of rush-hour traffic",
+              "To reduce air-conditioning expenses in the afternoon",
+              "To align schedules with international clients"
+            ],
+            "correctAnswer": "To help staff travel outside of rush-hour traffic",
+            "explanation": "Đoạn 2 nêu rõ: 'allowing employees to adjust their morning arrival and evening departure times to avoid peak commuter traffic' (cho phép linh hoạt giờ đến và giờ về để tránh kẹt xe giờ cao điểm)."
+          },
+          {
+            "id": "toeic-2025-02-q18",
+            "number": 18,
+            "type": "multiple_choice",
+            "prompt": "What is required to use a 'Work-From-Anywhere Week'?",
+            "options": [
+              "Working at the company for at least one full year",
+              "Submitting a request at least fourteen days ahead of time",
+              "Booking a quiet focus pod through the ClearSpace app",
+              "Taking the week during either Monday or Friday only"
+            ],
+            "correctAnswer": "Submitting a request at least fourteen days ahead of time",
+            "explanation": "Đoạn 3 quy định: 'Requests must be submitted to department managers at least two weeks in advance' (two weeks = fourteen days). Thâm niên tối thiểu chỉ là 6 tháng chứ không phải 1 năm."
+          },
+          {
+            "id": "toeic-2025-02-q19",
+            "number": 19,
+            "type": "multiple_choice",
+            "prompt": "What is true about Mondays and Fridays under the policy?",
+            "options": [
+              "The corporate office building is completely closed.",
+              "Employees must still come in for team meetings.",
+              "Staff may choose to work in the office if they wish.",
+              "Desk reservations must be made one week earlier."
+            ],
+            "correctAnswer": "Staff may choose to work in the office if they wish.",
+            "explanation": "Đoạn 2 viết: 'Mondays and Fridays are designated remote days, though offices remain open for anyone who prefers to come in' (văn phòng vẫn mở cửa cho ai muốn lên làm trực tiếp)."
+          },
+          {
+            "id": "toeic-2025-02-q20",
+            "number": 20,
+            "type": "multiple_choice",
+            "prompt": "How can an employee use a quiet focus pod on Floors 5 and 6?",
+            "options": [
+              "By reserving it in the ClearSpace app before 8:30 A.M.",
+              "By requesting a key from their department manager",
+              "By simply using an open one when they arrive",
+              "By signing up during core collaboration hours"
+            ],
+            "correctAnswer": "By simply using an open one when they arrive",
+            "explanation": "Câu cuối cùng nêu rõ: 'Quiet focus pods do not require advance booking and are available on a first-come, first-served basis' (không cần đặt trước, ai đến trước dùng trước)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "toeic-2025-03",
+    "examType": "toeic",
+    "year": 2025,
+    "testNumber": 3,
+    "code": "ETS-2025-T03",
+    "title": "Đề luyện TOEIC 2025 — Test 03",
+    "subtitle": "Kiểm toán tài chính & Dự báo doanh thu theo quý",
+    "theme": "Financial Auditing & Quarterly Forecasts",
+    "difficulty": "Nâng cao",
+    "targetScore": "750–950 TOEIC",
+    "durationMinutes": 25,
+    "totalQuestions": 20,
+    "listeningCount": 8,
+    "readingCount": 12,
+    "tags": [
+      "TOEIC 2025",
+      "Listening & Reading",
+      "Finance",
+      "Auditing"
+    ],
+    "dataFile": "/data/exams/toeic-2025.json",
+    "sections": [
+      {
+        "id": "toeic-2025-03-s1",
+        "skill": "listening",
+        "partLabel": "Part 2: Question-Response",
+        "title": "Hỏi đáp ngắn — Kiểm toán nội bộ & Dự báo ngân sách",
+        "instructions": "Nghe từng câu hỏi hoặc nhận định và chọn câu phản hồi phù hợp nhất trong 3 phương án.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Speaker 1",
+            "gender": "female",
+            "text": "Question 1: Wouldn't it be more prudent to revise our Q4 revenue forecast before the investor call?"
+          },
+          {
+            "speaker": "Speaker 1",
+            "gender": "male",
+            "text": "Question 2: Who is responsible for reconciling the subsidiary ledgers in Zurich?"
+          },
+          {
+            "speaker": "Speaker 1",
+            "gender": "female",
+            "text": "Question 3: The external audit partners requested supporting vouchers for all software depreciation entries."
+          },
+          {
+            "speaker": "Speaker 1",
+            "gender": "male",
+            "text": "Question 4: How soon can treasury finalize the foreign-exchange hedging report?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2025-03-q1",
+            "number": 1,
+            "type": "multiple_choice",
+            "prompt": "Nghe Question 1 và chọn câu phản hồi phù hợp nhất.",
+            "options": [
+              "I agree—the European sales figures came in well below baseline.",
+              "The weather forecast calls for rain all weekend.",
+              "In the main boardroom on level twelve."
+            ],
+            "correctAnswer": "I agree—the European sales figures came in well below baseline.",
+            "explanation": "Câu hỏi đề xuất/gợi ý ('Sẽ chẳng thận trọng hơn sao nếu điều chỉnh dự báo doanh thu Q4 trước cuộc họp với nhà đầu tư?'). Đáp án đúng bày tỏ sự đồng tình kèm căn cứ tài chính ('Tôi đồng ý — doanh số châu Âu thấp hơn nhiều so với mức nền'). Phương án B bẫy từ 'forecast'."
+          },
+          {
+            "id": "toeic-2025-03-q2",
+            "number": 2,
+            "type": "multiple_choice",
+            "prompt": "Nghe Question 2 và chọn câu phản hồi phù hợp nhất.",
+            "options": [
+              "By the end of the fiscal quarter.",
+              "That task falls under Martin's compliance team.",
+              "Yes, Zurich is our largest regional office."
+            ],
+            "correctAnswer": "That task falls under Martin's compliance team.",
+            "explanation": "Câu hỏi 'Who is responsible for...' hỏi ai chịu trách nhiệm đối chiếu sổ cái chi nhánh Zurich. Cách trả lời gián tiếp chuẩn TOEIC nâng cao: nêu tên bộ phận phụ trách ('Nhiệm vụ đó thuộc về đội ngũ tuân thủ của Martin')."
+          },
+          {
+            "id": "toeic-2025-03-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Nghe Question 3 và chọn câu phản hồi phù hợp nhất.",
+            "options": [
+              "No, the software license expires next August.",
+              "We've already uploaded the scanned invoices to the secure data room.",
+              "A twenty-percent voucher for office supplies."
+            ],
+            "correctAnswer": "We've already uploaded the scanned invoices to the secure data room.",
+            "explanation": "Câu phát biểu thông báo yêu cầu từ đối tác kiểm toán độc lập (cần chứng từ hỗ trợ cho các bút toán khấu hao phần mềm). Đáp án phù hợp nhất xác nhận đã đáp ứng yêu cầu bằng cách tải hóa đơn lên kho dữ liệu bảo mật. Phương án C bẫy nghĩa 'voucher'."
+          },
+          {
+            "id": "toeic-2025-03-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Nghe Question 4 và chọn câu phản hồi phù hợp nhất.",
+            "options": [
+              "We should have a verified draft ready by close of business tomorrow.",
+              "From the corporate treasury department.",
+              "They exchanged currencies at the airport kiosk."
+            ],
+            "correctAnswer": "We should have a verified draft ready by close of business tomorrow.",
+            "explanation": "Câu hỏi 'How soon...' hỏi bao lâu nữa có thể hoàn tất báo cáo phòng ngừa rủi ro tỷ giá. Đáp án đúng chỉ mốc thời gian hoàn thành ('Chậm nhất cuối ngày làm việc mai sẽ có bản dự thảo đã xác minh')."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2025-03-s2",
+        "skill": "listening",
+        "partLabel": "Part 3–4: Conversations & Short Talks",
+        "title": "Hội thoại — Rà soát chênh lệch chi phí trước kỳ kiểm toán quý",
+        "instructions": "Nghe đoạn hội thoại giữa kiểm soát viên tài chính và trưởng nhóm kiểm toán rồi trả lời câu hỏi từ 5 đến 8.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Man",
+            "gender": "male",
+            "text": "Claire, before we lock the third-quarter trial balance, I noticed an unusual variance in our North American consulting expenses—they're nearly $180,000 above budget."
+          },
+          {
+            "speaker": "Woman",
+            "gender": "female",
+            "text": "I flagged that exact line item yesterday. It isn't actually an overspend; accounting booked an annual cybersecurity retainer all in September instead of amortizing it across twelve months."
+          },
+          {
+            "speaker": "Man",
+            "gender": "male",
+            "text": "Ah, that explains the spike. If we reclassify eleven months of that contract as a prepaid expense, our operating margin should move right back in line with analyst expectations."
+          },
+          {
+            "speaker": "Woman",
+            "gender": "female",
+            "text": "Precisely. I've already drafted the adjusting journal entry, though our external auditors will want to inspect the underlying vendor agreement before signing off."
+          },
+          {
+            "speaker": "Man",
+            "gender": "male",
+            "text": "Let me pull the executed contract from legal's repository this afternoon. Are there any other accruals we need to review before Thursday's audit committee briefing?"
+          },
+          {
+            "speaker": "Woman",
+            "gender": "female",
+            "text": "Just the pending sales rebates for two wholesale distributors—their final quarterly volume numbers come in tomorrow morning, so we can finalize that schedule right afterward."
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2025-03-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "What caused the unexpected jump in consulting expenses?",
+            "options": [
+              "The company hired an extra cybersecurity firm unexpectedly.",
+              "A full-year service fee was recorded within a single month.",
+              "North American consultants raised their hourly billing rates.",
+              "Two wholesale invoices were entered twice by mistake."
+            ],
+            "correctAnswer": "A full-year service fee was recorded within a single month.",
+            "explanation": "Claire giải thích: 'accounting booked an annual cybersecurity retainer all in September instead of amortizing it across twelve months' (kế toán hạch toán trọn gói phí dịch vụ an ninh mạng cả năm vào riêng tháng 9 thay vì phân bổ đều 12 tháng)."
+          },
+          {
+            "id": "toeic-2025-03-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "What effect will reclassifying the contract have on the Q3 report?",
+            "options": [
+              "It will lower projected fourth-quarter tax liabilities.",
+              "It will bring the operating margin back to expected levels.",
+              "It will delay the release of the annual shareholders' report.",
+              "It will eliminate the need for an external audit review."
+            ],
+            "correctAnswer": "It will bring the operating margin back to expected levels.",
+            "explanation": "Người đàn ông nhận định: 'our operating margin should move right back in line with analyst expectations' (biên lợi nhuận hoạt động sẽ quay về đúng kỳ vọng của các nhà phân tích)."
+          },
+          {
+            "id": "toeic-2025-03-q7",
+            "number": 7,
+            "type": "multiple_choice",
+            "prompt": "What does the man offer to retrieve this afternoon?",
+            "options": [
+              "The adjusting journal entry draft",
+              "The third-quarter sales rebate schedule",
+              "The signed vendor contract from legal archives",
+              "The analyst briefing slides for Thursday"
+            ],
+            "correctAnswer": "The signed vendor contract from legal archives",
+            "explanation": "Anh ấy nói: 'Let me pull the executed contract from legal's repository this afternoon' ('the executed contract' = hợp đồng đã ký; 'legal's repository' = kho lưu trữ của bộ phận pháp chế)."
+          },
+          {
+            "id": "toeic-2025-03-q8",
+            "number": 8,
+            "type": "multiple_choice",
+            "prompt": "Why can't the speakers finalize the wholesale sales rebates today?",
+            "options": [
+              "The audit committee has not approved the discount tiers.",
+              "Legal staff are still negotiating with the distributors.",
+              "Final quarterly shipment data will not arrive until tomorrow.",
+              "The accounting software is undergoing scheduled maintenance."
+            ],
+            "correctAnswer": "Final quarterly shipment data will not arrive until tomorrow.",
+            "explanation": "Claire cho biết ở câu cuối: 'their final quarterly volume numbers come in tomorrow morning, so we can finalize that schedule right afterward' (số liệu sản lượng quý cuối cùng sáng mai mới về)."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2025-03-s3",
+        "skill": "reading",
+        "partLabel": "Part 5: Incomplete Sentences",
+        "title": "Hoàn thành câu — Ngữ pháp nâng cao & Tài chính kiểm toán",
+        "instructions": "Chọn phương án chính xác nhất để hoàn thành mỗi câu sau (Câu 9–13).",
+        "questions": [
+          {
+            "id": "toeic-2025-03-q9",
+            "number": 9,
+            "type": "multiple_choice",
+            "prompt": "_______ the internal control deficiency been detected earlier, the firm would have avoided restating its second-quarter earnings.",
+            "options": [
+              "Should",
+              "Were",
+              "Had",
+              "If"
+            ],
+            "correctAnswer": "Had",
+            "explanation": "Đảo ngữ câu điều kiện loại 3 (không có 'If'): 'Had + S + V3/ed, S + would have + V3/ed' ('Had the internal control deficiency been detected earlier...' = Nếu lỗ hổng kiểm soát nội bộ được phát hiện sớm hơn...)."
+          },
+          {
+            "id": "toeic-2025-03-q10",
+            "number": 10,
+            "type": "multiple_choice",
+            "prompt": "Capital expenditures for European warehouse expansion will be approved _______ projected net cash flow remains above $12 million.",
+            "options": [
+              "provided that",
+              "regardless of",
+              "in spite of",
+              "contrary to"
+            ],
+            "correctAnswer": "provided that",
+            "explanation": "Sau chỗ trống là một mệnh đề điều kiện ('projected net cash flow remains above $12 million'). Liên từ 'provided that' (= miễn là / với điều kiện là) là lựa chọn duy nhất đúng ngữ pháp và ngữ nghĩa."
+          },
+          {
+            "id": "toeic-2025-03-q11",
+            "number": 11,
+            "type": "multiple_choice",
+            "prompt": "The Chief Financial Officer issued a _______ assessment of third-quarter demand, citing tighter credit conditions among mid-sized retailers.",
+            "options": [
+              "cautious",
+              "caution",
+              "cautiously",
+              "cautioning"
+            ],
+            "correctAnswer": "cautious",
+            "explanation": "Giữa mạo từ 'a' và danh từ 'assessment' cần một tính từ: 'a cautious assessment' (một đánh giá thận trọng)."
+          },
+          {
+            "id": "toeic-2025-03-q12",
+            "number": 12,
+            "type": "multiple_choice",
+            "prompt": "Subsidiary managers are required to submit monthly cash-flow statements, all of _______ are consolidated into the parent company's ledger.",
+            "options": [
+              "them",
+              "what",
+              "which",
+              "whose"
+            ],
+            "correctAnswer": "which",
+            "explanation": "Sau dấu phẩy và giới từ 'of' để nối hai mệnh đề thành mệnh đề quan hệ không xác định cho vật ('monthly cash-flow statements'), bắt buộc dùng đại từ quan hệ 'which' ('all of which'). Không dùng 'them' vì thiếu liên từ nối mệnh đề."
+          },
+          {
+            "id": "toeic-2025-03-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "Because currency volatility can quickly _______ profit margins on overseas contracts, our treasury desk hedges 70 percent of euro receivables.",
+            "options": [
+              "erode",
+              "convene",
+              "delegate",
+              "reimburse"
+            ],
+            "correctAnswer": "erode",
+            "explanation": "Động từ 'erode' (bào mòn, làm suy giảm) kết hợp tự nhiên với 'profit margins' (biến động tỷ giá có thể nhanh chóng bào mòn biên lợi nhuận). Các từ còn lại sai nghĩa hoàn toàn."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2025-03-s4",
+        "skill": "reading",
+        "partLabel": "Part 6: Text Completion",
+        "title": "Hoàn thành đoạn văn — Thư chính thức gửi Ủy ban Kiểm toán",
+        "instructions": "Đọc thư công tác dưới đây và chọn phương án phù hợp nhất cho các chỗ trống [14]–[16].",
+        "passageTitle": "Engagement Letter: Fiscal Year 2025 Statutory Audit",
+        "passageType": "Letter",
+        "passage": "Dear Members of the Audit Committee,\n\nKensington & Cole LLP is pleased to confirm our appointment as independent auditors for Sterling Robotics Inc. for the fiscal year ending December 31, 2025. Our examination will be conducted in compliance with International Standards on Auditing to provide reasonable assurance that your consolidated financial statements are free from [14] misstatement.\n\nPreliminary fieldwork will commence on November 10 at your Boston headquarters, focusing on revenue recognition policies and inventory valuation controls. [15].\n\nTo ensure a smooth engagement, we kindly ask management to grant our team read-only access to the ERP general ledger at least five business days beforehand. Any unexpected accounting adjustments identified during interim testing will be communicated [16] to both the Chief Financial Officer and this committee.\n\nSincerely,\nArthur Pendelton, Senior Audit Partner",
+        "questions": [
+          {
+            "id": "toeic-2025-03-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Chọn tính từ chuyên ngành phù hợp nhất cho chỗ trống [14].",
+            "options": [
+              "material",
+              "fragile",
+              "seasonal",
+              "vacant"
+            ],
+            "correctAnswer": "material",
+            "explanation": "Thuật ngữ chuẩn trong kiểm toán tài chính: 'free from material misstatement' (không có sai sót trọng yếu trong báo cáo tài chính hợp nhất)."
+          },
+          {
+            "id": "toeic-2025-03-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu phù hợp nhất để điền vào chỗ trống [15].",
+            "options": [
+              "A detailed document-request checklist has been enclosed for your controller's preparation.",
+              "However, our Boston branch no longer offers personal tax preparation for individuals.",
+              "Last month's robotics trade show attracted over four thousand engineering students.",
+              "Consequently, we will be declining our appointment for the upcoming fiscal year."
+            ],
+            "correctAnswer": "A detailed document-request checklist has been enclosed for your controller's preparation.",
+            "explanation": "Câu trước thông báo thời gian và trọng tâm của đợt kiểm toán sơ bộ (10/11 tại trụ sở Boston). Câu chèn nối tiếp logic sang bước chuẩn bị hồ sơ của kiểm soát viên tài chính ('Danh mục tài liệu yêu cầu chi tiết đã được gửi kèm để kiểm soát viên chuẩn bị')."
+          },
+          {
+            "id": "toeic-2025-03-q16",
+            "number": 16,
+            "type": "multiple_choice",
+            "prompt": "Chọn trạng từ phù hợp nhất cho chỗ trống [16].",
+            "options": [
+              "promptly",
+              "scarcely",
+              "casually",
+              "reluctantly"
+            ],
+            "correctAnswer": "promptly",
+            "explanation": "Trạng từ 'promptly' (kịp thời, ngay lập tức) phù hợp với cam kết chuyên nghiệp của kiểm toán viên khi phát hiện điều chỉnh kế toán bất thường ('will be communicated promptly')."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2025-03-s5",
+        "skill": "reading",
+        "partLabel": "Part 7: Reading Comprehension",
+        "title": "Đọc hiểu — Email điều chỉnh dự báo tài chính quý IV",
+        "instructions": "Đọc email nội bộ ban lãnh đạo dưới đây và trả lời các câu hỏi từ 17 đến 20.",
+        "passageTitle": "Q4 Earnings Guidance Revision & Cost-Containment Measures",
+        "passageType": "Email",
+        "passage": "To: Executive Leadership Team\nFrom: Nadia Al-Mansoor, Chief Financial Officer\nDate: October 18, 2025\nSubject: Updated Q4 Revenue Outlook & Expense Guidance\n\nColleagues,\n\nFollowing our mid-month treasury review, Finance is revising our Q4 consolidated revenue guidance upward from $64.5 million to $67.2 million. This positive adjustment is driven primarily by faster-than-anticipated enterprise license renewals in the Asia-Pacific region and stronger demand for our automated billing add-on.\n\nHowever, gross margin expansion will remain slightly constrained—projected at 58.4 percent rather than our earlier 60.0 percent target—due to elevated cloud-hosting fees incurred during the migration of legacy client databases. These dual-hosting expenses are strictly transitional and are scheduled to taper off completely by late January.\n\nTo protect full-year EBITDA targets, I am asking every vice president to pause non-essential discretionary travel and external event sponsorships through December 31. Pre-approved engineering hires and customer-facing R&D budgets remain untouched. Please submit your revised departmental spending tables to FP&A by Wednesday, October 22, so we can finalize the briefing deck prior to our November 4 investor webcast.",
+        "questions": [
+          {
+            "id": "toeic-2025-03-q17",
+            "number": 17,
+            "type": "multiple_choice",
+            "prompt": "Why is the company raising its Q4 revenue forecast?",
+            "options": [
+              "Cloud-hosting costs dropped faster than expected.",
+              "Asia-Pacific enterprise clients renewed licenses ahead of schedule.",
+              "The firm sold one of its legacy database divisions.",
+              "Vice presidents cut engineering recruitment expenses."
+            ],
+            "correctAnswer": "Asia-Pacific enterprise clients renewed licenses ahead of schedule.",
+            "explanation": "Đoạn 1 ghi rõ nguyên nhân điều chỉnh tăng doanh thu: 'driven primarily by faster-than-anticipated enterprise license renewals in the Asia-Pacific region' (khách hàng doanh nghiệp tại khu vực châu Á - Thái Bình Dương gia hạn giấy phép nhanh hơn dự kiến)."
+          },
+          {
+            "id": "toeic-2025-03-q18",
+            "number": 18,
+            "type": "multiple_choice",
+            "prompt": "What is implied about the higher cloud-hosting fees?",
+            "options": [
+              "They will permanently keep gross margins below 59 percent.",
+              "They were caused by a security breach in legacy databases.",
+              "They are temporary and will end early next year.",
+              "They will be billed directly to Asia-Pacific clients."
+            ],
+            "correctAnswer": "They are temporary and will end early next year.",
+            "explanation": "Đoạn 2 khẳng định: 'These dual-hosting expenses are strictly transitional and are scheduled to taper off completely by late January' ('transitional' = tạm thời; 'by late January' = chấm dứt vào đầu năm sau)."
+          },
+          {
+            "id": "toeic-2025-03-q19",
+            "number": 19,
+            "type": "multiple_choice",
+            "prompt": "Which budget area is NOT affected by the year-end spending pause?",
+            "options": [
+              "Non-essential business travel",
+              "External event sponsorships",
+              "Already approved engineering recruitment",
+              "Discretionary departmental outings"
+            ],
+            "correctAnswer": "Already approved engineering recruitment",
+            "explanation": "Đoạn 3 nêu rõ các hạng mục không bị ảnh hưởng: 'Pre-approved engineering hires and customer-facing R&D budgets remain untouched' (tuyển dụng kỹ sư đã phê duyệt trước và ngân sách R&D hướng tới khách hàng vẫn giữ nguyên)."
+          },
+          {
+            "id": "toeic-2025-03-q20",
+            "number": 20,
+            "type": "multiple_choice",
+            "prompt": "What are vice presidents asked to do by October 22?",
+            "options": [
+              "Present updated forecasts at the investor webcast",
+              "Send revised departmental spending figures to FP&A",
+              "Cancel all existing client database migrations",
+              "Approve annual renewals for Asia-Pacific accounts"
+            ],
+            "correctAnswer": "Send revised departmental spending figures to FP&A",
+            "explanation": "Câu cuối cùng yêu cầu: 'Please submit your revised departmental spending tables to FP&A by Wednesday, October 22' (nộp bảng chi tiêu phòng ban đã điều chỉnh cho bộ phận FP&A hạn chót 22/10)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "toeic-2025-04",
+    "examType": "toeic",
+    "year": 2025,
+    "testNumber": 4,
+    "code": "ETS-2025-T04",
+    "title": "Đề luyện TOEIC 2025 — Test 04",
+    "subtitle": "Dịch vụ khách sạn, Hội nghị & Công tác doanh nghiệp",
+    "theme": "Hospitality, Conferences & Corporate Travel",
+    "difficulty": "Trung bình",
+    "targetScore": "650–850+ TOEIC",
+    "durationMinutes": 25,
+    "totalQuestions": 20,
+    "listeningCount": 8,
+    "readingCount": 12,
+    "tags": [
+      "TOEIC 2025",
+      "Listening & Reading",
+      "Hospitality",
+      "Travel"
+    ],
+    "dataFile": "/data/exams/toeic-2025.json",
+    "sections": [
+      {
+        "id": "toeic-2025-04-s1",
+        "skill": "listening",
+        "partLabel": "Part 2: Question-Response",
+        "title": "Hỏi đáp ngắn — Đặt phòng hội nghị & Lịch trình công tác",
+        "instructions": "Nghe từng câu hỏi và chọn câu phản hồi tự nhiên, phù hợp nhất trong 3 phương án.",
+        "accent": "en-US",
+        "audioScript": [
+          {
+            "speaker": "Speaker 1",
+            "gender": "male",
+            "text": "Question 1: Does the Grand Harbor Hotel offer a complimentary airport shuttle for conference guests?"
+          },
+          {
+            "speaker": "Speaker 1",
+            "gender": "female",
+            "text": "Question 2: Where will the keynote reception be held if it rains tonight?"
+          },
+          {
+            "speaker": "Speaker 1",
+            "gender": "male",
+            "text": "Question 3: Who booked the audio-visual technician for the afternoon panel?"
+          },
+          {
+            "speaker": "Speaker 1",
+            "gender": "female",
+            "text": "Question 4: Would you prefer a direct morning flight to Chicago or an afternoon departure with a lower fare?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2025-04-q1",
+            "number": 1,
+            "type": "multiple_choice",
+            "prompt": "Nghe Question 1 và chọn câu phản hồi phù hợp nhất.",
+            "options": [
+              "Yes, vans depart from Terminal B every thirty minutes.",
+              "The check-out time is noon on Sunday.",
+              "About two hundred guests registered early."
+            ],
+            "correctAnswer": "Yes, vans depart from Terminal B every thirty minutes.",
+            "explanation": "Câu hỏi Yes/No về dịch vụ xe đưa đón sân bay miễn phí của khách sạn. Đáp án đúng xác nhận 'Yes' và cho biết tần suất khởi hành từ Nhà ga B cứ 30 phút một chuyến."
+          },
+          {
+            "id": "toeic-2025-04-q2",
+            "number": 2,
+            "type": "multiple_choice",
+            "prompt": "Nghe Question 2 và chọn câu phản hồi phù hợp nhất.",
+            "options": [
+              "At seven-thirty after the closing speech.",
+              "They'll move it indoors to the Regency Ballroom.",
+              "No, the forecast looks clear so far."
+            ],
+            "correctAnswer": "They'll move it indoors to the Regency Ballroom.",
+            "explanation": "Câu hỏi 'Where will the keynote reception be held...' hỏi địa điểm dự phòng nếu trời mưa. Đáp án đúng chỉ địa điểm trong nhà: 'Họ sẽ chuyển vào trong tại phòng đại tiệc Regency'."
+          },
+          {
+            "id": "toeic-2025-04-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Nghe Question 3 và chọn câu phản hồi phù hợp nhất.",
+            "options": [
+              "I'm not sure—let's check with the event planner.",
+              "The microphones worked well this morning.",
+              "Yes, I read that travel book last summer."
+            ],
+            "correctAnswer": "I'm not sure—let's check with the event planner.",
+            "explanation": "Câu hỏi 'Who booked...' hỏi ai đã đặt kỹ thuật viên âm thanh hình ảnh. Phản hồi gián tiếp rất phổ biến trong TOEIC Part 2 là 'Tôi không chắc — hãy hỏi người phụ trách tổ chức sự kiện'. Phương án C bẫy từ 'booked / book'."
+          },
+          {
+            "id": "toeic-2025-04-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Nghe Question 4 và chọn câu phản hồi phù hợp nhất.",
+            "options": [
+              "Take the direct flight—we have a client dinner at six.",
+              "Yes, I've visited Chicago twice.",
+              "At gate fourteen near the lounge."
+            ],
+            "correctAnswer": "Take the direct flight—we have a client dinner at six.",
+            "explanation": "Câu hỏi lựa chọn 'A or B' (chuyến bay thẳng buổi sáng hay chuyến chiều giá rẻ hơn). Đáp án đúng chọn phương án đầu kèm lý do cụ thể ('Chọn chuyến bay thẳng đi — chúng ta có bữa tối với khách hàng lúc 6 giờ')."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2025-04-s2",
+        "skill": "listening",
+        "partLabel": "Part 3–4: Conversations & Short Talks",
+        "title": "Thông báo hội nghị — Hướng dẫn lịch trình & Dịch vụ khách sạn",
+        "instructions": "Nghe bài thông báo từ điều phối viên hội nghị quốc tế và trả lời các câu hỏi từ 5 đến 8.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Speaker",
+            "gender": "female",
+            "text": "Good morning, delegates, and welcome to Day Two of the Asia-Pacific Hospitality Summit here at the Sydney Bayside Convention Center."
+          },
+          {
+            "speaker": "Speaker",
+            "gender": "female",
+            "text": "Before our opening panel begins, I have three quick housekeeping announcements."
+          },
+          {
+            "speaker": "Speaker",
+            "gender": "female",
+            "text": "First, due to overwhelming registration for the Sustainable Resort Design workshop at eleven o'clock, we have relocated it from Harbor Room B to the Main Mezzanine Hall so everyone can be seated comfortably."
+          },
+          {
+            "speaker": "Speaker",
+            "gender": "female",
+            "text": "Second, buffet lunch will be served on the waterfront terrace from twelve-thirty to two o'clock. Delegates who requested gluten-free or vegan meals can collect their labeled boxes at the express station near the glass doors."
+          },
+          {
+            "speaker": "Speaker",
+            "gender": "female",
+            "text": "Finally, for those checking out of the partner hotel this afternoon, complimentary luggage storage is available at the registration desk until six-thirty."
+          },
+          {
+            "speaker": "Speaker",
+            "gender": "female",
+            "text": "If you need a printed attendance certificate for corporate travel reimbursement, simply scan your name badge at the information kiosk before you leave."
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2025-04-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "Why was the 11:00 A.M. workshop moved to a different room?",
+            "options": [
+              "Harbor Room B had a projector malfunction.",
+              "More delegates signed up than the original room could hold.",
+              "The keynote speaker requested a larger stage.",
+              "Renovation work is taking place on the harbor level."
+            ],
+            "correctAnswer": "More delegates signed up than the original room could hold.",
+            "explanation": "Người điều phối giải thích: 'due to overwhelming registration ... we have relocated it from Harbor Room B to the Main Mezzanine Hall so everyone can be seated comfortably' (do lượng đăng ký quá đông nên phải chuyển sang sảnh lớn hơn)."
+          },
+          {
+            "id": "toeic-2025-04-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "Where should attendees with special dietary requests go during lunch?",
+            "options": [
+              "To the partner hotel's main dining room",
+              "To the express pickup station near the glass doors",
+              "To the registration desk on the mezzanine level",
+              "To Harbor Room B before twelve-thirty"
+            ],
+            "correctAnswer": "To the express pickup station near the glass doors",
+            "explanation": "Bài nói nêu rõ: 'Delegates who requested gluten-free or vegan meals can collect their labeled boxes at the express station near the glass doors' (nhận suất ăn riêng tại quầy nhanh gần cửa kính)."
+          },
+          {
+            "id": "toeic-2025-04-q7",
+            "number": 7,
+            "type": "multiple_choice",
+            "prompt": "What free service is offered until 6:30 P.M.?",
+            "options": [
+              "Airport limousine transfers",
+              "Bag and suitcase storage",
+              "Late hotel room check-out",
+              "One-on-one career consultations"
+            ],
+            "correctAnswer": "Bag and suitcase storage",
+            "explanation": "Thông báo đề cập: 'complimentary luggage storage is available at the registration desk until six-thirty' ('bag and suitcase storage' diễn đạt lại 'luggage storage', 'free' đồng nghĩa với 'complimentary')."
+          },
+          {
+            "id": "toeic-2025-04-q8",
+            "number": 8,
+            "type": "multiple_choice",
+            "prompt": "How can delegates obtain an attendance certificate for expense claims?",
+            "options": [
+              "By emailing the summit organizers next week",
+              "By scanning their conference badge at the information kiosk",
+              "By asking the partner hotel's front desk clerk",
+              "By filling out a paper survey inside Main Mezzanine Hall"
+            ],
+            "correctAnswer": "By scanning their conference badge at the information kiosk",
+            "explanation": "Câu cuối cùng hướng dẫn: 'simply scan your name badge at the information kiosk before you leave' (chỉ cần quét thẻ tên tại ki-ốt thông tin trước khi rời đi)."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2025-04-s3",
+        "skill": "reading",
+        "partLabel": "Part 5: Incomplete Sentences",
+        "title": "Hoàn thành câu — Ngữ pháp & Từ vựng Hội nghị & Du lịch công tác",
+        "instructions": "Chọn phương án phù hợp nhất để hoàn thành mỗi câu sau (Câu 9–13).",
+        "questions": [
+          {
+            "id": "toeic-2025-04-q9",
+            "number": 9,
+            "type": "multiple_choice",
+            "prompt": "Corporate travelers must book airfare through our approved agency _______ than fourteen days before departure to secure discounted rates.",
+            "options": [
+              "no late",
+              "no later",
+              "not latest",
+              "no lately"
+            ],
+            "correctAnswer": "no later",
+            "explanation": "Cụm từ so sánh cố định chỉ hạn chót: 'no later than + khoảng/mốc thời gian' (chậm nhất là 14 ngày trước ngày khởi hành)."
+          },
+          {
+            "id": "toeic-2025-04-q10",
+            "number": 10,
+            "type": "multiple_choice",
+            "prompt": "The waterfront resort boasts twelve _______ conference suites equipped with simultaneous translation booths.",
+            "options": [
+              "spacious",
+              "space",
+              "spaciously",
+              "spaciousness"
+            ],
+            "correctAnswer": "spacious",
+            "explanation": "Trước cụm danh từ 'conference suites' cần một tính từ bổ nghĩa: 'spacious conference suites' (các phòng hội nghị rộng rãi)."
+          },
+          {
+            "id": "toeic-2025-04-q11",
+            "number": 11,
+            "type": "multiple_choice",
+            "prompt": "Catering menus for the executive gala may be customized _______ the hotel receives final guest counts by Thursday noon.",
+            "options": [
+              "as long as",
+              "in addition to",
+              "owing to",
+              "apart from"
+            ],
+            "correctAnswer": "as long as",
+            "explanation": "Sau chỗ trống là một mệnh đề hoàn chỉnh ('the hotel receives final guest counts...'). Liên từ điều kiện 'as long as' (= miễn là) là đáp án duy nhất nối được với mệnh đề. Ba đáp án còn lại là cụm giới từ."
+          },
+          {
+            "id": "toeic-2025-04-q12",
+            "number": 12,
+            "type": "multiple_choice",
+            "prompt": "Ms. Takahashi requested an early check-in so she could _______ from her overnight flight before the afternoon briefing.",
+            "options": [
+              "recover",
+              "distribute",
+              "manufacture",
+              "enforce"
+            ],
+            "correctAnswer": "recover",
+            "explanation": "Động từ 'recover from' (hồi phục sức khỏe sau chuyến bay xuyên đêm) phù hợp nhất về nghĩa và đi với giới từ 'from'."
+          },
+          {
+            "id": "toeic-2025-04-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "All seminar rooms on the third floor have been _______ reserved for the Global Fintech Forum this Friday.",
+            "options": [
+              "exclusive",
+              "exclusively",
+              "exclusivity",
+              "exclude"
+            ],
+            "correctAnswer": "exclusively",
+            "explanation": "Giữa trợ động từ 'have been' và phân từ 'reserved' cần trạng từ bổ nghĩa cho động từ bị động: 'have been exclusively reserved' (được đặt dành riêng hoàn toàn cho diễn đàn)."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2025-04-s4",
+        "skill": "reading",
+        "partLabel": "Part 6: Text Completion",
+        "title": "Hoàn thành đoạn văn — Email xác nhận đặt phòng đoàn hội nghị",
+        "instructions": "Đọc email xác nhận từ khách sạn dưới đây và chọn phương án phù hợp nhất cho các chỗ trống [14]–[16].",
+        "passageTitle": "Group Reservation Confirmation — Apex Tech Summit",
+        "passageType": "Email",
+        "passage": "To: Jordan Reyes <jreyes@apextech.com>\nFrom: Clara Bennett <cbennett@astoriagrand.com>\nSubject: Confirmed Room Block & Banquet Details (#AG-8821)\n\nDear Mr. Reyes,\n\nWe are delighted to confirm your group reservation of 45 deluxe guest rooms at the Astoria Grand Hotel from October 14 through October 17. As agreed, the corporate rate of $189 per night includes daily breakfast buffet and high-speed fiber Wi-Fi in all guest rooms and meeting spaces.\n\n[14]. Any unreserved rooms remaining in the block after September 25 will be released back to general inventory.\n\nOur banquet chef has also reviewed your welcome dinner selections and is happy to [15] the vegetarian and nut-free dietary preferences noted in your roster. Please return the signed banquet event order [16] Monday, September 15, so our team can finalize floral and staging arrangements.\n\nWarm regards,\nClara Bennett\nDirector of Group Sales",
+        "questions": [
+          {
+            "id": "toeic-2025-04-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu phù hợp nhất để điền vào chỗ trống [14].",
+            "options": [
+              "Your delegates may book individually using promo code APEX25 on our website.",
+              "Our rooftop swimming pool will reopen next April after winter maintenance.",
+              "Please note that breakfast is excluded from all corporate group contracts.",
+              "We regret to inform you that all 45 guest rooms have been canceled."
+            ],
+            "correctAnswer": "Your delegates may book individually using promo code APEX25 on our website.",
+            "explanation": "Câu ngay sau nói về các phòng chưa được đặt trong nhóm ('Any unreserved rooms remaining in the block after September 25...'). Do đó câu chèn giải thích cách từng đại biểu tự đặt phòng trong quỹ phòng đoàn ('bằng mã khuyến mãi APEX25 trên trang web') là mạch lạc nhất."
+          },
+          {
+            "id": "toeic-2025-04-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Chọn động từ phù hợp nhất cho chỗ trống [15].",
+            "options": [
+              "accommodate",
+              "postpone",
+              "overlook",
+              "prohibit"
+            ],
+            "correctAnswer": "accommodate",
+            "explanation": "Động từ 'accommodate' trong ngành khách sạn - nhà hàng có nghĩa là 'đáp ứng' các yêu cầu đặc biệt ('accommodate dietary preferences' = đáp ứng yêu cầu ăn chay và không hạt)."
+          },
+          {
+            "id": "toeic-2025-04-q16",
+            "number": 16,
+            "type": "multiple_choice",
+            "prompt": "Chọn giới từ phù hợp nhất cho chỗ trống [16].",
+            "options": [
+              "by",
+              "during",
+              "among",
+              "with"
+            ],
+            "correctAnswer": "by",
+            "explanation": "Giới từ 'by + mốc thời gian' dùng cho hạn chót nộp lại đơn đặt tiệc đã ký ('return the signed banquet event order by Monday, September 15')."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2025-04-s5",
+        "skill": "reading",
+        "partLabel": "Part 7: Reading Comprehension",
+        "title": "Đọc hiểu — Quảng cáo gói hội nghị & Lưu trú doanh nghiệp",
+        "instructions": "Đọc tờ quảng cáo dịch vụ hội nghị doanh nghiệp dưới đây và trả lời các câu hỏi từ 17 đến 20.",
+        "passageTitle": "Elevate Your Next Executive Retreat at The Cedar Crest Lodge",
+        "passageType": "Advertisement",
+        "passage": "Located just 35 minutes from Denver International Airport, The Cedar Crest Lodge combines tranquil mountain views with state-of-the-art corporate meeting amenities. Whether you are planning a 20-person leadership strategy retreat or a 300-delegate industry conference, our dedicated event specialists handle every detail from airport transfers to custom audio-visual production.\n\nFall Corporate Package Highlights (Valid Sept. 1 – Nov. 20):\n• All-Inclusive Meeting Rate: $215 per attendee per day, covering a private conference hall, dual 4K laser projectors, continuous artisanal coffee service, and a chef-curated three-course lunch.\n• Group Lodging Discount: Book 15 or more overnight suites to receive 20 percent off standard seasonal room rates plus two complimentary suite upgrades for keynote speakers or executives.\n• Team-Building Perks: Groups booking a minimum two-night stay enjoy free access to our guided alpine hiking trails and private evening fire-pit lounges.\n\nReserve by August 15 to waive the $750 audiovisual technician fee! Unlike downtown convention hotels, The Cedar Crest Lodge provides complimentary valet parking for all local attendees and guarantees exclusive floor privacy for board-level sessions. Visit cedarcrestlodge.com/corporate or call 1-800-555-0148 to request a custom proposal within 24 hours.",
+        "questions": [
+          {
+            "id": "toeic-2025-04-q17",
+            "number": 17,
+            "type": "multiple_choice",
+            "prompt": "What is included in the $215 daily All-Inclusive Meeting Rate?",
+            "options": [
+              "Overnight luxury suite accommodations",
+              "Round-trip airport shuttle service",
+              "Conference space, projectors, coffee, and lunch",
+              "Guided mountain hikes and fire-pit access"
+            ],
+            "correctAnswer": "Conference space, projectors, coffee, and lunch",
+            "explanation": "Mục đầu tiên của gói Fall Corporate Package ghi rõ mức $215/người/ngày bao gồm: 'a private conference hall, dual 4K laser projectors, continuous artisanal coffee service, and a chef-curated three-course lunch'."
+          },
+          {
+            "id": "toeic-2025-04-q18",
+            "number": 18,
+            "type": "multiple_choice",
+            "prompt": "How can a company qualify for two free suite upgrades?",
+            "options": [
+              "By reserving at least fifteen overnight suites",
+              "By booking before August 15",
+              "By inviting more than 300 conference delegates",
+              "By requesting a custom proposal online"
+            ],
+            "correctAnswer": "By reserving at least fifteen overnight suites",
+            "explanation": "Mục Group Lodging Discount nêu rõ: 'Book 15 or more overnight suites to receive 20 percent off ... plus two complimentary suite upgrades'."
+          },
+          {
+            "id": "toeic-2025-04-q19",
+            "number": 19,
+            "type": "multiple_choice",
+            "prompt": "What incentive is offered to organizations that book by August 15?",
+            "options": [
+              "A 20 percent discount on three-course lunches",
+              "Waiver of the $750 audio-visual technician charge",
+              "Free overnight stays for two additional staff members",
+              "Complimentary airport transfers for all local guests"
+            ],
+            "correctAnswer": "Waiver of the $750 audio-visual technician charge",
+            "explanation": "Đoạn cuối viết: 'Reserve by August 15 to waive the $750 audiovisual technician fee!' (đặt trước 15/8 được miễn phí kỹ thuật viên âm thanh hình ảnh trị giá $750)."
+          },
+          {
+            "id": "toeic-2025-04-q20",
+            "number": 20,
+            "type": "multiple_choice",
+            "prompt": "How does The Cedar Crest Lodge distinguish itself from downtown convention hotels?",
+            "options": [
+              "It is located directly inside Denver International Airport.",
+              "It offers free valet parking and private meeting floors.",
+              "It only hosts small groups of fewer than twenty people.",
+              "It operates exclusively between September and November."
+            ],
+            "correctAnswer": "It offers free valet parking and private meeting floors.",
+            "explanation": "Đoạn cuối so sánh trực tiếp: 'Unlike downtown convention hotels, The Cedar Crest Lodge provides complimentary valet parking for all local attendees and guarantees exclusive floor privacy for board-level sessions'."
+          }
+        ]
+      }
+    ]
+  }
+]

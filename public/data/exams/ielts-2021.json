@@ -1,0 +1,1037 @@
+[
+  {
+    "id": "ielts-2021-01",
+    "examType": "ielts",
+    "track": "academic",
+    "year": 2021,
+    "testNumber": 1,
+    "code": "IELTS-2021-T01",
+    "title": "Đề luyện IELTS Academic 2021 — Test 01",
+    "subtitle": "Năng lượng địa nhiệt và điện từ vùng núi lửa",
+    "theme": "Geothermal Energy & Volcanic Power",
+    "difficulty": "Trung bình",
+    "targetScore": "Band 6.5–8.0",
+    "durationMinutes": 30,
+    "totalQuestions": 18,
+    "listeningCount": 8,
+    "readingCount": 10,
+    "hasWritingTask": true,
+    "tags": ["Academic", "Energy", "Geology", "Renewables"],
+    "dataFile": "/data/exams/ielts-2021.json",
+    "sections": [
+      {
+        "id": "ielts-2021-01-s1",
+        "skill": "listening",
+        "partLabel": "Listening Part 1: Everyday Dialogue",
+        "title": "Booking a Geothermal Power Plant Field Visit",
+        "instructions": "Listen to a conversation between a geothermal plant tour coordinator and an engineering lecturer booking a student field trip. Answer questions 1–4. For fill-in-the-blank questions, write NO MORE THAN TWO WORDS AND/OR A NUMBER.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Coordinator",
+            "gender": "female",
+            "text": "Wairakei Geothermal Visitor Hub, Chloe speaking. How can I help?"
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "Hi Chloe, I'm Dr Grant from Otago University. I'd like to book a technical tour for my second-year energy students on Tuesday the ninth of November."
+          },
+          {
+            "speaker": "Coordinator",
+            "gender": "female",
+            "text": "Let me check our schedule. Tuesday morning is booked by a high school, so we can fit your group in at one-thirty in the afternoon. How many students are coming?"
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "We have eighteen students plus two staff members, so twenty altogether."
+          },
+          {
+            "speaker": "Coordinator",
+            "gender": "female",
+            "text": "Great—our maximum safety limit per guide is twenty-four, so you won't need to split up. The ninety-minute tour covers the turbine hall and the outdoor steam-separator pipeline."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "Will we be able to visit the active drilling rig as well?"
+          },
+          {
+            "speaker": "Coordinator",
+            "gender": "female",
+            "text": "Normally yes, but the rig is closed to visitors this quarter due to maintenance. Instead, our chief geologist will give a twenty-minute briefing in the control gallery."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "That sounds even better. Are there any dress rules?"
+          },
+          {
+            "speaker": "Coordinator",
+            "gender": "female",
+            "text": "Everyone must wear closed-toe leather shoes and long trousers; we issue hard hats and acoustic ear defenders at reception."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2021-01-q1",
+            "number": 1,
+            "type": "fill_blank",
+            "prompt": "The university group's afternoon tour is scheduled to begin at __________.",
+            "correctAnswer": "1:30",
+            "acceptableAnswers": ["1:30", "1.30", "1:30 pm", "1:30 p.m.", "one-thirty", "one thirty"],
+            "explanation": "Chloe cho biết buổi sáng đã kín lịch nên sắp xếp: \"we can fit your group in at one-thirty in the afternoon.\""
+          },
+          {
+            "id": "ielts-2021-01-q2",
+            "number": 2,
+            "type": "fill_blank",
+            "prompt": "Each guide is permitted to lead a maximum of __________ visitors.",
+            "correctAnswer": "24",
+            "acceptableAnswers": ["24", "twenty-four", "twenty four"],
+            "explanation": "Điều phối viên xác nhận: \"our maximum safety limit per guide is twenty-four\" (nhóm của Dr Grant có 20 người nên không cần tách nhóm)."
+          },
+          {
+            "id": "ielts-2021-01-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Why can the students NOT visit the active drilling rig?",
+            "options": [
+              "University groups are never permitted near drilling rigs",
+              "The rig is undergoing maintenance during this quarter",
+              "Heavy rainfall has flooded the access road",
+              "The chief geologist is away at a conference"
+            ],
+            "correctAnswer": "The rig is undergoing maintenance during this quarter",
+            "explanation": "Chloe giải thích: \"the rig is closed to visitors this quarter due to maintenance.\""
+          },
+          {
+            "id": "ielts-2021-01-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "What protective equipment will the visitor hub supply upon arrival?",
+            "options": [
+              "Closed-toe leather shoes and hard hats",
+              "Long trousers and safety goggles",
+              "Hard hats and ear defenders",
+              "High-visibility jackets and leather gloves"
+            ],
+            "correctAnswer": "Hard hats and ear defenders",
+            "explanation": "Cuối hội thoại, Chloe nói: \"we issue hard hats and acoustic ear defenders at reception.\""
+          }
+        ]
+      },
+      {
+        "id": "ielts-2021-01-s2",
+        "skill": "listening",
+        "partLabel": "Listening Part 4: Lecture / Briefing",
+        "title": "Binary-Cycle Geothermal Plants and Mineral Recovery",
+        "instructions": "Listen to part of an earth-sciences lecture on modern geothermal power generation. Answer questions 5–8. For fill-in-the-blank questions, write ONE WORD ONLY.",
+        "accent": "en-US",
+        "audioScript": [
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "Early geothermal stations in Italy and New Zealand could operate only where underground water reached boiling temperatures above two hundred degrees Celsius, allowing natural steam to spin turbines directly."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "Modern binary-cycle plants have widened the map dramatically. They pump moderately warm geothermal brine—sometimes as cool as ninety degrees—through a heat exchanger to vaporise a secondary fluid with a much lower boiling point, such as isobutane."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "Because the brine stays sealed inside a closed loop and is reinjected underground, virtually no hydrogen-sulphide odour or greenhouse gases escape into the atmosphere. Reinjection also sustains reservoir pressure over decades."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "Even more intriguing is a new revenue stream called direct lithium extraction. Deep brines in California's Salton Sea and Britain's Cornwall contain dissolved lithium; filtering it out before reinjection could supply electric-vehicle battery factories with far smaller land footprints than open-pit mines."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "The main engineering hurdle is silica scaling: dissolved minerals crystallise rapidly as hot water cools, clogging heat-exchanger tubes unless flow chemistry is tightly controlled."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2021-01-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "What key advantage of binary-cycle plants over early geothermal stations does the lecturer highlight?",
+            "options": [
+              "They eliminate the need for underground drilling",
+              "They can generate electricity from lower-temperature water",
+              "They release steam directly to heat nearby greenhouses",
+              "They operate without heat exchangers or turbines"
+            ],
+            "correctAnswer": "They can generate electricity from lower-temperature water",
+            "explanation": "Giảng viên đối chiếu nhà máy đời đầu cần nước trên 200°C, còn nhà máy chu trình nhị phân \"pump moderately warm geothermal brine—sometimes as cool as ninety degrees.\""
+          },
+          {
+            "id": "ielts-2021-01-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "Why is direct lithium extraction from geothermal brine considered promising?",
+            "options": [
+              "It prevents silica minerals from forming in pipelines",
+              "It requires far less land disruption than conventional open-pit mining",
+              "It doubles the electrical output of the steam turbines",
+              "It works in every freshwater river basin worldwide"
+            ],
+            "correctAnswer": "It requires far less land disruption than conventional open-pit mining",
+            "explanation": "Bài giảng nêu việc lọc lithium từ nước muối địa nhiệt \"could supply electric-vehicle battery factories with far smaller land footprints than open-pit mines.\""
+          },
+          {
+            "id": "ielts-2021-01-q7",
+            "number": 7,
+            "type": "fill_blank",
+            "prompt": "Reinjecting cooled geothermal brine back underground helps maintain underground reservoir __________.",
+            "correctAnswer": "pressure",
+            "acceptableAnswers": ["pressure", "Pressure"],
+            "explanation": "Đoạn 3 nêu rõ: \"Reinjection also sustains reservoir pressure over decades.\""
+          },
+          {
+            "id": "ielts-2021-01-q8",
+            "number": 8,
+            "type": "fill_blank",
+            "prompt": "A major technical difficulty in these plants is __________ scaling, which can block heat-exchanger pipes.",
+            "correctAnswer": "silica",
+            "acceptableAnswers": ["silica", "Silica"],
+            "explanation": "Đoạn cuối nói: \"The main engineering hurdle is silica scaling: dissolved minerals crystallise rapidly as hot water cools, clogging heat-exchanger tubes.\""
+          }
+        ]
+      },
+      {
+        "id": "ielts-2021-01-s3",
+        "skill": "reading",
+        "partLabel": "Reading Passage",
+        "title": "Tapping the Heat Beneath Our Feet",
+        "instructions": "Read the passage below and answer questions 9–18.",
+        "passageTitle": "Tapping the Heat Beneath Our Feet",
+        "passageType": "Academic Article",
+        "passage": "[A] While solar panels and wind turbines have surged across global electricity grids, both share an obvious vulnerability: output fluctuates with clouds and calm weather. Geothermal power offers a rare renewable counterweight. Drawing on radiogenic decay and residual planetary heat inside the Earth's crust, geothermal plants run twenty-four hours a day regardless of season, supplying steady baseload electricity and district heating.\n\n[B] Historically, harnessing volcanic heat was restricted to tectonic boundaries such as Iceland, Kenya's Rift Valley, and the Pacific Ring of Fire, where permeable rock and groundwater naturally meet magma-heated strata. Iceland exemplifies the transformative potential: nearly ninety percent of its homes are warmed by piped geothermal water, while excess heat warms greenhouses growing tomatoes year-round just below the Arctic Circle. Yet outside these geological hotspots, deep rock is usually hot but dry and impermeable.\n\n[C] To unlock geothermal power almost anywhere, engineers are refining Enhanced Geothermal Systems (EGS). Borrowing directional-drilling techniques perfected by the oil and gas industry, EGS crews drill paired wells several kilometres down into hot crystalline granite and pump pressurised water to open tiny fractures, creating an artificial underground radiator. Recent pilot wells in Utah and Nevada demonstrated dramatic cuts in drilling times thanks to synthetic-diamond drill bits, signalling that commercial costs are beginning to fall.\n\n[D] Scaling EGS nevertheless carries geotechnical risks that require strict oversight. Injecting high-pressure fluid near unmapped fault lines triggered minor earthquakes in Basel, Switzerland, in 2006 and in Pohang, South Korea, in 2017, prompting both projects to halt. Modern operators now deploy dense seismic sensor arrays and real-time \"traffic-light\" protocols that immediately reduce injection pressure if micro-tremors exceed preset thresholds, aiming to earn public confidence before drilling expands near populated cities.",
+        "questions": [
+          {
+            "id": "ielts-2021-01-q9",
+            "number": 9,
+            "type": "true_false_ng",
+            "prompt": "Geothermal power plants can provide continuous electricity regardless of weather conditions.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Đoạn [A] nêu: \"geothermal plants run twenty-four hours a day regardless of season, supplying steady baseload electricity.\""
+          },
+          {
+            "id": "ielts-2021-01-q10",
+            "number": 10,
+            "type": "true_false_ng",
+            "prompt": "Iceland exports most of the tomatoes grown in its geothermally heated greenhouses to mainland Europe.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "NOT GIVEN",
+            "explanation": "Đoạn [B] chỉ nhắc nhiệt dư giúp sưởi nhà kính trồng cà chua quanh năm gần Vòng Bắc Cực, hoàn toàn không đề cập việc xuất khẩu sang châu Âu."
+          },
+          {
+            "id": "ielts-2021-01-q11",
+            "number": 11,
+            "type": "true_false_ng",
+            "prompt": "Enhanced Geothermal Systems rely entirely on naturally occurring underground water reservoirs.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [C] giải thích EGS khoan xuống đá granite nóng khô và bơm nước có áp suất để tạo khe nứt nhân tạo (\"pump pressurised water to open tiny fractures, creating an artificial underground radiator\")."
+          },
+          {
+            "id": "ielts-2021-01-q12",
+            "number": 12,
+            "type": "true_false_ng",
+            "prompt": "The 2006 geothermal project in Basel was suspended after induced tremors occurred.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Đoạn [D] xác nhận: \"triggered minor earthquakes in Basel, Switzerland, in 2006 and in Pohang, South Korea, in 2017, prompting both projects to halt.\""
+          },
+          {
+            "id": "ielts-2021-01-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "Why has conventional geothermal power been limited to regions like Iceland and Kenya?",
+            "options": [
+              "Other nations lack sufficient demand for district heating",
+              "Those regions naturally combine volcanic heat, permeable rock, and groundwater",
+              "Synthetic-diamond drill bits were previously banned outside volcanic zones",
+              "Tectonic boundaries are the only areas with granite bedrock"
+            ],
+            "correctAnswer": "Those regions naturally combine volcanic heat, permeable rock, and groundwater",
+            "explanation": "Đoạn [B] nêu rõ: \"where permeable rock and groundwater naturally meet magma-heated strata... outside these geological hotspots, deep rock is usually hot but dry and impermeable.\""
+          },
+          {
+            "id": "ielts-2021-01-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "What technological advance helped shorten drilling times in the Utah and Nevada pilots?",
+            "options": [
+              "Using seawater instead of freshwater for fracturing",
+              "Installing seismic traffic-light networks",
+              "Drilling with synthetic-diamond bits",
+              "Mapping fault lines with orbital satellites"
+            ],
+            "correctAnswer": "Drilling with synthetic-diamond bits",
+            "explanation": "Đoạn [C] ghi: \"Recent pilot wells in Utah and Nevada demonstrated dramatic cuts in drilling times thanks to synthetic-diamond drill bits.\""
+          },
+          {
+            "id": "ielts-2021-01-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "How do modern EGS operators manage the risk of induced earthquakes?",
+            "options": [
+              "By banning geothermal wells within 500 kilometres of any city",
+              "By monitoring micro-tremors and lowering water pressure when limits are reached",
+              "By replacing pressurised water with solid metal heat rods",
+              "By operating wells only during winter months"
+            ],
+            "correctAnswer": "By monitoring micro-tremors and lowering water pressure when limits are reached",
+            "explanation": "Đoạn [D] nêu: \"deploy dense seismic sensor arrays and real-time 'traffic-light' protocols that immediately reduce injection pressure if micro-tremors exceed preset thresholds.\""
+          },
+          {
+            "id": "ielts-2021-01-q16",
+            "number": 16,
+            "type": "fill_blank",
+            "prompt": "Because geothermal power runs continuously, it supplies reliable __________ electricity alongside wind and solar.",
+            "correctAnswer": "baseload",
+            "acceptableAnswers": ["baseload", "Baseload", "base-load", "base load"],
+            "explanation": "Đoạn [A] ghi: \"supplying steady baseload electricity and district heating.\""
+          },
+          {
+            "id": "ielts-2021-01-q17",
+            "number": 17,
+            "type": "fill_blank",
+            "prompt": "In Enhanced Geothermal Systems, engineers drill deep wells into hot crystalline __________.",
+            "correctAnswer": "granite",
+            "acceptableAnswers": ["granite", "Granite"],
+            "explanation": "Đoạn [C] nêu: \"EGS crews drill paired wells several kilometres down into hot crystalline granite.\""
+          },
+          {
+            "id": "ielts-2021-01-q18",
+            "number": 18,
+            "type": "matching",
+            "prompt": "Which paragraph explains how oil-and-gas drilling innovations are being adapted to access heat in dry rock?",
+            "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"],
+            "correctAnswer": "Paragraph C",
+            "explanation": "Đoạn [C] trình bày cách EGS mượn kỹ thuật khoan định hướng từ ngành dầu khí để khai thác nhiệt trong đá granite khô."
+          }
+        ]
+      }
+    ],
+    "writingTask": {
+      "taskType": "Task 2",
+      "prompt": "Transitioning away from fossil fuels requires vast investment. Should governments focus funding primarily on established renewables like solar and wind, or devote substantial budgets to emerging clean technologies such as deep geothermal power? Give your own opinion.",
+      "minWords": 250,
+      "suggestedTimeMinutes": 40,
+      "band8Outline": [
+        "Introduction: Acknowledge the urgency of decarbonisation and the funding trade-off between mature and emerging renewables; argue for a balanced dual-track investment strategy.",
+        "Body 1 (Established renewables): Explain why rapid deployment of cheap solar and wind delivers immediate emissions reductions this decade.",
+        "Body 2 (Emerging baseload tech): Demonstrate why intermittent grids still need round-the-clock clean power like deep geothermal to avoid costly fossil-gas backup.",
+        "Conclusion: Summarise that deploying proven renewables at scale today while funding next-generation baseload research ensures both speed and long-term grid stability."
+      ],
+      "keyVocabulary": [
+        { "term": "intermittent energy sources", "meaning": "các nguồn năng lượng gián đoạn (phụ thuộc thời tiết)" },
+        { "term": "baseload power", "meaning": "điện năng nền ổn định liên tục" },
+        { "term": "grid decarbonisation", "meaning": "quá trình khử carbon cho lưới điện" },
+        { "term": "capital-intensive", "meaning": "đòi hỏi vốn đầu tư ban đầu lớn" },
+        { "term": "energy portfolio", "meaning": "cơ cấu danh mục nguồn năng lượng" }
+      ],
+      "sampleParagraph": "Although solar farms and offshore wind remain the fastest way to cut power-sector emissions today, relying exclusively on weather-dependent generation creates a structural vulnerability. During prolonged winter calms, electricity grids must either store enormous reserves in expensive batteries or keep natural-gas stations on standby. Allocating a dedicated share of public research budgets to deep geothermal energy addresses this gap directly by providing compact, round-the-clock clean power with minimal land use. Just as early subsidies drove solar panel costs down by over eighty percent, targeted public backing for next-generation drilling can make continuous geothermal electricity commercially viable worldwide."
+    }
+  },
+  {
+    "id": "ielts-2021-02",
+    "examType": "ielts",
+    "track": "academic",
+    "year": 2021,
+    "testNumber": 2,
+    "code": "IELTS-2021-T02",
+    "title": "Đề luyện IELTS Academic 2021 — Test 02",
+    "subtitle": "Song ngữ và chức năng điều hành của não bộ",
+    "theme": "Bilingualism & Executive Brain Function",
+    "difficulty": "Nâng cao",
+    "targetScore": "Band 7.0–8.5",
+    "durationMinutes": 30,
+    "totalQuestions": 18,
+    "listeningCount": 8,
+    "readingCount": 10,
+    "hasWritingTask": true,
+    "tags": ["Academic", "Cognitive Science", "Bilingualism", "Linguistics"],
+    "dataFile": "/data/exams/ielts-2021.json",
+    "sections": [
+      {
+        "id": "ielts-2021-02-s1",
+        "skill": "listening",
+        "partLabel": "Listening Part 1: Everyday Dialogue",
+        "title": "Recruiting Participants for a Bilingualism Lab Study",
+        "instructions": "Listen to a phone conversation between a research assistant and a volunteer enquiring about participating in a university cognitive-psychology study. Answer questions 1–4. For fill-in-the-blank questions, write NO MORE THAN TWO WORDS AND/OR A NUMBER.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Assistant",
+            "gender": "female",
+            "text": "Language and Cognition Lab, Megan speaking. How can I help?"
+          },
+          {
+            "speaker": "Volunteer",
+            "gender": "male",
+            "text": "Hi Megan. I saw your campus notice recruiting bilingual adults for an attention study, and I'd like to check whether I'm eligible."
+          },
+          {
+            "speaker": "Assistant",
+            "gender": "female",
+            "text": "Of course! First, do you use two languages every day, and did you learn your second language before the age of twelve?"
+          },
+          {
+            "speaker": "Volunteer",
+            "gender": "male",
+            "text": "Yes, I grew up speaking Polish at home and started English at school when I was six."
+          },
+          {
+            "speaker": "Assistant",
+            "gender": "female",
+            "text": "That's ideal. The study involves a single lab visit lasting seventy-five minutes in the Psychology Annex. You'll complete a brief vocabulary questionnaire followed by two computerised reaction-time games while wearing an eye-tracker."
+          },
+          {
+            "speaker": "Volunteer",
+            "gender": "male",
+            "text": "Does the eye-tracker work if I wear glasses?"
+          },
+          {
+            "speaker": "Assistant",
+            "gender": "female",
+            "text": "Standard glasses are fine, though contact lenses give slightly cleaner readings if you have them. We also ask participants to avoid caffeine for two hours before arriving."
+          },
+          {
+            "speaker": "Volunteer",
+            "gender": "male",
+            "text": "No problem. Is there any travel reimbursement?"
+          },
+          {
+            "speaker": "Assistant",
+            "gender": "female",
+            "text": "Yes, every participant receives a thirty-pound bookshop voucher—we no longer pay cash—plus free campus parking."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2021-02-q1",
+            "number": 1,
+            "type": "fill_blank",
+            "prompt": "Eligible bilingual volunteers must have begun learning their second language before age __________.",
+            "correctAnswer": "12",
+            "acceptableAnswers": ["12", "twelve"],
+            "explanation": "Trợ lý nghiên cứu hỏi điều kiện: \"did you learn your second language before the age of twelve?\""
+          },
+          {
+            "id": "ielts-2021-02-q2",
+            "number": 2,
+            "type": "fill_blank",
+            "prompt": "The single laboratory visit takes __________ minutes to complete.",
+            "correctAnswer": "75",
+            "acceptableAnswers": ["75", "seventy-five", "seventy five"],
+            "explanation": "Megan cho biết: \"The study involves a single lab visit lasting seventy-five minutes.\""
+          },
+          {
+            "id": "ielts-2021-02-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "What are participants asked NOT to consume during the two hours before their appointment?",
+            "options": [
+              "Dairy products",
+              "Caffeinated drinks",
+              "Heavy meals",
+              "Prescription medication"
+            ],
+            "correctAnswer": "Caffeinated drinks",
+            "explanation": "Megan dặn: \"We also ask participants to avoid caffeine for two hours before arriving.\""
+          },
+          {
+            "id": "ielts-2021-02-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "How are participants compensated for taking part in the study?",
+            "options": [
+              "Thirty pounds in cash plus a bus pass",
+              "A thirty-pound bookshop voucher and free parking",
+              "Course credit and a free eye examination",
+              "A twenty-pound bank transfer after one week"
+            ],
+            "correctAnswer": "A thirty-pound bookshop voucher and free parking",
+            "explanation": "Cuối hội thoại, Megan nói: \"every participant receives a thirty-pound bookshop voucher—we no longer pay cash—plus free campus parking.\""
+          }
+        ]
+      },
+      {
+        "id": "ielts-2021-02-s2",
+        "skill": "listening",
+        "partLabel": "Listening Part 4: Lecture / Briefing",
+        "title": "Code-Switching and Cognitive Control",
+        "instructions": "Listen to part of a psycholinguistics lecture examining how bilingual speakers manage two active languages in conversation. Answer questions 5–8. For fill-in-the-blank questions, write ONE WORD ONLY.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Lecturer",
+            "gender": "female",
+            "text": "Early twentieth-century educators often warned parents that raising children with two languages would cause \"mental confusion.\" Modern brain-imaging research has overturned that myth completely."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "female",
+            "text": "What neuroimaging does show is joint activation: even when a fluent Spanish–English speaker is conversing exclusively in English, the Spanish vocabulary system remains quietly active in the background."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "female",
+            "text": "Selecting the right word therefore requires continuous monitoring by the prefrontal cortex, which suppresses interference from the unused language. Researchers once assumed all bilinguals exercised this control identically, yet recent models emphasise interactional context."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "female",
+            "text": "In \"dual-language\" environments—say, an office where you speak French with one colleague and English with another—the brain must stay on high alert, switching swiftly according to who enters the room."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "female",
+            "text": "By contrast, \"dense code-switching\" communities that blend two languages freely within a single sentence demand less rigid suppression and instead train flexible, opportunistic coordination between grammatical systems."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2021-02-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "What does the term 'joint activation' refer to in the lecture?",
+            "options": [
+              "Speaking two languages aloud at the exact same moment",
+              "Both language systems remaining simultaneously active in a bilingual's brain",
+              "Learning a second language alongside musical instrument training",
+              "Using gestures together with spoken words to clarify meaning"
+            ],
+            "correctAnswer": "Both language systems remaining simultaneously active in a bilingual's brain",
+            "explanation": "Giảng viên giải thích: \"even when a fluent Spanish–English speaker is conversing exclusively in English, the Spanish vocabulary system remains quietly active in the background.\""
+          },
+          {
+            "id": "ielts-2021-02-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "How does dense code-switching differ cognitively from a dual-language workplace?",
+            "options": [
+              "It causes severe interference that slows down speech",
+              "It relies less on strict inhibition and more on flexible coordination",
+              "It only occurs in speakers who learned a second language as adults",
+              "It shuts down activity in the prefrontal cortex entirely"
+            ],
+            "correctAnswer": "It relies less on strict inhibition and more on flexible coordination",
+            "explanation": "Đoạn cuối nêu: \"'dense code-switching' communities... demand less rigid suppression and instead train flexible, opportunistic coordination between grammatical systems.\""
+          },
+          {
+            "id": "ielts-2021-02-q7",
+            "number": 7,
+            "type": "fill_blank",
+            "prompt": "In the early twentieth century, educators mistakenly feared bilingual upbringing would lead to mental __________.",
+            "correctAnswer": "confusion",
+            "acceptableAnswers": ["confusion", "Confusion"],
+            "explanation": "Câu mở đầu bài giảng nêu: \"Early twentieth-century educators often warned parents that raising children with two languages would cause 'mental confusion.'\""
+          },
+          {
+            "id": "ielts-2021-02-q8",
+            "number": 8,
+            "type": "fill_blank",
+            "prompt": "Interference from the non-target language is continually monitored and suppressed by the __________ cortex.",
+            "correctAnswer": "prefrontal",
+            "acceptableAnswers": ["prefrontal", "Prefrontal", "pre-frontal"],
+            "explanation": "Đoạn 3 nói rõ: \"requires continuous monitoring by the prefrontal cortex, which suppresses interference from the unused language.\""
+          }
+        ]
+      },
+      {
+        "id": "ielts-2021-02-s3",
+        "skill": "reading",
+        "partLabel": "Reading Passage",
+        "title": "Re-examining the Bilingual Advantage Debate",
+        "instructions": "Read the passage below and answer questions 9–18.",
+        "passageTitle": "Re-examining the Bilingual Advantage Debate",
+        "passageType": "Research Review",
+        "passage": "[A] For nearly two decades, headlines proclaimed that speaking two languages acts like a daily gym workout for the brain, sharpening executive functions—the suite of mental skills governing attention switching, working memory, and impulse inhibition. Early laboratory experiments supported this enticing thesis: bilingual children and older adults routinely outperformed monolingual peers on conflict-resolution tasks, such as naming the ink colour of a mismatching colour word.\n\n[B] Over the last ten years, however, the field has entered a vigorous replication debate. Large-scale meta-analyses pooling thousands of young-adult participants frequently detected little or no statistical difference between bilinguals and monolinguals on standard laboratory speed tests. Critics pointed to publication bias—scientific journals were historically far more likely to print small studies confirming an advantage than null findings—as well as confounding variables such as socioeconomic status and immigrant health profiles.\n\n[C] Rather than abandoning the hypothesis, cognitive neuroscientists have shifted toward more nuanced measurements. Behavioural reaction-time tasks in healthy twenty-year-olds often hit a \"ceiling effect,\" because young adults already operate near peak processing speed. When researchers instead examine brain structure via MRI or study ageing populations, clearer divergences emerge. Clinical records from hospitals in Toronto and Hyderabad indicate that lifelong bilinguals diagnosed with neurodegenerative conditions tend to develop observable symptoms four to five years later than monolinguals with comparable levels of brain pathology.\n\n[D] This phenomenon is increasingly attributed to cognitive reserve: decades of juggling competing linguistic rules appear to strengthen white-matter tracts and create redundant neural pathways that compensate when ageing cells falter. Contemporary researchers therefore reject simplistic binary labels—\"bilingual\" versus \"monolingual\"—and treat bilingualism as a continuous spectrum shaped by age of acquisition, daily usage balance, and conversational switching frequency.",
+        "questions": [
+          {
+            "id": "ielts-2021-02-q9",
+            "number": 9,
+            "type": "true_false_ng",
+            "prompt": "Early laboratory studies reported that bilingual participants performed better than monolinguals on certain attention-conflict tests.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Đoạn [A] ghi: \"bilingual children and older adults routinely outperformed monolingual peers on conflict-resolution tasks, such as naming the ink colour of a mismatching colour word.\""
+          },
+          {
+            "id": "ielts-2021-02-q10",
+            "number": 10,
+            "type": "true_false_ng",
+            "prompt": "Large meta-analyses of young adults consistently confirmed a substantial bilingual advantage on speed tests.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [B] nêu kết quả ngược lại: \"Large-scale meta-analyses pooling thousands of young-adult participants frequently detected little or no statistical difference between bilinguals and monolinguals.\""
+          },
+          {
+            "id": "ielts-2021-02-q11",
+            "number": 11,
+            "type": "true_false_ng",
+            "prompt": "Hospital data from Toronto and Hyderabad suggest bilingualism prevents physical brain pathology from forming altogether.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [C] chỉ rõ họ vẫn có mức độ tổn thương não tương đương (\"comparable levels of brain pathology\"), nhưng triệu chứng biểu hiện muộn hơn 4–5 năm nhờ khả năng bù trừ."
+          },
+          {
+            "id": "ielts-2021-02-q12",
+            "number": 12,
+            "type": "true_false_ng",
+            "prompt": "Speaking three or more languages provides twice as much cognitive reserve as speaking two languages.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "NOT GIVEN",
+            "explanation": "Bài đọc không hề so sánh hiệu quả dự trữ nhận thức giữa người nói ba ngôn ngữ trở lên với người song ngữ."
+          },
+          {
+            "id": "ielts-2021-02-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "According to critics in paragraph B, why might early studies have overstated the bilingual advantage?",
+            "options": [
+              "Researchers intentionally falsified MRI scans",
+              "Journals favoured publishing positive results over studies showing no effect",
+              "Monolingual participants were given harder vocabulary lists",
+              "Children refused to complete reaction-time tests accurately"
+            ],
+            "correctAnswer": "Journals favoured publishing positive results over studies showing no effect",
+            "explanation": "Đoạn [B] nêu yếu tố thiên lệch xuất bản: \"scientific journals were historically far more likely to print small studies confirming an advantage than null findings.\""
+          },
+          {
+            "id": "ielts-2021-02-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Why do laboratory speed tests often fail to show differences among healthy twenty-year-olds?",
+            "options": [
+              "Young adults already perform close to maximum speed, masking subtle gains",
+              "University students rarely use more than one language daily",
+              "Reaction-time computers are calibrated exclusively for children",
+              "Executive functions do not develop until middle age"
+            ],
+            "correctAnswer": "Young adults already perform close to maximum speed, masking subtle gains",
+            "explanation": "Đoạn [C] giải thích \"ceiling effect\": \"because young adults already operate near peak processing speed.\""
+          },
+          {
+            "id": "ielts-2021-02-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "How do modern neuroscientists recommend categorising bilingual speakers in research?",
+            "options": [
+              "Strictly as either native bilinguals or monolinguals",
+              "Along a continuum based on learning age, usage balance, and switching habits",
+              "Solely by the number of grammar exams they have passed",
+              "By grouping all immigrants into a single experimental category"
+            ],
+            "correctAnswer": "Along a continuum based on learning age, usage balance, and switching habits",
+            "explanation": "Cuối đoạn [D] khẳng định: \"treat bilingualism as a continuous spectrum shaped by age of acquisition, daily usage balance, and conversational switching frequency.\""
+          },
+          {
+            "id": "ielts-2021-02-q16",
+            "number": 16,
+            "type": "fill_blank",
+            "prompt": "Executive functions include attention switching, impulse inhibition, and __________ memory.",
+            "correctAnswer": "working",
+            "acceptableAnswers": ["working", "Working"],
+            "explanation": "Đoạn [A] liệt kê: \"the suite of mental skills governing attention switching, working memory, and impulse inhibition.\""
+          },
+          {
+            "id": "ielts-2021-02-q17",
+            "number": 17,
+            "type": "fill_blank",
+            "prompt": "The brain's ability to compensate for ageing neurons through extra neural pathways is known as cognitive __________.",
+            "correctAnswer": "reserve",
+            "acceptableAnswers": ["reserve", "Reserve"],
+            "explanation": "Đoạn [D] nêu rõ: \"This phenomenon is increasingly attributed to cognitive reserve.\""
+          },
+          {
+            "id": "ielts-2021-02-q18",
+            "number": 18,
+            "type": "matching",
+            "prompt": "Which paragraph outlines methodological flaws—including publication bias and confounding variables—in earlier research?",
+            "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"],
+            "correctAnswer": "Paragraph B",
+            "explanation": "Đoạn [B] trình bày cuộc tranh luận tái lập nghiên cứu, chỉ ra \"publication bias\" và \"confounding variables such as socioeconomic status and immigrant health profiles.\""
+          }
+        ]
+      }
+    ],
+    "writingTask": {
+      "taskType": "Task 2",
+      "prompt": "Some educators believe that primary schools should make learning a foreign language compulsory from the age of six, whereas others think young children should concentrate first on mastering literacy and numeracy in their native tongue. Discuss both views and give your own opinion.",
+      "minWords": 250,
+      "suggestedTimeMinutes": 40,
+      "band8Outline": [
+        "Introduction: Frame the curriculum debate over early foreign-language instruction versus core foundational skills; state an opinion supporting playful early exposure without sacrificing core literacy.",
+        "Body 1 (Early language learning): Explain children's heightened phonological sensitivity, openness to accent acquisition, and long-term cognitive and cultural benefits.",
+        "Body 2 (Core literacy priority): Acknowledge overcrowded timetables, uneven teacher fluency in primary schools, and the needs of pupils still struggling with reading in their first language.",
+        "Conclusion: Conclude that brief, interactive foreign-language sessions integrated into early grades complement rather than hinder native literacy when properly resourced."
+      ],
+      "keyVocabulary": [
+        { "term": "phonological sensitivity", "meaning": "độ nhạy cảm với âm vị ngôn ngữ" },
+        { "term": "foundational literacy", "meaning": "năng lực đọc viết nền tảng" },
+        { "term": "cognitive flexibility", "meaning": "sự linh hoạt trong nhận thức" },
+        { "term": "overcrowded curriculum", "meaning": "chương trình học quá tải" },
+        { "term": "native-like pronunciation", "meaning": "phát âm tự nhiên như người bản xứ" }
+      ],
+      "sampleParagraph": "Supporters of introducing a second language at age six emphasise that early childhood offers a uniquely receptive window for acquiring natural pronunciation and intuitive grammar. Unlike adolescents, who often feel self-conscious about making spoken mistakes, six-year-olds absorb unfamiliar sounds effortlessly through songs, storytelling, and classroom games. Far from confusing young minds, structured dual-language exposure strengthens metalinguistic awareness—helping pupils notice how sentences are built and thereby reinforcing reading comprehension in their first language. Provided that lessons remain short, interactive, and led by trained specialists, early foreign-language tuition enriches rather than displaces foundational literacy."
+    }
+  },
+  {
+    "id": "ielts-2021-03",
+    "examType": "ielts",
+    "track": "general",
+    "year": 2021,
+    "testNumber": 3,
+    "code": "IELTS-2021-T03",
+    "title": "Đề luyện IELTS General Training 2021 — Test 03",
+    "subtitle": "Hạ tầng xe đạp đô thị và an toàn cho người đi làm",
+    "theme": "Municipal Cycling Infrastructure & Commuter Safety",
+    "difficulty": "Cơ bản",
+    "targetScore": "Band 5.5–7.0",
+    "durationMinutes": 30,
+    "totalQuestions": 18,
+    "listeningCount": 8,
+    "readingCount": 10,
+    "hasWritingTask": true,
+    "tags": ["General Training", "Urban Transport", "Cycling", "Public Safety"],
+    "dataFile": "/data/exams/ielts-2021.json",
+    "sections": [
+      {
+        "id": "ielts-2021-03-s1",
+        "skill": "listening",
+        "partLabel": "Listening Part 1: Everyday Dialogue",
+        "title": "Signing Up for a City Bike-Share Commuter Pass",
+        "instructions": "Listen to a conversation between a city transport customer-service agent and a commuter registering for an annual bike-share membership. Answer questions 1–4. For fill-in-the-blank questions, write NO MORE THAN TWO WORDS AND/OR A NUMBER.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Agent",
+            "gender": "male",
+            "text": "CycleCity Support Desk, Oliver speaking. How can I help?"
+          },
+          {
+            "speaker": "Commuter",
+            "gender": "female",
+            "text": "Hi Oliver. I've just moved near Riverside Station and I'd like to sign up for the annual commuter pass."
+          },
+          {
+            "speaker": "Agent",
+            "gender": "male",
+            "text": "Certainly. The annual pass is ninety pounds, which covers unlimited rides of up to forty-five minutes each on our standard pedal bikes."
+          },
+          {
+            "speaker": "Commuter",
+            "gender": "female",
+            "text": "What if I want to use one of the electric-assist bikes when I'm riding uphill to work?"
+          },
+          {
+            "speaker": "Agent",
+            "gender": "male",
+            "text": "Pass holders can unlock e-bikes too, though there is a small top-up charge of one pound per trip. Just make sure you dock the bike firmly until the green light flashes."
+          },
+          {
+            "speaker": "Commuter",
+            "gender": "female",
+            "text": "Good tip! Also, I haven't cycled in busy traffic for years—does the council still run free confidence workshops?"
+          },
+          {
+            "speaker": "Agent",
+            "gender": "male",
+            "text": "Yes, our urban safety workshops run every Saturday morning at Victoria Park. You can book a slot through the app, and we lend helmets and reflective vests if you don't own any."
+          },
+          {
+            "speaker": "Commuter",
+            "gender": "female",
+            "text": "Wonderful. How do I unlock my first bike—do you post a key card?"
+          },
+          {
+            "speaker": "Agent",
+            "gender": "male",
+            "text": "We phased out plastic cards in April; now you simply scan the QR code on the handlebars using your smartphone."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2021-03-q1",
+            "number": 1,
+            "type": "fill_blank",
+            "prompt": "The £90 annual pass includes unlimited standard bike rides lasting up to __________ minutes per trip.",
+            "correctAnswer": "45",
+            "acceptableAnswers": ["45", "forty-five", "forty five"],
+            "explanation": "Nhân viên tư vấn cho biết: \"covers unlimited rides of up to forty-five minutes each on our standard pedal bikes.\""
+          },
+          {
+            "id": "ielts-2021-03-q2",
+            "number": 2,
+            "type": "fill_blank",
+            "prompt": "Free urban cycling confidence workshops take place every Saturday morning at __________ Park.",
+            "correctAnswer": "Victoria",
+            "acceptableAnswers": ["Victoria", "victoria"],
+            "explanation": "Oliver nêu địa điểm: \"our urban safety workshops run every Saturday morning at Victoria Park.\""
+          },
+          {
+            "id": "ielts-2021-03-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "What extra cost applies when annual pass holders ride an electric-assist bike?",
+            "options": [
+              "There is no extra charge during weekday rush hours",
+              "One pound is charged for each e-bike journey",
+              "Members must upgrade to a separate e-bike subscription",
+              "A refundable ten-pound deposit is held per trip"
+            ],
+            "correctAnswer": "One pound is charged for each e-bike journey",
+            "explanation": "Oliver giải thích: \"Pass holders can unlock e-bikes too, though there is a small top-up charge of one pound per trip.\""
+          },
+          {
+            "id": "ielts-2021-03-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "How do members currently unlock a CycleCity bicycle?",
+            "options": [
+              "By tapping a posted plastic key card on the dock",
+              "By entering a four-digit PIN at the station kiosk",
+              "By scanning a handlebar QR code with their phone",
+              "By calling the support desk before each ride"
+            ],
+            "correctAnswer": "By scanning a handlebar QR code with their phone",
+            "explanation": "Cuối hội thoại, Oliver nói thẻ nhựa đã bỏ từ tháng 4: \"now you simply scan the QR code on the handlebars using your smartphone.\""
+          }
+        ]
+      },
+      {
+        "id": "ielts-2021-03-s2",
+        "skill": "listening",
+        "partLabel": "Listening Part 4: Lecture / Briefing",
+        "title": "Public Briefing on the New Greenway Cycle Network",
+        "instructions": "Listen to a municipal transport planner briefing residents on upcoming upgrades to the city's cycling network. Answer questions 5–8. For fill-in-the-blank questions, write ONE WORD ONLY.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Planner",
+            "gender": "female",
+            "text": "Good evening everyone, and thank you for attending our consultation on the Metro Greenway upgrade. Our survey of five thousand commuters revealed that painted lines on busy roads do very little to attract hesitant riders."
+          },
+          {
+            "speaker": "Planner",
+            "gender": "female",
+            "text": "Accordingly, phase one will install twelve kilometres of physically protected bike lanes separated from motor traffic by concrete kerbs and planted flowerbeds along the Eastern Corridor."
+          },
+          {
+            "speaker": "Planner",
+            "gender": "female",
+            "text": "Because nearly sixty percent of urban cycling collisions occur at crossroads, we are redesigning nine major junctions with recessed stop lines and early-release green signals that give cyclists a five-second head start before turning trucks move."
+          },
+          {
+            "speaker": "Planner",
+            "gender": "female",
+            "text": "Residents also told us that theft discourages riding to rail hubs. In response, the council is constructing weatherproof swipe-card bike hangars at four suburban stations, each holding forty bicycles with round-the-clock CCTV."
+          },
+          {
+            "speaker": "Planner",
+            "gender": "female",
+            "text": "Construction will take place mostly overnight to minimise bus delays, and we expect the full Eastern Corridor route to open by next March."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2021-03-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "Why is the city replacing painted bike lanes with kerb-separated lanes?",
+            "options": [
+              "Painted lines fade too quickly during winter rain",
+              "Commuter surveys showed painted lines do not reassure nervous cyclists",
+              "National law prohibits painted cycle lanes on arterial roads",
+              "Concrete kerbs are cheaper to build than road paint"
+            ],
+            "correctAnswer": "Commuter surveys showed painted lines do not reassure nervous cyclists",
+            "explanation": "Nhà quy hoạch giải thích: \"Our survey of five thousand commuters revealed that painted lines on busy roads do very little to attract hesitant riders.\""
+          },
+          {
+            "id": "ielts-2021-03-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "How will the redesigned junctions improve safety for cyclists?",
+            "options": [
+              "By banning all heavy trucks from the city centre permanently",
+              "By building underground cycling tunnels at every crossroads",
+              "By giving cyclists a five-second signal head start ahead of traffic",
+              "By requiring cyclists to dismount and walk across all nine junctions"
+            ],
+            "correctAnswer": "By giving cyclists a five-second signal head start ahead of traffic",
+            "explanation": "Đoạn 3 nêu: \"early-release green signals that give cyclists a five-second head start before turning trucks move.\""
+          },
+          {
+            "id": "ielts-2021-03-q7",
+            "number": 7,
+            "type": "fill_blank",
+            "prompt": "To curb bike __________, the council is building locked, weatherproof bike hangars at four suburban stations.",
+            "correctAnswer": "theft",
+            "acceptableAnswers": ["theft", "Theft"],
+            "explanation": "Đoạn 4 nói rõ: \"Residents also told us that theft discourages riding to rail hubs.\""
+          },
+          {
+            "id": "ielts-2021-03-q8",
+            "number": 8,
+            "type": "fill_blank",
+            "prompt": "Most roadworks will be carried out __________ so that daytime bus services face minimal disruption.",
+            "correctAnswer": "overnight",
+            "acceptableAnswers": ["overnight", "Overnight"],
+            "explanation": "Đoạn cuối thông báo: \"Construction will take place mostly overnight to minimise bus delays.\""
+          }
+        ]
+      },
+      {
+        "id": "ielts-2021-03-s3",
+        "skill": "reading",
+        "partLabel": "Reading Passage",
+        "title": "Designing Safer Streets for Everyday Cyclists",
+        "instructions": "Read the municipal transport bulletin below and answer questions 9–18.",
+        "passageTitle": "Designing Safer Streets for Everyday Cyclists",
+        "passageType": "Municipal Bulletin",
+        "passage": "[A] Whenever cities propose reallocating a lane of street parking to build a protected cycle track, heated debates quickly follow. Shopkeepers frequently worry that fewer kerbside parking bays will drive away customers, while motorists fear worsening congestion. Yet transport audits from Copenhagen, Seville, and Montreal show a consistent pattern: once a continuous network of safe routes is completed, short car trips of under five kilometres drop sharply, easing traffic bottlenecks for buses and delivery vans alike.\n\n[B] The secret to expanding everyday cycling lies in designing for the \"interested but concerned\" majority rather than fearless sporting riders. Studies indicate that roughly half of urban residents would gladly commute by bicycle if they felt physically shielded from fast-moving vehicles. Narrow painted lanes squeezed beside parked cars fail this test because riders face the constant hazard of suddenly opening car doors—known as \"dooring\"—and close overtaking by impatient drivers.\n\n[C] Equally important is what happens at the beginning and end of a journey. Even the finest boulevard bikeway sits underused if commuters cannot store their bicycles securely at apartments or offices. Progressive municipalities now update building codes to require ground-floor cycle storage with charging sockets for e-bikes, alongside workplace shower facilities. Meanwhile, local retail streets upgraded with cycle racks and wider pavements often report higher weekly spending, because cyclists stop more frequently at neighbourhood bakeries and pharmacies than drivers passing through.\n\n[D] Maintaining infrastructure year-round determines whether seasonal riders become permanent commuters. In northern cities such as Oulu, Finland, where winter temperatures plunge well below freezing, nearly a fifth of residents keep cycling through January because snowploughs clear main bike paths before sunrise and spread fine gravel instead of corrosive salt. Reliable upkeep proves that everyday cycling depends far less on mild weather than on dependable municipal planning.",
+        "questions": [
+          {
+            "id": "ielts-2021-03-q9",
+            "number": 9,
+            "type": "true_false_ng",
+            "prompt": "Audits in cities such as Seville and Montreal found that building connected cycle networks reduced short car journeys.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Đoạn [A] ghi rõ: \"once a continuous network of safe routes is completed, short car trips of under five kilometres drop sharply.\""
+          },
+          {
+            "id": "ielts-2021-03-q10",
+            "number": 10,
+            "type": "true_false_ng",
+            "prompt": "Approximately half of city residents say they would commute by bike if they were physically separated from motor traffic.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Đoạn [B] nêu: \"Studies indicate that roughly half of urban residents would gladly commute by bicycle if they felt physically shielded from fast-moving vehicles.\""
+          },
+          {
+            "id": "ielts-2021-03-q11",
+            "number": 11,
+            "type": "true_false_ng",
+            "prompt": "All European cities now legally require new apartment blocks to provide e-bike charging sockets.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "NOT GIVEN",
+            "explanation": "Đoạn [C] chỉ nói một số chính quyền đô thị tiên tiến (\"Progressive municipalities\") cập nhật quy chuẩn xây dựng, không hề nói toàn bộ các thành phố châu Âu đều bắt buộc."
+          },
+          {
+            "id": "ielts-2021-03-q12",
+            "number": 12,
+            "type": "true_false_ng",
+            "prompt": "Municipal crews in Oulu spread road salt on cycle paths every winter morning to melt ice.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [D] nêu ngược lại: \"spread fine gravel instead of corrosive salt.\""
+          },
+          {
+            "id": "ielts-2021-03-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "Why do narrow painted lanes next to parked cars deter everyday commuters?",
+            "options": [
+              "They cannot accommodate electric-assist bicycles",
+              "Riders risk colliding with opening car doors and closely passing traffic",
+              "Cyclists are required to pay kerbside parking charges",
+              "Delivery vans are legally allowed to drive inside them"
+            ],
+            "correctAnswer": "Riders risk colliding with opening car doors and closely passing traffic",
+            "explanation": "Đoạn [B] giải thích: \"riders face the constant hazard of suddenly opening car doors—known as 'dooring'—and close overtaking by impatient drivers.\""
+          },
+          {
+            "id": "ielts-2021-03-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Why do neighbourhood retail streets often benefit financially from adding bike racks and wider pavements?",
+            "options": [
+              "Cyclists tend to make more frequent stops at local shops than passing motorists",
+              "Retailers receive annual cash grants for every parked bicycle",
+              "Cycling tourists pay higher local sales taxes",
+              "Commercial rents automatically fall along bike corridors"
+            ],
+            "correctAnswer": "Cyclists tend to make more frequent stops at local shops than passing motorists",
+            "explanation": "Đoạn [C] cho biết: \"because cyclists stop more frequently at neighbourhood bakeries and pharmacies than drivers passing through.\""
+          },
+          {
+            "id": "ielts-2021-03-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "What main conclusion does the writer draw from the example of Oulu, Finland?",
+            "options": [
+              "Winter cycling is only feasible in small Arctic towns",
+              "Warm climates are essential for high commuter cycling rates",
+              "Consistent maintenance matters more than weather for year-round cycling",
+              "Snowploughs should prioritise highways over bike lanes"
+            ],
+            "correctAnswer": "Consistent maintenance matters more than weather for year-round cycling",
+            "explanation": "Câu cuối đoạn [D] khẳng định: \"Reliable upkeep proves that everyday cycling depends far less on mild weather than on dependable municipal planning.\""
+          },
+          {
+            "id": "ielts-2021-03-q16",
+            "number": 16,
+            "type": "fill_blank",
+            "prompt": "The danger of cyclists being struck by suddenly opened car doors is referred to as __________.",
+            "correctAnswer": "dooring",
+            "acceptableAnswers": ["dooring", "Dooring"],
+            "explanation": "Đoạn [B] ghi rõ: \"the constant hazard of suddenly opening car doors—known as 'dooring'.\""
+          },
+          {
+            "id": "ielts-2021-03-q17",
+            "number": 17,
+            "type": "fill_blank",
+            "prompt": "In Oulu, winter maintenance crews clear bike paths before sunrise and scatter fine __________ for traction.",
+            "correctAnswer": "gravel",
+            "acceptableAnswers": ["gravel", "Gravel"],
+            "explanation": "Đoạn [D] nêu: \"snowploughs clear main bike paths before sunrise and spread fine gravel instead of corrosive salt.\""
+          },
+          {
+            "id": "ielts-2021-03-q18",
+            "number": 18,
+            "type": "matching",
+            "prompt": "Which paragraph highlights the role of secure building storage and retail footfall in supporting urban cycling?",
+            "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"],
+            "correctAnswer": "Paragraph C",
+            "explanation": "Đoạn [C] đề cập bãi đỗ xe đạp tầng trệt có ổ sạc, phòng tắm ở công sở và doanh thu tăng lên trên các tuyến phố bán lẻ có giá để xe đạp."
+          }
+        ]
+      }
+    ],
+    "writingTask": {
+      "taskType": "Task 2",
+      "prompt": "Many cities are replacing roadside car-parking spaces with protected bicycle lanes to encourage eco-friendly commuting. Do the advantages of this change outweigh the disadvantages?",
+      "minWords": 250,
+      "suggestedTimeMinutes": 40,
+      "band8Outline": [
+        "Introduction: Paraphrase the trend of reallocating kerbside parking to dedicated cycle lanes; clearly state that the long-term advantages decisively outweigh the short-term drawbacks.",
+        "Body 1 (Disadvantages): Acknowledge genuine inconveniences for elderly or disabled drivers, tradespeople carrying heavy equipment, and retailers worried about transition periods.",
+        "Body 2 (Advantages): Explain how protected lanes cut tailpipe emissions, lower severe road injuries, reduce traffic congestion by shifting short trips, and often boost local footfall.",
+        "Conclusion: Conclude that with sensible exceptions for disabled-access bays and delivery zones, expanding protected bike networks delivers far greater public benefit."
+      ],
+      "keyVocabulary": [
+        { "term": "kerbside parking", "meaning": "chỗ đỗ xe dọc lề đường" },
+        { "term": "protected cycle lane", "meaning": "làn xe đạp có dải phân cách bảo vệ" },
+        { "term": "tailpipe emissions", "meaning": "khí thải từ ống xả xe cơ giới" },
+        { "term": "active commuting", "meaning": "đi làm bằng phương thức vận động (đạp xe, đi bộ)" },
+        { "term": "vulnerable road users", "meaning": "nhóm người tham gia giao thông dễ bị tổn thương" }
+      ],
+      "sampleParagraph": "While removing kerbside parking understandably frustrates motorists and delivery drivers in the short term, the wider civic benefits of protected cycle lanes are far more substantial. Dedicated physical barriers make active commuting realistic for families, students, and older residents who would never venture into fast-moving traffic, gradually replacing thousands of short car journeys with zero-emission rides. Over time, this modal shift improves urban air quality, lowers healthcare costs linked to sedentary lifestyles, and actually frees up road space for essential buses and emergency vehicles. Provided councils retain designated bays for disabled motorists and commercial unloading, the trade-off is overwhelmingly positive."
+    }
+  }
+]

@@ -1,0 +1,1226 @@
+[
+  {
+    "id": "toeic-2021-01",
+    "examType": "toeic",
+    "year": 2021,
+    "testNumber": 1,
+    "code": "ETS-2021-T01",
+    "title": "Đề luyện TOEIC 2021 — Test 01",
+    "subtitle": "Xuất bản, truyền thông & quy trình biên tập ấn phẩm",
+    "theme": "Publishing, Media & Editorial Workflows",
+    "difficulty": "Trung bình",
+    "targetScore": "650–850+ TOEIC",
+    "durationMinutes": 25,
+    "totalQuestions": 20,
+    "listeningCount": 8,
+    "readingCount": 12,
+    "tags": ["Publishing", "Media", "Editorial", "ETS 2021"],
+    "dataFile": "/data/exams/toeic-2021.json",
+    "sections": [
+      {
+        "id": "toeic-2021-01-s1",
+        "skill": "listening",
+        "partLabel": "Part 2: Question-Response",
+        "title": "Hỏi đáp ngắn — Biên tập & Sản xuất nội dung",
+        "instructions": "Nghe từng câu hỏi hoặc câu phát biểu và chọn câu phản hồi phù hợp nhất.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Speaker 1",
+            "gender": "female",
+            "text": "Question 1: Has the copyeditor finished reviewing the lead feature article?"
+          },
+          {
+            "speaker": "Speaker 2",
+            "gender": "male",
+            "text": "Question 2: Where did you reserve the studio for tomorrow's podcast interview?"
+          },
+          {
+            "speaker": "Speaker 3",
+            "gender": "female",
+            "text": "Question 3: Why are we changing the cover font for the autumn issue?"
+          },
+          {
+            "speaker": "Speaker 4",
+            "gender": "male",
+            "text": "Question 4: Would you like the press release distributed before or after the keynote speech?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2021-01-q1",
+            "number": 1,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 1.",
+            "options": [
+              "The photocopier is down the hall.",
+              "She just uploaded the final marked-up file.",
+              "Yes, the subscription lasts twelve months."
+            ],
+            "correctAnswer": "She just uploaded the final marked-up file.",
+            "explanation": "Câu hỏi hỏi biên tập viên hiệu đính đã soát xong bài viết chính chưa. 'She just uploaded the final marked-up file.' (Cô ấy vừa tải lên bản hiệu đính cuối cùng) xác nhận công việc đã hoàn tất."
+          },
+          {
+            "id": "toeic-2021-01-q2",
+            "number": 2,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 2.",
+            "options": [
+              "The episode will air next Monday morning.",
+              "I interviewed the author last summer.",
+              "At SoundBridge Studios near the train station."
+            ],
+            "correctAnswer": "At SoundBridge Studios near the train station.",
+            "explanation": "Câu hỏi 'Where' hỏi địa điểm đặt phòng thu podcast. 'At SoundBridge Studios near the train station.' trả lời chính xác nơi chốn."
+          },
+          {
+            "id": "toeic-2021-01-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 3.",
+            "options": [
+              "The previous typeface was hard to read on mobile screens.",
+              "Autumn begins in late September.",
+              "We printed five thousand extra copies."
+            ],
+            "correctAnswer": "The previous typeface was hard to read on mobile screens.",
+            "explanation": "Câu hỏi 'Why' hỏi lý do đổi phông chữ trang bìa. 'The previous typeface was hard to read on mobile screens.' nêu rõ lý do thiết kế ('typeface' đồng nghĩa với 'font')."
+          },
+          {
+            "id": "toeic-2021-01-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 4.",
+            "options": [
+              "No, the auditorium is fully booked.",
+              "Right after the speech so we can include a live quote.",
+              "The journalist sent three questions by email."
+            ],
+            "correctAnswer": "Right after the speech so we can include a live quote.",
+            "explanation": "Câu hỏi lựa chọn 'before or after' nhận câu trả lời chọn phương án 'Right after the speech...' kèm lý do hợp lý."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2021-01-s2",
+        "skill": "listening",
+        "partLabel": "Part 3–4: Conversations & Short Talks",
+        "title": "Hội thoại — Hoàn thiện bản in tạp chí quý mùa thu",
+        "instructions": "Nghe cuộc trao đổi giữa tổng biên tập và giám đốc mỹ thuật, sau đó trả lời các câu hỏi từ 5 đến 8.",
+        "accent": "en-US",
+        "audioScript": [
+          {
+            "speaker": "Elena",
+            "gender": "female",
+            "text": "Sam, how close are we to locking the layout for the Autumn Architecture Quarterly?"
+          },
+          {
+            "speaker": "Sam",
+            "gender": "male",
+            "text": "Almost there, Elena. Twelve of the fourteen spreads are proofread and color-balanced, but we're still waiting on licensing releases for two interior photographs in the Kyoto museum profile."
+          },
+          {
+            "speaker": "Elena",
+            "gender": "female",
+            "text": "Oh, I spoke with the photographer's agency earlier today. They promised to email the signed permission forms by four o'clock."
+          },
+          {
+            "speaker": "Sam",
+            "gender": "male",
+            "text": "That helps a lot. Once those arrive, my designer only needs about an hour to swap in the high-resolution images."
+          },
+          {
+            "speaker": "Elena",
+            "gender": "female",
+            "text": "Can we still get the digital print proof to the press plant by Thursday morning?"
+          },
+          {
+            "speaker": "Sam",
+            "gender": "male",
+            "text": "Yes, easily. Just remember to let our regional distributor know we increased the newsstand order by fifteen hundred copies because of the museum feature."
+          },
+          {
+            "speaker": "Elena",
+            "gender": "female",
+            "text": "Good reminder—I'll call the distributor right after our editorial huddle."
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2021-01-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "What is currently holding up the completion of the magazine layout?",
+            "options": [
+              "Uncorrected typos across fourteen spreads",
+              "A technical delay at the printing plant",
+              "Missing permission forms for two photographs",
+              "Missing text for the Kyoto museum profile"
+            ],
+            "correctAnswer": "Missing permission forms for two photographs",
+            "explanation": "Sam nói: 'we're still waiting on licensing releases for two interior photographs in the Kyoto museum profile' và Elena nhắc lại là 'signed permission forms'."
+          },
+          {
+            "id": "toeic-2021-01-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "How long will the designer need after the forms arrive?",
+            "options": [
+              "Until four o'clock tomorrow",
+              "About one hour",
+              "Two full workdays",
+              "Fifteen minutes"
+            ],
+            "correctAnswer": "About one hour",
+            "explanation": "Sam cho biết: 'Once those arrive, my designer only needs about an hour to swap in the high-resolution images.'"
+          },
+          {
+            "id": "toeic-2021-01-q7",
+            "number": 7,
+            "type": "multiple_choice",
+            "prompt": "Why did the publisher increase its newsstand print order?",
+            "options": [
+              "Because the distributor offered a bulk discount",
+              "To compensate for damaged autumn copies",
+              "Because a rival architecture magazine closed",
+              "Due to expected interest in the museum feature"
+            ],
+            "correctAnswer": "Due to expected interest in the museum feature",
+            "explanation": "Sam nói: 'we increased the newsstand order by fifteen hundred copies because of the museum feature.'"
+          },
+          {
+            "id": "toeic-2021-01-q8",
+            "number": 8,
+            "type": "multiple_choice",
+            "prompt": "What will Elena do after the editorial huddle?",
+            "options": [
+              "Telephone the regional distributor",
+              "Review the high-resolution images",
+              "Email the photographer's agency again",
+              "Deliver the print proof to the press plant"
+            ],
+            "correctAnswer": "Telephone the regional distributor",
+            "explanation": "Elena kết luận: 'I'll call the distributor right after our editorial huddle.'"
+          }
+        ]
+      },
+      {
+        "id": "toeic-2021-01-s3",
+        "skill": "reading",
+        "partLabel": "Part 5: Incomplete Sentences",
+        "title": "Hoàn thành câu — Ngữ pháp & Từ vựng xuất bản",
+        "instructions": "Chọn phương án phù hợp nhất để hoàn thành mỗi câu.",
+        "questions": [
+          {
+            "id": "toeic-2021-01-q9",
+            "number": 9,
+            "type": "multiple_choice",
+            "prompt": "Every investigative report is _____ fact-checked by two senior editors prior to publication.",
+            "options": [
+              "thorough",
+              "thoroughly",
+              "thoroughness",
+              "more thorough"
+            ],
+            "correctAnswer": "thoroughly",
+            "explanation": "Cần trạng từ 'thoroughly' (một cách kỹ lưỡng) đứng giữa trợ động từ 'is' và quá khứ phân từ 'fact-checked'."
+          },
+          {
+            "id": "toeic-2021-01-q10",
+            "number": 10,
+            "type": "multiple_choice",
+            "prompt": "Authors must submit a double-spaced digital _____ along with a 200-word biography.",
+            "options": [
+              "merchandise",
+              "itinerary",
+              "manuscript",
+              "appliance"
+            ],
+            "correctAnswer": "manuscript",
+            "explanation": "'manuscript' (bản thảo tác phẩm) là danh từ chuẩn xác trong ngữ cảnh gửi bài cho nhà xuất bản."
+          },
+          {
+            "id": "toeic-2021-01-q11",
+            "number": 11,
+            "type": "multiple_choice",
+            "prompt": "_____ the final galley proofs are approved, no further headline changes can be made.",
+            "options": [
+              "Until",
+              "Despite",
+              "Whether",
+              "Once"
+            ],
+            "correctAnswer": "Once",
+            "explanation": "'Once' (Một khi) diễn đạt ý: Một khi bản in thử cuối cùng đã được duyệt, sẽ không thể sửa tiêu đề nữa."
+          },
+          {
+            "id": "toeic-2021-01-q12",
+            "number": 12,
+            "type": "multiple_choice",
+            "prompt": "Last year, Ms. Park's weekly economics column _____ across forty regional newspapers.",
+            "options": [
+              "was syndicated",
+              "syndicated",
+              "has syndicated",
+              "is syndicating"
+            ],
+            "correctAnswer": "was syndicated",
+            "explanation": "Chủ ngữ 'column' (chuyên mục báo) được phân phối đăng tải lại (bị động) và có mốc thời gian quá khứ 'Last year', nên dùng 'was syndicated'."
+          },
+          {
+            "id": "toeic-2021-01-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "All photo captions must be formatted in strict accordance _____ our house style manual.",
+            "options": [
+              "for",
+              "with",
+              "to",
+              "by"
+            ],
+            "correctAnswer": "with",
+            "explanation": "Cụm giới từ cố định 'in accordance with' có nghĩa là 'tuân theo / phù hợp với'."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2021-01-s4",
+        "skill": "reading",
+        "partLabel": "Part 6: Text Completion",
+        "title": "Hoàn thành đoạn văn — Hướng dẫn cộng tác viên Meridian Press",
+        "instructions": "Đọc thông báo gửi cộng tác viên dưới đây và chọn phương án đúng cho [14], [15], [16].",
+        "passageTitle": "Updated Freelance Submission Guidelines",
+        "passageType": "Editorial Memo",
+        "passage": "Dear Freelance Contributors,\n\nEffective November 1, Meridian Press is migrating all article drafts to our new cloud-based editorial portal. Please upload future [14] through the portal rather than sending Word attachments via email. This shift allows editors, fact-checkers, and illustrators to leave timestamped comments in one shared workspace.\n\n[15] Writers should also double-check that every quoted statistic is cited [16] with a primary source link. Invoices can now be generated directly inside the portal as soon as an article moves to the 'Approved for Print' status, reducing standard payment processing time from thirty days to fourteen business days.",
+        "questions": [
+          {
+            "id": "toeic-2021-01-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Chọn danh từ phù hợp nhất cho vị trí [14].",
+            "options": [
+              "subscriptions",
+              "exhibitions",
+              "submissions",
+              "admissions"
+            ],
+            "correctAnswer": "submissions",
+            "explanation": "Tiêu đề là 'Submission Guidelines' và ngữ cảnh yêu cầu cộng tác viên tải bài viết lên cổng mới, nên dùng 'submissions' (các bài nộp)."
+          },
+          {
+            "id": "toeic-2021-01-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu phù hợp nhất để điền vào vị trí [15].",
+            "options": [
+              "Our bookstore café will begin offering seasonal pastries next month.",
+              "Annual print subscriptions rose by twelve percent over the past quarter.",
+              "Several archived magazines from 1995 are on display in the main lobby.",
+              "Login credentials and a brief video walkthrough will be emailed to you on Friday."
+            ],
+            "correctAnswer": "Login credentials and a brief video walkthrough will be emailed to you on Friday.",
+            "explanation": "Đoạn 1 giới thiệu cổng biên tập đám mây mới, nên câu [15] cung cấp thông tin về tài khoản đăng nhập và video hướng dẫn là mạch lạc nhất."
+          },
+          {
+            "id": "toeic-2021-01-q16",
+            "number": 16,
+            "type": "multiple_choice",
+            "prompt": "Chọn từ loại phù hợp nhất cho vị trí [16].",
+            "options": [
+              "accurate",
+              "accurately",
+              "accuracy",
+              "accuracies"
+            ],
+            "correctAnswer": "accurately",
+            "explanation": "Cần trạng từ 'accurately' (một cách chính xác) bổ nghĩa cho động từ 'is cited' (được trích dẫn)."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2021-01-s5",
+        "skill": "reading",
+        "partLabel": "Part 7: Reading Comprehension",
+        "title": "Đọc hiểu — Thông báo nền tảng số Global Design Weekly",
+        "instructions": "Đọc thông báo gửi độc giả và trả lời các câu hỏi từ 17 đến 20.",
+        "passageTitle": "Global Design Weekly — Unified Print & Digital Access",
+        "passageType": "Subscriber Notice",
+        "passage": "Dear Subscriber,\n\nAfter forty years as an independent print periodical, Global Design Weekly is launching a unified reading platform on October 15. Every active print subscriber will automatically gain full digital access—including interactive CAD portfolios, audio interviews with industrial designers, and searchable back issues dating to 1998—at no additional cost for the remainder of their current billing cycle.\n\nTo activate your online profile, visit globaldesignweekly.example/activate and enter the nine-digit account number printed above your mailing address on the magazine cover. Subscribers who prefer to switch to a digital-only plan upon renewal will save 35 percent off the standard annual print rate.\n\nFor universities, architecture studios, and corporate libraries, we are also introducing multi-seat institutional licenses starting at ten simultaneous users. Institutional administrators may request a thirty-day trial by emailing licensing@globaldesignweekly.example. Please note that print delivery schedules will shift from Mondays to Wednesdays beginning with the November 3 issue due to regional postal consolidation.",
+        "questions": [
+          {
+            "id": "toeic-2021-01-q17",
+            "number": 17,
+            "type": "multiple_choice",
+            "prompt": "What is included automatically for existing print subscribers?",
+            "options": [
+              "A 35 percent refund on their current annual fee",
+              "Full digital access for the rest of their current term",
+              "Ten free seats under an institutional license",
+              "Printed copies of every issue back to 1998"
+            ],
+            "correctAnswer": "Full digital access for the rest of their current term",
+            "explanation": "Đoạn 1 nêu: 'Every active print subscriber will automatically gain full digital access... at no additional cost for the remainder of their current billing cycle.'"
+          },
+          {
+            "id": "toeic-2021-01-q18",
+            "number": 18,
+            "type": "multiple_choice",
+            "prompt": "Where can subscribers find the number needed to activate their online profile?",
+            "options": [
+              "Inside the confirmation email from licensing support",
+              "On the final page of the November 3 issue",
+              "In the searchable archive from 1998",
+              "Above the mailing address on the magazine cover"
+            ],
+            "correctAnswer": "Above the mailing address on the magazine cover",
+            "explanation": "Đoạn 2 chỉ rõ: 'enter the nine-digit account number printed above your mailing address on the magazine cover.'"
+          },
+          {
+            "id": "toeic-2021-01-q19",
+            "number": 19,
+            "type": "multiple_choice",
+            "prompt": "Who can request a thirty-day trial of multi-seat licenses?",
+            "options": [
+              "Administrators of institutional organizations",
+              "Individual readers switching to digital-only plans",
+              "Freelance industrial designers submitting portfolios",
+              "Subscribers affected by postal schedule changes"
+            ],
+            "correctAnswer": "Administrators of institutional organizations",
+            "explanation": "Đoạn 3 nêu: 'Institutional administrators may request a thirty-day trial by emailing licensing@globaldesignweekly.example.'"
+          },
+          {
+            "id": "toeic-2021-01-q20",
+            "number": 20,
+            "type": "multiple_choice",
+            "prompt": "Why will print issues begin arriving on Wednesdays instead of Mondays?",
+            "options": [
+              "Because audio interviews are recorded on Tuesdays",
+              "Because the press plant relocated to another city",
+              "Because of regional postal consolidation",
+              "Because digital subscribers receive issues two days earlier"
+            ],
+            "correctAnswer": "Because of regional postal consolidation",
+            "explanation": "Câu cuối ghi rõ: 'print delivery schedules will shift from Mondays to Wednesdays beginning with the November 3 issue due to regional postal consolidation.'"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "toeic-2021-02",
+    "examType": "toeic",
+    "year": 2021,
+    "testNumber": 2,
+    "code": "ETS-2021-T02",
+    "title": "Đề luyện TOEIC 2021 — Test 02",
+    "subtitle": "Viễn thông, dịch vụ mạng & chăm sóc khách hàng",
+    "theme": "Telecommunications & Customer Care",
+    "difficulty": "Cơ bản",
+    "targetScore": "500–700 TOEIC",
+    "durationMinutes": 25,
+    "totalQuestions": 20,
+    "listeningCount": 8,
+    "readingCount": 12,
+    "tags": ["Telecom", "Customer Care", "Business Plans", "ETS 2021"],
+    "dataFile": "/data/exams/toeic-2021.json",
+    "sections": [
+      {
+        "id": "toeic-2021-02-s1",
+        "skill": "listening",
+        "partLabel": "Part 2: Question-Response",
+        "title": "Hỏi đáp ngắn — Dịch vụ viễn thông & Hỗ trợ kỹ thuật",
+        "instructions": "Nghe từng câu hỏi và chọn phương án phản hồi phù hợp nhất.",
+        "accent": "en-US",
+        "audioScript": [
+          {
+            "speaker": "Speaker 1",
+            "gender": "male",
+            "text": "Question 1: When will the technician arrive to install our new fiber router?"
+          },
+          {
+            "speaker": "Speaker 2",
+            "gender": "female",
+            "text": "Question 2: Can I pay my monthly phone bill using automatic bank transfer?"
+          },
+          {
+            "speaker": "Speaker 3",
+            "gender": "male",
+            "text": "Question 3: Who should I contact about adding international roaming to my work phone?"
+          },
+          {
+            "speaker": "Speaker 4",
+            "gender": "female",
+            "text": "Question 4: Where is the nearest customer service store?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2021-02-q1",
+            "number": 1,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 1.",
+            "options": [
+              "The router comes with a two-year warranty.",
+              "Yes, the internet speed is much faster now.",
+              "Sometime between nine and eleven tomorrow morning."
+            ],
+            "correctAnswer": "Sometime between nine and eleven tomorrow morning.",
+            "explanation": "Câu hỏi 'When' hỏi thời điểm kỹ thuật viên đến lắp đặt. 'Sometime between nine and eleven tomorrow morning.' nêu khung giờ rõ ràng."
+          },
+          {
+            "id": "toeic-2021-02-q2",
+            "number": 2,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 2.",
+            "options": [
+              "Yes, you can turn on autopay in the billing app.",
+              "The bank branch closes at four on Fridays.",
+              "I called the customer hotline twice today."
+            ],
+            "correctAnswer": "Yes, you can turn on autopay in the billing app.",
+            "explanation": "Câu hỏi Yes/No hỏi có thể thanh toán tự động qua ngân hàng không. Đáp án đồng ý và hướng dẫn bật autopay trong ứng dụng hóa đơn."
+          },
+          {
+            "id": "toeic-2021-02-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 3.",
+            "options": [
+              "My trip to Singapore lasts four days.",
+              "Reach out to the IT coordinator on the second floor.",
+              "Yes, the signal works well overseas."
+            ],
+            "correctAnswer": "Reach out to the IT coordinator on the second floor.",
+            "explanation": "Câu hỏi 'Who' hỏi người cần liên hệ để thêm gói chuyển vùng quốc tế. 'Reach out to the IT coordinator...' chỉ đúng người phụ trách."
+          },
+          {
+            "id": "toeic-2021-02-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 4.",
+            "options": [
+              "The store opens at ten o'clock every day.",
+              "You can return the SIM card by mail.",
+              "Inside the Midtown Shopping Mall across from the fountain."
+            ],
+            "correctAnswer": "Inside the Midtown Shopping Mall across from the fountain.",
+            "explanation": "Câu hỏi 'Where' hỏi vị trí cửa hàng chăm sóc khách hàng gần nhất. Đáp án chỉ địa điểm cụ thể trong trung tâm thương mại."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2021-02-s2",
+        "skill": "listening",
+        "partLabel": "Part 3–4: Conversations & Short Talks",
+        "title": "Hội thoại — Khắc phục sự cố đường truyền mạng văn phòng",
+        "instructions": "Nghe cuộc gọi giữa nhân viên tổng đài và khách hàng doanh nghiệp, sau đó trả lời các câu hỏi từ 5 đến 8.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Priya",
+            "gender": "female",
+            "text": "Thank you for calling ClearWave Business Support. This is Priya speaking. How may I assist you today?"
+          },
+          {
+            "speaker": "Ben",
+            "gender": "male",
+            "text": "Hi Priya, I'm Ben Carter from Carter Accounting. Our office fiber internet has been dropping every afternoon since Tuesday, and it's interrupting our client video calls."
+          },
+          {
+            "speaker": "Priya",
+            "gender": "female",
+            "text": "I'm very sorry about that, Mr. Carter. Let me run a quick line diagnostic on your account. Okay—the fiber line outside your building looks stable, but your optical modem is an older model that keeps overheating."
+          },
+          {
+            "speaker": "Ben",
+            "gender": "male",
+            "text": "Do I need to schedule a technician visit to replace it?"
+          },
+          {
+            "speaker": "Priya",
+            "gender": "female",
+            "text": "No, our latest modem is plug-and-play. I can courier a replacement unit overnight at no charge so it reaches your office by ten A.M. tomorrow."
+          },
+          {
+            "speaker": "Ben",
+            "gender": "male",
+            "text": "That would be fantastic. And will I still be billed for the days when the service kept cutting out?"
+          },
+          {
+            "speaker": "Priya",
+            "gender": "female",
+            "text": "I'm applying a three-day service credit to your next monthly statement right now, and I'll email you a prepaid label to send the old modem back."
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2021-02-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "Why is Ben calling ClearWave Business Support?",
+            "options": [
+              "He wants to upgrade to a faster video-call plan.",
+              "His office internet connection keeps disconnecting.",
+              "He was overcharged on his last monthly bill.",
+              "His new optical modem never arrived."
+            ],
+            "correctAnswer": "His office internet connection keeps disconnecting.",
+            "explanation": "Ben nói: 'Our office fiber internet has been dropping every afternoon since Tuesday' (mạng cáp quang văn phòng liên tục bị rớt mỗi buổi chiều)."
+          },
+          {
+            "id": "toeic-2021-02-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "What does Priya identify as the cause of the problem?",
+            "options": [
+              "Damaged fiber cables outside the building",
+              "Too many staff joining video conferences",
+              "An expired business account password",
+              "An outdated modem that is overheating"
+            ],
+            "correctAnswer": "An outdated modem that is overheating",
+            "explanation": "Priya kiểm tra đường truyền và kết luận: 'your optical modem is an older model that keeps overheating.'"
+          },
+          {
+            "id": "toeic-2021-02-q7",
+            "number": 7,
+            "type": "multiple_choice",
+            "prompt": "How will Ben receive the replacement modem?",
+            "options": [
+              "From a technician visiting tomorrow afternoon",
+              "By picking it up at a ClearWave store",
+              "By free overnight courier delivery",
+              "Through standard postal mail next week"
+            ],
+            "correctAnswer": "By free overnight courier delivery",
+            "explanation": "Priya nói: 'I can courier a replacement unit overnight at no charge so it reaches your office by ten A.M. tomorrow.'"
+          },
+          {
+            "id": "toeic-2021-02-q8",
+            "number": 8,
+            "type": "multiple_choice",
+            "prompt": "What else does Priya offer Ben at the end of the call?",
+            "options": [
+              "A three-day credit on his next bill",
+              "A free month of mobile roaming service",
+              "An in-person setup appointment",
+              "A permanent discount on his office plan"
+            ],
+            "correctAnswer": "A three-day credit on his next bill",
+            "explanation": "Priya cho biết: 'I'm applying a three-day service credit to your next monthly statement right now'."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2021-02-s3",
+        "skill": "reading",
+        "partLabel": "Part 5: Incomplete Sentences",
+        "title": "Hoàn thành câu — Ngữ pháp & Từ vựng chăm sóc khách hàng",
+        "instructions": "Chọn phương án phù hợp nhất để hoàn thành mỗi câu.",
+        "questions": [
+          {
+            "id": "toeic-2021-02-q9",
+            "number": 9,
+            "type": "multiple_choice",
+            "prompt": "Please keep _____ customer reference number ready before speaking with a billing specialist.",
+            "options": [
+              "you",
+              "yours",
+              "your",
+              "yourself"
+            ],
+            "correctAnswer": "your",
+            "explanation": "Trước cụm danh từ 'customer reference number' cần tính từ sở hữu 'your'."
+          },
+          {
+            "id": "toeic-2021-02-q10",
+            "number": 10,
+            "type": "multiple_choice",
+            "prompt": "Our automated system _____ you by text message as soon as your SIM card is shipped.",
+            "options": [
+              "will notify",
+              "notified",
+              "notifying",
+              "has notified"
+            ],
+            "correctAnswer": "will notify",
+            "explanation": "Mệnh đề thời gian 'as soon as your SIM card is shipped' dùng thì hiện tại đơn chỉ tương lai, nên mệnh đề chính dùng thì tương lai đơn 'will notify'."
+          },
+          {
+            "id": "toeic-2021-02-q11",
+            "number": 11,
+            "type": "multiple_choice",
+            "prompt": "Thanks to the new cell tower, voice calls now connect _____ throughout the coastal highway.",
+            "options": [
+              "rely",
+              "reliable",
+              "reliability",
+              "reliably"
+            ],
+            "correctAnswer": "reliably",
+            "explanation": "Sau động từ 'connect' cần trạng từ bổ nghĩa cách thức: 'reliably' (một cách ổn định/đáng tin cậy)."
+          },
+          {
+            "id": "toeic-2021-02-q12",
+            "number": 12,
+            "type": "multiple_choice",
+            "prompt": "Horizon Telecom expanded its 5G network _____ to twelve additional rural counties this spring.",
+            "options": [
+              "baggage",
+              "coverage",
+              "beverage",
+              "storage"
+            ],
+            "correctAnswer": "coverage",
+            "explanation": "'network coverage' (vùng phủ sóng mạng) là collocation rất phổ biến trong chủ đề viễn thông."
+          },
+          {
+            "id": "toeic-2021-02-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "All customer inquiries submitted via live chat are answered _____ five minutes during business hours.",
+            "options": [
+              "among",
+              "beside",
+              "within",
+              "across"
+            ],
+            "correctAnswer": "within",
+            "explanation": "'within five minutes' nghĩa là 'trong vòng 5 phút'."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2021-02-s4",
+        "skill": "reading",
+        "partLabel": "Part 6: Text Completion",
+        "title": "Hoàn thành đoạn văn — Email hoàn tất lắp đặt tổng đài",
+        "instructions": "Đọc email chăm sóc khách hàng và chọn đáp án đúng cho [14], [15], [16].",
+        "passageTitle": "Welcome to ClearWave Office Voice Services",
+        "passageType": "Customer Email",
+        "passage": "Dear Mr. Alvarez,\n\nThank you for installing ClearWave Office Voice at your Maple Street clinic. Our technician confirmed that all six desk handsets are working properly. You can now [14] custom voicemail greetings and call-forwarding rules directly from your online dashboard.\n\nUnlimited domestic calling and twenty-four-hour technical support are [15] in your monthly subscription. [16] To share feedback on your installation experience, please click the short survey link at the bottom of this message.\n\nBest regards,\nClearWave Customer Care Team",
+        "questions": [
+          {
+            "id": "toeic-2021-02-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Chọn động từ phù hợp nhất cho vị trí [14].",
+            "options": [
+              "manufacture",
+              "activate",
+              "hesitate",
+              "celebrate"
+            ],
+            "correctAnswer": "activate",
+            "explanation": "Sau động từ khuyết thiếu 'can' cần động từ nguyên mẫu mang nghĩa 'kích hoạt' lời chào hộp thư thoại và quy tắc chuyển cuộc gọi: 'activate'."
+          },
+          {
+            "id": "toeic-2021-02-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Chọn dạng từ đúng cho vị trí [15].",
+            "options": [
+              "include",
+              "including",
+              "inclusion",
+              "included"
+            ],
+            "correctAnswer": "included",
+            "explanation": "Cấu trúc bị động 'be included in' (được bao gồm trong gói đăng ký hàng tháng)."
+          },
+          {
+            "id": "toeic-2021-02-q16",
+            "number": 16,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu phù hợp nhất để điền vào vị trí [16].",
+            "options": [
+              "Your first paperless invoice will be emailed on the first day of next month.",
+              "Maple Street is closed to delivery trucks every Sunday morning.",
+              "Our warehouse recently relocated to an industrial park outside town.",
+              "Patients are asked to bring photo identification to every clinic visit."
+            ],
+            "correctAnswer": "Your first paperless invoice will be emailed on the first day of next month.",
+            "explanation": "Câu trước nói về gói đăng ký hàng tháng (monthly subscription), nên câu tiếp theo thông báo thời điểm gửi hóa đơn điện tử đầu tiên nối mạch hoàn hảo."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2021-02-s5",
+        "skill": "reading",
+        "partLabel": "Part 7: Reading Comprehension",
+        "title": "Đọc hiểu — Tờ rơi gói cước di động doanh nghiệp Horizon Mobile",
+        "instructions": "Đọc tờ rơi khuyến mãi dưới đây và trả lời các câu hỏi từ 17 đến 20.",
+        "passageTitle": "Horizon Mobile — 2021 Business Wireless Plans",
+        "passageType": "Promotional Flyer",
+        "passage": "Keep your entire team connected with Horizon Mobile's flexible business wireless plans, designed for growing companies with five or more lines.\n\n- Starter Plan ($35/line per month): Unlimited domestic talk and text, 20 GB of high-speed data per line, and standard voicemail.\n- Growth Plan ($50/line per month): Unlimited high-speed domestic data, 15 GB of mobile hotspot sharing, and free roaming across Canada and Mexico.\n- Enterprise Plan ($70/line per month): Unlimited priority data, 40 GB of hotspot sharing, global roaming in 120 countries, and a dedicated account manager.\n\nSpecial Autumn Promotion: Sign up for a twenty-four-month agreement before October 31 and receive a $200 credit toward each new smartphone when trading in an eligible working device. All new business accounts also enjoy waived activation fees—a savings of $30 per line. Plans may be upgraded at any time without penalty, while downgrading a plan takes effect at the start of the following billing cycle. Call 1-800-555-0194 or visit horizonmobile.example/business to request a custom quote.",
+        "questions": [
+          {
+            "id": "toeic-2021-02-q17",
+            "number": 17,
+            "type": "multiple_choice",
+            "prompt": "Which plan is the least expensive option that includes roaming in Canada and Mexico?",
+            "options": [
+              "The Starter Plan",
+              "The Enterprise Plan",
+              "The Growth Plan",
+              "The Custom Quote Plan"
+            ],
+            "correctAnswer": "The Growth Plan",
+            "explanation": "Starter Plan ($35) không có chuyển vùng; Growth Plan ($50) là gói rẻ nhất có 'free roaming across Canada and Mexico'."
+          },
+          {
+            "id": "toeic-2021-02-q18",
+            "number": 18,
+            "type": "multiple_choice",
+            "prompt": "What is required to qualify for the $200 smartphone credit?",
+            "options": [
+              "Activating at least twenty lines under the Enterprise Plan",
+              "Signing a two-year contract before October 31 and trading in an eligible phone",
+              "Paying a $30 activation fee for each business line",
+              "Calling the hotline after the billing cycle ends"
+            ],
+            "correctAnswer": "Signing a two-year contract before October 31 and trading in an eligible phone",
+            "explanation": "Đoạn khuyến mãi nêu: 'Sign up for a twenty-four-month agreement before October 31 and receive a $200 credit toward each new smartphone when trading in an eligible working device.'"
+          },
+          {
+            "id": "toeic-2021-02-q19",
+            "number": 19,
+            "type": "multiple_choice",
+            "prompt": "How much do new business customers normally save per line on activation fees?",
+            "options": [
+              "$35",
+              "$50",
+              "$200",
+              "$30"
+            ],
+            "correctAnswer": "$30",
+            "explanation": "Bài đọc ghi rõ: 'All new business accounts also enjoy waived activation fees—a savings of $30 per line.'"
+          },
+          {
+            "id": "toeic-2021-02-q20",
+            "number": 20,
+            "type": "multiple_choice",
+            "prompt": "When does a plan downgrade take effect?",
+            "options": [
+              "At the beginning of the next billing cycle",
+              "Immediately after calling customer support",
+              "Twenty-four months after signing up",
+              "On October 31"
+            ],
+            "correctAnswer": "At the beginning of the next billing cycle",
+            "explanation": "Câu áp chót nêu: 'while downgrading a plan takes effect at the start of the following billing cycle.'"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "toeic-2021-03",
+    "examType": "toeic",
+    "year": 2021,
+    "testNumber": 3,
+    "code": "ETS-2021-T03",
+    "title": "Đề luyện TOEIC 2021 — Test 03",
+    "subtitle": "Tuân thủ pháp lý, kiểm toán & quản trị doanh nghiệp",
+    "theme": "Legal Compliance & Corporate Governance",
+    "difficulty": "Nâng cao",
+    "targetScore": "750–950 TOEIC",
+    "durationMinutes": 25,
+    "totalQuestions": 20,
+    "listeningCount": 8,
+    "readingCount": 12,
+    "tags": ["Legal", "Compliance", "Governance", "ETS 2021"],
+    "dataFile": "/data/exams/toeic-2021.json",
+    "sections": [
+      {
+        "id": "toeic-2021-03-s1",
+        "skill": "listening",
+        "partLabel": "Part 2: Question-Response",
+        "title": "Hỏi đáp ngắn — Pháp chế & Quản trị công ty",
+        "instructions": "Nghe từng câu hỏi hoặc câu phát biểu và chọn câu phản hồi tự nhiên, chính xác nhất.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Speaker 1",
+            "gender": "female",
+            "text": "Question 1: Should we circulate the draft audit committee minutes before the board convenes?"
+          },
+          {
+            "speaker": "Speaker 2",
+            "gender": "male",
+            "text": "Question 2: Isn't outside counsel reviewing the revised nondisclosure agreement?"
+          },
+          {
+            "speaker": "Speaker 3",
+            "gender": "female",
+            "text": "Question 3: The quarterly regulatory filing is due earlier than usual this month."
+          },
+          {
+            "speaker": "Speaker 4",
+            "gender": "male",
+            "text": "Question 4: Where are the signed vendor conflict-of-interest forms archived?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2021-03-q1",
+            "number": 1,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 1.",
+            "options": [
+              "The meeting lasted forty-five minutes.",
+              "Only after the chairperson signs off on section four.",
+              "We hired an external auditor in January."
+            ],
+            "correctAnswer": "Only after the chairperson signs off on section four.",
+            "explanation": "Câu hỏi gợi ý 'Should we circulate...?' nhận phản hồi có điều kiện rất điển hình của Part 2 nâng cao: chỉ gửi sau khi chủ tịch phê duyệt mục 4."
+          },
+          {
+            "id": "toeic-2021-03-q2",
+            "number": 2,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 2.",
+            "options": [
+              "The office overlooks the courtyard outside.",
+              "I agree that the conference room is too warm.",
+              "Yes, they promised redline comments by noon."
+            ],
+            "correctAnswer": "Yes, they promised redline comments by noon.",
+            "explanation": "Câu hỏi xác nhận cố vấn pháp lý bên ngoài có đang rà soát thỏa thuận bảo mật không. 'Yes, they promised redline comments by noon.' (Có, họ hứa gửi nhận xét chỉnh sửa trước buổi trưa) khớp hoàn toàn."
+          },
+          {
+            "id": "toeic-2021-03-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 3.",
+            "options": [
+              "Good thing finance closed the ledger last Friday.",
+              "Put those folders in the top filing drawer.",
+              "The quarterly newsletter was very informative."
+            ],
+            "correctAnswer": "Good thing finance closed the ledger last Friday.",
+            "explanation": "Câu phát biểu nêu hạn nộp báo cáo pháp lý sớm hơn thường lệ; người nghe phản hồi thở phào vì bộ phận tài chính đã chốt sổ từ thứ Sáu tuần trước."
+          },
+          {
+            "id": "toeic-2021-03-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu trả lời phù hợp nhất cho Question 4.",
+            "options": [
+              "Every supplier must sign one annually.",
+              "In the encrypted compliance repository.",
+              "There was no conflict with the afternoon schedule."
+            ],
+            "correctAnswer": "In the encrypted compliance repository.",
+            "explanation": "Câu hỏi 'Where' hỏi nơi lưu trữ biểu mẫu kê khai xung đột lợi ích. 'In the encrypted compliance repository.' (Trong kho lưu trữ tuân thủ đã mã hóa) chỉ rõ địa điểm số hóa."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2021-03-s2",
+        "skill": "listening",
+        "partLabel": "Part 3–4: Conversations & Short Talks",
+        "title": "Hội thoại — Rà soát tuân thủ trước kỳ họp Hội đồng quản trị",
+        "instructions": "Nghe cuộc trao đổi giữa giám đốc tuân thủ và cố vấn pháp lý, sau đó trả lời các câu hỏi từ 5 đến 8.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Victoria",
+            "gender": "female",
+            "text": "Martin, thanks for reviewing our annual governance dossier ahead of next week's board session. Did any areas raise red flags?"
+          },
+          {
+            "speaker": "Martin",
+            "gender": "male",
+            "text": "Overall your internal controls are strong, Victoria. However, two things require prompt attention before the European data-retention directive takes effect on July 1."
+          },
+          {
+            "speaker": "Victoria",
+            "gender": "female",
+            "text": "Go ahead—I'm taking notes."
+          },
+          {
+            "speaker": "Martin",
+            "gender": "male",
+            "text": "First, your procurement portal still stores unselected vendor bids for seven years instead of the newly mandated three-year cap. IT will need to configure automated purging."
+          },
+          {
+            "speaker": "Victoria",
+            "gender": "female",
+            "text": "Got it. And the second point?"
+          },
+          {
+            "speaker": "Martin",
+            "gender": "male",
+            "text": "Your subsidiary directors in Frankfurt haven't completed their updated conflict-of-interest attestations yet. Without those signatures, the audit committee cannot certify full compliance."
+          },
+          {
+            "speaker": "Victoria",
+            "gender": "female",
+            "text": "I'll contact the Frankfurt office this afternoon to collect those forms, and I'll ask our data protection officer to join Thursday's executive briefing."
+          }
+        ],
+        "questions": [
+          {
+            "id": "toeic-2021-03-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "Why do the two issues require attention before July 1?",
+            "options": [
+              "The Frankfurt subsidiary is moving to a new building.",
+              "Martin's legal consulting contract expires on that date.",
+              "The company is launching a new procurement portal.",
+              "A new European data-retention regulation starts then."
+            ],
+            "correctAnswer": "A new European data-retention regulation starts then.",
+            "explanation": "Martin nói rõ: 'two things require prompt attention before the European data-retention directive takes effect on July 1.'"
+          },
+          {
+            "id": "toeic-2021-03-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "What change does Martin recommend for the procurement portal?",
+            "options": [
+              "Automatically deleting unselected vendor bids after three years",
+              "Extending the storage period for bids from three to seven years",
+              "Restricting vendor applications from European firms",
+              "Transferring procurement records to outside counsel"
+            ],
+            "correctAnswer": "Automatically deleting unselected vendor bids after three years",
+            "explanation": "Martin chỉ ra hệ thống vẫn lưu hồ sơ thầu không trúng suốt 7 năm thay vì mức trần 3 năm mới và đề xuất 'IT will need to configure automated purging' (cấu hình tự động xóa)."
+          },
+          {
+            "id": "toeic-2021-03-q7",
+            "number": 7,
+            "type": "multiple_choice",
+            "prompt": "What is missing from the subsidiary directors in Frankfurt?",
+            "options": [
+              "Quarterly financial audit reports",
+              "Signed conflict-of-interest attestations",
+              "Updated data-encryption certificates",
+              "Travel approvals for next week's board session"
+            ],
+            "correctAnswer": "Signed conflict-of-interest attestations",
+            "explanation": "Martin nói: 'Your subsidiary directors in Frankfurt haven't completed their updated conflict-of-interest attestations yet.'"
+          },
+          {
+            "id": "toeic-2021-03-q8",
+            "number": 8,
+            "type": "multiple_choice",
+            "prompt": "Who will Victoria invite to Thursday's executive briefing?",
+            "options": [
+              "The head of vendor procurement",
+              "The audit committee chairperson",
+              "The data protection officer",
+              "The Frankfurt office receptionist"
+            ],
+            "correctAnswer": "The data protection officer",
+            "explanation": "Ở câu cuối, Victoria nói: 'I'll ask our data protection officer to join Thursday's executive briefing.'"
+          }
+        ]
+      },
+      {
+        "id": "toeic-2021-03-s3",
+        "skill": "reading",
+        "partLabel": "Part 5: Incomplete Sentences",
+        "title": "Hoàn thành câu — Ngữ pháp & Từ vựng pháp lý, quản trị",
+        "instructions": "Chọn phương án chính xác nhất để hoàn thành mỗi câu.",
+        "questions": [
+          {
+            "id": "toeic-2021-03-q9",
+            "number": 9,
+            "type": "multiple_choice",
+            "prompt": "Board members have a strict _____ duty to act in the long-term best interests of shareholders.",
+            "options": [
+              "culinary",
+              "fiduciary",
+              "sedentary",
+              "arbitrary"
+            ],
+            "correctAnswer": "fiduciary",
+            "explanation": "'fiduciary duty' (nghĩa vụ ủy thác/tín thác) là thuật ngữ quản trị doanh nghiệp chuẩn xác."
+          },
+          {
+            "id": "toeic-2021-03-q10",
+            "number": 10,
+            "type": "multiple_choice",
+            "prompt": "_____ the prior policy required biennial ethics training, the revised charter mandates annual completion.",
+            "options": [
+              "Despite",
+              "Therefore",
+              "Otherwise",
+              "Whereas"
+            ],
+            "correctAnswer": "Whereas",
+            "explanation": "'Whereas' (Trong khi đó) là liên từ đối lập nối hai mệnh đề có nội dung tương phản (hai năm một lần vs. hàng năm)."
+          },
+          {
+            "id": "toeic-2021-03-q11",
+            "number": 11,
+            "type": "multiple_choice",
+            "prompt": "Timely _____ of material financial risks is essential to maintaining investor trust.",
+            "options": [
+              "disclose",
+              "disclosed",
+              "disclosure",
+              "disclosing"
+            ],
+            "correctAnswer": "disclosure",
+            "explanation": "Sau tính từ 'Timely' và trước giới từ 'of' cần danh từ làm chủ ngữ: 'disclosure' (sự công bố thông tin)."
+          },
+          {
+            "id": "toeic-2021-03-q12",
+            "number": 12,
+            "type": "multiple_choice",
+            "prompt": "_____ any employee suspect a violation of anti-bribery rules, they may report it anonymously via the hotline.",
+            "options": [
+              "Should",
+              "Were",
+              "Had",
+              "Unless"
+            ],
+            "correctAnswer": "Should",
+            "explanation": "Đảo ngữ câu điều kiện loại 1: 'Should + S + V(nguyên mẫu)...' thay cho 'If any employee should suspect...'."
+          },
+          {
+            "id": "toeic-2021-03-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "All cross-border acquisition agreements remain subject _____ final clearance from antitrust regulators.",
+            "options": [
+              "on",
+              "to",
+              "with",
+              "for"
+            ],
+            "correctAnswer": "to",
+            "explanation": "Cụm tính từ cố định 'subject to + N' (phụ thuộc vào / cần có sự phê duyệt của)."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2021-03-s4",
+        "skill": "reading",
+        "partLabel": "Part 6: Text Completion",
+        "title": "Hoàn thành đoạn văn — Thông tư chứng nhận đạo đức doanh nghiệp",
+        "instructions": "Đọc thông tư quản trị nội bộ dưới đây và chọn đáp án đúng cho [14], [15], [16].",
+        "passageTitle": "Annual Code of Ethics Certification — FY 2021",
+        "passageType": "Corporate Governance Circular",
+        "passage": "To: All Officers, Directors, and Full-Time Personnel\nFrom: Office of the Corporate Secretary, Aldridge Holdings\n\nAs part of our ongoing commitment to transparent governance, every employee must reaffirm [14] to the Aldridge Code of Ethics no later than December 10. This year's module introduces updated guidance on algorithmic bias, insider trading blackouts, and gifts from public-sector clients.\n\n[15] Upon finishing the thirty-minute interactive course, participants will receive an electronic compliance certificate stored automatically in their human resources file. Aldridge Holdings [16] the right to suspend system access for accounts that remain uncertified past the deadline until training is completed.",
+        "questions": [
+          {
+            "id": "toeic-2021-03-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "Chọn danh từ phù hợp nhất cho vị trí [14].",
+            "options": [
+              "interference",
+              "indifference",
+              "recurrence",
+              "adherence"
+            ],
+            "correctAnswer": "adherence",
+            "explanation": "'adherence to + N' (sự tuân thủ nghiêm ngặt quy tắc đạo đức) khớp cả về nghĩa và giới từ 'to' theo sau."
+          },
+          {
+            "id": "toeic-2021-03-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Chọn câu phù hợp nhất để điền vào vị trí [15].",
+            "options": [
+              "Shareholders voted to relocate the annual picnic to Lakeside Park.",
+              "The training portal is accessible in English, French, German, and Japanese.",
+              "Several conference chairs on the ninth floor are scheduled for reupholstering.",
+              "Aldridge Holdings sold its retail footwear division three years ago."
+            ],
+            "correctAnswer": "The training portal is accessible in English, French, German, and Japanese.",
+            "explanation": "Đoạn văn đang giới thiệu học phần đào tạo trực tuyến 30 phút về quy tắc đạo đức, nên câu thông tin về các ngôn ngữ hỗ trợ trên cổng đào tạo liên kết trực tiếp với câu kế tiếp."
+          },
+          {
+            "id": "toeic-2021-03-q16",
+            "number": 16,
+            "type": "multiple_choice",
+            "prompt": "Chọn động từ phù hợp nhất cho vị trí [16].",
+            "options": [
+              "retain",
+              "retaining",
+              "retains",
+              "retained"
+            ],
+            "correctAnswer": "retains",
+            "explanation": "Chủ ngữ là tên một tập đoàn số ít 'Aldridge Holdings' và câu nêu quy định chung ở thì hiện tại đơn: 'retains the right to...' (giữ quyền...)."
+          }
+        ]
+      },
+      {
+        "id": "toeic-2021-03-s5",
+        "skill": "reading",
+        "partLabel": "Part 7: Reading Comprehension",
+        "title": "Đọc hiểu — Báo cáo kiểm toán tuân thủ Veritas Advisory",
+        "instructions": "Đọc tóm tắt báo cáo kiểm toán dưới đây và trả lời các câu hỏi từ 17 đến 20.",
+        "passageTitle": "Executive Summary — Independent Compliance Audit of Crestline Financial Group",
+        "passageType": "Audit Report",
+        "passage": "Prepared by: Veritas Advisory Partners\nSubmitted to: Audit & Risk Committee, Crestline Financial Group\nDate: September 14\n\nVeritas Advisory Partners conducted an independent review of Crestline Financial Group's regulatory controls across its London, Zurich, and Singapore branches between July 1 and August 31. While financial reporting accuracy and capital adequacy ratios satisfied all statutory benchmarks, our review identified three operational gaps requiring remediation.\n\nFirst, third-party vendor onboarding records in Singapore lacked documented cybersecurity screenings for 14 percent of newly contracted software providers. Second, archived client-advisory call logs in London were missing standardized retention tags, creating a risk of premature deletion. Third, quarterly ethics committee summaries were distributed to regional executives without formal acknowledgment tracking.\n\nWe recommend that Crestline complete retrospective vendor screenings by October 30 and deploy automated retention tagging across all branch servers by November 15. Electronic read-receipt tracking for governance briefings can be activated immediately through existing software at negligible cost. Veritas Advisory Partners will conduct a targeted follow-up verification during the first week of December and issue a final certification memo prior to Crestline's year-end regulatory submission.",
+        "questions": [
+          {
+            "id": "toeic-2021-03-q17",
+            "number": 17,
+            "type": "multiple_choice",
+            "prompt": "Which aspect of Crestline's operations met all statutory standards?",
+            "options": [
+              "Cybersecurity screening of Singapore software vendors",
+              "Retention tagging of London advisory call logs",
+              "Financial reporting accuracy and capital ratios",
+              "Acknowledgment tracking for ethics summaries"
+            ],
+            "correctAnswer": "Financial reporting accuracy and capital ratios",
+            "explanation": "Đoạn 1 nêu: 'While financial reporting accuracy and capital adequacy ratios satisfied all statutory benchmarks, our review identified three operational gaps...'"
+          },
+          {
+            "id": "toeic-2021-03-q18",
+            "number": 18,
+            "type": "multiple_choice",
+            "prompt": "What risk was created by the missing retention tags in London?",
+            "options": [
+              "Unauthorized vendors could access client calls.",
+              "Call records might be deleted too early.",
+              "Capital adequacy ratios could be miscalculated.",
+              "Regional executives might miss year-end deadlines."
+            ],
+            "correctAnswer": "Call records might be deleted too early.",
+            "explanation": "Đoạn 2 chỉ rõ: 'missing standardized retention tags, creating a risk of premature deletion' (nguy cơ bị xóa quá sớm)."
+          },
+          {
+            "id": "toeic-2021-03-q19",
+            "number": 19,
+            "type": "multiple_choice",
+            "prompt": "Which corrective action has a deadline of October 30?",
+            "options": [
+              "Deploying automated retention tagging on branch servers",
+              "Activating electronic read-receipt tracking",
+              "Submitting the final year-end regulatory filing",
+              "Completing cybersecurity screenings for existing vendors"
+            ],
+            "correctAnswer": "Completing cybersecurity screenings for existing vendors",
+            "explanation": "Đoạn 3 khuyến nghị: 'complete retrospective vendor screenings by October 30'."
+          },
+          {
+            "id": "toeic-2021-03-q20",
+            "number": 20,
+            "type": "multiple_choice",
+            "prompt": "When will Veritas Advisory Partners perform its follow-up verification?",
+            "options": [
+              "During the first week of December",
+              "On November 15",
+              "Immediately after September 14",
+              "After Crestline's year-end regulatory submission"
+            ],
+            "correctAnswer": "During the first week of December",
+            "explanation": "Câu cuối ghi rõ: 'Veritas Advisory Partners will conduct a targeted follow-up verification during the first week of December'."
+          }
+        ]
+      }
+    ]
+  }
+]

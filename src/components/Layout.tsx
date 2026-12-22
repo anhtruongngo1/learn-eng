@@ -4,6 +4,10 @@ import {
   LayoutDashboard,
   BookOpen,
   BookA,
+  Headphones,
+  Mic,
+  BarChart3,
+  GraduationCap,
   Sparkles,
   PlusCircle,
   FolderKanban,
@@ -20,21 +24,26 @@ import {
 import { useApp } from '../context/AppContext';
 
 const NAV_ITEMS = [
-  { to: '/', label: 'Tổng quan', icon: LayoutDashboard, end: true },
-  { to: '/knowledge', label: 'Kiến thức', icon: BookOpen },
+  { to: '/', label: 'Trang chủ', icon: LayoutDashboard, end: true },
   { to: '/vocabulary', label: 'Từ vựng 3000', icon: BookA },
+  { to: '/knowledge', label: 'Ngữ pháp & Thì', icon: BookOpen },
+  { to: '/listening', label: 'Luyện Nghe (7 tháng)', icon: Headphones },
+  { to: '/speaking', label: 'Luyện Nói & AI Chat', icon: Mic },
+  { to: '/progress', label: 'Tiến độ & Ôn SRS', icon: BarChart3 },
+  { to: '/exams', label: 'Luyện đề TOEIC/IELTS', icon: GraduationCap },
+  { to: '/exercises', label: 'Bài tập', icon: FolderKanban },
   { to: '/generate', label: 'Tạo AI', icon: Sparkles },
   { to: '/create', label: 'Nhập bài', icon: PlusCircle },
-  { to: '/exercises', label: 'Bài tập', icon: FolderKanban },
   { to: '/settings', label: 'Cài đặt', icon: Settings },
 ];
 
 const MOBILE_NAV_ITEMS = [
-  { to: '/knowledge', label: 'Kiến thức', icon: BookOpen },
   { to: '/vocabulary', label: 'Từ vựng', icon: BookA },
-  { to: '/generate', label: 'Tạo AI', icon: Sparkles },
-  { to: '/exercises', label: 'Bài tập', icon: FolderKanban },
-  { to: '/settings', label: 'Cài đặt', icon: Settings },
+  { to: '/knowledge', label: 'Ngữ pháp', icon: BookOpen },
+  { to: '/listening', label: 'Nghe', icon: Headphones },
+  { to: '/speaking', label: 'Nói', icon: Mic },
+  { to: '/progress', label: 'Tiến độ', icon: BarChart3 },
+  { to: '/exams', label: 'Đề thi', icon: GraduationCap },
 ];
 
 export const Layout: React.FC = () => {
@@ -200,7 +209,7 @@ export const Layout: React.FC = () => {
       </main>
 
       {/* Mobile Bottom Tab Bar */}
-      <nav className="fixed inset-x-0 bottom-0 z-30 flex items-center justify-around border-t border-slate-200 bg-white/95 px-2 py-2 backdrop-blur md:hidden dark:border-slate-800 dark:bg-slate-900/95">
+      <nav className="fixed inset-x-0 bottom-0 z-30 flex items-center justify-around border-t border-slate-200 bg-white/95 px-1 py-2 backdrop-blur md:hidden dark:border-slate-800 dark:bg-slate-900/95">
         {MOBILE_NAV_ITEMS.map((item) => {
           const Icon = item.icon;
           return (
@@ -208,7 +217,7 @@ export const Layout: React.FC = () => {
               key={item.to}
               to={item.to}
               className={({ isActive }) =>
-                `flex flex-col items-center gap-0.5 rounded-xl px-2.5 py-1 text-[11px] font-semibold transition ${
+                `flex flex-col items-center gap-0.5 rounded-xl px-1.5 py-1 text-[10px] font-semibold transition ${
                   isActive
                     ? 'text-indigo-600 dark:text-indigo-400'
                     : 'text-slate-500 dark:text-slate-400'

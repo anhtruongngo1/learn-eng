@@ -1,0 +1,1371 @@
+[
+  {
+    "id": "ielts-2024-01",
+    "examType": "ielts",
+    "track": "academic",
+    "year": 2024,
+    "testNumber": 1,
+    "code": "IELTS-2024-T01",
+    "title": "Đề luyện IELTS Academic 2024 — Test 01",
+    "subtitle": "Các tuyến thương mại hàng hải cổ đại & Khảo cổ học dưới nước",
+    "theme": "Ancient Maritime Trade Routes & Archaeology",
+    "difficulty": "Trung bình",
+    "targetScore": "Band 6.5–8.0",
+    "durationMinutes": 30,
+    "totalQuestions": 18,
+    "listeningCount": 8,
+    "readingCount": 10,
+    "hasWritingTask": true,
+    "tags": ["Academic", "Archaeology", "Maritime History", "Trade"],
+    "dataFile": "/data/exams/ielts-2024.json",
+    "sections": [
+      {
+        "id": "ielts-2024-01-s1",
+        "skill": "listening",
+        "partLabel": "Listening Part 1: Everyday Dialogue",
+        "title": "Booking a Maritime Museum Guided Tour",
+        "instructions": "Listen to a phone conversation between a museum receptionist and a university student booking a group visit. Answer questions 1 to 4.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Receptionist",
+            "gender": "female",
+            "text": "Good morning, Portsmouth Maritime Heritage Museum. Claire speaking. How can I help you today?"
+          },
+          {
+            "speaker": "Daniel",
+            "gender": "male",
+            "text": "Hi Claire. I'm organising a study visit for our archaeology society next Thursday, the fourteenth of November, and I'd like to book the guided shipwreck gallery tour."
+          },
+          {
+            "speaker": "Receptionist",
+            "gender": "female",
+            "text": "Certainly. We actually reserve Thursday mornings for primary schools, so the earliest guided slot for adult groups is two fifteen in the afternoon. Does that suit your group?"
+          },
+          {
+            "speaker": "Daniel",
+            "gender": "male",
+            "text": "Two fifteen works nicely. There will be eighteen students coming, plus one lecturer."
+          },
+          {
+            "speaker": "Receptionist",
+            "gender": "female",
+            "text": "Great. Standard admission is twelve pounds, though students with valid university cards pay eight pounds fifty each, and the accompanying lecturer enters free."
+          },
+          {
+            "speaker": "Daniel",
+            "gender": "male",
+            "text": "Wonderful. Could we also inspect the Roman pottery fragments in the conservation lab?"
+          },
+          {
+            "speaker": "Receptionist",
+            "gender": "female",
+            "text": "The lab is undergoing humidity testing this month, I'm afraid. However, our curator can bring out three sealed amphora replicas in the lecture room at no extra charge."
+          },
+          {
+            "speaker": "Daniel",
+            "gender": "male",
+            "text": "That sounds brilliant. Could you email the confirmation to D.Kerrigan at southcoast dot ac dot uk? That's K-E-R-R-I-G-A-N."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2024-01-q1",
+            "number": 1,
+            "type": "fill_blank",
+            "prompt": "Write ONE WORD AND/OR A NUMBER. What is the discounted ticket price per student (in pounds)? £____",
+            "correctAnswer": "8.50",
+            "acceptableAnswers": ["8.50", "8.5", "eight pounds fifty", "£8.50"],
+            "explanation": "Lễ tân nói rõ: \"students with valid university cards pay eight pounds fifty each\" (vé tiêu chuẩn £12 là chi tiết gây nhiễu).",
+            "hint": "Nghe phần lễ tân báo giá vé ưu đãi cho sinh viên có thẻ đại học."
+          },
+          {
+            "id": "ielts-2024-01-q2",
+            "number": 2,
+            "type": "fill_blank",
+            "prompt": "Write ONE WORD ONLY. What is Daniel's surname for the booking confirmation email?",
+            "correctAnswer": "Kerrigan",
+            "acceptableAnswers": ["Kerrigan", "kerrigan", "KERRIGAN"],
+            "explanation": "Daniel đánh vần họ của mình ở cuối hội thoại: \"D.Kerrigan at southcoast dot ac dot uk? That's K-E-R-R-I-G-A-N.\"",
+            "hint": "Chú ý phần đánh vần địa chỉ email ở lượt nói cuối."
+          },
+          {
+            "id": "ielts-2024-01-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Why can the university group NOT take the morning guided tour on Thursday?",
+            "options": [
+              "The shipwreck gallery is closed for cleaning",
+              "Morning slots are set aside for primary school visits",
+              "The tour curator is attending a conference",
+              "Student groups are only allowed on weekends"
+            ],
+            "correctAnswer": "Morning slots are set aside for primary school visits",
+            "explanation": "Claire giải thích: \"We actually reserve Thursday mornings for primary schools, so the earliest guided slot for adult groups is two fifteen in the afternoon.\""
+          },
+          {
+            "id": "ielts-2024-01-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "What alternative does the museum offer because the conservation lab is unavailable?",
+            "options": [
+              "A refund of half the group admission fee",
+              "Access to the museum's digital archive",
+              "A chance to examine three amphora replicas in the lecture room",
+              "A private tour of the port docks"
+            ],
+            "correctAnswer": "A chance to examine three amphora replicas in the lecture room",
+            "explanation": "Lễ tân nói: \"our curator can bring out three sealed amphora replicas in the lecture room at no extra charge.\""
+          }
+        ]
+      },
+      {
+        "id": "ielts-2024-01-s2",
+        "skill": "listening",
+        "partLabel": "Listening Part 4: Lecture / Briefing",
+        "title": "Indian Ocean Monsoon Navigation in Antiquity",
+        "instructions": "Listen to an excerpt from a university lecture on ancient Indian Ocean trade networks. Answer questions 5 to 8.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "Today we turn from overland caravans to the maritime highways of the ancient Indian Ocean. Long before European vessels rounded southern Africa, sailors from East Africa, Arabia, and western India crossed open waters with remarkable precision."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "Their secret lay in the predictable seasonal reversal of monsoon winds. Between April and September, steady south-westerly winds pushed merchant dhows swiftly from Red Sea ports toward the Malabar Coast, cutting voyage times to roughly forty days."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "Ships did not merely transport luxury silks or frankincense; excavations at Berenike in Egypt reveal huge quantities of black pepper, teak timber, and everyday cotton textiles traded in bulk."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "What surprises many historians is how vessels were built. Rather than using iron nails, which corroded rapidly in warm saltwater, shipwrights stitched wooden planks together with coconut-husk twine called coir, creating flexible hulls that absorbed the shock of coral reefs."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "male",
+            "text": "During the winter months, merchants waited in coastal entrepots until north-easterly winds returned, fostering cosmopolitan port communities where Tamil, Greek, and Arabic inscriptions appear side by side."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2024-01-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "According to the lecturer, what misconception do people often have about ancient Indian Ocean cargo?",
+            "options": [
+              "That ships sailed only during winter storms",
+              "That traders carried exclusively luxury items",
+              "That timber was too heavy to ship across open water",
+              "That Egyptian ports refused Asian spices"
+            ],
+            "correctAnswer": "That traders carried exclusively luxury items",
+            "explanation": "Giảng viên nhấn mạnh: \"Ships did not merely transport luxury silks or frankincense; excavations at Berenike in Egypt reveal huge quantities of black pepper, teak timber, and everyday cotton textiles traded in bulk.\""
+          },
+          {
+            "id": "ielts-2024-01-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "Why did ancient shipwrights avoid using iron nails in their hulls?",
+            "options": [
+              "Iron ore was unavailable near coastal shipyards",
+              "Nails made the wooden vessels too heavy to steer",
+              "Iron rusted quickly in warm saltwater environments",
+              "Religious traditions prohibited metal on merchant boats"
+            ],
+            "correctAnswer": "Iron rusted quickly in warm saltwater environments",
+            "explanation": "Bài giảng nêu rõ: \"Rather than using iron nails, which corroded rapidly in warm saltwater, shipwrights stitched wooden planks together...\" ('corroded' đồng nghĩa với 'rusted')."
+          },
+          {
+            "id": "ielts-2024-01-q7",
+            "number": 7,
+            "type": "fill_blank",
+            "prompt": "Write ONE NUMBER ONLY. Driven by south-westerly monsoon winds, voyages from the Red Sea to the Malabar Coast took approximately ____ days.",
+            "correctAnswer": "40",
+            "acceptableAnswers": ["40", "forty"],
+            "explanation": "Giảng viên cho biết: \"cutting voyage times to roughly forty days.\"",
+            "hint": "Tìm con số chỉ thời gian hải trình từ Biển Đỏ đến bờ biển Malabar."
+          },
+          {
+            "id": "ielts-2024-01-q8",
+            "number": 8,
+            "type": "fill_blank",
+            "prompt": "Write ONE WORD ONLY. Wooden planks on ancient dhows were bound together using coconut-husk twine known as ____.",
+            "correctAnswer": "coir",
+            "acceptableAnswers": ["coir", "Coir"],
+            "explanation": "Giảng viên nói: \"shipwrights stitched wooden planks together with coconut-husk twine called coir\".",
+            "hint": "Tên loại dây xơ dừa dùng để khâu ván thuyền."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2024-01-s3",
+        "skill": "reading",
+        "partLabel": "Reading Passage",
+        "title": "Sunken Time Capsules of the Mediterranean",
+        "instructions": "Read the passage carefully and answer questions 9 to 18.",
+        "passageTitle": "Sunken Time Capsules of the Mediterranean",
+        "passageType": "Academic Article",
+        "passage": "[A] For decades, terrestrial excavations shaped almost everything scholars knew about Bronze Age commerce. Land sites, however, are routinely disturbed by later rebuilding, looting, and agricultural ploughing. By contrast, when a merchant ship sank in deep water, its entire cargo settled on the seabed within minutes, sealed beneath layers of silt. Marine archaeologists therefore treat shipwrecks as closed time capsules that capture a single moment of economic exchange without centuries of subsequent contamination.\n\n[B] Few discoveries illustrate this better than the Uluburun wreck, located off the southern coast of Turkey in 1982 by a local sponge diver. Dating to roughly 1300 BCE, the fifteen-metre cedar vessel carried ten tonnes of Cypriot copper ingots alongside one tonne of tin—the exact ten-to-one ratio required to smelt bronze. Also recovered were cobalt-blue glass discs, Baltic amber beads, ostrich eggshells, and a golden scarab bearing the name of Egyptian Queen Nefertiti, pointing to an interconnected trade web spanning at least seven distinct cultures.\n\n[C] Until the late twentieth century, deep-sea sites lying beyond the safe limit of scuba divers—roughly fifty metres—remained inaccessible. Today, remotely operated vehicles fitted with multibeam sonar and high-resolution photogrammetry allow researchers to map wrecks at depths exceeding one thousand metres. In the oxygen-poor bottom waters of the Black Sea, where wood-boring shipworms cannot survive, these robots have photographed intact Greek merchant hulls whose masts and steering oars still stand upright after more than two millennia.\n\n[D] Yet technological success has introduced complex preservation dilemmas. Raising waterlogged timber to the surface exposes it to rapid cellular collapse unless it undergoes years of expensive chemical consolidation with polyethylene glycol. Consequently, the UNESCO 2001 Convention encourages 'in situ' protection—leaving artifacts undisturbed on the seafloor whenever possible—while researchers rely on three-dimensional digital scans to share finds with the wider public and monitor threats from industrial bottom trawling.",
+        "questions": [
+          {
+            "id": "ielts-2024-01-q9",
+            "number": 9,
+            "type": "true_false_ng",
+            "prompt": "Land-based archaeological sites usually remain less disturbed over time than deep-water shipwrecks.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [A] nói ngược lại: \"Land sites, however, are routinely disturbed by later rebuilding, looting, and agricultural ploughing. By contrast, when a merchant ship sank in deep water... without centuries of subsequent contamination.\""
+          },
+          {
+            "id": "ielts-2024-01-q10",
+            "number": 10,
+            "type": "true_false_ng",
+            "prompt": "The Uluburun shipwreck was initially found by a professional archaeological survey team.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [B] nêu rõ xác tàu Uluburun được phát hiện \"in 1982 by a local sponge diver\" (một thợ lặn bọt biển địa phương), không phải đội khảo sát khảo cổ chuyên nghiệp."
+          },
+          {
+            "id": "ielts-2024-01-q11",
+            "number": 11,
+            "type": "true_false_ng",
+            "prompt": "Historians have confirmed that Queen Nefertiti personally financed the Uluburun voyage.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "NOT GIVEN",
+            "explanation": "Đoạn [B] chỉ nhắc đến việc tìm thấy \"a golden scarab bearing the name of Egyptian Queen Nefertiti\", hoàn toàn không đề cập liệu bà có tự tài trợ cho chuyến đi hay không."
+          },
+          {
+            "id": "ielts-2024-01-q12",
+            "number": 12,
+            "type": "true_false_ng",
+            "prompt": "Low oxygen levels in the deep Black Sea help prevent wooden shipwrecks from being eaten by shipworms.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Đoạn [C] khẳng định: \"In the oxygen-poor bottom waters of the Black Sea, where wood-boring shipworms cannot survive, these robots have photographed intact Greek merchant hulls...\""
+          },
+          {
+            "id": "ielts-2024-01-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "Why is the ratio of copper to tin found on the Uluburun wreck considered significant?",
+            "options": [
+              "It proves Cypriot miners lacked access to tin deposits",
+              "It matches the precise proportion needed to manufacture bronze",
+              "It shows that copper was ten times more valuable than gold",
+              "It indicates the ship was carrying tribute rather than trade goods"
+            ],
+            "correctAnswer": "It matches the precise proportion needed to manufacture bronze",
+            "explanation": "Đoạn [B] viết: \"ten tonnes of Cypriot copper ingots alongside one tonne of tin—the exact ten-to-one ratio required to smelt bronze.\""
+          },
+          {
+            "id": "ielts-2024-01-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "What difficulty arises when waterlogged wooden artifacts are lifted out of the sea?",
+            "options": [
+              "They dissolve immediately upon contact with fresh water",
+              "Their cell structure deteriorates quickly without costly chemical treatment",
+              "International laws forbid displaying salvaged timber in museums",
+              "Sonar equipment damages their surface markings during lifting"
+            ],
+            "correctAnswer": "Their cell structure deteriorates quickly without costly chemical treatment",
+            "explanation": "Đoạn [D] giải thích: \"Raising waterlogged timber to the surface exposes it to rapid cellular collapse unless it undergoes years of expensive chemical consolidation with polyethylene glycol.\""
+          },
+          {
+            "id": "ielts-2024-01-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "What human activity is mentioned as an ongoing danger to shipwrecks left on the seafloor?",
+            "options": [
+              "Recreational scuba diving",
+              "Offshore oil drilling",
+              "Industrial bottom trawling",
+              "Submarine cable installation"
+            ],
+            "correctAnswer": "Industrial bottom trawling",
+            "explanation": "Câu cuối đoạn [D] nêu: \"monitor threats from industrial bottom trawling.\""
+          },
+          {
+            "id": "ielts-2024-01-q16",
+            "number": 16,
+            "type": "fill_blank",
+            "prompt": "Write ONE WORD ONLY from the passage. The fifteen-metre hull of the Uluburun ship was constructed from ____ wood.",
+            "correctAnswer": "cedar",
+            "acceptableAnswers": ["cedar", "Cedar"],
+            "explanation": "Đoạn [B] ghi: \"the fifteen-metre cedar vessel carried ten tonnes of Cypriot copper ingots...\"",
+            "hint": "Tìm loại gỗ đóng con tàu Uluburun ở đoạn [B]."
+          },
+          {
+            "id": "ielts-2024-01-q17",
+            "number": 17,
+            "type": "fill_blank",
+            "prompt": "Write NO MORE THAN TWO WORDS from the passage. According to the UNESCO 2001 Convention, preferred conservation involves ____ protection on the seabed.",
+            "correctAnswer": "in situ",
+            "acceptableAnswers": ["in situ", "'in situ'", "In situ"],
+            "explanation": "Đoạn [D] nêu rõ: \"the UNESCO 2001 Convention encourages 'in situ' protection—leaving artifacts undisturbed on the seafloor whenever possible\".",
+            "hint": "Cụm từ tiếng Latin trong dấu ngoặc đơn ở đoạn [D]."
+          },
+          {
+            "id": "ielts-2024-01-q18",
+            "number": 18,
+            "type": "matching",
+            "prompt": "Which paragraph describes how modern underwater robotics expanded exploration beyond human diving limits?",
+            "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"],
+            "correctAnswer": "Paragraph C",
+            "explanation": "Đoạn [C] trình bày giới hạn lặn 50m của con người và cách \"remotely operated vehicles fitted with multibeam sonar and high-resolution photogrammetry\" khảo sát ở độ sâu hơn 1.000m."
+          }
+        ]
+      }
+    ],
+    "writingTask": {
+      "taskType": "Task 2",
+      "prompt": "Some people believe that governments should spend public funds on excavating and preserving ancient historical sites, while others argue this money would be better invested in modern healthcare and education. Discuss both views and give your own opinion.",
+      "minWords": 250,
+      "suggestedTimeMinutes": 40,
+      "band8Outline": [
+        "Introduction: Paraphrase tranh luận giữa bảo tồn di sản khảo cổ và đầu tư dịch vụ thiết yếu; nêu lập trường cân bằng (ưu tiên phúc lợi thiết yếu nhưng vẫn cần ngân sách hợp lý cho di sản).",
+        "Body 1 (Quan điểm ưu tiên y tế & giáo dục): Nguồn lực công có hạn; bệnh viện và trường học trực tiếp nâng cao chất lượng sống và năng suất lao động hiện tại.",
+        "Body 2 (Giá trị của khảo cổ & bảo tồn di sản): Di sản mang lại bản sắc văn hóa, bài học lịch sử không thể tái tạo và tạo nguồn thu bền vững từ du lịch học thuật.",
+        "Conclusion: Khẳng định hai mục tiêu không loại trừ nhau; nhà nước có thể kết hợp ngân sách cốt lõi với tài trợ tư nhân và công nghệ số hóa tiết kiệm chi phí."
+      ],
+      "keyVocabulary": [
+        { "term": "cultural heritage", "meaning": "di sản văn hóa" },
+        { "term": "fiscal allocation", "meaning": "phân bổ ngân sách tài khóa" },
+        { "term": "irreplaceable artifacts", "meaning": "hiện vật không thể thay thế" },
+        { "term": "public-private partnership", "meaning": "hợp tác công - tư" },
+        { "term": "long-term dividends", "meaning": "lợi ích lâu dài" }
+      ],
+      "sampleParagraph": "Although urgent spending on hospitals and schools must remain the cornerstone of national budgets, neglecting archaeological preservation would be a shortsighted economy. Historical sites are irreplaceable records of human ingenuity; once destroyed by urban sprawl or neglect, no future funding can restore them. Moreover, well-managed heritage landmarks frequently generate sustained revenue through cultural tourism and international research grants, offsetting their own conservation costs. Rather than framing heritage and public welfare as mutually exclusive rivals, governments can safeguard vital sites through targeted core funding supplemented by private sponsorship and cost-effective digital archiving."
+    }
+  },
+  {
+    "id": "ielts-2024-02",
+    "examType": "ielts",
+    "track": "academic",
+    "year": 2024,
+    "testNumber": 2,
+    "code": "IELTS-2024-T02",
+    "title": "Đề luyện IELTS Academic 2024 — Test 02",
+    "subtitle": "Khoa học giấc ngủ & Nhịp sinh học ở thanh thiếu niên",
+    "theme": "Sleep Science & Adolescent Circadian Rhythms",
+    "difficulty": "Trung bình",
+    "targetScore": "Band 6.5–8.0",
+    "durationMinutes": 30,
+    "totalQuestions": 18,
+    "listeningCount": 8,
+    "readingCount": 10,
+    "hasWritingTask": true,
+    "tags": ["Academic", "Neuroscience", "Sleep", "Education"],
+    "dataFile": "/data/exams/ielts-2024.json",
+    "sections": [
+      {
+        "id": "ielts-2024-02-s1",
+        "skill": "listening",
+        "partLabel": "Listening Part 1: Everyday Dialogue",
+        "title": "Enrolling in a University Sleep Study",
+        "instructions": "Listen to a conversation between a research coordinator and a student applying to participate in a sleep study. Answer questions 1 to 4.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Coordinator",
+            "gender": "female",
+            "text": "Hello, Melbourne Chronobiology Clinic. Hannah speaking. Are you calling about the undergraduate sleep study?"
+          },
+          {
+            "speaker": "Liam",
+            "gender": "male",
+            "text": "Yes, that's right. I saw the poster in the library saying volunteers wear a wrist sensor for two weeks. Is that still open?"
+          },
+          {
+            "speaker": "Coordinator",
+            "gender": "female",
+            "text": "We actually shortened the monitoring period to ten days this semester, and we still need six more participants. First, may I check if you work overnight shifts?"
+          },
+          {
+            "speaker": "Liam",
+            "gender": "male",
+            "text": "No, I only tutor maths on Saturday afternoons. I do drink two coffees most mornings, though—is that an issue?"
+          },
+          {
+            "speaker": "Coordinator",
+            "gender": "female",
+            "text": "Morning caffeine is fine, provided you avoid energy drinks after two p.m. and log your bedtime each evening in our mobile diary."
+          },
+          {
+            "speaker": "Liam",
+            "gender": "male",
+            "text": "Easy enough. Do I need to stay overnight in the clinic at all?"
+          },
+          {
+            "speaker": "Coordinator",
+            "gender": "female",
+            "text": "Not for this study. You simply drop by our office in the Ridley Building on Monday to collect the tracker, and once you return it, you receive a sixty-dollar bookshop voucher."
+          },
+          {
+            "speaker": "Liam",
+            "gender": "male",
+            "text": "Sounds great. Let's book me in for Monday at eleven."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2024-02-q1",
+            "number": 1,
+            "type": "fill_blank",
+            "prompt": "Write ONE NUMBER ONLY. How many days must participants wear the wrist sensor this semester?",
+            "correctAnswer": "10",
+            "acceptableAnswers": ["10", "ten"],
+            "explanation": "Điều phối viên đính chính thông tin trên áp phích (2 tuần): \"We actually shortened the monitoring period to ten days this semester\".",
+            "hint": "Chú ý thông tin được đính chính so với áp phích trong thư viện."
+          },
+          {
+            "id": "ielts-2024-02-q2",
+            "number": 2,
+            "type": "fill_blank",
+            "prompt": "Write ONE WORD ONLY. Participants must visit the ____ Building to pick up their wrist tracker.",
+            "correctAnswer": "Ridley",
+            "acceptableAnswers": ["Ridley", "ridley"],
+            "explanation": "Hannah hướng dẫn: \"You simply drop by our office in the Ridley Building on Monday to collect the tracker\".",
+            "hint": "Tên tòa nhà nơi đặt văn phòng phòng nghiên cứu."
+          },
+          {
+            "id": "ielts-2024-02-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "What restriction applies to caffeine during the study?",
+            "options": [
+              "Participants must stop drinking coffee completely",
+              "Participants cannot consume energy drinks after 2:00 p.m.",
+              "Participants may only drink tea on weekends",
+              "Participants must drink caffeine before 8:00 a.m."
+            ],
+            "correctAnswer": "Participants cannot consume energy drinks after 2:00 p.m.",
+            "explanation": "Hannah nói: \"Morning caffeine is fine, provided you avoid energy drinks after two p.m.\""
+          },
+          {
+            "id": "ielts-2024-02-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "What will Liam receive after returning the wrist sensor?",
+            "options": [
+              "A free consultation with a sleep doctor",
+              "Extra academic credit in psychology",
+              "A sixty-dollar voucher for a bookshop",
+              "A sixty-dollar bank transfer"
+            ],
+            "correctAnswer": "A sixty-dollar voucher for a bookshop",
+            "explanation": "Hannah cho biết: \"once you return it, you receive a sixty-dollar bookshop voucher.\""
+          }
+        ]
+      },
+      {
+        "id": "ielts-2024-02-s2",
+        "skill": "listening",
+        "partLabel": "Listening Part 4: Lecture / Briefing",
+        "title": "How Light Resets the Human Biological Clock",
+        "instructions": "Listen to a biology lecture explaining how light regulates circadian rhythms. Answer questions 5 to 8.",
+        "accent": "en-US",
+        "audioScript": [
+          {
+            "speaker": "Professor",
+            "gender": "female",
+            "text": "Every cell in the human body contains molecular timekeepers, yet without a central conductor they gradually drift out of sync. That master clock resides in a tiny region of the brain called the suprachiasmatic nucleus, positioned directly above the optic nerves."
+          },
+          {
+            "speaker": "Professor",
+            "gender": "female",
+            "text": "Interestingly, the eyes do not rely on rods and cones—the cells responsible for forming visual images—to tell the brain whether it is daytime. Instead, specialised retinal cells containing a light-sensitive pigment called melanopsin detect short-wavelength blue light and transmit signals straight to the master clock."
+          },
+          {
+            "speaker": "Professor",
+            "gender": "female",
+            "text": "When daylight fades, this neural pathway stops firing, allowing the pineal gland to release melatonin, a hormone that lowers core body temperature and prepares the body for sleep."
+          },
+          {
+            "speaker": "Professor",
+            "gender": "female",
+            "text": "Modern indoor living disrupts both ends of this cycle. Dim office lighting delivers far less stimulation than morning sunlight, while bright LED screens at midnight trick melanopsin receptors into suppressing melatonin by up to fifty percent."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2024-02-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "Which cells in the eye inform the brain's master clock about daylight?",
+            "options": [
+              "Rods and cones used for sharp vision",
+              "Specialised retinal cells containing melanopsin",
+              "Nerve fibres inside the pineal gland",
+              "Cells that respond primarily to red light"
+            ],
+            "correctAnswer": "Specialised retinal cells containing melanopsin",
+            "explanation": "Giáo sư giải thích: \"the eyes do not rely on rods and cones... Instead, specialised retinal cells containing a light-sensitive pigment called melanopsin detect short-wavelength blue light and transmit signals straight to the master clock.\""
+          },
+          {
+            "id": "ielts-2024-02-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "According to the professor, how does modern indoor living disturb circadian rhythms?",
+            "options": [
+              "It exposes people to excessive ultraviolet rays at noon",
+              "It provides too little morning light and too much bright light at night",
+              "It raises core body temperature during daytime naps",
+              "It permanently destroys retinal cells in office workers"
+            ],
+            "correctAnswer": "It provides too little morning light and too much bright light at night",
+            "explanation": "Đoạn cuối bài giảng nêu: \"Dim office lighting delivers far less stimulation than morning sunlight, while bright LED screens at midnight trick melanopsin receptors into suppressing melatonin...\""
+          },
+          {
+            "id": "ielts-2024-02-q7",
+            "number": 7,
+            "type": "fill_blank",
+            "prompt": "Write ONE WORD ONLY. When darkness falls, the pineal gland secretes ____ to prepare the body for rest.",
+            "correctAnswer": "melatonin",
+            "acceptableAnswers": ["melatonin", "Melatonin"],
+            "explanation": "Giáo sư nói: \"allowing the pineal gland to release melatonin, a hormone that lowers core body temperature and prepares the body for sleep.\"",
+            "hint": "Tên loại hormone do tuyến tùng tiết ra khi trời tối."
+          },
+          {
+            "id": "ielts-2024-02-q8",
+            "number": 8,
+            "type": "fill_blank",
+            "prompt": "Write ONE NUMBER ONLY. Exposure to bright LED screens at midnight can suppress melatonin release by up to ____ percent.",
+            "correctAnswer": "50",
+            "acceptableAnswers": ["50", "fifty"],
+            "explanation": "Bài giảng khẳng định: \"suppressing melatonin by up to fifty percent.\"",
+            "hint": "Con số phần trăm melatonin bị ức chế."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2024-02-s3",
+        "skill": "reading",
+        "partLabel": "Reading Passage",
+        "title": "Why Teenagers Struggle With Early School Bells",
+        "instructions": "Read the passage carefully and answer questions 9 to 18.",
+        "passageTitle": "Why Teenagers Struggle With Early School Bells",
+        "passageType": "Scientific Feature",
+        "passage": "[A] Parents and teachers frequently attribute teenage grogginess at seven in the morning to poor self-discipline or late-night gaming. Neuroscientists, however, point to a well-documented biological shift that begins at puberty. Compared with both younger children and adults, adolescents experience a 'phase delay' of roughly two hours in their circadian clock. Melatonin secretion, which typically starts around nine p.m. in pre-adolescents, does not begin until nearly eleven p.m. in most sixteen-year-olds, making an early bedtime physiologically difficult even in a completely dark room.\n\n[B] Compounding this delayed clock is a slower build-up of 'sleep pressure'—the chemical drive to sleep caused by adenosine accumulating in the brain during waking hours. Because teenagers accumulate sleep pressure more gradually across the day, they remain alert well past sunset. Yet secondary schools in many countries still ring their first bell before eight a.m., forcing students to wake during their biological night, precisely when rapid eye movement (REM) sleep—vital for memory consolidation and emotional regulation—peaks.\n\n[C] Large-scale policy experiments suggest that aligning timetables with adolescent biology pays measurable dividends. When two public high schools in Seattle pushed their start time back by fifty-five minutes—from 7:50 a.m. to 8:45 a.m.—researchers tracked students with wrist actigraphs and found a median gain of thirty-four minutes of nightly sleep. Crucially, teenagers did not simply stay up later to cancel out the extra morning rest; first-period attendance improved, median grades rose by 4.5 percent, and tardiness dropped markedly at the more economically disadvantaged campus.\n\n[D] Despite such evidence, delaying school bells remains politically contentious. District administrators warn that reorganising staggered bus fleets can add substantial fuel and driver costs, while athletic coaches worry about losing daylight for after-school practices. Working parents who depend on older siblings to supervise younger children after school also voice concerns. Still, paediatric associations argue that when chronic sleep deprivation is linked to higher accident rates and adolescent depression, logistical hurdles deserve creative scheduling rather than dismissal.",
+        "questions": [
+          {
+            "id": "ielts-2024-02-q9",
+            "number": 9,
+            "type": "true_false_ng",
+            "prompt": "Eliminating screen use before bed completely removes the circadian phase delay in sixteen-year-olds.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [A] nêu rõ sự trễ nhịp sinh học là do thay đổi sinh học ở tuổi dậy thì, khiến việc ngủ sớm \"physiologically difficult even in a completely dark room\"."
+          },
+          {
+            "id": "ielts-2024-02-q10",
+            "number": 10,
+            "type": "true_false_ng",
+            "prompt": "REM sleep plays an important role in consolidating memories and regulating emotions.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Đoạn [B] khẳng định: \"rapid eye movement (REM) sleep—vital for memory consolidation and emotional regulation—peaks.\""
+          },
+          {
+            "id": "ielts-2024-02-q11",
+            "number": 11,
+            "type": "true_false_ng",
+            "prompt": "In the Seattle study, teenagers responded to the later start time by staying awake much later at night.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [C] phủ nhận điều này: \"Crucially, teenagers did not simply stay up later to cancel out the extra morning rest\"."
+          },
+          {
+            "id": "ielts-2024-02-q12",
+            "number": 12,
+            "type": "true_false_ng",
+            "prompt": "The Seattle school district had to purchase additional buses to implement the 8:45 a.m. start time.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "NOT GIVEN",
+            "explanation": "Đoạn [D] chỉ nói chung rằng các nhà quản lý học khu lo ngại việc tổ chức lại xe buýt có thể tốn chi phí nhiên liệu và tài xế; bài đọc không hề nói học khu Seattle có phải mua thêm xe buýt hay không."
+          },
+          {
+            "id": "ielts-2024-02-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "Why do adolescents stay alert later in the evening than younger children, apart from delayed melatonin release?",
+            "options": [
+              "They produce twice as much adrenaline during school hours",
+              "Adenosine builds up more slowly in their brains during the day",
+              "They require fewer total hours of sleep than adults",
+              "Their brains stop responding to darkness after puberty"
+            ],
+            "correctAnswer": "Adenosine builds up more slowly in their brains during the day",
+            "explanation": "Đoạn [B] giải thích: \"Compounding this delayed clock is a slower build-up of 'sleep pressure'—the chemical drive to sleep caused by adenosine accumulating in the brain during waking hours.\""
+          },
+          {
+            "id": "ielts-2024-02-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "What academic result was recorded after the two Seattle high schools delayed their start times?",
+            "options": [
+              "Standardised university entrance scores doubled",
+              "Median student grades increased by 4.5 percent",
+              "Drop-out rates fell to zero across both schools",
+              "Homework completion rates rose only in science classes"
+            ],
+            "correctAnswer": "Median student grades increased by 4.5 percent",
+            "explanation": "Đoạn [C] ghi nhận: \"first-period attendance improved, median grades rose by 4.5 percent, and tardiness dropped markedly...\""
+          },
+          {
+            "id": "ielts-2024-02-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Which group worries that later school start times might interfere with childcare arrangements?",
+            "options": [
+              "Paediatric associations",
+              "Athletic coaches",
+              "Working parents",
+              "Bus drivers"
+            ],
+            "correctAnswer": "Working parents",
+            "explanation": "Đoạn [D] nêu rõ: \"Working parents who depend on older siblings to supervise younger children after school also voice concerns.\""
+          },
+          {
+            "id": "ielts-2024-02-q16",
+            "number": 16,
+            "type": "fill_blank",
+            "prompt": "Write ONE WORD ONLY from the passage. The chemical substance that creates sleep pressure as it accumulates during the day is ____.",
+            "correctAnswer": "adenosine",
+            "acceptableAnswers": ["adenosine", "Adenosine"],
+            "explanation": "Đoạn [B] ghi rõ: \"the chemical drive to sleep caused by adenosine accumulating in the brain during waking hours.\"",
+            "hint": "Tên hợp chất hóa học tích tụ trong não gây áp lực ngủ ở đoạn [B]."
+          },
+          {
+            "id": "ielts-2024-02-q17",
+            "number": 17,
+            "type": "fill_blank",
+            "prompt": "Write ONE WORD ONLY from the passage. In the Seattle trial, researchers measured students' nightly sleep using wrist ____.",
+            "correctAnswer": "actigraphs",
+            "acceptableAnswers": ["actigraphs", "Actigraphs"],
+            "explanation": "Đoạn [C] viết: \"researchers tracked students with wrist actigraphs and found a median gain of thirty-four minutes of nightly sleep.\"",
+            "hint": "Thiết bị đeo cổ tay được nhắc đến ở đoạn [C]."
+          },
+          {
+            "id": "ielts-2024-02-q18",
+            "number": 18,
+            "type": "matching",
+            "prompt": "Which paragraph discusses practical objections raised against changing school timetables?",
+            "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"],
+            "correctAnswer": "Paragraph D",
+            "explanation": "Đoạn [D] liệt kê các trở ngại thực tế như chi phí xe buýt, thời gian luyện tập thể thao buổi chiều và việc trông em nhỏ của phụ huynh đi làm."
+          }
+        ]
+      }
+    ],
+    "writingTask": {
+      "taskType": "Task 2",
+      "prompt": "Many high schools start classes before 8:00 a.m., even though scientific research suggests teenagers perform better when schools start later. Should secondary schools delay their morning start times? Give reasons for your answer and include relevant examples.",
+      "minWords": 250,
+      "suggestedTimeMinutes": 40,
+      "band8Outline": [
+        "Introduction: Paraphrase thực trạng giờ học sớm ở bậc THPT và nêu quan điểm rõ ràng (nên lùi giờ vào học muộn hơn để phù hợp sinh học).",
+        "Body 1 (Lợi ích sức khỏe & học tập): Giảm thiếu ngủ mãn tính, tăng cường giấc ngủ REM, giúp cải thiện sự tập trung, kết quả học tập và sức khỏe tinh thần.",
+        "Body 2 (Thừa nhận trở ngại & giải pháp): Khó khăn về xe buýt, lịch làm việc của phụ huynh và hoạt động ngoại khóa có thể giải quyết bằng cách đảo ca xe buýt giữa tiểu học và trung học.",
+        "Conclusion: Tóm lược lại lợi ích dài hạn đối với sức khỏe cộng đồng và chất lượng giáo dục vượt trội so với chi phí điều chỉnh ban đầu."
+      ],
+      "keyVocabulary": [
+        { "term": "circadian phase delay", "meaning": "sự trễ pha nhịp sinh học" },
+        { "term": "chronic sleep deprivation", "meaning": "thiếu ngủ mãn tính" },
+        { "term": "cognitive performance", "meaning": "hiệu suất nhận thức" },
+        { "term": "logistical feasibility", "meaning": "tính khả thi về hậu cần" },
+        { "term": "staggered schedules", "meaning": "lịch trình lệch giờ / chia ca" }
+      ],
+      "sampleParagraph": "Delaying secondary school start times to at least 8:30 a.m. is a pragmatic, evidence-based reform that prioritises student wellbeing over outdated administrative habits. Because puberty naturally shifts melatonin secretion later into the night, early morning bells systematically deprive teenagers of restorative sleep, undermining attention spans and emotional stability. While critics rightly point to bus routing expenses and parents' commuting routines, many districts have resolved these issues by reversing start times so that younger children—who wake naturally earlier—ride the first bus wave. Ultimately, adapting institutional timetables to human biology yields lasting gains in both academic achievement and adolescent mental health."
+    }
+  },
+  {
+    "id": "ielts-2024-03",
+    "examType": "ielts",
+    "track": "academic",
+    "year": 2024,
+    "testNumber": 3,
+    "code": "IELTS-2024-T03",
+    "title": "Đề luyện IELTS Academic 2024 — Test 03",
+    "subtitle": "Mô phỏng sinh học (Biomimicry) trong kiến trúc bền vững",
+    "theme": "Biomimicry in Sustainable Architecture",
+    "difficulty": "Nâng cao",
+    "targetScore": "Band 7.0–8.5",
+    "durationMinutes": 30,
+    "totalQuestions": 18,
+    "listeningCount": 8,
+    "readingCount": 10,
+    "hasWritingTask": true,
+    "tags": ["Academic", "Architecture", "Biomimicry", "Sustainability"],
+    "dataFile": "/data/exams/ielts-2024.json",
+    "sections": [
+      {
+        "id": "ielts-2024-03-s1",
+        "skill": "listening",
+        "partLabel": "Listening Part 1: Everyday Dialogue",
+        "title": "Registering for a Sustainable Design Workshop",
+        "instructions": "Listen to a telephone inquiry between an architect and an event organiser about a biomimicry design workshop. Answer questions 1 to 4.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Organiser",
+            "gender": "male",
+            "text": "GreenForm Institute, Martin speaking. How may I assist you?"
+          },
+          {
+            "speaker": "Priya",
+            "gender": "female",
+            "text": "Hi Martin. I'm calling to register for the Bio-Inspired Facades weekend workshop in Bristol next month. Is the early-bird fee still available?"
+          },
+          {
+            "speaker": "Organiser",
+            "gender": "male",
+            "text": "The early-bird deadline actually closed yesterday, so registration is now one hundred and ninety-five pounds. However, if you're a member of the Royal Architects Guild, we take thirty pounds off."
+          },
+          {
+            "speaker": "Priya",
+            "gender": "female",
+            "text": "Oh, brilliant—I renewed my guild membership in January. Will the practical modelling session take place at the Clifton Studio as advertised?"
+          },
+          {
+            "speaker": "Organiser",
+            "gender": "male",
+            "text": "We had to relocate because the laser cutters there are being serviced. Both days will now run at the Harbourside Pavilion instead."
+          },
+          {
+            "speaker": "Priya",
+            "gender": "female",
+            "text": "Got it. Do participants need to bring laptops with CAD software pre-installed?"
+          },
+          {
+            "speaker": "Organiser",
+            "gender": "male",
+            "text": "Workstations are provided on site, so leave heavy laptops at home. All we ask you to bring is a sketchbook and a reusable mug for the refreshment breaks."
+          },
+          {
+            "speaker": "Priya",
+            "gender": "female",
+            "text": "Lovely. Let's get my details down under Priya Natarajan."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2024-03-q1",
+            "number": 1,
+            "type": "fill_blank",
+            "prompt": "Write ONE NUMBER ONLY. How much will Priya pay in pounds after her guild member discount? £____",
+            "correctAnswer": "165",
+            "acceptableAnswers": ["165", "£165", "one hundred and sixty-five"],
+            "explanation": "Phí tiêu chuẩn là £195 (hết hạn early-bird hôm qua), thành viên Royal Architects Guild được giảm £30: 195 - 30 = £165.",
+            "hint": "Tính toán số tiền sau khi trừ mức giảm £30 từ phí £195."
+          },
+          {
+            "id": "ielts-2024-03-q2",
+            "number": 2,
+            "type": "fill_blank",
+            "prompt": "Write NO MORE THAN TWO WORDS. What is the new venue for the workshop?",
+            "correctAnswer": "Harbourside Pavilion",
+            "acceptableAnswers": ["Harbourside Pavilion", "harbourside pavilion", "the Harbourside Pavilion"],
+            "explanation": "Martin thông báo chuyển địa điểm từ Clifton Studio sang địa điểm mới: \"Both days will now run at the Harbourside Pavilion instead.\"",
+            "hint": "Địa điểm mới thay thế cho Clifton Studio."
+          },
+          {
+            "id": "ielts-2024-03-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Why was the workshop moved away from the Clifton Studio?",
+            "options": [
+              "More participants registered than expected",
+              "The building's heating system failed",
+              "The laser cutters were undergoing maintenance",
+              "The studio was double-booked for an exhibition"
+            ],
+            "correctAnswer": "The laser cutters were undergoing maintenance",
+            "explanation": "Martin giải thích: \"We had to relocate because the laser cutters there are being serviced.\""
+          },
+          {
+            "id": "ielts-2024-03-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "What are attendees asked to bring with them to the workshop?",
+            "options": [
+              "A personal laptop with CAD software",
+              "Safety goggles and cutting blades",
+              "A sketchbook and a reusable mug",
+              "Printed blueprints of a past project"
+            ],
+            "correctAnswer": "A sketchbook and a reusable mug",
+            "explanation": "Martin nói: \"leave heavy laptops at home. All we ask you to bring is a sketchbook and a reusable mug for the refreshment breaks.\""
+          }
+        ]
+      },
+      {
+        "id": "ielts-2024-03-s2",
+        "skill": "listening",
+        "partLabel": "Listening Part 4: Lecture / Briefing",
+        "title": "Passive Cooling Inspired by Termite Mounds",
+        "instructions": "Listen to an architectural engineering lecture about passive climate control in modern buildings. Answer questions 5 to 8.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Lecturer",
+            "gender": "female",
+            "text": "Air conditioning currently accounts for nearly a fifth of electricity consumed in commercial buildings worldwide, a figure projected to triple by 2050. To curb this demand, architects are studying organisms that regulate heat without mechanical power."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "female",
+            "text": "One famous precedent is the Eastgate Centre in Harare, Zimbabwe, designed by Mick Pearce. Inspired by Macrotermes termite mounds—which cultivate temperature-sensitive fungi inside porous earth chimneys—the complex relies on thermal mass and controlled airflow rather than conventional chillers."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "female",
+            "text": "During hot afternoons, dense concrete floor slabs absorb excess heat generated by occupants and computers. At night, low-energy fans draw cool outdoor air through hollow spaces beneath the floors, flushing stored warmth out through rooftop stacks."
+          },
+          {
+            "speaker": "Lecturer",
+            "gender": "female",
+            "text": "As a result, Eastgate uses roughly thirty-five percent less energy than comparable air-conditioned offices in Harare and saved three and a half million dollars upfront by eliminating heavy cooling machinery. Crucially, however, this strategy excels in dry climates with wide day-to-night temperature swings, and performs less effectively in humid coastal cities."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2024-03-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "What biological purpose do the porous earth chimneys in Macrotermes termite mounds serve?",
+            "options": [
+              "They store rainwater during dry seasons",
+              "They maintain stable temperatures for growing fungi",
+              "They deter subterranean predators from entering the nest",
+              "They trap sunlight to warm larvae overnight"
+            ],
+            "correctAnswer": "They maintain stable temperatures for growing fungi",
+            "explanation": "Bài giảng nêu: \"Macrotermes termite mounds—which cultivate temperature-sensitive fungi inside porous earth chimneys\"."
+          },
+          {
+            "id": "ielts-2024-03-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "Under what climatic condition is Eastgate's passive cooling design LESS effective?",
+            "options": [
+              "High-altitude plateaus with dry winters",
+              "Desert regions with cold nights",
+              "Humid cities located near the coast",
+              "Temperate cities with frequent wind"
+            ],
+            "correctAnswer": "Humid cities located near the coast",
+            "explanation": "Giảng viên lưu ý ở cuối bài: \"this strategy excels in dry climates with wide day-to-night temperature swings, and performs less effectively in humid coastal cities.\""
+          },
+          {
+            "id": "ielts-2024-03-q7",
+            "number": 7,
+            "type": "fill_blank",
+            "prompt": "Write ONE WORD ONLY. During warm afternoons, dense ____ floor slabs absorb internal heat inside the Eastgate Centre.",
+            "correctAnswer": "concrete",
+            "acceptableAnswers": ["concrete", "Concrete"],
+            "explanation": "Bài giảng nói rõ: \"During hot afternoons, dense concrete floor slabs absorb excess heat generated by occupants and computers.\"",
+            "hint": "Vật liệu cấu tạo tấm sàn hấp thụ nhiệt."
+          },
+          {
+            "id": "ielts-2024-03-q8",
+            "number": 8,
+            "type": "fill_blank",
+            "prompt": "Write ONE NUMBER ONLY. The Eastgate Centre consumes approximately ____ percent less energy than comparable conventional offices in Harare.",
+            "correctAnswer": "35",
+            "acceptableAnswers": ["35", "thirty-five", "thirty five"],
+            "explanation": "Giảng viên nêu: \"Eastgate uses roughly thirty-five percent less energy than comparable air-conditioned offices in Harare\".",
+            "hint": "Phần trăm năng lượng tiết kiệm được so với các tòa nhà văn phòng có điều hòa."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2024-03-s3",
+        "skill": "reading",
+        "partLabel": "Reading Passage",
+        "title": "From Sea Sponges to Skyscrapers: The Limits and Promise of Biomimicry",
+        "instructions": "Read the passage carefully and answer questions 9 to 18.",
+        "passageTitle": "From Sea Sponges to Skyscrapers: The Limits and Promise of Biomimicry",
+        "passageType": "Academic Journal Essay",
+        "passage": "[A] Biomimicry—the practice of emulating biological strategies to solve engineering challenges—is often confused with biomorphism, the superficial copying of organic curves for aesthetic appeal. A building shaped like a seashell may photograph dramatically yet waste enormous amounts of steel and energy. True architectural biomimicry asks not what nature looks like, but how it functions under strict resource constraints: organisms must manufacture structural materials at ambient temperatures using locally available elements, and every by-product re-enters an ecological cycle.\n\n[B] Structural engineers have drawn particularly fruitful lessons from Euplectella aspergillum, a deep-sea glass sponge known as Venus' flower basket. Despite being composed of brittle silica, its cylindrical lattice skeleton withstands crushing ocean currents through a hierarchy of diagonal bracing and concentric rings. Researchers at Harvard demonstrated that translating this diagonal grid into bridge trusses and skyscraper cores improves buckling resistance by more than twenty percent without adding extra material mass, echoing the diagonal steel exoskeleton seen in London's iconic Gherkin tower.\n\n[C] Equally promising is the emergence of responsive building envelopes modeled on pine cones. Because pine cone scales consist of two woody layers that expand at different rates when absorbing moisture, mature cones open in dry air and close tightly in rain without expending metabolic energy. Architects in Stuttgart have fabricated laminated timber facade panels using this identical hygroscopic principle, allowing pavilions to self-ventilate in humid weather with zero electrical motors, sensors, or wiring.\n\n[D] Critics nonetheless caution against treating evolution as an infallible blueprint. Biological structures evolve through historical compromises rather than optimal engineering: a tree trunk is over-engineered to survive unpredictable storms, whereas human builders face tight budget ceilings, fire codes, and standardised supply chains. Furthermore, scaling microscopic biological mechanisms up to fifty-storey towers frequently fails because physical forces such as gravity and wind shear behave differently at macro scales. Biomimicry therefore works best not as literal imitation, but as a conceptual springboard paired with rigorous structural testing.",
+        "questions": [
+          {
+            "id": "ielts-2024-03-q9",
+            "number": 9,
+            "type": "true_false_ng",
+            "prompt": "Biomorphism and biomimicry both focus primarily on how natural systems conserve energy and materials.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [A] phân biệt rõ: biomorphism chỉ là \"the superficial copying of organic curves for aesthetic appeal\" và có thể lãng phí thép và năng lượng, trái ngược với biomimicry chú trọng vào cách tự nhiên vận hành."
+          },
+          {
+            "id": "ielts-2024-03-q10",
+            "number": 10,
+            "type": "true_false_ng",
+            "prompt": "The skeleton of Venus' flower basket is made of silica, which is normally a fragile substance.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Đoạn [B] xác nhận: \"Despite being composed of brittle silica, its cylindrical lattice skeleton withstands crushing ocean currents...\" ('brittle' đồng nghĩa với 'fragile')."
+          },
+          {
+            "id": "ielts-2024-03-q11",
+            "number": 11,
+            "type": "true_false_ng",
+            "prompt": "The laminated timber panels developed in Stuttgart are already widely used in residential apartment blocks across Germany.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "NOT GIVEN",
+            "explanation": "Đoạn [C] chỉ nói các kiến trúc sư ở Stuttgart đã chế tạo tấm mặt dựng cho các \"pavilions\", không đề cập liệu chúng đã được dùng rộng rãi trong chung cư khắp nước Đức hay chưa."
+          },
+          {
+            "id": "ielts-2024-03-q12",
+            "number": 12,
+            "type": "true_false_ng",
+            "prompt": "Biological structures always represent the most cost-effective solution for human engineering projects.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [D] bác bỏ điều này: \"Biological structures evolve through historical compromises rather than optimal engineering... whereas human builders face tight budget ceilings\"."
+          },
+          {
+            "id": "ielts-2024-03-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "What benefit did Harvard researchers achieve by applying the glass sponge's diagonal grid to engineered structures?",
+            "options": [
+              "A twenty percent reduction in construction time",
+              "Over twenty percent greater resistance to buckling using the same mass",
+              "Complete protection against saltwater corrosion",
+              "The ability to replace steel entirely with silica glass"
+            ],
+            "correctAnswer": "Over twenty percent greater resistance to buckling using the same mass",
+            "explanation": "Đoạn [B] nêu rõ: \"improves buckling resistance by more than twenty percent without adding extra material mass\"."
+          },
+          {
+            "id": "ielts-2024-03-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "What causes pine cone scales to open and close automatically?",
+            "options": [
+              "Tiny muscles triggered by rising daytime temperatures",
+              "Two wood layers that swell at unequal rates when damp",
+              "Chemical signals released by nearby trees",
+              "Electrical charges built up by wind friction"
+            ],
+            "correctAnswer": "Two wood layers that swell at unequal rates when damp",
+            "explanation": "Đoạn [C] giải thích: \"pine cone scales consist of two woody layers that expand at different rates when absorbing moisture\"."
+          },
+          {
+            "id": "ielts-2024-03-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Why does scaling microscopic biological mechanisms up to tall buildings often fail?",
+            "options": [
+              "Microscopic organisms cannot survive inside urban pollution",
+              "Building regulations ban organic designs above ten storeys",
+              "Physical forces like gravity and wind shear act differently at large scales",
+              "Modern software cannot simulate natural geometric patterns"
+            ],
+            "correctAnswer": "Physical forces like gravity and wind shear act differently at large scales",
+            "explanation": "Đoạn [D] viết: \"scaling microscopic biological mechanisms up to fifty-storey towers frequently fails because physical forces such as gravity and wind shear behave differently at macro scales.\""
+          },
+          {
+            "id": "ielts-2024-03-q16",
+            "number": 16,
+            "type": "fill_blank",
+            "prompt": "Write ONE WORD ONLY from the passage. The Stuttgart timber facades operate without motors or wiring by relying on a ____ principle.",
+            "correctAnswer": "hygroscopic",
+            "acceptableAnswers": ["hygroscopic", "Hygroscopic"],
+            "explanation": "Đoạn [C] nêu: \"Architects in Stuttgart have fabricated laminated timber facade panels using this identical hygroscopic principle\".",
+            "hint": "Tính từ chỉ nguyên lý hút ẩm/giãn nở theo độ ẩm ở đoạn [C]."
+          },
+          {
+            "id": "ielts-2024-03-q17",
+            "number": 17,
+            "type": "fill_blank",
+            "prompt": "Write ONE WORD ONLY from the passage. According to paragraph D, biomimicry is most effective when used as a conceptual ____ combined with structural testing.",
+            "correctAnswer": "springboard",
+            "acceptableAnswers": ["springboard", "Springboard"],
+            "explanation": "Câu cuối đoạn [D] ghi: \"Biomimicry therefore works best not as literal imitation, but as a conceptual springboard paired with rigorous structural testing.\"",
+            "hint": "Danh từ đứng ngay sau từ 'conceptual' ở câu cuối đoạn [D]."
+          },
+          {
+            "id": "ielts-2024-03-q18",
+            "number": 18,
+            "type": "matching",
+            "prompt": "Which paragraph distinguishes genuine functional biomimicry from merely copying natural appearances?",
+            "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"],
+            "correctAnswer": "Paragraph A",
+            "explanation": "Đoạn [A] mở đầu bằng việc phân biệt biomimicry với biomorphism (sao chép bề ngoài các đường cong hữu cơ để trang trí)."
+          }
+        ]
+      }
+    ],
+    "writingTask": {
+      "taskType": "Task 2",
+      "prompt": "As urban populations expand, cities face intense pressure to construct new buildings while simultaneously cutting carbon emissions. To what extent can innovative architectural design solve this environmental challenge?",
+      "minWords": 250,
+      "suggestedTimeMinutes": 40,
+      "band8Outline": [
+        "Introduction: Paraphrase mâu thuẫn giữa đô thị hóa và cắt giảm khí thải carbon; nêu luận điểm (kiến trúc sáng tạo đóng vai trò then chốt nhưng cần song hành với quy hoạch và chính sách).",
+        "Body 1 (Đóng góp của thiết kế kiến trúc đổi mới): Vật liệu ít carbon (gỗ kỹ thuật), làm mát thụ động kiểu mô phỏng sinh học giảm mạnh năng lượng vận hành.",
+        "Body 2 (Giới hạn nếu chỉ dựa vào thiết kế công trình mới): Phần lớn nhà ở hiện hữu đã xây từ lâu cần cải tạo; giao thông đô thị và lưới điện sạch cũng quyết định tổng phát thải.",
+        "Conclusion: Khẳng định thiết kế đột phá là trụ cột không thể thiếu, nhưng hiệu quả tối đa chỉ đạt được khi kết hợp cải tạo công trình cũ và quy chuẩn xây dựng xanh bắt buộc."
+      ],
+      "keyVocabulary": [
+        { "term": "embodied carbon", "meaning": "lượng carbon phát thải trong quá trình sản xuất và xây dựng" },
+        { "term": "passive thermoregulation", "meaning": "điều hòa nhiệt thụ động" },
+        { "term": "retrofitting existing stock", "meaning": "cải tạo các công trình hiện hữu" },
+        { "term": "energy-intensive materials", "meaning": "vật liệu tiêu tốn nhiều năng lượng sản xuất" },
+        { "term": "regulatory mandate", "meaning": "quy định bắt buộc từ cơ quan quản lý" }
+      ],
+      "sampleParagraph": "Innovative architecture can substantially lower the ecological footprint of growing cities, yet it cannot resolve the urban carbon crisis in isolation. Bio-inspired ventilation systems, cross-laminated timber structures, and solar-reactive facades drastically cut both embodied carbon during construction and operational electricity demand over a building's lifespan. Nevertheless, newly erected towers represent only a small fraction of any metropolis; most urban emissions originate from poorly insulated older buildings and car-dependent sprawl. Consequently, architectural ingenuity achieves its full environmental potential only when paired with large-scale retrofitting programmes, dense public transit networks, and stringent green building codes."
+    }
+  },
+  {
+    "id": "ielts-2024-04",
+    "examType": "ielts",
+    "track": "general",
+    "year": 2024,
+    "testNumber": 4,
+    "code": "IELTS-2024-T04",
+    "title": "Đề luyện IELTS General 2024 — Test 04",
+    "subtitle": "Giấy phép đi bộ đường dài ở vườn quốc gia & An toàn dã ngoại",
+    "theme": "National Park Trail Permits & Outdoor Safety",
+    "difficulty": "Cơ bản",
+    "targetScore": "Band 5.5–7.0",
+    "durationMinutes": 30,
+    "totalQuestions": 18,
+    "listeningCount": 8,
+    "readingCount": 10,
+    "hasWritingTask": true,
+    "tags": ["General Training", "Outdoor Safety", "National Parks", "Permits"],
+    "dataFile": "/data/exams/ielts-2024.json",
+    "sections": [
+      {
+        "id": "ielts-2024-04-s1",
+        "skill": "listening",
+        "partLabel": "Listening Part 1: Everyday Dialogue",
+        "title": "Applying for an Overnight Hiking Permit",
+        "instructions": "Listen to a conversation between a hiker and a park ranger at a visitor centre. Answer questions 1 to 4.",
+        "accent": "en-AU",
+        "audioScript": [
+          {
+            "speaker": "Ranger",
+            "gender": "male",
+            "text": "Morning! Welcome to Cradle Ridge Visitor Centre. Are you heading out on a day walk or staying overnight?"
+          },
+          {
+            "speaker": "Sophie",
+            "gender": "female",
+            "text": "Hi there. My partner and I want to hike the Silver Falls loop and camp overnight this Friday. Do we need a permit?"
+          },
+          {
+            "speaker": "Ranger",
+            "gender": "male",
+            "text": "Yes, overnight camping requires a permit to protect the alpine moss. Let me check Friday's quota—looks like there are four tent platforms still free at Eagle Tarn."
+          },
+          {
+            "speaker": "Sophie",
+            "gender": "female",
+            "text": "Oh, great! We'll take one platform. How much is the camping fee?"
+          },
+          {
+            "speaker": "Ranger",
+            "gender": "male",
+            "text": "It's twenty-four dollars per platform for up to two people, plus a refundable ten-dollar deposit if you hire a personal locator beacon."
+          },
+          {
+            "speaker": "Sophie",
+            "gender": "female",
+            "text": "We brought our own beacon, thanks. Can we light a small campfire at the campsite to cook dinner?"
+          },
+          {
+            "speaker": "Ranger",
+            "gender": "male",
+            "text": "Open fires are strictly banned year-round across the park, so you must use a portable gas stove. Also, please leave your vehicle registration plate number on this form before you head off."
+          },
+          {
+            "speaker": "Sophie",
+            "gender": "female",
+            "text": "No problem—we packed a gas stove. I'll fill out the car details right now."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2024-04-q1",
+            "number": 1,
+            "type": "fill_blank",
+            "prompt": "Write ONE NUMBER ONLY. How much does one overnight tent platform cost (in dollars)? $____",
+            "correctAnswer": "24",
+            "acceptableAnswers": ["24", "$24", "twenty-four", "twenty four"],
+            "explanation": "Kiểm lâm nói: \"It's twenty-four dollars per platform for up to two people\" (khoản $10 là tiền đặt cọc thiết bị định vị mà Sophie không thuê).",
+            "hint": "Nghe mức phí thuê một sàn dựng lều qua đêm."
+          },
+          {
+            "id": "ielts-2024-04-q2",
+            "number": 2,
+            "type": "fill_blank",
+            "prompt": "Write NO MORE THAN TWO WORDS. What is the name of the campsite where four tent platforms are still available?",
+            "correctAnswer": "Eagle Tarn",
+            "acceptableAnswers": ["Eagle Tarn", "eagle tarn"],
+            "explanation": "Kiểm lâm kiểm tra hạn mức và nói: \"there are four tent platforms still free at Eagle Tarn.\"",
+            "hint": "Tên khu cắm trại vẫn còn 4 vị trí trống."
+          },
+          {
+            "id": "ielts-2024-04-q3",
+            "number": 3,
+            "type": "multiple_choice",
+            "prompt": "Why does the park require a permit for overnight camping?",
+            "options": [
+              "To pay for trail bridge repairs",
+              "To protect fragile alpine moss",
+              "To prevent hikers from getting lost in fog",
+              "To reserve parking spaces at the visitor centre"
+            ],
+            "correctAnswer": "To protect fragile alpine moss",
+            "explanation": "Kiểm lâm giải thích: \"overnight camping requires a permit to protect the alpine moss.\""
+          },
+          {
+            "id": "ielts-2024-04-q4",
+            "number": 4,
+            "type": "multiple_choice",
+            "prompt": "What rule applies to cooking at the campsite?",
+            "options": [
+              "Campfires are allowed only inside stone rings",
+              "Hikers must use a portable gas stove instead of open fires",
+              "Cooking is prohibited after 8:00 p.m.",
+              "All hot meals must be prepared at the visitor centre"
+            ],
+            "correctAnswer": "Hikers must use a portable gas stove instead of open fires",
+            "explanation": "Kiểm lâm nhấn mạnh: \"Open fires are strictly banned year-round across the park, so you must use a portable gas stove.\""
+          }
+        ]
+      },
+      {
+        "id": "ielts-2024-04-s2",
+        "skill": "listening",
+        "partLabel": "Listening Part 4: Lecture / Briefing",
+        "title": "Pre-Hike Mountain Weather & Safety Briefing",
+        "instructions": "Listen to a park ranger giving a safety briefing to a group of day hikers. Answer questions 5 to 8.",
+        "accent": "en-GB",
+        "audioScript": [
+          {
+            "speaker": "Ranger",
+            "gender": "female",
+            "text": "Good morning everyone, and welcome to the Summit Ridge guided walk. Before we set off, please take two minutes to check your packs against our mountain safety checklist."
+          },
+          {
+            "speaker": "Ranger",
+            "gender": "female",
+            "text": "Even though the car park is sunny and mild right now, temperatures drop by roughly six degrees for every thousand metres we climb. Never wear cotton jeans or hoodies on exposed ridges, because wet cotton draws heat away from your body rapidly and increases the risk of hypothermia."
+          },
+          {
+            "speaker": "Ranger",
+            "gender": "female",
+            "text": "Each walker should carry at least two litres of drinking water, since streams near the summit are seasonal and may be dry. Remember also that mobile phone coverage disappears completely beyond the timberline, so do not rely on online map apps alone."
+          },
+          {
+            "speaker": "Ranger",
+            "gender": "female",
+            "text": "Finally, if mist rolls in and visibility falls, stay strictly on the gravel track and follow the orange reflective poles placed every fifty metres. If anyone feels dizzy or develops a blister, alert the sweep guide at the back of the group immediately rather than pushing on in silence."
+          }
+        ],
+        "questions": [
+          {
+            "id": "ielts-2024-04-q5",
+            "number": 5,
+            "type": "multiple_choice",
+            "prompt": "Why does the ranger warn walkers NOT to wear cotton clothing?",
+            "options": [
+              "Cotton tears easily on sharp mountain rocks",
+              "Wet cotton cools the body quickly and raises hypothermia risk",
+              "Cotton fabric attracts biting insects near streams",
+              "Cotton is too heavy to pack inside a daypack"
+            ],
+            "correctAnswer": "Wet cotton cools the body quickly and raises hypothermia risk",
+            "explanation": "Kiểm lâm cảnh báo: \"Never wear cotton jeans or hoodies on exposed ridges, because wet cotton draws heat away from your body rapidly and increases the risk of hypothermia.\""
+          },
+          {
+            "id": "ielts-2024-04-q6",
+            "number": 6,
+            "type": "multiple_choice",
+            "prompt": "What should a hiker do if they start feeling unwell during the walk?",
+            "options": [
+              "Call emergency services on their mobile phone",
+              "Turn around alone and return to the car park",
+              "Notify the sweep guide at the rear of the group right away",
+              "Wait beside an orange pole until the mist clears"
+            ],
+            "correctAnswer": "Notify the sweep guide at the rear of the group right away",
+            "explanation": "Cuối bài hướng dẫn, kiểm lâm dặn: \"If anyone feels dizzy or develops a blister, alert the sweep guide at the back of the group immediately rather than pushing on in silence.\""
+          },
+          {
+            "id": "ielts-2024-04-q7",
+            "number": 7,
+            "type": "fill_blank",
+            "prompt": "Write ONE NUMBER ONLY. Each hiker is advised to carry a minimum of ____ litres of drinking water.",
+            "correctAnswer": "2",
+            "acceptableAnswers": ["2", "two"],
+            "explanation": "Kiểm lâm yêu cầu: \"Each walker should carry at least two litres of drinking water\".",
+            "hint": "Lượng nước uống tối thiểu mỗi người cần mang theo."
+          },
+          {
+            "id": "ielts-2024-04-q8",
+            "number": 8,
+            "type": "fill_blank",
+            "prompt": "Write ONE WORD ONLY. In misty conditions, hikers should follow the ____ reflective poles along the gravel track.",
+            "correctAnswer": "orange",
+            "acceptableAnswers": ["orange", "Orange"],
+            "explanation": "Bài hướng dẫn nêu: \"follow the orange reflective poles placed every fifty metres.\"",
+            "hint": "Màu sắc của các cọc phản quang dẫn đường."
+          }
+        ]
+      },
+      {
+        "id": "ielts-2024-04-s3",
+        "skill": "reading",
+        "partLabel": "Reading Passage",
+        "title": "Westland National Park: Backcountry Trail Permit Guide",
+        "instructions": "Read the park information leaflet carefully and answer questions 9 to 18.",
+        "passageTitle": "Westland National Park: Backcountry Trail Permit Guide",
+        "passageType": "Official Visitor Information Guide",
+        "passage": "[A] Westland National Park operates a seasonal permit system from 1 May to 31 October to prevent overcrowding along its three high-alpine trails: Granite Pass, Misty Gorge, and Cedar Peak. Day hikers entering Misty Gorge do not need a permit, whereas anyone camping overnight on any of the three routes—or attempting the full Cedar Peak summit walk—must hold a valid booking. Permits are released online ninety days in advance at 8:00 a.m. local time and frequently sell out within hours on holiday weekends.\n\n[B] Every overnight permit holder must sign the trailhead intention book before departure and check out upon returning. Groups are capped at six people per booking so that wildlife corridors remain undisturbed and camp kitchens do not become congested. If your party arrives more than twenty-four hours after your scheduled start date without notifying the park office, your reservation is automatically cancelled and reassigned to standby walkers at the visitor desk.\n\n[C] Preparing for sudden weather shifts is the single most effective way to avoid rescue call-outs. Even in midsummer, snow flurries can sweep across Granite Pass without warning. All backcountry walkers must pack a waterproof outer shell, a thermal base layer, a headlamp with spare batteries, and an emergency foil blanket. Rangers conduct random gear checks at the lower bridge and hold authority to refuse trail entry to inadequately equipped hikers.\n\n[D] Strict 'Leave No Trace' rules apply throughout the park. Food scraps, including apple cores and orange peels, must be carried out in sealed bags because compostable waste decays very slowly in cold alpine soil and attracts native rodents toward campsites. Washing dishes directly in lakes or streams is also forbidden; instead, collect water in a pot and scatter grey water at least fifty metres from any shoreline.",
+        "questions": [
+          {
+            "id": "ielts-2024-04-q9",
+            "number": 9,
+            "type": "true_false_ng",
+            "prompt": "Day hikers walking along Misty Gorge must book a permit ninety days in advance.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "FALSE",
+            "explanation": "Đoạn [A] ghi rõ: \"Day hikers entering Misty Gorge do not need a permit\"."
+          },
+          {
+            "id": "ielts-2024-04-q10",
+            "number": 10,
+            "type": "true_false_ng",
+            "prompt": "The maximum group size allowed on a single overnight booking is six people.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Đoạn [B] khẳng định: \"Groups are capped at six people per booking\"."
+          },
+          {
+            "id": "ielts-2024-04-q11",
+            "number": 11,
+            "type": "true_false_ng",
+            "prompt": "Hikers whose reservations are cancelled for late arrival receive a full refund.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "NOT GIVEN",
+            "explanation": "Đoạn [B] chỉ nói đặt chỗ bị hủy tự động và chuyển cho người chờ nếu đến trễ quá 24 giờ mà không báo trước, không hề đề cập đến việc hoàn tiền."
+          },
+          {
+            "id": "ielts-2024-04-q12",
+            "number": 12,
+            "type": "true_false_ng",
+            "prompt": "Park rangers are permitted to turn away hikers who do not have the required safety gear.",
+            "options": ["TRUE", "FALSE", "NOT GIVEN"],
+            "correctAnswer": "TRUE",
+            "explanation": "Đoạn [C] nêu rõ: \"Rangers conduct random gear checks at the lower bridge and hold authority to refuse trail entry to inadequately equipped hikers.\""
+          },
+          {
+            "id": "ielts-2024-04-q13",
+            "number": 13,
+            "type": "multiple_choice",
+            "prompt": "Which day walk requires a permit during the seasonal period?",
+            "options": [
+              "Misty Gorge trail",
+              "The full Cedar Peak summit walk",
+              "The lower bridge loop",
+              "Any trail walked on a weekday"
+            ],
+            "correctAnswer": "The full Cedar Peak summit walk",
+            "explanation": "Đoạn [A] nêu: \"anyone camping overnight on any of the three routes—or attempting the full Cedar Peak summit walk—must hold a valid booking.\""
+          },
+          {
+            "id": "ielts-2024-04-q14",
+            "number": 14,
+            "type": "multiple_choice",
+            "prompt": "What happens if a group arrives 30 hours late without informing the park office?",
+            "options": [
+              "They must pay a late check-in fine",
+              "They are moved to an easier route",
+              "Their permit is cancelled and given to standby hikers",
+              "They are banned from booking permits the following year"
+            ],
+            "correctAnswer": "Their permit is cancelled and given to standby hikers",
+            "explanation": "Đoạn [B] cho biết: \"If your party arrives more than twenty-four hours after your scheduled start date without notifying the park office, your reservation is automatically cancelled and reassigned to standby walkers\"."
+          },
+          {
+            "id": "ielts-2024-04-q15",
+            "number": 15,
+            "type": "multiple_choice",
+            "prompt": "Why must hikers carry fruit peels and food scraps out of the park?",
+            "options": [
+              "They release toxic chemicals into alpine streams",
+              "They decompose slowly in cold soil and draw rodents to campsites",
+              "They block drainage channels along the gravel trails",
+              "Rangers collect them at the visitor centre for composting"
+            ],
+            "correctAnswer": "They decompose slowly in cold soil and draw rodents to campsites",
+            "explanation": "Đoạn [D] giải thích: \"compostable waste decays very slowly in cold alpine soil and attracts native rodents toward campsites.\""
+          },
+          {
+            "id": "ielts-2024-04-q16",
+            "number": 16,
+            "type": "fill_blank",
+            "prompt": "Write NO MORE THAN TWO WORDS from the passage. Before starting the hike, overnight permit holders must sign the trailhead ____.",
+            "correctAnswer": "intention book",
+            "acceptableAnswers": ["intention book", "Intention book"],
+            "explanation": "Câu đầu đoạn [B] viết: \"Every overnight permit holder must sign the trailhead intention book before departure\".",
+            "hint": "Tên cuốn sổ cần ký tên ở đầu tuyến đường mòn (đoạn [B])."
+          },
+          {
+            "id": "ielts-2024-04-q17",
+            "number": 17,
+            "type": "fill_blank",
+            "prompt": "Write ONE NUMBER ONLY from the passage. Used washing water must be scattered at least ____ metres away from any lake or stream shoreline.",
+            "correctAnswer": "50",
+            "acceptableAnswers": ["50", "fifty"],
+            "explanation": "Câu cuối đoạn [D] ghi: \"scatter grey water at least fifty metres from any shoreline.\"",
+            "hint": "Khoảng cách tối thiểu tính bằng mét ở cuối đoạn [D]."
+          },
+          {
+            "id": "ielts-2024-04-q18",
+            "number": 18,
+            "type": "matching",
+            "prompt": "Which paragraph lists mandatory clothing and emergency equipment for backcountry walkers?",
+            "options": ["Paragraph A", "Paragraph B", "Paragraph C", "Paragraph D"],
+            "correctAnswer": "Paragraph C",
+            "explanation": "Đoạn [C] liệt kê trang bị bắt buộc: áo khoác chống nước, lớp giữ nhiệt, đèn pin đội đầu kèm pin dự phòng và chăn giữ nhiệt khẩn cấp."
+          }
+        ]
+      }
+    ],
+    "writingTask": {
+      "taskType": "Task 1",
+      "prompt": "You recently completed an overnight hike in a national park, but you noticed several problems with trail signposts and campsite facilities. Write a letter to the National Park Manager. In your letter: (1) explain when and where you hiked, (2) describe the problems you encountered, and (3) suggest practical improvements for future visitors.",
+      "minWords": 150,
+      "suggestedTimeMinutes": 20,
+      "band8Outline": [
+        "Salutation & Opening: Chào quản lý vườn quốc gia trang trọng ('Dear Park Manager') và nêu rõ mục đích viết thư cùng thời gian, tuyến đường vừa đi.",
+        "Body 1 (Mô tả sự cố): Nêu cụ thể vấn đề biển chỉ dẫn bị mờ/gãy tại ngã rẽ trong sương mù và vòi nước/nhà vệ sinh tại khu cắm trại bị hỏng.",
+        "Body 2 (Đề xuất cải thiện): Đề nghị thay cọc phản quang mới, bổ sung bản đồ chống nước tại trạm dừng và kiểm tra bảo trì khu cắm trại trước cuối tuần.",
+        "Closing: Thể hiện thiện chí mong vườn quốc gia duy trì chất lượng tốt và kết thư trang trọng ('Yours faithfully')."
+      ],
+      "keyVocabulary": [
+        { "term": "weathered signposts", "meaning": "biển chỉ dẫn bị phai mờ do thời tiết" },
+        { "term": "poor visibility", "meaning": "tầm nhìn kém" },
+        { "term": "trail maintenance", "meaning": "bảo trì đường mòn" },
+        { "term": "safety hazard", "meaning": "mối nguy hiểm về an toàn" },
+        { "term": "prompt attention", "meaning": "sự quan tâm xử lý kịp thời" }
+      ],
+      "sampleParagraph": "Dear Park Manager, I am writing to share constructive feedback following my overnight hike along the Granite Pass trail on 14 September. Although the alpine scenery was breathtaking, two maintenance issues posed avoidable risks for walkers. Near the upper ridge junction, the wooden directional signpost had snapped in half, leaving hikers uncertain which fork led toward Eagle Tarn when afternoon mist settled in. Furthermore, the rainwater tap beside the campsite kitchen was leaking steadily, wasting scarce drinking water. Installing high-visibility reflective markers at major junctions and scheduling weekly plumbing checks before peak weekends would greatly improve visitor safety."
+    }
+  }
+]
