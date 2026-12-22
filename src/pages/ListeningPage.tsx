@@ -19,7 +19,7 @@ import {
   Gauge,
   Calendar,
 } from 'lucide-react';
-import { DailyLesson, MonthRoadmapInfo } from '../types/dailyLS';
+import { DailyLesson, MonthRoadmapInfo, SentenceCheckResult } from '../types/dailyLS';
 import {
   addSRSItem,
   fetchDailyLessonByDay,
@@ -31,9 +31,14 @@ import {
   updateDayRecord,
 } from '../lib/dailyLSStorage';
 import { normalizeAnswer } from '../lib/answerCheck';
+import {
+  evaluateSentenceSpeakingOffline,
+  evaluateSentenceSpeakingWithGemini,
+} from '../lib/gemini';
 import { speakEnglish, stopSpeaking } from '../lib/speech';
 import { DailyAudioPlayer } from '../components/DailyAudioPlayer';
-import { VoiceRecorder } from '../components/VoiceRecorder';
+import { VoiceRecorder, VoiceRecordingResult } from '../components/VoiceRecorder';
+import { SentenceCheckBadge } from '../components/SentenceCheckBadge';
 import { useApp } from '../context/AppContext';
 
 type ListeningStep = 1 | 2 | 3 | 4 | 5;
@@ -48,7 +53,7 @@ const STEP_LABELS: Array<{ step: ListeningStep; label: string }> = [
 
 export const ListeningPage: React.FC = () => {
   const [searchParams, setSearchParams] = useSearchParams();
-  const { user, isOnline } = useApp();
+  const { user, isOnline, geminiSettings, activeGeminiModel } = useApp();
 
   const [progress, setProgress] = useState(loadDailyLSProgress);
   const initialDay = Number(searchParams.get('day')) || progress.currentDay || 1;
@@ -77,7 +82,9 @@ export const ListeningPage: React.FC = () => {
   // Step 4: Shadowing
   const [shadowIndex, setShadowIndex] = useState(0);
   const [shadowSpeed, setShadowSpeed] = useState(0.88);
-  const [shadowDoneIndices, setShadowDoneIndices] = useState<Record<number, boolean>>({});
+  const [shadowResults, setShadowResults] = useState<Record<number, SentenceCheckResult>>({});
+  const [shadowLoading, setShadowLoading] = useState<Record<number, boolean>>({});
+  const [shadowErrors, setShadowErrors] = useState<Record<number, string>>({});
 
   // Step 5: Completion
   const [sessionSaved, setSessionSaved] = useState(false);
@@ -98,7 +105,9 @@ export const ListeningPage: React.FC = () => {
     setAnswers({});
     setCompSubmitted(false);
     setShadowIndex(0);
-    setShadowDoneIndices({});
+    setShadowResults({});
+    setShadowLoading({});
+    setShadowErrors({});
     setSessionSaved(false);
     setSavedKeys({});
     setSavedCountThisSession(0);
@@ -181,6 +190,46 @@ export const ListeningPage: React.FC = () => {
     setSavedCountThisSession((c) => c + 1);
     if (user && isOnline) {
       pushDailyLSSRSToFirebase(user.id, nextItems).catch(() => {});
+    }
+  };
+
+  const handleCheckShadowing = async (
+    idx: number,
+    targetSentence: string,
+    res: VoiceRecordingResult
+  ) => {
+    setShadowLoading((prev) => ({ ...prev, [idx]: true }));
+    setShadowErrors((prev) => ({ ...prev, [idx]: '' }));
+    try {
+      if (isOnline && geminiSettings.apiKey.trim() && (res.audioBlob || res.transcript.trim())) {
+        const result = await evaluateSentenceSpeakingWithGemini({
+          apiKey: geminiSettings.apiKey,
+          model: activeGeminiModel,
+          targetSentence,
+          audioBlob: res.audioBlob,
+          audioMimeType: res.audioMimeType,
+          transcript: res.transcript,
+        });
+        setShadowResults((prev) => ({ ...prev, [idx]: result }));
+      } else {
+        const offline = evaluateSentenceSpeakingOffline({
+          targetSentence,
+          transcript: res.transcript,
+        });
+        setShadowResults((prev) => ({ ...prev, [idx]: offline }));
+      }
+    } catch (err) {
+      const offline = evaluateSentenceSpeakingOffline({
+        targetSentence,
+        transcript: res.transcript,
+      });
+      setShadowResults((prev) => ({ ...prev, [idx]: offline }));
+      setShadowErrors((prev) => ({
+        ...prev,
+        [idx]: `AI tạm thời chưa phản hồi (${err instanceof Error ? err.message : 'Lỗi mạng'}). Đã chuyển sang chấm nhanh Offline.`,
+      }));
+    } finally {
+      setShadowLoading((prev) => ({ ...prev, [idx]: false }));
     }
   };
 
@@ -828,9 +877,23 @@ export const ListeningPage: React.FC = () => {
                           Câu {shadowIndex + 1} / {lesson.listening.dialogue.length} •{' '}
                           {lesson.listening.dialogue[shadowIndex].speaker}
                         </span>
-                        {shadowDoneIndices[shadowIndex] && (
-                          <span className="inline-flex items-center gap-1 text-emerald-600 dark:text-emerald-400">
-                            <CheckCircle2 className="h-3.5 w-3.5" /> Đã nhại lại
+                        {shadowResults[shadowIndex] && (
+                          <span
+                            className={`inline-flex items-center gap-1 ${
+                              shadowResults[shadowIndex].passed
+                                ? 'text-emerald-600 dark:text-emerald-400'
+                                : 'text-rose-600 dark:text-rose-400'
+                            }`}
+                          >
+                            {shadowResults[shadowIndex].passed ? (
+                              <>
+                                <CheckCircle2 className="h-3.5 w-3.5" /> Đạt ({shadowResults[shadowIndex].score}/100)
+                              </>
+                            ) : (
+                              <>
+                                <XCircle className="h-3.5 w-3.5" /> Chưa đạt ({shadowResults[shadowIndex].score}/100)
+                              </>
+                            )}
                           </span>
                         )}
                       </div>
@@ -872,11 +935,20 @@ export const ListeningPage: React.FC = () => {
                       key={`shadow-${selectedDay}-${shadowIndex}`}
                       compact
                       expectedSentence={lesson.listening.dialogue[shadowIndex].text}
-                      buttonLabel="Ghi âm nhại lại câu này"
-                      placeholder="Bấm ghi âm và đọc lại câu trên theo đúng ngữ điệu tiếng Anh Mỹ..."
-                      onComplete={() =>
-                        setShadowDoneIndices((prev) => ({ ...prev, [shadowIndex]: true }))
+                      allowManualInput={false}
+                      buttonLabel="Nói nhại lại để AI chấm Đạt / Chưa đạt"
+                      onComplete={(res) =>
+                        handleCheckShadowing(
+                          shadowIndex,
+                          lesson.listening.dialogue[shadowIndex].text,
+                          res
+                        )
                       }
+                    />
+                    <SentenceCheckBadge
+                      loading={shadowLoading[shadowIndex]}
+                      result={shadowResults[shadowIndex]}
+                      error={shadowErrors[shadowIndex]}
                     />
 
                     {/* Sentence navigator */}
@@ -890,21 +962,26 @@ export const ListeningPage: React.FC = () => {
                         <ChevronLeft className="h-4 w-4" /> Câu trước
                       </button>
 
-                      <div className="flex gap-1">
-                        {lesson.listening.dialogue.map((_, idx) => (
-                          <button
-                            key={idx}
-                            type="button"
-                            onClick={() => setShadowIndex(idx)}
-                            className={`h-2.5 w-2.5 rounded-full transition ${
-                              idx === shadowIndex
-                                ? 'bg-violet-600 scale-125'
-                                : shadowDoneIndices[idx]
-                                  ? 'bg-emerald-500'
-                                  : 'bg-slate-300 dark:bg-slate-700'
-                            }`}
-                          />
-                        ))}
+                      <div className="flex gap-1.5">
+                        {lesson.listening.dialogue.map((_, idx) => {
+                          const r = shadowResults[idx];
+                          return (
+                            <button
+                              key={idx}
+                              type="button"
+                              onClick={() => setShadowIndex(idx)}
+                              className={`h-2.5 w-2.5 rounded-full transition ${
+                                idx === shadowIndex
+                                  ? 'bg-violet-600 scale-125'
+                                  : r?.passed
+                                    ? 'bg-emerald-500'
+                                    : r && !r.passed
+                                      ? 'bg-rose-500'
+                                      : 'bg-slate-300 dark:bg-slate-700'
+                              }`}
+                            />
+                          );
+                        })}
                       </div>
 
                       {shadowIndex < lesson.listening.dialogue.length - 1 ? (

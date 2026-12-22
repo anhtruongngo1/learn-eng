@@ -101,6 +101,16 @@ export interface SpeechDeliveryMetrics {
   expectedMatchRatio?: number; // 0..1 when comparing against target sentence
 }
 
+export interface SentenceCheckResult {
+  passed: boolean;
+  score: number; // 0..100
+  source: 'gemini_audio' | 'offline';
+  heardText: string;
+  missingOrWrongWords: string[];
+  pronunciationTipsVi: string[];
+  verdictVi: string;
+}
+
 export interface SpeakingFeedbackResult {
   source: 'gemini' | 'offline_heuristic';
   overallScore: number; // 0..100

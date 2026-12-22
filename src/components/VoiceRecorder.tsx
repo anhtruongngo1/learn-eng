@@ -39,6 +39,8 @@ declare global {
 export interface VoiceRecordingResult {
   transcript: string;
   audioUrl: string | null;
+  audioBlob: Blob | null;
+  audioMimeType: string | null;
   metrics: SpeechDeliveryMetrics;
 }
 
@@ -83,6 +85,8 @@ export const VoiceRecorder: React.FC<VoiceRecorderProps> = ({
   const [transcript, setTranscript] = useState('');
   const [interimText, setInterimText] = useState('');
   const [audioUrl, setAudioUrl] = useState<string | null>(null);
+  const [audioBlob, setAudioBlob] = useState<Blob | null>(null);
+  const [audioMimeType, setAudioMimeType] = useState<string | null>(null);
   const [micError, setMicError] = useState('');
   const [bars, setBars] = useState<number[]>([18, 28, 22, 34, 24, 30, 20, 26, 18, 24, 20, 16]);
   const [lastMetrics, setLastMetrics] = useState<SpeechDeliveryMetrics | null>(null);
@@ -190,27 +194,42 @@ export const VoiceRecorder: React.FC<VoiceRecorderProps> = ({
         updateBars();
       }
 
-      // Setup MediaRecorder for real voice playback
+      // Setup MediaRecorder for real voice playback & AI audio evaluation
       if (typeof MediaRecorder !== 'undefined') {
-        const recorder = new MediaRecorder(stream);
+        const preferredTypes = ['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4', 'audio/ogg'];
+        const chosenType = preferredTypes.find(
+          (t) => typeof MediaRecorder.isTypeSupported === 'function' && MediaRecorder.isTypeSupported(t)
+        );
+        const recorder = chosenType
+          ? new MediaRecorder(stream, { mimeType: chosenType })
+          : new MediaRecorder(stream);
         mediaRecorderRef.current = recorder;
         recorder.ondataavailable = (ev) => {
           if (ev.data && ev.data.size > 0) audioChunksRef.current.push(ev.data);
         };
         recorder.onstop = () => {
-          const blob = new Blob(audioChunksRef.current, { type: recorder.mimeType || 'audio/webm' });
+          const mime = (recorder.mimeType || chosenType || 'audio/webm').split(';')[0];
+          const blob = new Blob(audioChunksRef.current, { type: mime });
           if (blob.size > 0) {
             const url = URL.createObjectURL(blob);
             setAudioUrl((prev) => {
               if (prev) URL.revokeObjectURL(prev);
               return url;
             });
+            setAudioBlob(blob);
+            setAudioMimeType(mime);
             const dur = Math.max(1, Math.round((Date.now() - startTimeRef.current) / 1000));
             const spokenText = (finalTranscriptRef.current || '').trim();
             const metrics = buildMetrics(spokenText, dur);
             setLastMetrics(metrics);
             if (!submitLabel) {
-              onComplete({ transcript: spokenText, audioUrl: url, metrics });
+              onComplete({
+                transcript: spokenText,
+                audioUrl: url,
+                audioBlob: blob,
+                audioMimeType: mime,
+                metrics,
+              });
             }
           }
         };
@@ -291,7 +310,13 @@ export const VoiceRecorder: React.FC<VoiceRecorderProps> = ({
       const metrics = buildMetrics(combined, dur);
       setLastMetrics(metrics);
       if (!submitLabel) {
-        onComplete({ transcript: combined, audioUrl, metrics });
+        onComplete({
+          transcript: combined,
+          audioUrl,
+          audioBlob,
+          audioMimeType,
+          metrics,
+        });
       }
     }
     cleanupStreams();
@@ -304,6 +329,8 @@ export const VoiceRecorder: React.FC<VoiceRecorderProps> = ({
     setLastMetrics(null);
     setElapsedSec(0);
     setMicError('');
+    setAudioBlob(null);
+    setAudioMimeType(null);
     if (audioUrl) {
       URL.revokeObjectURL(audioUrl);
       setAudioUrl(null);
@@ -316,7 +343,7 @@ export const VoiceRecorder: React.FC<VoiceRecorderProps> = ({
     const dur = Math.max(elapsedSec || 1, Math.round((clean.split(/\s+/).length / 110) * 60));
     const metrics = lastMetrics && lastMetrics.wordCount > 0 ? { ...lastMetrics, wordCount: clean.split(/\s+/).length } : buildMetrics(clean, dur);
     setLastMetrics(metrics);
-    onComplete({ transcript: clean, audioUrl, metrics });
+    onComplete({ transcript: clean, audioUrl, audioBlob, audioMimeType, metrics });
   };
 
   const displayTranscript = interimText ? `${transcript} ${interimText}`.trim() : transcript;

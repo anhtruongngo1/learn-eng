@@ -3,6 +3,7 @@ import { VocabWord } from '../data/vocabTopics';
 import {
   ConversationMessage,
   ConversationScenario,
+  SentenceCheckResult,
   SpeakingFeedbackResult,
   SpeechDeliveryMetrics,
 } from '../types/dailyLS';
@@ -1164,5 +1165,163 @@ Trả về DUY NHẤT 1 JSON hợp lệ:
     summaryVi: parsed.summaryVi || 'Bạn đã hoàn thành tốt đoạn hội thoại!',
     grammarMistakes: Array.isArray(parsed.grammarMistakes) ? parsed.grammarMistakes : [],
     naturalUpgrades: Array.isArray(parsed.naturalUpgrades) ? parsed.naturalUpgrades : [],
+  };
+}
+
+function blobToBase64(blob: Blob): Promise<string> {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onloadend = () => {
+      const res = typeof reader.result === 'string' ? reader.result : '';
+      const commaIdx = res.indexOf(',');
+      resolve(commaIdx >= 0 ? res.slice(commaIdx + 1) : res);
+    };
+    reader.onerror = () => reject(new Error('Không thể đọc dữ liệu âm thanh vừa ghi.'));
+    reader.readAsDataURL(blob);
+  });
+}
+
+export function evaluateSentenceSpeakingOffline(params: {
+  targetSentence: string;
+  transcript: string;
+}): SentenceCheckResult {
+  const cleanWords = (s: string) =>
+    s
+      .toLowerCase()
+      .replace(/[^a-z0-9'\s]/g, ' ')
+      .split(/\s+/)
+      .filter(Boolean);
+
+  const targetWords = cleanWords(params.targetSentence);
+  const spokenWords = cleanWords(params.transcript);
+  const spokenSet = new Set(spokenWords);
+
+  if (spokenWords.length === 0) {
+    return {
+      passed: false,
+      score: 0,
+      source: 'offline',
+      heardText: '',
+      missingOrWrongWords: targetWords,
+      pronunciationTipsVi: [
+        'Trình duyệt chưa nhận diện được giọng nói (hoặc bạn chưa bật Gemini API Key để AI nghe trực tiếp file ghi âm). Hãy nói to, rõ hơn gần micro rồi thử lại.',
+      ],
+      verdictVi: 'Chưa đạt — chưa nhận được lời nói rõ ràng.',
+    };
+  }
+
+  const missing: string[] = [];
+  let matched = 0;
+  for (const w of targetWords) {
+    if (spokenSet.has(w)) matched += 1;
+    else if (!missing.includes(w)) missing.push(w);
+  }
+
+  const score = targetWords.length > 0 ? Math.round((matched / targetWords.length) * 100) : 0;
+  const passed = score >= 75;
+
+  return {
+    passed,
+    score,
+    source: 'offline',
+    heardText: params.transcript.trim(),
+    missingOrWrongWords: missing,
+    pronunciationTipsVi: passed
+      ? [
+          'Bạn đã đọc khớp hầu hết các từ khóa của câu! Nhập Gemini API Key trong Cài đặt để AI nghe trực tiếp giọng ghi âm và chấm chi tiết ngữ điệu/âm cuối.',
+        ]
+      : [
+          `Còn thiếu hoặc chưa rõ ${missing.length} từ: ${missing.slice(0, 6).join(', ')}. Hãy nghe lại câu mẫu chậm (0.72x) rồi đọc lại rõ âm cuối nhé.`,
+        ],
+    verdictVi: passed
+      ? `Đạt (${score}/100) — Đọc rõ và khớp nội dung câu mẫu!`
+      : `Chưa đạt (${score}/100) — Hãy đọc lại rõ hơn các từ còn thiếu.`,
+  };
+}
+
+/**
+ * Sends the actual recorded audio blob to Gemini so AI listens directly to the
+ * learner's pronunciation and returns a clear Đạt (Pass) / Chưa đạt (Fail) result.
+ */
+export async function evaluateSentenceSpeakingWithGemini(params: {
+  apiKey: string;
+  model: string;
+  targetSentence: string;
+  focusTip?: string;
+  audioBlob: Blob | null;
+  audioMimeType?: string | null;
+  transcript?: string;
+}): Promise<SentenceCheckResult> {
+  const parts: Array<Record<string, unknown>> = [];
+
+  if (params.audioBlob && params.audioBlob.size > 0) {
+    const base64Audio = await blobToBase64(params.audioBlob);
+    const mimeType = (params.audioMimeType || params.audioBlob.type || 'audio/webm').split(';')[0];
+    parts.push({
+      inlineData: {
+        mimeType,
+        data: base64Audio,
+      },
+    });
+  }
+
+  const prompt = `Bạn là giáo viên luyện phát âm tiếng Anh Mỹ (American English).
+Hãy NGHE TRỰC TIẾP đoạn ghi âm đính kèm (nếu có) và chấm xem học viên đọc câu mục tiêu dưới đây đã **ĐẠT** hay **CHƯA ĐẠT**.
+
+CÂU MỤC TIÊU: "${params.targetSentence}"
+${params.focusTip ? `TRỌNG TÂM PHÁT ÂM: ${params.focusTip}` : ''}
+${params.transcript ? `Bản ghi phụ từ STT trình duyệt (chỉ tham khảo): "${params.transcript}"` : ''}
+
+TIÊU CHÍ CHẤM:
+- **Đạt (passed: true)** khi: điểm >= 75/100, học viên đọc đúng gần như đầy đủ câu mục tiêu, phát âm đủ rõ để người bản xứ hiểu tự nhiên (không yêu cầu hoàn hảo 100% như người bản xứ, nhưng không được đọc thiếu nhiều từ, nói sai hẳn từ hoặc im lặng/nhiễu).
+- **Chưa đạt (passed: false)** khi: điểm < 75/100, đọc thiếu từ quan trọng, phát âm sai gây hiểu nhầm, đọc quá ngập ngừng/không rõ, hoặc không nghe thấy giọng đọc câu mục tiêu.
+
+Trả về DUY NHẤT 1 JSON hợp lệ (giải thích bằng TIẾNG VIỆT ngắn gọn, khích lệ):
+{
+  "passed": true,
+  "score": 84,
+  "heardText": "Nội dung tiếng Anh thực tế bạn nghe được từ file ghi âm",
+  "missingOrWrongWords": ["từ đọc thiếu hoặc phát âm chưa rõ"],
+  "pronunciationTipsVi": [
+    "Góp ý cụ thể 1 về phát âm âm cuối / trọng âm / nối âm tiếng Mỹ",
+    "Góp ý cụ thể 2 (nếu cần)"
+  ],
+  "verdictVi": "Đạt! Phát âm rõ ràng và tự nhiên..."
+}`;
+
+  parts.push({ text: prompt });
+
+  const data = (await callGeminiGenerate(params.apiKey, params.model, {
+    contents: [{ role: 'user', parts }],
+    generationConfig: {
+      temperature: 0.2,
+      maxOutputTokens: 1024,
+      responseMimeType: 'application/json',
+    },
+  })) as { candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }> };
+
+  const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+  if (!rawText) throw new Error('Gemini không trả về kết quả chấm phát âm.');
+
+  const parsed = JSON.parse(extractJsonObject(rawText)) as Partial<SentenceCheckResult>;
+  const score = Math.max(0, Math.min(100, Math.round(Number(parsed.score) || 0)));
+  const passed = typeof parsed.passed === 'boolean' ? parsed.passed : score >= 75;
+
+  return {
+    passed,
+    score,
+    source: 'gemini_audio',
+    heardText: String(parsed.heardText || params.transcript || '').trim(),
+    missingOrWrongWords: Array.isArray(parsed.missingOrWrongWords)
+      ? parsed.missingOrWrongWords.map(String).filter(Boolean)
+      : [],
+    pronunciationTipsVi: Array.isArray(parsed.pronunciationTipsVi)
+      ? parsed.pronunciationTipsVi.map(String).filter(Boolean)
+      : [],
+    verdictVi:
+      parsed.verdictVi ||
+      (passed
+        ? `Đạt (${score}/100) — Phát âm rõ ràng, dễ hiểu!`
+        : `Chưa đạt (${score}/100) — Bạn hãy nghe lại mẫu và đọc rõ hơn nhé.`),
   };
 }

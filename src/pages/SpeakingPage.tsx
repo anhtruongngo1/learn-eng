@@ -21,6 +21,7 @@ import {
 import {
   DailyLesson,
   MonthRoadmapInfo,
+  SentenceCheckResult,
   SpeakingAttemptSnapshot,
   SpeakingFeedbackResult,
 } from '../types/dailyLS';
@@ -34,9 +35,15 @@ import {
   pushDailyLSSRSToFirebase,
   updateDayRecord,
 } from '../lib/dailyLSStorage';
-import { buildOfflineSpeakingFeedback, evaluateSpeakingWithGemini } from '../lib/gemini';
+import {
+  buildOfflineSpeakingFeedback,
+  evaluateSentenceSpeakingOffline,
+  evaluateSentenceSpeakingWithGemini,
+  evaluateSpeakingWithGemini,
+} from '../lib/gemini';
 import { speakEnglish, stopSpeaking } from '../lib/speech';
 import { VoiceRecorder, VoiceRecordingResult } from '../components/VoiceRecorder';
+import { SentenceCheckBadge } from '../components/SentenceCheckBadge';
 import { AiConversationPartner } from '../components/AiConversationPartner';
 import { useApp } from '../context/AppContext';
 
@@ -71,7 +78,9 @@ export const SpeakingPage: React.FC = () => {
   // 5-Step Speaking flow
   const [step, setStep] = useState<SpeakingStep>(1);
   const [warmUpDone, setWarmUpDone] = useState<Record<number, boolean>>({});
-  const [pronMatches, setPronMatches] = useState<Record<number, number>>({});
+  const [pronResults, setPronResults] = useState<Record<number, SentenceCheckResult>>({});
+  const [pronLoading, setPronLoading] = useState<Record<number, boolean>>({});
+  const [pronErrors, setPronErrors] = useState<Record<number, string>>({});
 
   // Attempt 1 & Attempt 2 snapshots + audio URLs
   const [attempt1, setAttempt1] = useState<SpeakingAttemptSnapshot | null>(null);
@@ -99,7 +108,9 @@ export const SpeakingPage: React.FC = () => {
     setError('');
     setStep(1);
     setWarmUpDone({});
-    setPronMatches({});
+    setPronResults({});
+    setPronLoading({});
+    setPronErrors({});
     setAttempt1(null);
     setAttempt1Audio(null);
     setAttempt2(null);
@@ -284,6 +295,49 @@ export const SpeakingPage: React.FC = () => {
     setSavedKeys((prev) => ({ ...prev, [key]: true }));
     if (user && isOnline) {
       pushDailyLSSRSToFirebase(user.id, next).catch(() => {});
+    }
+  };
+
+  const handleCheckPronunciationSentence = async (
+    idx: number,
+    targetSentence: string,
+    focusTip: string,
+    res: VoiceRecordingResult
+  ) => {
+    setPronLoading((prev) => ({ ...prev, [idx]: true }));
+    setPronErrors((prev) => ({ ...prev, [idx]: '' }));
+
+    try {
+      if (isOnline && geminiSettings.apiKey.trim() && (res.audioBlob || res.transcript.trim())) {
+        const result = await evaluateSentenceSpeakingWithGemini({
+          apiKey: geminiSettings.apiKey,
+          model: activeGeminiModel,
+          targetSentence,
+          focusTip,
+          audioBlob: res.audioBlob,
+          audioMimeType: res.audioMimeType,
+          transcript: res.transcript,
+        });
+        setPronResults((prev) => ({ ...prev, [idx]: result }));
+      } else {
+        const offline = evaluateSentenceSpeakingOffline({
+          targetSentence,
+          transcript: res.transcript,
+        });
+        setPronResults((prev) => ({ ...prev, [idx]: offline }));
+      }
+    } catch (err) {
+      const offline = evaluateSentenceSpeakingOffline({
+        targetSentence,
+        transcript: res.transcript,
+      });
+      setPronResults((prev) => ({ ...prev, [idx]: offline }));
+      setPronErrors((prev) => ({
+        ...prev,
+        [idx]: `AI tạm thời chưa phản hồi (${err instanceof Error ? err.message : 'Lỗi mạng'}). Đã chuyển sang chấm nhanh Offline.`,
+      }));
+    } finally {
+      setPronLoading((prev) => ({ ...prev, [idx]: false }));
     }
   };
 
@@ -702,24 +756,44 @@ export const SpeakingPage: React.FC = () => {
             <div className="space-y-4">
               <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
                 <span className="rounded-lg bg-rose-100 px-2.5 py-1 text-xs font-extrabold text-rose-700 dark:bg-rose-500/20 dark:text-rose-300">
-                  Bước 2 / 5 — Luyện phát âm 5 câu thông dụng (American English)
+                  Bước 2 / 5 — Luyện phát âm 5 câu thông dụng (AI nghe &amp; chấm Đạt / Chưa đạt)
                 </span>
                 <p className="mt-2 text-xs text-slate-500">
-                  Nghe giọng Mỹ chuẩn, ghi âm nhại lại từng câu. Lưu ý: Độ khớp từ (STT) chỉ mang tính hỗ trợ nhận diện từ khóa — hãy nghe lại bản ghi âm của chính bạn để chỉnh ngữ điệu và âm cuối.
+                  Nghe giọng Mỹ chuẩn, bấm ghi âm đọc lại từng câu. AI sẽ nghe trực tiếp bản ghi âm của bạn để chấm <strong>Đạt</strong> hay <strong>Chưa đạt</strong> và chỉ rõ từ cần sửa.
                 </p>
 
                 <div className="mt-4 space-y-4">
                   {lesson.speaking.pronunciationSentences.map((sent, idx) => {
                     const key = `pron-${idx}`;
+                    const checkRes = pronResults[idx];
                     return (
                       <div
                         key={idx}
-                        className="rounded-2xl border border-slate-200 bg-slate-50/50 p-4 dark:border-slate-800 dark:bg-slate-800/30"
+                        className={`rounded-2xl border p-4 transition ${
+                          checkRes?.passed
+                            ? 'border-emerald-300 bg-emerald-50/30 dark:border-emerald-800/70 dark:bg-emerald-950/15'
+                            : checkRes && !checkRes.passed
+                              ? 'border-rose-300 bg-rose-50/20 dark:border-rose-900/60 dark:bg-rose-950/10'
+                              : 'border-slate-200 bg-slate-50/50 dark:border-slate-800 dark:bg-slate-800/30'
+                        }`}
                       >
                         <div className="flex flex-wrap items-start justify-between gap-2">
                           <div>
-                            <div className="text-sm font-extrabold text-slate-900 dark:text-white">
-                              {idx + 1}. {sent.text}
+                            <div className="flex flex-wrap items-center gap-2">
+                              <span className="text-sm font-extrabold text-slate-900 dark:text-white">
+                                {idx + 1}. {sent.text}
+                              </span>
+                              {checkRes && (
+                                <span
+                                  className={`rounded-md px-2 py-0.5 text-[10px] font-extrabold ${
+                                    checkRes.passed
+                                      ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300'
+                                      : 'bg-rose-100 text-rose-700 dark:bg-rose-500/20 dark:text-rose-300'
+                                  }`}
+                                >
+                                  {checkRes.passed ? '✓ ĐẠT' : '✗ CHƯA ĐẠT'}
+                                </span>
+                              )}
                             </div>
                             <div className="mt-0.5 text-xs text-slate-500">{sent.vi}</div>
                             <div className="mt-1.5 text-xs font-medium text-indigo-700 dark:text-indigo-300">
@@ -765,15 +839,15 @@ export const SpeakingPage: React.FC = () => {
                             compact
                             expectedSentence={sent.text}
                             allowManualInput={false}
-                            buttonLabel="Ghi âm đọc lại"
-                            onComplete={(res) => {
-                              if (typeof res.metrics.expectedMatchRatio === 'number') {
-                                setPronMatches((prev) => ({
-                                  ...prev,
-                                  [idx]: Math.round(res.metrics.expectedMatchRatio! * 100),
-                                }));
-                              }
-                            }}
+                            buttonLabel="Nói câu này để AI chấm"
+                            onComplete={(res) =>
+                              handleCheckPronunciationSentence(idx, sent.text, sent.focusTip, res)
+                            }
+                          />
+                          <SentenceCheckBadge
+                            loading={pronLoading[idx]}
+                            result={pronResults[idx]}
+                            error={pronErrors[idx]}
                           />
                         </div>
                       </div>
@@ -783,7 +857,11 @@ export const SpeakingPage: React.FC = () => {
 
                 <div className="mt-5 flex items-center justify-between">
                   <span className="text-xs font-semibold text-slate-500">
-                    Đã luyện ghi âm: {Object.keys(pronMatches).length}/5 câu
+                    Đã đạt:{' '}
+                    <strong className="text-emerald-600 dark:text-emerald-400">
+                      {Object.values(pronResults).filter((r) => r.passed).length}/5 câu
+                    </strong>{' '}
+                    (đã thử {Object.keys(pronResults).length}/5)
                   </span>
                   <button
                     type="button"
